@@ -1,0 +1,267 @@
+{
+ "ticker": "MNST",
+ "company": {
+  "ticker": "MNST",
+  "cik": "865752",
+  "name": "Monster Beverage Corp",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926020831/mnst-20251231x10k.htm",
+   "filed": "2026-02-27",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 5800000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$5,800,000 is above the $200,000 floor, so the test turns on the annual revenue of IFM Group, LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "MNST",
+   "transaction": "Purchase of promotional items from IFM Group, LLC",
+   "related_person": "Rodney C. Sacks (through trusts, owns ~27%) and members of Mr. Schlosberg\u2019s family (own ~53%)",
+   "source": "S6",
+   "amount_note": "$5.8 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm#:~:text=During%202025%2C%20we%20purchased%20promotional%20items%20from",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "IFM Group, LLC",
+   "revenue_is_floor": false,
+   "source_label": "MNST DEF 14A 2026 \u00b6326"
+  },
+  {
+   "amount_usd": 3400000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,400,000 is above the $200,000 floor, so the test turns on the annual revenue of Kona joint venture (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "MNST",
+   "transaction": "Kona Hawaii coffee partnership loss and investment",
+   "related_person": "Mark J. Hall (employee and director)",
+   "source": "S9",
+   "amount_note": "$3.4 million loss recorded by the Company in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm#:~:text=In%20December%202018%2C%20the%20Company%20and%20Mark",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Kona joint venture",
+   "revenue_is_floor": false,
+   "source_label": "MNST DEF 14A 2026 \u00b6327"
+  },
+  {
+   "amount_usd": 60000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$60,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$60,000 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "MNST",
+   "transaction": "Private aircraft charter for business travel",
+   "related_person": "Rodney C. Sacks (executive officer)",
+   "source": "S2",
+   "amount_note": "$0.06 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm#:~:text=In%202025%2C%20the%20Company%20occasionally%20chartered%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "private aircraft owned by Mr. Sacks",
+   "revenue_is_floor": false,
+   "source_label": "MNST DEF 14A 2026 \u00b6331"
+  },
+  {
+   "amount_usd": 3900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,900,000 is above the $200,000 floor, so the test turns on the annual revenue of Kona joint venture (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "MNST",
+   "transaction": "Loan to Kona joint venture",
+   "related_person": "Mark J. Hall, employee and director",
+   "source": "S3",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm#:~:text=On%20October%206%2C%202023%2C%20the%20Company%20loaned",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Kona joint venture",
+   "revenue_is_floor": false,
+   "source_label": "MNST DEF 14A 2026 \u00b6328"
+  },
+  {
+   "amount_usd": 490185.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$490,185 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MNST",
+   "transaction": "Carly Rothenberg employment",
+   "related_person": "Carly Rothenberg, daughter of Co-CEO Hilton H. Schlosberg",
+   "source": "S5",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm#:~:text=Carly%20Rothenberg%2C%20who%20joined%20the%20Company%E2%80%99s%20legal",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Carly Rothenberg",
+   "revenue_is_floor": false,
+   "source_label": "MNST DEF 14A 2026 \u00b6329"
+  },
+  {
+   "amount_usd": 494520.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$494,520 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MNST",
+   "transaction": "Craig Jackson employment",
+   "related_person": "Craig Jackson, son of director Ms. Jackson",
+   "source": "S4",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926035990/tm261427d1_def14a.htm#:~:text=Craig%20Jackson%2C%20who%20joined%20the%20Company%E2%80%99s%20marketing",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Craig Jackson",
+   "revenue_is_floor": false,
+   "source_label": "MNST DEF 14A 2026 \u00b6330"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy statement (DEF 14A). List all relationships the board considered, including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned.",
+   "text": "- The Board determined that Messrs. Dinkins, Douglas, Pizula, and Vidergauz, and Mses. Demel, Hall, and Jackson are independent directors under applicable Nasdaq Stock Market Rules and SEC regulations [S1].\n- The board and Audit Committee considered promotional items purchased in 2025 from IFM Group, LLC (\"IFM\"), which is owned approximately 27% by Rodney C. Sacks through certain trusts and approximately 53% by members of Mr. Schlosberg's family; expenses incurred with IFM in 2025 were $5.8 million [S6].\n- The board and Audit Committee considered a 50-50 partnership (Kona) between the Company and Mark J. Hall (an employee and director) for producing coffee products, recording a loss of $3.4 million related to Kona in 2025, with Mr. Hall's contribution as of December 31, 2025 at $(1.6) million [S9].\n- The board and Audit Committee considered a 2023 loan of $3.9 million made by the Company to the Kona joint venture to fund a special distribution to the Company and Mr. Hall [S3].\n- The board and Audit Committee considered the employment of Carly Rothenberg (daughter of Mr. Schlosberg) in the legal department, who received compensation of approximately $490,185 in 2025 [S5].\n- The board and Audit Committee considered the employment of Craig Jackson (son of Ms. Jackson) in the marketing department, who received compensation of approximately $494,520 in 2025 [S4].\n- The board and Audit Committee considered the Company's occasional charter of a private aircraft indirectly owned by Mr. Sacks for business travel in 2025, for which the Company paid $0.06 million [S2]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 in the latest 10-K. List all transactions described, including names, relationships, transaction details, and amounts.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names of the related persons, their relationships to the company, the transaction details, amount, and year. Please read the entire section.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find the related party transactions note in the financial statements and Item 13 in the latest 10-K. List all transactions described, including names, relationships, transaction details, and amounts.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names of the related persons, their relationships to the company, the transaction details, amount, and year. Please read the entire section.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 30,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 25884,
+   "output_tokens": 5990
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 21,
+   "input_tokens": 85641,
+   "output_tokens": 2132
+  }
+ },
+ "seconds": 45.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:23:07Z"
+}

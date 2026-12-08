@@ -1,0 +1,228 @@
+{
+ "ticker": "BA",
+ "company": {
+  "ticker": "BA",
+  "cik": "12927",
+  "name": "BOEING CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm",
+   "filed": "2026-03-06",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+   "filed": "2026-01-30",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 10600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1789260000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,789,260,000 (recipient: BOEING CO, revenue $89,463,000,000). $10,600,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BA",
+   "transaction": "BlackRock investment management and analytics services for Retirement Plans Trust",
+   "related_person": "BlackRock, Inc. (greater than 5% shareholder)",
+   "source": "S6",
+   "amount_note": "approximately $10.6 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm#:~:text=The%20following%20transactions%20were%20reviewed%20and%20considered",
+   "recipient_revenue_source": "BOEING CO (BA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 89463000000.0,
+   "recipient_label": "BOEING CO",
+   "revenue_is_floor": false,
+   "source_label": "BA DEF 14A 2026 \u00b6214"
+  },
+  {
+   "amount_usd": 4800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1789260000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,789,260,000 (recipient: BOEING CO, revenue $89,463,000,000). $4,800,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BA",
+   "transaction": "BlackRock investment management and analytics services for Savings Plans Trust",
+   "related_person": "BlackRock, Inc. (greater than 5% shareholder)",
+   "source": "S6",
+   "amount_note": "approximately $4.8 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm#:~:text=The%20following%20transactions%20were%20reviewed%20and%20considered",
+   "recipient_revenue_source": "BOEING CO (BA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 89463000000.0,
+   "recipient_label": "BOEING CO",
+   "revenue_is_floor": false,
+   "source_label": "BA DEF 14A 2026 \u00b6214"
+  },
+  {
+   "amount_usd": 3700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1789260000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,789,260,000 (recipient: BOEING CO, revenue $89,463,000,000). $3,700,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BA",
+   "transaction": "Capital Research investment management services to Retirement Plans Trust",
+   "related_person": "Capital Research Global Investors (greater than 5% shareholder)",
+   "source": "S21",
+   "amount_note": "approximately $3.7 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm#:~:text=39%20Capital%20Research%20Global%20Investors%2C%20or%20Capital",
+   "recipient_revenue_source": "BOEING CO (BA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 89463000000.0,
+   "recipient_label": "BOEING CO",
+   "revenue_is_floor": false,
+   "source_label": "BA DEF 14A 2026 \u00b6215"
+  },
+  {
+   "amount_usd": 9800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$9,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1789260000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,789,260,000 (recipient: BOEING CO, revenue $89,463,000,000). $9,800,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BA",
+   "transaction": "Fidelity recordkeeping and consulting services to Retirement Plans Trust",
+   "related_person": "FMR LLC (greater than 5% shareholder)",
+   "source": "S22",
+   "amount_note": "approximately $9.8 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm#:~:text=FMR%20LLC%2C%20or%20Fidelity%2C%20is%20a%20beneficial",
+   "recipient_revenue_source": "BOEING CO (BA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 89463000000.0,
+   "recipient_label": "BOEING CO",
+   "revenue_is_floor": false,
+   "source_label": "BA DEF 14A 2026 \u00b6216"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "BA",
+   "transaction": "Release of claims relating to Mr. Malave's employment with former employer",
+   "related_person": "Mr. Malave (Executive Vice President and Chief Financial Officer)",
+   "source": "S5",
+   "amount_note": "$2.0 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/12927/000119312526096787/d39411ddef14a.htm#:~:text=As%20previously%20disclosed%2C%20following%20Mr.%20Malave%E2%80%99s%20election",
+   "recipient_revenue_source": "LOCKHEED MARTIN CORP (LMT, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 75048000000.0,
+   "recipient_label": "LOCKHEED MARTIN CORP (LMT)",
+   "revenue_is_floor": false,
+   "source_label": "BA DEF 14A 2026 \u00b6218"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence discussion in the latest proxy statement (DEF 14A), including any relationships the board considered (such as payments to or from directors' other companies, charities, or law firms) and any amounts or percentages mentioned.",
+   "text": "* The Boeing Company's Corporate Governance Principles require that at least 75% of the Board satisfy the NYSE criteria for independence. [S13]\n* For a director to be considered independent, the Board must determine, after considering all relevant facts and circumstances, that the director has no material relationship with Boeing other than as a director, either directly or as a partner, shareholder, or executive officer of another entity that has a relationship with Boeing. [S13]\n* The Board has adopted supplementary Director Independence Standards, available on Boeing's website, to assist in assessing director independence alongside NYSE listing standards. [S13]\n* Unaddressed relationships are evaluated by the already-determined independent board members to determine materiality based on relevant facts and circumstances. [S13]\n* The Board reviewed all direct and indirect relationships between Boeing, each director nominee, and each director who served during 2025, and determined that all such persons, except for Mr. Ortberg, are independent. [S14]\n* 92% of Boeing's director nominees were determined to be independent. [S14]\n* All members of the Aerospace Safety, Audit, Compensation, and Governance, Organization and Public Policy (GPP) Committees were determined to satisfy all applicable independence requirements under NYSE, SEC, and Boeing's Director Independence Standards. [S29]\n* The GPP Committee evaluates each nominee's potential conflicts of interest, including from other positions the director holds or has held, under regulatory limitations, NYSE standards, and Boeing's Director Independence Standards. [S25]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify the related party transactions note in the financial statements and Item 13 in the latest Form 10-K, including any disclosed transactions, amounts, and counterparties.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify all related person transactions disclosed in the latest proxy statement (DEF 14A), including details on the related person, relationship, transaction description, amount, and year. Please read the entire related person transaction section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Retrieve the text or summary of the 'Related Person Transactions' section of Boeing's latest proxy statement (DEF 14A), specifically listing every transaction described, the parties involved, relationships, and dollar amounts. Do not stop early; just find the text or list the details.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Are there any other related person transactions in Boeing's latest proxy statement (DEF 14A) besides those involving BlackRock, Capital Research, Fidelity, and Mr. Malave's release of claims? Look for any family members employed (e.g. Calhoun, Muilenburg, Deal, Colbert, etc.) or other transactions. Provide details and amounts if any exist.",
+   "text": "- There are no other related person transactions disclosed in Boeing's latest proxy statement (DEF 14A) besides those involving BlackRock, Capital Research, Fidelity, and Mr. Malave's release of claims [S6], [S21], [S22], [S5]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 49,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 14551,
+   "output_tokens": 2431
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 44,
+   "input_tokens": 208517,
+   "output_tokens": 3407
+  }
+ },
+ "seconds": 145.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:43Z"
+}

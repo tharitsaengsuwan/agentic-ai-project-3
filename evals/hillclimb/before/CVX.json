@@ -1,0 +1,546 @@
+{
+ "ticker": "CVX",
+ "company": {
+  "ticker": "CVX",
+  "cik": "93410",
+  "name": "CHEVRON CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm",
+   "filed": "2026-04-07",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 88588.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$88,588 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$88,588 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "Storage, access, and shipping of Hess family personal property under transition services agreement",
+   "related_person": "John B. Hess (Director and 5% holder / HFO Holdings LLC wholly owned by Mr. Hess)",
+   "source": "S48",
+   "amount_note": "$88,588 paid by Chevron USA in 2025; no payment expected in 2026",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=Storage%2C%20access%2C%20and%20shipping%20of%20Hess%20family",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "HFO Holdings LLC",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6625"
+  },
+  {
+   "amount_usd": 15652.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$15,652 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $15,652 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "IT transition support services to facilitate separation of Hess family office from Hess Corp.",
+   "related_person": "John B. Hess (Director and 5% holder / HFO Holdings LLC wholly owned by Mr. Hess)",
+   "source": "S49",
+   "amount_note": "reimbursed by HFO in 2025 in an amount of $15,652 and expected to be reimbursed in 2026 in an amount estimated to be $34,722",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=IT%20transition%20support%20services%20to%20facilitate%20the",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6626"
+  },
+  {
+   "amount_usd": 275000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$275,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "Vanguard asset management services for benefit plan trusts",
+   "related_person": "5% beneficial owner The Vanguard Group",
+   "source": "S46",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=During%202025%2C%20each%20of%20The%20Vanguard%20Group",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Vanguard Group",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6623"
+  },
+  {
+   "amount_usd": 6375000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,375,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "BlackRock asset management services for benefit plan trusts",
+   "related_person": "5% beneficial owner BlackRock, Inc.",
+   "source": "S46",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=During%202025%2C%20each%20of%20The%20Vanguard%20Group",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6623"
+  },
+  {
+   "amount_usd": 125000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$125,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "State Street asset management services for benefit plan trusts",
+   "related_person": "5% beneficial owner State Street Corporation",
+   "source": "S46",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=During%202025%2C%20each%20of%20The%20Vanguard%20Group",
+   "recipient_revenue_source": "STATE STREET CORP (STT, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13944000000.0,
+   "recipient_label": "STATE STREET CORP (STT)",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6623"
+  },
+  {
+   "amount_usd": 250000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$250,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 278880000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $278,880,000 (recipient: STATE STREET CORP (STT), revenue $13,944,000,000). $250,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "State Street professional advisory services for benefit plans and trusts",
+   "related_person": "5% beneficial owner State Street Corporation",
+   "source": "S46",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=During%202025%2C%20each%20of%20The%20Vanguard%20Group",
+   "recipient_revenue_source": "STATE STREET CORP (STT, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13944000000.0,
+   "recipient_label": "STATE STREET CORP (STT)",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6623"
+  },
+  {
+   "amount_usd": 267500.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$267,500 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $267,500 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "HFO rent reimbursement",
+   "related_person": "John B. Hess, director and sole owner of HFO Holdings LLC",
+   "source": "S47",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=On%20July%2014%2C%202025%2C%20in%20anticipation%20of",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6624"
+  },
+  {
+   "amount_usd": 79179.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$79,179 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $79,179 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "HFO onsite facilities support reimbursement",
+   "related_person": "John B. Hess, director and sole owner of HFO Holdings LLC",
+   "source": "S47",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=On%20July%2014%2C%202025%2C%20in%20anticipation%20of",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6624"
+  },
+  {
+   "amount_usd": 210393.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$210,393 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $210,393 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "HFO administrative support reimbursement",
+   "related_person": "John B. Hess, director and sole owner of HFO Holdings LLC",
+   "source": "S47",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=On%20July%2014%2C%202025%2C%20in%20anticipation%20of",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6624"
+  },
+  {
+   "amount_usd": 634613.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$634,613 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $634,613 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "HFO retained employee support reimbursement",
+   "related_person": "John B. Hess, director and sole owner of HFO Holdings LLC",
+   "source": "S47",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=On%20July%2014%2C%202025%2C%20in%20anticipation%20of",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6624"
+  },
+  {
+   "amount_usd": 75000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$75,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $75,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "Transfer of HG Aircraft interest to JBH Ventures",
+   "related_person": "John B. Hess, director and owner of JBH Ventures LLC",
+   "source": "S84",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=In%20addition%2C%20on%20September%2010%2C%202025%2C%20Hess",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6628"
+  },
+  {
+   "amount_usd": 4336532.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,336,532 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$4,336,532 is above the $1,000,000 floor, so the test turns on the annual revenue of HG Aircraft LLC lessor (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "Lease termination fee paid to lessor for aircraft lease",
+   "related_person": "John B. Hess, director",
+   "source": "S84",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=In%20addition%2C%20on%20September%2010%2C%202025%2C%20Hess",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "HG Aircraft LLC lessor",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6628"
+  },
+  {
+   "amount_usd": 484985.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$484,985 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$484,985 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "IT separation assistance paid to vendor",
+   "related_person": "John B. Hess, director",
+   "source": "S85",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=In%20addition%2C%20Hess%20Corp.%20retained%20a%20vendor",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "IT separation assistance vendor",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6629"
+  },
+  {
+   "amount_usd": 863000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$863,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $863,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "Sale of HLOGO LLC",
+   "related_person": "John B. Hess, director",
+   "source": "S86",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=On%20December%2017%2C%202025%2C%20Hess%20Corp.%20and",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6630"
+  },
+  {
+   "amount_usd": 40000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$40,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3780620000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,780,620,000 (recipient: CHEVRON CORP, revenue $189,031,000,000). $40,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVX",
+   "transaction": "Sale of Hess Toy Truck LLC",
+   "related_person": "John B. Hess, director",
+   "source": "S86",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm#:~:text=On%20December%2017%2C%202025%2C%20Hess%20Corp.%20and",
+   "recipient_revenue_source": "CHEVRON CORP (CVX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 189031000000.0,
+   "recipient_label": "CHEVRON CORP",
+   "revenue_is_floor": false,
+   "source_label": "CVX DEF 14A 2026 \u00b6630"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy statement (DEF 14A). List all relationships and transactions the board considered when determining director independence (such as payments to or from directors' other companies, charities, or law firms), including the names, relationships, amounts, or percentages mentioned. Please provide citations.",
+   "text": "- The Board determined that Mr. Horton and each Director who served in 2025 (Drs. Austin, Gast, and Moyo; Mses. Hewson, Reed-Klages, and Warner; and Messrs. Frank, Hernandez, Horton, Huntsman, Moorman, and Umpleby), except for Messrs. Hess and Wirth, are independent within the meaning of NYSE listing standards [S26].\n- The Board considered business transactions where a Director serves as a director of another entity, establishing that such relationships are categorically immaterial if transactions do not exceed $5 million or 5% of the receiving entity's consolidated gross revenues for that year, whichever is greater [S51].\n- The Board considered business transactions where a Director is an employee of another entity, establishing that such relationships are categorically immaterial if transactions in the most recent fiscal year do not exceed $250,000 or 0.5% of the receiving entity's consolidated gross revenues for that year, whichever is greater [S52].\n- The Board considered discretionary charitable contributions by Chevron to an entity where a Director serves as a director, trustee, or advisor, establishing that such contributions are categorically immaterial if they do not exceed $1 million or 2% of the entity's gross revenues for that year, whichever is greater, and are consistent with Chevron's philanthropic practices [S53].\n- The Board considered relationships arising from a Director's ownership of an equity or limited partnership interest in a party engaging in transactions with Chevron, establishing that such relationships are categorically immaterial if the Director's ownership interest does not exceed 2% of the total equity or partnership interest in that party [S53].\n- Not found: The proxy statement did not disclose any specific individual related-party transactions or relationships considered under these independence tests for individual directors during the fiscal year, other than the categorical standards themselves and the general determination that no material relationships exist other than as a Director [S26]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K: find the related party transactions note in the financial statements and Item 13. Describe any related party transactions disclosed there, including amounts and people involved. Please provide citations.",
+   "text": "- Chevron enters into various business arrangements with related parties, primarily its equity affiliates, which include long-term supply or offtake agreements and long-term purchase agreements that management believes are on terms consistent with those negotiated with unrelated parties [S13].\n- Sales and other operating revenues on the Consolidated Statement of Income include $12,563 million, $13,850 million, and $13,623 million with affiliated companies for the years ended December 31, 2025, 2024, and 2023, respectively [S45].\n- Purchased crude oil and products include $7,322 million, $6,547 million, and $7,404 million with affiliated companies for the years ended December 31, 2025, 2024, and 2023, respectively [S45].\n- Accounts and notes receivable on the Consolidated Balance Sheet include $913 million and $1,258 million due from affiliated companies at December 31, 2025 and 2024, respectively [S60].\n- Accounts payable include $764 million and $556 million due to affiliated companies at December 31, 2025 and 2024, respectively [S60].\n- Chevron's net loans to equity affiliates were $4,077 million, $4,731 million, and $4,494 million at December 31, 2025, 2024, and 2023, respectively [S61].\n- Included in Chevron's investment balance with Chevron Phillips Chemical Company LLC (a 50 percent owned joint venture) is a loan with a principal balance of $969 million to fund a portion of the Golden Triangle Polymers Project in Orange, Texas [S58].\n- Item 13 incorporates by reference the information required by Item 404 of Regulation S-K from the \"Related Person Transactions\" section of the 2026 Proxy Statement [S17]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the people, relationship, transaction description, amount, and year. Please provide citations.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Retrieve the exact text and details of the Related Person Transactions section of Chevron's latest proxy statement (DEF 14A), specifically any transactions involving directors, officers, or 5% holders (e.g., John B. Hess or Hess-related transactions, or others). List each transaction with names, roles, amounts, and years.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search for 'Related Person Transactions' in the latest proxy statement (DEF 14A) and print the full text of that section. Keep it short to avoid exceeding limits.",
+   "text": "- Under its policies, the Governance Committee reviews related person transactions involving directors, executive officers, nominees, 5% beneficial owners, and their immediate family members [S7].\n- The board established categories of pre-approved transactions exceeding the $120,000 threshold, including certain executive and director compensation, pro-rata stockholder benefits, competitive bids, regulated utility services, banking services, and certain ordinary-course business or charitable relationships with limits based on revenue percentages [S7, S12, S11, S9, S2, S3, S1].\n- In 2025, 5% stockholder The Vanguard Group affiliates provided asset management services to Chevron-sponsored benefit trust funds, receiving approximately $275,000 in fees, with approximately $200,000 expected in 2026 [S46].\n- In 2025, 5% stockholder BlackRock affiliates provided asset management services to Chevron-sponsored benefit trust funds, receiving approximately $6,375,000 in fees, with approximately $7,125,000 expected in 2026 [S46].\n- In 2025, 5% stockholder State Street affiliates provided asset management services to Chevron benefit trust funds, receiving approximately $125,000 in fees (expected $125,000 in 2026), and professional advisory services receiving approximately $250,000 in fees (expected $250,000 in 2026) [S46].\n- Following the acquisition of Hess Corp. in July 2025, Chevron USA and HFO Holdings LLC (wholly owned by director John B. Hess) entered into a transition services agreement (TSA) under which Chevron USA paid $88,588 in 2025 for personal property storage and shipping services [S47, S48].\n- Under the TSA, HFO reimbursed Chevron USA $15,652 in 2025 for IT transition support services (estimated at $34,722 in 2026), $267,500 in rent for office space in 2025 (expected $600,000 in 2026), $79,179 for onsite facilities support in 2025 (expected $392,311 in 2026), $210,393 for administrative support in 2025, and $634,613 for retained employee support in 2025 [S47, S49, S50].\n- In September 2025, Hess Corp. transferred its interest in HG Aircraft LLC (holding an aircraft lease and hangar lease) to JBH Ventures LLC (wholly owned by Mr. Hess and a family member) for an independently appraised $75,000, while Chevron USA paid $4,336,532 to the lessor for the remaining lease termination fee [S84].\n- Hess Corp. paid a vendor $484,985 ($107,900 after Mr. Hess joined the board) for IT separation assistance, including identifying a managed service provider for the Hess family office [S85].\n- In December 2025, Hess Corp. agreed to sell Hess Toy Truck LLC (effective April 1, 2026) and HLOGO LLC (holding \"Hess\" trademarks and electronic assets, effective December 2025) to Mr. Hess for independently appraised prices of $40,000 and $863,000, respectively, while HLOGO granted Chevron USA an exclusive perpetual royalty-free oil and gas license and a 3-year toy business license for the assets [S86]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 57,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 14,
+   "input_tokens": 108284,
+   "output_tokens": 7451
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 45,
+   "input_tokens": 249655,
+   "output_tokens": 5445
+  }
+ },
+ "seconds": 103.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:06:12Z"
+}

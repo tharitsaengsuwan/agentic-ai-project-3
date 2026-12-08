@@ -1,0 +1,58 @@
+{
+ "ticker": "TXN",
+ "company": {
+  "ticker": "TXN",
+  "cik": "97476",
+  "name": "TEXAS INSTRUMENTS INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000078/txn-20260303.htm",
+   "filed": "2026-03-04",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy (DEF 14A), focusing on relationships the board considered, such as payments to or from directors' other companies, charities, or law firms, and the specific amounts or percentages given.",
+   "text": "- The board determined that each director is independent, with the exception of Mr. Ilan [S1].\n- In making its independence determinations, the board reviewed information regarding directors' business and charitable affiliations, immediate family members and their employers, and any transactions or arrangements between Texas Instruments and such persons or entities [S1].\n- Under the board's independence standards, a director is not considered independent if they or an immediate family member are a current partner or employee of the company's independent auditors, or if a family member is a current partner or employed by the auditors and personally works on the company's audit [S22].\n- A director is not independent if within the current or preceding three fiscal years they or a family member were a partner, controlling shareholder, executive officer, or employee of an organization that made or received payments for property or services, extended or received loans, or received charitable contributions from Texas Instruments exceeding the greater of $200,000 or 2% of the recipient's consolidated gross revenues in any of those years [S42].\n- Independence standards exclude from \"payments\" those arising solely from investments in TI stock and non-discretionary charitable contribution matching programs [S42].\n- A director is not independent if within the preceding three years they received more than $120,000 in compensation from the company during any 12-month period, excluding board service, interim executive service, tax-qualified retirement benefits, or non-discretionary compensation [S44].\n- A director is not independent if a family member was employed as an executive officer by the company or received more than $120,000 in compensation from the company in any 12-month period (excluding non-executive officer employee compensation) [S21].\n- Additional disqualifying relationships include former employment or audit work with the company's independent auditors within the preceding three years, or interlocking compensation committees where a current executive officer of TI served on the entity's compensation committee [S45, S46]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the parties, relationship, description of transaction, amount, and year. Please read the entire related person transactions section.",
+   "text": "- The latest proxy statement (DEF 14A) filed by Texas Instruments Inc. on March 4, 2026, discloses its written related person transaction policy and governance procedures, but does not list any specific related person transactions for the fiscal year. [S2]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related party transaction disclosed in the latest 10-K, focusing on the related party note in the financial statements and Item 13. Please include the parties, description, amount, and year.",
+   "text": "- Item 13 and the financial statements in Texas Instruments' latest 10-K (filed February 6, 2026) incorporate by reference the information under the caption \"Related person transactions\" from the company's proxy statement, which states that TI's related person transaction policy applies to transactions exceeding $120,000 involving directors, executive officers, 5% stockholders, and their immediate family members [S23, S55, S64].\n- No specific related party transactions were disclosed in the financial statement notes or Item 13 of the latest 10-K, as disclosure of related person transactions and director independence was incorporated by reference from the proxy statement [S64]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 27,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4845,
+   "output_tokens": 761
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 26,
+   "input_tokens": 124776,
+   "output_tokens": 2460
+  }
+ },
+ "seconds": 20.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:33Z"
+}

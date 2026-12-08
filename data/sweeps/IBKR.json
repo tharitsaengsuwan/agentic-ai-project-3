@@ -1,0 +1,234 @@
+{
+ "ticker": "IBKR",
+ "company": {
+  "ticker": "IBKR",
+  "cik": "1381197",
+  "name": "Interactive Brokers Group, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm",
+   "filed": "2026-03-11",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000072/ibkr-20251231.htm",
+   "filed": "2026-03-31",
+   "form": "10-K/A"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 3000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 122000000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $122,000,000 (recipient: Interactive Brokers Group, Inc., revenue $2,440,000,000). $3,000,000 is 0.12% of the recipient's revenue."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Advertising campaign non-cash capital contributions",
+   "related_person": "Thomas Peterffy and his affiliates",
+   "source": "S24",
+   "amount_note": "totaling $3 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm#:~:text=During%20the%20year%20ended%20December%2031%2C%202025%2C",
+   "recipient_revenue_source": "Interactive Brokers Group, Inc. (IBKR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 2440000000.0,
+   "recipient_label": "Interactive Brokers Group, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "IBKR DEF 14A 2026 \u00b6204"
+  },
+  {
+   "amount_usd": 200360.0,
+   "relationship": "executive_compensation",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "William Peterffy director compensation",
+   "related_person": "William Peterffy, son of Chairman Thomas Peterffy",
+   "source": "S78",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm#:~:text=69%2C167%20219%2C167%20The%20amounts%20in%20the%20Compensation",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "William Peterffy",
+   "revenue_is_floor": false,
+   "source_label": "IBKR DEF 14A 2026 \u00b6170"
+  },
+  {
+   "amount_usd": 591500.0,
+   "relationship": "executive_compensation",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Thomas Peterffy executive compensation",
+   "related_person": "Thomas Peterffy, Chairman and 5% holder",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm#:~:text=The%20Compensation%20Committee%20has%20traditionally%20set%20Mr.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Thomas Peterffy",
+   "revenue_is_floor": false,
+   "source_label": "IBKR DEF 14A 2026 \u00b6103"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Earl H. Nemser advisory role at Dechert LLP",
+   "related_person": "Earl H. Nemser, Vice Chairman and Director",
+   "source": "S59",
+   "amount_note": "unpaid Independent Advisor; payments to Dechert LLP as independent counsel not quantified",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is an executive (already non-independent under ISS), so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm#:~:text=We%20utilize%20a%20number%20of%20law%20firms",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dechert LLP",
+   "revenue_is_floor": false,
+   "source_label": "IBKR DEF 14A 2026 \u00b6202"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Margin loans to directors and officers",
+   "related_person": "directors, officers, and their affiliates",
+   "source": "S25",
+   "amount_note": "extended credit in connection with margin loans on substantially normal terms",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm#:~:text=may%20extend%20credit%20in%20the%20ordinary%20course",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "IBKR DEF 14A 2026 \u00b6203"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Ensure to capture all parties, relationships, amounts, and descriptions.",
+   "text": "- Interactive Brokers Group, Inc. disclosed in its latest Form 10-K (under Item 8, Financial Statements - IB LLC related party disclosures) that the company may extend credit to directors, officers, and their affiliates in connection with margin and securities loans in the ordinary course of business, on substantially the same terms as comparable loans with persons not related to the company, involving no more than normal risk of collectability [S34].\n- Under Item 13 (\"Transactions with Related Persons, Promoters and Certain Control Persons\"), the 10-K incorporates by reference the information regarding certain relationships and related transactions from the Company's Proxy Statement [S66]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "List all transactions, relationships, or payments (including to/from directors' other companies, charities, or law firms) considered by the board during director independence determinations in the latest proxy statement (DEF 14A), along with any amounts or percentages mentioned.",
+   "text": "- The latest proxy statement (DEF 14A) does not disclose any specific transactions, relationships, or payments (such as to directors' other companies, charities, or law firms) that were considered by the board during director independence determinations [S8].\n- The board determined that Dr. Lawrence Harris, Ms. Nicole Yuen, Ms. Jill Bright, Mr. Richard Repetto, and Ms. Lori Conkling are independent under Nasdaq listing standards and SEC rules, without listing any specific underlying commercial, professional, or charitable relationships evaluated in making those determinations [S8]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years. Ensure to capture all details of payments, employment of relatives, or other transactions.",
+   "text": "- During the year ended December 31, 2025, Mr. Thomas Peterffy (Founder, Chairman, and 5% holder) and his affiliates made additional non-cash capital contributions to subsidiary Interactive Brokers LLC totaling $3 million to fund advertising campaigns pursuant to agreements entered into by an affiliate of Mr. Peterffy [S24].\n- During the year ended December 31, 2025, subsidiary Interactive Brokers LLC extended credit in the ordinary course of business to certain directors, officers, and their affiliates in connection with margin loans on substantially normal terms [S25].\n- Earl H. Nemser (Vice Chairman and Director) serves as an unpaid Independent Advisor to Dechert LLP, one of the law firms utilized by the Company as independent counsel [S59].\n- William Peterffy is the son of Thomas Peterffy (Founder and Chairman); William Peterffy is an officer/director of the Company [S39]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Check the latest proxy statement (DEF 14A) for details of William Peterffy's compensation, employment, or any other family member's employment (e.g. name, relationship, role, salary, bonus, equity, or total compensation). Also check for any other transactions with Thomas Peterffy.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement for any mention of William Peterffy's salary, bonus, compensation, or role, and any other related person transactions involving Thomas Peterffy or other relatives.",
+   "text": "- William Peterffy serves as a member of the Board of Directors of Interactive Brokers Group, Inc., and is the son of Chairman Thomas Peterffy [S75], [S39].\n- William Peterffy is not an executive officer and receives compensation as a non-employee director, consisting of an annual retainer of $150,000, an annual stock award grant valued at $50,000, and approximately $360 in dividend equivalent payments on unvested stock awards for the year ended December 31, 2025 [S78], [S86].\n- Thomas Peterffy, Chairman and 5% holder, was paid a salary of $591,500 by IBG LLC and received no bonus or equity awards for the year ended December 31, 2025, in accordance with historical practices; his salary is capped at 0.2% of IBG LLC's net income and will be $610,000 in 2026 [S40], [S97], [S87].\n- During the year ended December 31, 2025, an affiliate of Thomas Peterffy entered into agreements to fund advertising campaigns on behalf of IB LLC, and Thomas Peterffy made additional non-cash capital contributions to IB LLC totaling $3 million pursuant to these agreements [S24].\n- Subsidiary Interactive Brokers LLC (IB LLC) may extend credit in the ordinary course of business to certain directors, officers, and their affiliates in connection with margin loans on substantially the same terms as prevailing comparable loans [S25].\n- Other than William Peterffy being the son of Thomas Peterffy, the proxy statement discloses no other family relationships among directors, executive officers, or nominees [S39]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 58,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 10,
+   "input_tokens": 47701,
+   "output_tokens": 5967
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 51,
+   "input_tokens": 335800,
+   "output_tokens": 4633
+  }
+ },
+ "seconds": 59.4,
+ "error": "1 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:41:58Z"
+}

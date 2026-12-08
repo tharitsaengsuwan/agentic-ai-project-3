@@ -1,0 +1,102 @@
+{
+ "ticker": "MCK",
+ "company": {
+  "ticker": "MCK",
+  "cik": "927653",
+  "name": "MCKESSON CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000169/mck-20260612.htm",
+   "filed": "2026-06-12",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm",
+   "filed": "2026-05-08",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1600000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,600,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 8068600000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $8,068,600,000 (recipient: MCKESSON CORP, revenue $403,430,000,000). $1,600,000,000 is 0.40% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MCK",
+   "transaction": "Sales to equity method investee",
+   "related_person": "Equity method investee",
+   "source": "S27",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm#:~:text=19.%20Related%20Party%20Balances%20and%20Transactions%20In",
+   "recipient_revenue_source": "MCKESSON CORP (MCK, FY ending 2026-03-31)",
+   "recipient_revenue_usd": 403430000000.0,
+   "recipient_label": "MCKESSON CORP",
+   "revenue_is_floor": false,
+   "source_label": "MCK 10-K 2026 \u00b6646"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, description, and year. Please read the entire Related Person Transactions section.",
+   "text": "- There were no reportable related party transactions for fiscal year 2026 under the Company's written Related Party Transactions Policy [S1]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A). List all relationships and transactions considered by the board (such as payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- The board determined that 10 of the 11 director nominees are independent under the NYSE listing standards and the Company\u2019s director independence standards. [S13, S15]\n- The Related Party Transactions Policy requires approval or ratification of certain transactions involving executive officers, directors, director nominees, beneficial owners of more than 5% of the company's common stock, and their immediate family members where the related person has a direct material interest. [S1]\n- The company reported that there were no reportable related party transactions for fiscal year 2026. [S1]\n- Not found: Specific discussions of individual commercial relationships, charitable contributions, law firm payments, or other transactions considered by the board during the independence review, as the proxy states that 10 of 11 director nominees are independent and that there were no reportable related party transactions for FY 2026. [S1, S13]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions and relationships disclosed in the latest Form 10-K, specifically checking the related party transactions note in the financial statements and Item 13.",
+   "text": "- In fiscal 2026 and 2025, the North American Pharmaceutical segment's sales to one of the Company's equity method investees totaled $1.6 billion and $1.1 billion, respectively [S27].\n- Trade receivables related to transactions from this equity method investee were $443 million as of March 31, 2026, and $313 million as of March 31, 2025 [S27].\n- The Company reported that there were no reportable related party transactions for fiscal 2026 under its Related Party Transactions Policy involving executive officers, directors, director nominees, beneficial owners of more than 5% of the Company's common stock, or their immediate family members [S1]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "What is the name of the equity method investee to which McKesson had $1.6 billion in sales in fiscal 2026, as mentioned in the latest 10-K? Is this investee a listed company?",
+   "text": "- In fiscal 2026, the North American Pharmaceutical segment\u2019s sales to one of McKesson\u2019s equity method investees totaled $1.6 billion (as disclosed in Note 19, \"Related Party Balances and Transactions\"). [S27]\n- Not found: The specific name of the equity method investee and whether it is a listed company are not named or disclosed in the latest 10-K filing (Financial Note 19 refers to the entity only as \"one of the Company\u2019s equity method investees\"). [S27]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Provide the complete text of Note 19, 'Related Party Balances and Transactions' (or similar) from the latest Form 10-K.",
+   "text": "- Note 19 is titled \"Related Party Balances and Transactions\" from McKesson Corp.'s latest Form 10-K (filed May 8, 2026). [S27]\n- In fiscal 2026 and 2025, the North American Pharmaceutical segment\u2019s sales to one of the Company\u2019s equity method investees totaled $1.6 billion and $1.1 billion, respectively [S27].\n- Trade receivables related to transactions from this investee were $443 million as of March 31, 2026, and $313 million as of March 31, 2025 [S27]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 17019,
+   "output_tokens": 3437
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 118393,
+   "output_tokens": 2376
+  }
+ },
+ "seconds": 34.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:17:28Z"
+}

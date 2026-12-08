@@ -1,0 +1,158 @@
+{
+ "ticker": "DE",
+ "company": {
+  "ticker": "DE",
+  "cik": "315189",
+  "name": "DEERE & CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm",
+   "filed": "2026-01-14",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
+   "filed": "2025-12-18",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 350000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$350,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$350,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DE",
+   "transaction": "Deere contribution to Business Roundtable (affiliated with Mr. Hunn)",
+   "related_person": "Mr. Hunn (affiliated director)",
+   "source": "S1",
+   "amount_note": "$350,000 contribution",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm#:~:text=In%20November%202025%2C%20we%20reviewed%20the%20independence",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Business Roundtable",
+   "revenue_is_floor": false,
+   "source_label": "DE DEF 14A 2026 \u00b6180"
+  },
+  {
+   "amount_usd": 206762.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$206,762 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "DE",
+   "transaction": "employment of brother-in-law of CFO Joshua A. Jepsen",
+   "related_person": "brother-in-law of Joshua A. Jepsen, Senior Vice President and Chief Financial Officer",
+   "source": "S11",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm#:~:text=The%20brother%2Din%2Dlaw%20of%20Joshua%20A.%20Jepsen%2C%20Senior",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "DE DEF 14A 2026 \u00b6239"
+  },
+  {
+   "amount_usd": 405864.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$405,864 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "DE",
+   "transaction": "employment of brother of President Deanna M. Kovar",
+   "related_person": "brother of Deanna M. Kovar, President, Worldwide Agriculture & Turf Division",
+   "source": "S12",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm#:~:text=The%20brother%20of%20Deanna%20M.%20Kovar%2C%20President%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "DE DEF 14A 2026 \u00b6240"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A), including the names of the related persons, their relationships, a description of the transactions, the annual amounts for each year disclosed, and the citation ids.",
+   "text": "* The brother-in-law of Joshua A. Jepsen (Senior Vice President and Chief Financial Officer) is employed by the Company in the Production and Precision Agriculture reporting segment. During fiscal 2025, the employee earned approximately $206,762 in direct cash compensation along with customary employee benefits available to salaried employees generally. [S11]\n* The brother of Deanna M. Kovar (President, Worldwide Agriculture & Turf Division, Production & Precision Agriculture, Sales and Marketing Regions of the Americas and Australia) is employed as a manager in the marketing and sales function of the Company\u2019s Production and Precision Agriculture reporting segment. During fiscal 2025, the employee earned approximately $405,864 in direct cash compensation along with customary employee benefits available to salaried employees generally. [S12]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy statement (DEF 14A). List any relationships the board considered (such as payments to/from directors' other companies, charities, law firms), including the names of the directors, the counterparties, and the amounts or percentages mentioned, along with citation ids.",
+   "text": "- The Board specifically considered a contribution of $350,000 by Deere to Business Roundtable, a not-for-profit entity affiliated with Mr. Hunn, and concluded that it did not impair his independence. [S1]\n- The Board considered payments made by Deere to suppliers affiliated with certain directors by reason of the relevant directors' membership on such suppliers' boards, and concluded that these ordinary course, arms-length transactions did not impair independence. [S1]\n- The Board affirmatively determined that no director, other than Mr. May (due to his employment relationship), has a material relationship with Deere and that each other director is independent. [S1]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest Form 10-K (including Item 13 and the related party transactions note in the financial statements) for any disclosures of related party transactions. List the details of these transactions, including names, relationships, amounts, and citation ids.",
+   "text": "- The brother-in-law of Joshua A. Jepsen (Senior Vice President and Chief Financial Officer) is employed as an employee in the Company's Production and Precision Agriculture reporting segment (not supervised by Mr. Jepsen) and earned approximately $206,762 in direct cash compensation plus customary employee benefits during fiscal year 2025 [S11].\n- The brother of Deanna M. Kovar (President, Worldwide Agriculture & Turf Division, Production & Precision Agriculture, Sales and Marketing Regions of the Americas and Australia) is employed as a manager in the marketing and sales function of the Company's Production and Precision Agriculture reporting segment (not supervised by Ms. Kovar) and earned approximately $405,864 in direct cash compensation plus customary employee benefits during fiscal year 2025 [S12]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 22,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5136,
+   "output_tokens": 1886
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 21,
+   "input_tokens": 106800,
+   "output_tokens": 2248
+  }
+ },
+ "seconds": 18.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:17Z"
+}

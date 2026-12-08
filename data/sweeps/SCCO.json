@@ -1,0 +1,653 @@
+{
+ "ticker": "SCCO",
+ "company": {
+  "ticker": "SCCO",
+  "cik": "1001838",
+  "name": "SOUTHERN COPPER CORP/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm",
+   "filed": "2026-04-17",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/scco-20251231x10k.htm",
+   "filed": "2026-02-27",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 32600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$32,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$32,600,000 is above the $1,000,000 floor, so the test turns on the annual revenue of AMMINCO Apoyo Administrativo, S.A. de C.V. and Grupo Mexico Servicios S.A. de C.V. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Administrative and support services paid to Grupo Mexico subsidiaries",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S63",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=Grupo%20Mexico%2C%20our%20ultimate%20parent%20and%20our",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "AMMINCO Apoyo Administrativo, S.A. de C.V. and Grupo Mexico Servicios S.A. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6197"
+  },
+  {
+   "amount_usd": 48100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$48,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$48,100,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Ferrocarril Mexicano, S.A. de C.V. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Freight services paid to Ferrocarril Mexicano",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S64",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20our%20Mexican%20operations%20paid%20%2448.1",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Ferrocarril Mexicano, S.A. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6198"
+  },
+  {
+   "amount_usd": 69900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$69,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$69,900,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Grupo Mexico Servicios de Ingenieria S.A. de C.V. and Mexico Compa\u00f1ia Constructora, S.A. de C.V. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Engineering and construction services paid to Grupo Mexico subsidiaries",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S64",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20our%20Mexican%20operations%20paid%20%2448.1",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Grupo Mexico Servicios de Ingenieria S.A. de C.V. and Mexico Compa\u00f1ia Constructora, S.A. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6198"
+  },
+  {
+   "amount_usd": 207000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$207,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$207,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Mexico Generadora de Energia S. de R.L. (MGE) (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Power purchase from MGE",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S65",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202012%2C%20the%20Company%20signed%20a%20power",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mexico Generadora de Energia S. de R.L. (MGE)",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6199"
+  },
+  {
+   "amount_usd": 47600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$47,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 268400000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $268,400,000 (recipient: SOUTHERN COPPER CORP/, revenue $13,420,000,000). $47,600,000 is 0.35% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Natural gas and services sold to MGE",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S65",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202012%2C%20the%20Company%20signed%20a%20power",
+   "recipient_revenue_source": "SOUTHERN COPPER CORP/ (SCCO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13420000000.0,
+   "recipient_label": "SOUTHERN COPPER CORP/",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6199"
+  },
+  {
+   "amount_usd": 2900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$2,900,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Eolica el Retiro S.A.P.I. de C.V. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Power purchase from Eolica El Retiro",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S66",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=Eolica%20S.%20de%20R.L.%20de%20C.V.%2C%20an",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Eolica el Retiro S.A.P.I. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6200"
+  },
+  {
+   "amount_usd": 41100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$41,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$41,100,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Parque Eolico de Fenicias, S. de R.L. de C.V. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Power purchase from Parque Eolico de Fenicias",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S67",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202020%2C%20the%20Company%20signed%20a%20power",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Parque Eolico de Fenicias, S. de R.L. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6201"
+  },
+  {
+   "amount_usd": 71500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$71,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$71,500,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Asarco LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Purchase of copper concentrates, starter sheets, cathodes, bars and tolling fees from Asarco LLC",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S68",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20the%20Company%E2%80%99s%20Mexican%20operations%20purchased",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Asarco LLC",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6202"
+  },
+  {
+   "amount_usd": 51800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$51,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 268400000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $268,400,000 (recipient: SOUTHERN COPPER CORP/, revenue $13,420,000,000). $51,800,000 is 0.39% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Sales to Asarco LLC",
+   "related_person": "Grupo Mexico (ultimate parent and majority indirect stockholder)",
+   "source": "S68",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20the%20Company%E2%80%99s%20Mexican%20operations%20purchased",
+   "recipient_revenue_source": "SOUTHERN COPPER CORP/ (SCCO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13420000000.0,
+   "recipient_label": "SOUTHERN COPPER CORP/",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6202"
+  },
+  {
+   "amount_usd": 500000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$500,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Donation to Fundacion Grupo Mexico",
+   "related_person": "Fundacion Grupo Mexico, A.C. (subsidiary of Grupo Mexico, ultimate parent)",
+   "source": "S69",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20the%20Company%20donated%20%240.5%20million",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Fundacion Grupo Mexico, A.C.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6203"
+  },
+  {
+   "amount_usd": 2600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$2,600,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Mexico Transportes Aereos S.A. de C.V. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Aviation services paid to Mextransport",
+   "related_person": "Larrea family (controllers of Grupo Mexico)",
+   "source": "S70",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20we%20paid%20to%20Mexico%20Transportes",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mexico Transportes Aereos S.A. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$700,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Entertainment services paid to Boutique Bowling de Mexico",
+   "related_person": "Larrea family (controllers of Grupo Mexico)",
+   "source": "S70",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20we%20paid%20to%20Mexico%20Transportes",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Boutique Bowling de Mexico S.A. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 400000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$400,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Entertainment services paid to Operadora de Cinemas",
+   "related_person": "Larrea family (controllers of Grupo Mexico)",
+   "source": "S70",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20we%20paid%20to%20Mexico%20Transportes",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Operadora de Cinemas S.A. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$100,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 268400000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $268,400,000 (recipient: SOUTHERN COPPER CORP/, revenue $13,420,000,000). $100,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Building rental and maintenance received from Operadora de Cinemas",
+   "related_person": "Larrea family (controllers of Grupo Mexico)",
+   "source": "S70",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20we%20paid%20to%20Mexico%20Transportes",
+   "recipient_revenue_source": "SOUTHERN COPPER CORP/ (SCCO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13420000000.0,
+   "recipient_label": "SOUTHERN COPPER CORP/",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 2300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 268400000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $268,400,000 (recipient: SOUTHERN COPPER CORP/, revenue $13,420,000,000). $2,300,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Maintenance expense reimbursements received from Mextransport",
+   "related_person": "Larrea family (controllers of Grupo Mexico)",
+   "source": "S70",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20we%20paid%20to%20Mexico%20Transportes",
+   "recipient_revenue_source": "SOUTHERN COPPER CORP/ (SCCO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13420000000.0,
+   "recipient_label": "SOUTHERN COPPER CORP/",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 268400000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $268,400,000 (recipient: SOUTHERN COPPER CORP/, revenue $13,420,000,000). $300,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Security services received from Empresarios Industriales de Mexico",
+   "related_person": "Larrea family (controllers of Grupo Mexico)",
+   "source": "S70",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=In%202025%2C%20we%20paid%20to%20Mexico%20Transportes",
+   "recipient_revenue_source": "SOUTHERN COPPER CORP/ (SCCO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13420000000.0,
+   "recipient_label": "SOUTHERN COPPER CORP/",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 47856.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$47,856 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Oscar Gonzalez Barron employment as CFO of Asarco LLC",
+   "related_person": "son of former CEO Oscar Gonzalez Rocha",
+   "source": "S71",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=Asarco%20LLC%2C%20a%20subsidiary%20of%20Grupo%20Mexico%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Asarco LLC",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6207"
+  },
+  {
+   "amount_usd": 240689.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$240,689 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "SCCO",
+   "transaction": "Oscar Gonzalez Barron employment as Corporate Director of Administration and Internal Control at AMC",
+   "related_person": "son of former CEO Oscar Gonzalez Rocha",
+   "source": "S71",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1001838/000110465926044982/scco-20260529xdef14a.htm#:~:text=Asarco%20LLC%2C%20a%20subsidiary%20of%20Grupo%20Mexico%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "AMC",
+   "revenue_is_floor": false,
+   "source_label": "SCCO DEF 14A 2026 \u00b6207"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy (DEF 14A). List all relationships the board considered (such as payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages given.",
+   "text": "- The Board determined that Messrs. Luis Miguel Palomino Bonilla, Carlos Ruiz Sacrist\u00e1n, Vicente Ariztegui Andreve, Enrique Castillo S\u00e1nchez Mejorada, Javier Arrigunaga Gomez del Campo, and Jose Pedro Valenzuela Rionda are independent of management under NYSE requirements. [S14]\n- The company is a \"controlled company\" under NYSE rules because Grupo Mexico indirectly owns 88.9% of the company's stock as of December 31, 2025. [S14]\n- Special independent directors are nominated by the Special Nominating Committee, which consists of Messrs. Luis Miguel Palomino Bonilla, Carlos Ruiz Sacrist\u00e1n, and Leonardo Contreras Lerdo de Tejada. [S13]\n- The board has an Audit Committee composed of Messrs. Vicente Ariztegui Andreve, Luis Miguel Palomino Bonilla, and Enrique Castillo S\u00e1nchez Mejorada, whom the board determined are independent under NYSE and SEC rules. [S18]\n- The Audit Committee has a subcommittee on related party transactions composed of Messrs. Luis Miguel Palomino Bonilla, Vicente Ariztegui Andreve, and Enrique Castillo S\u00e1nchez Mejorada. [S47]\n- Not found: Specific discussions or disclosures of individual business relationships, charitable contributions, law firm fees, or other commercial transactions between the independent directors (or their other companies/charities) and the company in the director independence evaluation."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list all related party transactions and balances disclosed in the latest 10-K, specifically in the related party note in the financial statements and under Item 13.",
+   "text": "- In fiscal year 2025, the Company paid subsidiaries AMMINCO and Grupo Mexico Servicios $32.6 million for support services including accounting, legal, tax, financial, treasury, human resources, price risk assessment, purchasing, procurement, logistics, and administrative services [S63].\n- In fiscal year 2025, the Company's Mexican operations paid $48.1 million for freight services to Ferrocarril Mexicano, S.A. de C.V., and Peruvian and Mexican operations paid $69.9 million for engineering and construction services to Grupo Mexico Servicios de Ingenieria S.A. de C.V. and Mexico Compa\u00f1ia Constructora, S.A. de C.V., all subsidiaries of Grupo Mexico [S64].\n- In fiscal year 2025, the Company's Mexican operations paid $207.0 million to Mexico Generadora de Energ\u00eda S. de R.L. (MGE) for power supplied and received $47.6 million from MGE for natural gas and services under a power purchase agreement through 2032 [S65].\n- In fiscal year 2025, the Company's Mexican operations purchased power from Eolica El Retiro S.A.P.I. de C.V., an indirect subsidiary of Grupo Mexico, for $2.9 million [S66].\n- In fiscal year 2025, the Company's Mexican operations purchased power from Parque Eolico de Fenicias, S. de R.L. de C.V., an indirect subsidiary of Grupo Mexico, for $41.1 million [S67].\n- In fiscal year 2025, the Company's Mexican operations purchased $71.5 million in copper concentrates, starter sheets, cathodes, bars, and tolling fees from Asarco LLC, a subsidiary of Grupo Mexico, and sold $51.8 million in copper starter sheets, sulfuric acid, and lime, while receiving fees for transportation and administrative services provided to Asarco LLC [S68].\n- In fiscal year 2025, the Company donated $0.5 million to Fundacion Grupo Mexico, A.C. to promote social and economic development in communities close to the Company's Mexican operations [S69].\n- In fiscal year 2025, the Company paid $2.6 million to Mexico Transportes Aereos S.A. de C.V. (Mextransport), $0.7 million to Boutique Bowling de Mexico S.A. de C.V., and $0.4 million to Operadora de Cinemas S.A. de C.V. (all controlled by the Larrea family) for aviation and entertainment services, while receiving $0.1 million from Mextransport and $0.1 million from Operadora de Cinemas for building rental/maintenance, $2.3 million from Mextransport for maintenance expense reimbursements, and $0.3 million from Empresarios Industriales de Mexico S.A. de C.V. for security services [S70].\n- Oscar Gonz\u00e1lez Barron, son of former Chief Executive Officer Oscar Gonz\u00e1lez Rocha, served as Chief Financial Officer at Asarco LLC (receiving $47,856 base salary plus standard employee benefits) and as Corporate Director of Administration and Internal Control at AMC (receiving $201,351 base salary, $39,338 bonus, and standard benefits) in fiscal year 2025 [S71].\n- As of December 31, 2025, related parties current receivable balances with Grupo Mexico and affiliates were $7.1 million, and current payable balances included AMMINCO at $6.0 million and Eolica El Retiro at $4.0 million (with specific carrying values and related disclosures in Notes 14/17) [S8, S11, S42]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Please read the entire related party transaction section.",
+   "text": "- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: The company paid $32.6 million in 2025 to Grupo Mexico subsidiaries AMMINCO and Grupo Mexico Servicios for administrative, legal, tax, financial, treasury, human resources, and other support services [S63].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: Mexican operations paid $48.1 million in 2025 for freight services provided by Ferrocarril Mexicano, S.A. de C.V., a subsidiary of Grupo Mexico [S64].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: Peruvian and Mexican operations paid $69.9 million in 2025 for engineering and construction services provided by Grupo Mexico subsidiaries Grupo Mexico Servicios de Ingenieria S.A. de C.V. and Mexico Compa\u00f1ia Constructora, S.A. de C.V. [S64].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: Mexican operations paid $207.0 million in 2025 for power supplied by Mexico Generadora de Energ\u00eda S. de R.L. (MGE), and received $47.6 million from MGE for natural gas and services [S65].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: Mexican operations purchased power from Eolica El Retiro for $2.9 million in 2025 [S66].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: Mexican operations purchased power from Parque Eolico de Fenicias for $41.1 million in 2025 [S67].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: Mexican operations purchased $71.5 million in copper concentrates, starter sheets, cathodes, bars, and tolling fees from Asarco LLC, and sold $51.8 million in copper starter sheets, sulfuric acid, and lime (along with transportation and administrative service fees received) to Asarco LLC in 2025 [S68].\n- **Grupo Mexico (ultimate parent and majority indirect stockholder)**: The company donated $0.5 million in 2025 to Fundacion Grupo Mexico, A.C., for social and economic development in communities near operations [S69].\n- **Larrea family (controllers of Grupo Mexico)**: The company paid $2.6 million in 2025 to Mexico Transportes Aereos S.A. de C.V. (\"Mextransport\") for aviation services, $0.7 million to Boutique Bowling de Mexico S.A. de C.V. for entertainment services, and $0.4 million to Operadora de Cinemas S.A. de C.V. for entertainment services [S70].\n- **Oscar Gonz\u00e1lez Barron (son of Oscar Gonz\u00e1lez Rocha, former CEO)**: Mr. Gonz\u00e1lez Barron received a base salary of $47,856 and standard benefits as CFO of Asarco LLC, and a base salary of $201,351, a bonus of $39,338, and standard benefits as Corporate Director of Administration and Internal Control at AMC in 2025 [S71]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 40,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 14,
+   "input_tokens": 122276,
+   "output_tokens": 7455
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 28,
+   "input_tokens": 193593,
+   "output_tokens": 4246
+  }
+ },
+ "seconds": 199.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:27Z"
+}

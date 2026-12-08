@@ -1,0 +1,102 @@
+{
+ "ticker": "VLO",
+ "company": {
+  "ticker": "VLO",
+  "cik": "1035002",
+  "name": "VALERO ENERGY CORP/TX",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026019806/vlo-20260318.htm",
+   "filed": "2026-03-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "VLO",
+   "transaction": "Aircraft Time Sharing Agreement reimbursement",
+   "related_person": "R. Lane Riggs, CEO",
+   "source": "S31",
+   "amount_note": "reimburses Valero for certain personal travel within amounts permitted under FAA regulations",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1035002/000162828026019806/vlo-20260318.htm#:~:text=Use%20of%20corporate%20aircraft%20is%20subject%20to",
+   "recipient_revenue_source": "VALERO ENERGY CORP/TX (VLO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 122687000000.0,
+   "recipient_label": "VALERO ENERGY CORP/TX",
+   "revenue_is_floor": false,
+   "source_label": "VLO DEF 14A 2026 \u00b6378"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence discussion in the latest proxy statement (DEF 14A), identifying any relationships the board considered (such as payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "* The board determined that nine non-management directors (Marie A. Ffolkes, Kimberly S. Greene, Eric D. Mullins, Robert A. Profusek, Rayford Wilkins, Jr., Randall J. Weisenburger, and others) satisfy board independence requirements, while R. Lane Riggs (Chairman, CEO, and President) is not independent [S20, S29, S30].\n* Under NYSE listing standards, SEC rules, and Corporate Governance Guidelines, the board affirmatively determines that independent directors have no material relationship with Valero [S18].\n* Categorical standards adopted by the board include charitable contributions by Valero to an organization where a director is an executive officer not exceeding the greater of $1 million or 2% of the organization\u2019s gross revenue in any of the last three years [S22].\n* Categorical standards also cover charitable contributions to organizations where a director or immediate family member is an officer, director, or trustee under Valero's matching gift program on general employee/director terms, or in amounts not exceeding $1 million per year [S6].\n* The board and Nominating and Corporate Governance Committee reviewed background, employment, and affiliations (commercial, legal, accounting, charitable, familial, and personal), noting that some directors are affiliated with other companies or organizations doing business with or receiving contributions from Valero in the ordinary course of business [S17].\n* Following its review, the board determined that each non-management director and each member of the Audit, Human Resources and Compensation, Nominating and Corporate Governance, and Sustainability and Public Policy committees has no material relationship with Valero and is independent [S17]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest annual report (Form 10-K) for the related party transactions footnote in the financial statements and the disclosure under Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\"). List any transactions, amounts, and relationships.",
+   "text": "- Not found: Valero Energy Corp.'s latest Form 10-K and 2026 Proxy Statement (incorporated by reference into Item 13) do not disclose any specific related-party transactions under Item 404 of SEC Regulation S-K, stating instead that the Board has adopted a Related Party Transactions Policy and procedures for reviewing potential transactions [S1, S7]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationships, a description of the transaction, the amount, and the year. Read the entire related person transactions section.",
+   "text": "- The proxy statement (DEF 14A) discloses that Valero has adopted a Related Party Transactions Policy requiring review and approval of transactions, arrangements, or relationships exceeding $120,000 in which a related person has a direct or indirect material interest [S1].\n- The proxy statement discloses that CEO Lane W. Riggs is party to an Aircraft Time Sharing Agreement, approved by the Audit Committee after discussion with the full Board, pursuant to which he reimburses Valero for certain personal travel within amounts permitted under FAA regulations [S31]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy statement (DEF 14A) and 10-K for transactions with 5% holders (such as BlackRock, Vanguard, State Street) and check if there are any specific amounts paid to or received from them, and check if there is a specific dollar amount disclosed for Lane W. Riggs' Aircraft Time Sharing Agreement reimbursement.",
+   "text": "- Valero's proxy statement discloses that 5% holders BlackRock, Inc., The Vanguard Group, and State Street Corporation beneficially own shares of Valero common stock as reported on their respective Schedule 13G filings. [S26, S27, S28, S37]\n- The proxy statement and 10-K filings disclose no specific dollar amounts paid to or received from 5% holders (such as BlackRock, Vanguard, or State Street) in connection with any related-party transactions. [S1, S16]\n- Lane W. Riggs has entered into an Aircraft Time Sharing Agreement pursuant to which he reimburses Valero for certain personal travel within amounts permitted under U.S. Federal Aviation Administration regulations. [S31]\n- The proxy statement and 10-K filings disclose **no specific dollar amount** for Lane W. Riggs' Aircraft Time Sharing Agreement reimbursement, though personal use of corporate aircraft for Mr. Riggs had an incremental cost of $61,236 for 2025 (less any amounts reimbursed under the agreement). [S31, S32, S33]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Check the director independence section of the latest proxy statement (DEF 14A) to see if any specific companies or organizations affiliated with directors (such as Marie A. Ffolkes, Kimberly S. Greene, Eric D. Mullins, Robert A. Profusek, Rayford Wilkins, Jr., Randall J. Weisenburger) are named as doing business with Valero, and if any transaction details or amounts are given.",
+   "text": "- The Board and Nominating and Corporate Governance Committee reviewed the background, employment, and commercial, legal, accounting, and charitable affiliations of directors, noting that some directors are affiliated with other companies or organizations that Valero does business with or makes contributions to in the ordinary course of business [S17].\n- The proxy statement does not name any specific companies or organizations affiliated with directors Marie A. Ffolkes, Kimberly S. Greene, Eric D. Mullins, Robert A. Profusek, Rayford Wilkins, Jr., or Randall J. Weisenburger as doing business with Valero, nor does it provide any specific transaction details or amounts for such commercial relationships [S17].\n- Following its review, the Board determined that each non-management director (including Marie A. Ffolkes, Kimberly S. Greene, Eric D. Mullins, Randall J. Weisenburger, and Rayford Wilkins, Jr.; Robert A. Profusek retired at the 2025 annual meeting) has no material relationship with Valero and is independent [S17, S19, S67].\n- Not found: Specific names of companies or organizations affiliated with directors Marie A. Ffolkes, Kimberly S. Greene, Eric D. Mullins, Robert A. Profusek, Rayford Wilkins, Jr., or Randall J. Weisenburger doing business with Valero, and any corresponding transaction details or amounts."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 39,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 18943,
+   "output_tokens": 3089
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 37,
+   "input_tokens": 213410,
+   "output_tokens": 3827
+  }
+ },
+ "seconds": 43.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:33:54Z"
+}

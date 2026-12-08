@@ -1,0 +1,125 @@
+{
+ "ticker": "ABBV",
+ "company": {
+  "ticker": "ABBV",
+  "cik": "1551152",
+  "name": "AbbVie Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/abbv-20251231.htm",
+   "filed": "2026-02-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 17700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$17,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1223200000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,223,200,000 (recipient: AbbVie Inc., revenue $61,160,000,000). $17,700,000 is 0.03% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ABBV",
+   "transaction": "LaserAway purchase of AbbVie products",
+   "related_person": "Jessica Heckmann Donoghoe (wife of Nicholas Donoghoe) and Brock Heckmann, Scott Heckmann, and Todd Heckmann (brothers-in-law of Nicholas Donoghoe)",
+   "source": "S7",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm#:~:text=Nicholas%20Donoghoe%2C%20M.D.%2C%20Executive%20Vice%20President%2C%20Chief",
+   "recipient_revenue_source": "AbbVie Inc. (ABBV, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 61160000000.0,
+   "recipient_label": "AbbVie Inc.",
+   "revenue_is_floor": false,
+   "source_label": "ABBV DEF 14A 2026 \u00b6483"
+  },
+  {
+   "amount_usd": 145293.47,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$145,293 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ABBV",
+   "transaction": "Employment of Alexander Freyman",
+   "related_person": "Alexander Freyman (son of director Thomas Freyman)",
+   "source": "S8",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000110465926033387/abbv-20260508xdef14a.htm#:~:text=2026%20Proxy%20Statement%2079%20Alexander%20Freyman%2C%20who",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Alexander Freyman",
+   "revenue_is_floor": false,
+   "source_label": "ABBV DEF 14A 2026 \u00b6484"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A). Identify the related person, relationship, transaction details, amount, and year. Please read the entire section.",
+   "text": "- Nicholas Donoghoe, M.D. (Executive Vice President, Chief Business and Strategy Officer): his wife, Jessica Heckmann Donoghoe, and his brothers-in-law, Brock Heckmann, Scott Heckmann, and Todd Heckmann, are equity owners and executives at LaserAway, a chain of aesthetics clinics that purchased $17.7 million worth of AbbVie products (including Botox Cosmetic, Juvederm, and Coolsculpting) during 2025 [S7].\n- Thomas Freyman (Director): his son, Alexander Freyman, is employed by AbbVie and earned $145,293.47 in total compensation in fiscal year 2025 [S8]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence section in the latest proxy statement (DEF 14A). List all relationships and transactions considered by the board (such as payments to or from directors' other employers, universities, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- The Board determined that the following individuals are independent in accordance with NYSE listing standards: Dr. Alpern, Ms. Austin, Mr. Burnside, Ms. Davis, Mr. Falk, Mr. Freyman, Mr. Hart, Ms. Meyer, Dr. Quaggin, Mr. Rapp, Ms. Roberts, and Mr. Waddell [S9].\n- To determine independence, the Board applied the AbbVie Inc. director independence guidelines and considered whether directors had any other material relationships with AbbVie or its subsidiaries [S9].\n- The Board considered the fact that some of the directors are officers or serve on boards of companies or entities to which AbbVie sold products or made contributions, or from which AbbVie purchased products and services during the year [S9].\n- The Board concluded that none of these directors had a relationship that impaired their independence [S9]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest Form 10-K, specifically the related party transaction note in the financial statements and Item 13. List any related party transactions disclosed, including the parties, relationships, descriptions, amounts, and years.",
+   "text": "- In its Form 10-K for the fiscal year ended December 31, 2025, AbbVie Inc. incorporated by reference the information required by Item 13 (Certain Relationships and Related Transactions, and Director Independence) from its forthcoming Definitive Proxy Statement [S11].\n- The Form 10-K does not contain a separate related party transactions footnote in the financial statements or disclose any specific related party transactions under Item 13 [S11]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 21,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4746,
+   "output_tokens": 1400
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 19,
+   "input_tokens": 89708,
+   "output_tokens": 1884
+  }
+ },
+ "seconds": 23.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:04:37Z"
+}

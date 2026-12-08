@@ -1,0 +1,333 @@
+{
+ "ticker": "MAR",
+ "company": {
+  "ticker": "MAR",
+  "cik": "1048286",
+  "name": "MARRIOTT INTERNATIONAL INC /MD/",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
+   "filed": "2026-02-10",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 13400000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$13,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1309300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,309,300,000 (recipient: MARRIOTT INTERNATIONAL INC /MD/, revenue $26,186,000,000). $13,400,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "JWM Family Enterprises hotel management and technical services fees",
+   "related_person": "Mr. J.W. Marriott, Jr., Mrs. Deborah M. Harrison, and Mr. David S. Marriott",
+   "source": "S37",
+   "amount_note": "management fees of approximately $13.4 million, plus reimbursement of certain expenses, and global design/procurement, renovation and/or technical services fees of approximately $244,000",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=is%20a%20Delaware%20limited%20partnership%20that%20is",
+   "recipient_revenue_source": "MARRIOTT INTERNATIONAL INC /MD/ (MAR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26186000000.0,
+   "recipient_label": "MARRIOTT INTERNATIONAL INC /MD/",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6448"
+  },
+  {
+   "amount_usd": 13600000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$13,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1309300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,309,300,000 (recipient: MARRIOTT INTERNATIONAL INC /MD/, revenue $26,186,000,000). $13,600,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "Management, procurement, renovation and technical services fees from JWM Family Enterprises hotels",
+   "related_person": "J.W. Marriott, Jr., Deborah M. Harrison, David S. Marriott",
+   "source": "S37",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=is%20a%20Delaware%20limited%20partnership%20that%20is",
+   "recipient_revenue_source": "MARRIOTT INTERNATIONAL INC /MD/ (MAR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26186000000.0,
+   "recipient_label": "MARRIOTT INTERNATIONAL INC /MD/",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6448"
+  },
+  {
+   "amount_usd": 6200000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1309300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,309,300,000 (recipient: MARRIOTT INTERNATIONAL INC /MD/, revenue $26,186,000,000). $6,200,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "Management, franchise and other fees from hotels owned by Christopher Harrison and Craig Ballard-affiliated entities",
+   "related_person": "Christopher Harrison (grandson of J.W. Marriott, Jr. and son of Deborah M. Harrison) and Craig Ballard (son-in-law of Deborah M. Harrison)",
+   "source": "S38",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=of%20Mr.%20J.W.%20Marriott%2C%20Jr.%20and%20son",
+   "recipient_revenue_source": "MARRIOTT INTERNATIONAL INC /MD/ (MAR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26186000000.0,
+   "recipient_label": "MARRIOTT INTERNATIONAL INC /MD/",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6449"
+  },
+  {
+   "amount_usd": 131517.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$131,517 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "Employment of Jennifer Decker Brown as Manager, HR Technology",
+   "related_person": "Jennifer Decker Brown (former daughter-in-law of Mr. Brown)",
+   "source": "S33",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=Our%20Company%20was%20founded%20by%20Mr.%20J.W.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jennifer Decker Brown",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6450"
+  },
+  {
+   "amount_usd": 266407.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$266,407 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "Employment of Matthew Harrison as hotel general manager",
+   "related_person": "Matthew Harrison (son of Mrs. Harrison and nephew of David S. Marriott)",
+   "source": "S33",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=Our%20Company%20was%20founded%20by%20Mr.%20J.W.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Matthew Harrison",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6450"
+  },
+  {
+   "amount_usd": 422427.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$422,427 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1309300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,309,300,000 (recipient: MARRIOTT INTERNATIONAL INC /MD/, revenue $26,186,000,000). $422,427 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "Reimbursement by J.W. Marriott, Jr. for non-business-related services provided by Company associates",
+   "related_person": "J.W. Marriott, Jr. (Chairman Emeritus and former Executive Chairman)",
+   "source": "S29",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=The%20Company%20provides%20Mr.%20J.W.%20Marriott%2C%20Jr.",
+   "recipient_revenue_source": "MARRIOTT INTERNATIONAL INC /MD/ (MAR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26186000000.0,
+   "recipient_label": "MARRIOTT INTERNATIONAL INC /MD/",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6451"
+  },
+  {
+   "amount_usd": 73896.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$73,896 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1309300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,309,300,000 (recipient: MARRIOTT INTERNATIONAL INC /MD/, revenue $26,186,000,000). $73,896 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "Aircraft time-sharing agreement reimbursement by J.W. Marriott, Jr.",
+   "related_person": "J.W. Marriott, Jr. (Chairman Emeritus and former Executive Chairman)",
+   "source": "S34",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=Mr.%20J.W.%20Marriott%2C%20Jr.%20and%20an%20affiliate",
+   "recipient_revenue_source": "MARRIOTT INTERNATIONAL INC /MD/ (MAR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26186000000.0,
+   "recipient_label": "MARRIOTT INTERNATIONAL INC /MD/",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6452"
+  },
+  {
+   "amount_usd": 0.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$0 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1309300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,309,300,000 (recipient: MARRIOTT INTERNATIONAL INC /MD/, revenue $26,186,000,000). $0 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MAR",
+   "transaction": "David S. Marriott aircraft time-sharing agreement",
+   "related_person": "David S. Marriott, Chairman of the Board",
+   "source": "S32",
+   "amount_note": "no reimbursements under these agreements in fiscal year 2025",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1048286/000114036126011590/ny20062722x771_def14a.htm#:~:text=compliant%20with%20Federal%20Aviation%20Administration%20regulations.%20There",
+   "recipient_revenue_source": "MARRIOTT INTERNATIONAL INC /MD/ (MAR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26186000000.0,
+   "recipient_label": "MARRIOTT INTERNATIONAL INC /MD/",
+   "revenue_is_floor": false,
+   "source_label": "MAR DEF 14A 2026 \u00b6453"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy (DEF 14A), focusing on relationships the board considered, such as payments to or from directors' other companies, charities, or law firms, and any amounts or percentages given.",
+   "text": "- The Board's Governance Principles require at least two-thirds of directors to be independent under Nasdaq listing standards, determining that an independent director has no relationship interfering with independent judgment. [S1]\n- Under the independence standards, a director is not independent if they or a family member accepted over $120,000 in compensation from Marriott within the preceding 12 months (excluding board service or non-executive family employment). [S2]\n- A director is not independent if they or a family member are an executive officer of a charity receiving discretionary contributions exceeding the greater of 5% of the charity's consolidated gross revenues or $200,000 in any of the last three fiscal years. [S2]\n- A director is not independent if they or a family member are a partner, controlling stockholder, or executive officer of an organization doing business with Marriott where payments exceed 5% of the recipient's gross revenues or $200,000 in any of the last three fiscal years. [S2]\n- Commercial or charitable relationships deemed not to impair independence include indebtedness between Marriott and another company under 2% of the other company's total assets, or service solely as a non-employee director/trustee of an entity doing business with Marriott. [S3]\n- In its February 2026 annual review, the Board considered former employment of Mr. J.W. Marriott, Jr. and Mr. David S. Marriott, and Mrs. Deborah M. Harrison's role as Global Cultural Ambassador Emeritus. [S5]\n- The Board affirmatively determined that Ms. Goren, Mr. Henderson, Ms. Hobart, Ms. Lee, Mr. Lewis, Ms. McCarthy, Mr. Reid, Mr. Rozanski, Ambassador Schwab, and Mr. Tresvant are each independent. [S6]\n- Mr. Anthony Capuano, Mrs. Harrison, and Mr. David S. Marriott were considered not independent due to their current or former employment and/or family relationships. [S7]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including who, relationship, what transaction, amount, and year. Please read the entire Related Party Transactions section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K, and list any transactions, agreements, or balances described, including amounts.",
+   "text": "- JWM Family Enterprises, L.P. (beneficially owned and controlled by J.W. Marriott, Jr., Deborah M. Harrison, and David S. Marriott) held ownership interests in 18 hotels operated by Marriott under management agreements; in 2025, Marriott earned approximately $13.4 million in management fees plus expense reimbursements, and approximately $244,000 in global design/procurement, renovation, and technical services fees [S37].\n- Christopher Harrison (grandson of J.W. Marriott, Jr. and son of Deborah M. Harrison) and Craig Ballard (son-in-law of Deborah M. Harrison) hold ownership interests in entities that own 13 Marriott-branded hotels (9 franchised, 4 managed); in 2025, Marriott earned approximately $6.2 million in management, franchise, and other fees plus expense reimbursements from these properties [S38].\n- Jennifer Decker Brown, former daughter-in-law of an executive/director, received total 2025 compensation of $131,517 for her service as Manager, HR Technology [S33].\n- Matthew Harrison, son of Deborah M. Harrison and nephew of David S. Marriott, received total 2025 compensation of $266,407 for his service as a hotel general manager [S33].\n- J.W. Marriott, Jr. reimbursed the Company $422,427 for non-business-related services provided by Company associates in fiscal year 2025 [S29].\n- J.W. Marriott, Jr. compensated the Company approximately $73,896 in 2025 under an aircraft time-sharing agreement for personal use of Company aircraft [S34].\n- In the 10-K financial statements (Equity Method Investments and Other Related Parties), Marriott reported equity method investment activities involving entities that own or lease properties for which Marriott provides management services, noting cost reimbursement revenue of $133 million, reimbursed expenses of $138 million, and equity in earnings of $11 million for 2025, as well as immaterial gross fee revenues and expense reimbursements from franchised and managed properties in which members of the Marriott family hold varying interests [S13, S22, S23, S24]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the complete Related Party Transactions section of the latest proxy. List every transaction, person, relationship, and amount. Double check if there are any other family members employed, or any other agreements.",
+   "text": "- JWM Family Enterprises, L.P. (beneficially owned and controlled by Mr. J.W. Marriott, Jr., Mrs. Deborah M. Harrison, and Mr. David S. Marriott) held ownership interests in 18 hotels operated by Marriott pursuant to management agreements, from which Marriott earned management fees of approximately $13.4 million, plus expense reimbursements, and global design/procurement, renovation, and/or technical services fees of approximately $244,000 in fiscal year 2025. [S37]\n- Entities held by Mr. Christopher Harrison (grandson of Mr. J.W. Marriott, Jr. and son of Mrs. Harrison) and Mr. Craig Ballard (son-in-law of Mrs. Harrison) held varying majority ownership interests in 13 Marriott-branded hotels (9 franchised, 4 managed), from which Marriott earned approximately $6.2 million in management, franchise, and other fees, plus expense reimbursements, in fiscal year 2025. [S38]\n- Jennifer Decker Brown, former daughter-in-law of Mr. Brown, was employed by Marriott as Manager, HR Technology, with total compensation of $131,517 for fiscal year 2025. [S33]\n- Matthew Harrison, son of Mrs. Harrison and nephew of Mr. David S. Marriott, was employed by Marriott as a hotel general manager, with total compensation of $266,407 for fiscal year 2025. [S33]\n- Mr. J.W. Marriott, Jr. reimbursed Marriott in the amount of $422,427 for fiscal year 2025 for the cost of various non-business-related services provided by Company associates. [S29]\n- Mr. J.W. Marriott, Jr. reimbursed Marriott approximately $73,896 in fiscal year 2025 under a non-exclusive aircraft time sharing agreement for personal use of Company aircraft. [S34]\n- Mr. Capuano and Mr. David S. Marriott also had non-exclusive aircraft time sharing agreements with an affiliate of Marriott, but had no reimbursements under these agreements in fiscal year 2025. [S34], [S32]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the proxy for Deborah M. Harrison cultural ambassador compensation and state whether she was paid any amount in 2025 for this or any other role, and what the amount was.",
+   "text": "- Deborah M. Harrison serves as Global Cultural Ambassador Emeritus and as a member of the Board of Directors of Marriott International, Inc. [S33], [S46], [S48]\n- The proxy statement notes her role as Global Cultural Ambassador Emeritus and her Board membership, but does not disclose any separate or additional cash or equity compensation paid specifically for her role as Global Cultural Ambassador Emeritus in 2025 (she is included in the Director Compensation Table as a non-employee director, but specific breakdown rows/amounts for her individual table entry were not separately itemized in text search). [S33], [S43]"
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 55,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 41502,
+   "output_tokens": 7347
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 51,
+   "input_tokens": 321270,
+   "output_tokens": 6408
+  }
+ },
+ "seconds": 70.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:15Z"
+}

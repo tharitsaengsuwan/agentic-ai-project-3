@@ -1,0 +1,63 @@
+{
+ "ticker": "MCK",
+ "company": {
+  "ticker": "MCK",
+  "cik": "927653",
+  "name": "MCKESSON CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000169/mck-20260612.htm",
+   "filed": "2026-06-12",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm",
+   "filed": "2026-05-08",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and describe any related party transactions disclosed in the latest Form 10-K, specifically under the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). Please provide citation IDs.",
+   "text": "- In fiscal 2026 and 2025, the North American Pharmaceutical segment\u2019s sales to one of the Company\u2019s equity method investees totaled $1.6 billion and $1.1 billion, respectively, with trade receivables related to transactions from this investee of $443 million as of March 31, 2026, and $313 million as of March 31, 2025 (Financial Note 19, \u201cRelated Party Balances and Transactions\u201d). [S4]\n- McKesson\u2019s definitive proxy statement discloses that the Company has a written Related Party Transactions Policy requiring approval or ratification of certain transactions involving executive officers, directors, director nominees, beneficial owners of more than 5% of the Company\u2019s common stock, and immediate family members where the related person had, has, or will have a direct material interest, and that there were no reportable related party transactions for fiscal year 2026. [S9]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List and describe every related person transaction disclosed in the latest proxy statement (DEF 14A) under 'Related Person Transactions' or 'Transactions with Related Persons' or similar sections, including the names of the related persons, their relationships, the transaction details, the amounts, and the years involved. Please provide citation IDs.",
+   "text": "- McKesson Corporation disclosed in its latest proxy statement (DEF 14A) under the section \"Related Party Transactions Policy and Transactions with Related Persons\" that there were no reportable related party transactions for fiscal year 2026 [S9]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the relationships and transactions considered by the Board of Directors in determining director independence in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned. Please provide citation IDs.",
+   "text": "- The proxy statement reports that 10 of the 11 director nominees are independent under NYSE listing standards and the Company's director independence standards [S8].\n- The Company's written Related Party Transactions Policy requires approval or ratification of transactions involving executive officers, directors, director nominees, 5% beneficial owners, and immediate family members where the related person has a direct material interest [S9].\n- The proxy statement notes that there were no reportable related party transactions for fiscal year 2026 [S9].\n- Note 19 (\"Related Party Balances and Transactions\") in the 10-K notes that the North American Pharmaceutical segment's sales to an equity method investee totaled $1.6 billion in fiscal 2026 and $1.1 billion in fiscal 2025, with trade receivables from this investee of $443 million and $313 million as of March 31, 2026, and March 31, 2025, respectively [S4].\n- Not found: Specific descriptions of ordinary course payments to or from directors' other companies, charities, or law firms considered by the Board in determining director independence beyond the general independence determinations and the statement that there were no reportable related party transactions for fiscal year 2026."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search for any mention of 5% holders (such as BlackRock, Vanguard) or other related parties in the latest proxy statement (DEF 14A) and check if there are any transactions or payments disclosed with them (even if not considered reportable related party transactions, or if mentioned in other sections). Also check if any former insiders, or family members of insiders had any transactions or employment. Please provide citation IDs.",
+   "text": "* The proxy statement discloses that the Company has a written Related Party Transactions Policy covering executive officers, directors, director nominees, beneficial owners of more than 5% of the common stock, and their immediate family members, and that there were no reportable related party transactions for fiscal year 2026 [S9].\n* BlackRock, Inc. filed a Schedule 13G/A on April 14, 2025, reporting beneficial ownership of 9,180,981 shares (approx. 7.8%) of the Company's common stock [S26, S27].\n* Vanguard Capital Management LLC filed a Schedule 13G on April 30, 2026, reporting beneficial ownership of 9,207,960 shares (approx. 7.9%) of the Company's common stock [S28].\n* Note 19 (Related Party Balances and Transactions) in the 10-K reports that in fiscal 2026 and 2025, the North American Pharmaceutical segment's sales to one of the Company's equity method investees totaled $1.6 billion and $1.1 billion, respectively, with trade receivables of $443 million and $313 million as of March 31, 2026 and March 31, 2025 [S4].\n* The Compensation and Talent Committee interlocks and insider participation section states that no member of the committee was a current or former officer or employee of the Company or its subsidiaries during FY 2026 [S32].\n* Not found: The proxy statement and 10-K disclose no specific transactions, employment, or payments involving 5% holders, former insiders, or family members of insiders, other than the general policy statements, beneficial ownership disclosures, and transactions with equity-method investees."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 23,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 9011,
+   "output_tokens": 1880
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 22,
+   "input_tokens": 93586,
+   "output_tokens": 2413
+  }
+ },
+ "seconds": 24.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:42:23Z"
+}

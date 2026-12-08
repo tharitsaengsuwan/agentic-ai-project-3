@@ -1,0 +1,163 @@
+{
+ "ticker": "CVS",
+ "company": {
+  "ticker": "CVS",
+  "cik": "64803",
+  "name": "CVS HEALTH Corp",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000201/cvs014969-def14a.htm",
+   "filed": "2026-04-03",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm",
+   "filed": "2026-02-10",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1295817.0,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,295,817 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "crossed",
+     "why": "$1,295,817 > $10,000 per year."
+    }
+   ],
+   "ticker": "CVS",
+   "transaction": "Korn Ferry consulting and other services",
+   "related_person": "Korn Ferry (compensation consultant)",
+   "source": "S35",
+   "amount_note": "$1,295,817",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000201/cvs014969-def14a.htm#:~:text=Committee%20has%20the%20authority%20to%20retain%20outside",
+   "recipient_revenue_source": "KORN FERRY (KFY, FY ending 2026-04-30)",
+   "recipient_revenue_usd": 2938641000.0,
+   "recipient_label": "KORN FERRY (KFY)",
+   "revenue_is_floor": false,
+   "source_label": "CVS DEF 14A 2026 \u00b6228"
+  },
+  {
+   "amount_usd": 50000000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$50,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$50,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of CVS Health Foundation (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVS",
+   "transaction": "CVS Health Foundation charitable contribution",
+   "related_person": "CVS Health Foundation",
+   "source": "S18",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/cvs-20251231.htm#:~:text=During%20the%20year%20ended%20December%2031%2C%202025%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "CVS Health Foundation",
+   "revenue_is_floor": false,
+   "source_label": "CVS 10-K 2026 \u00b6795"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "CVS",
+   "transaction": "Norwalk expert witness service",
+   "related_person": "director Ms. Norwalk",
+   "source": "S26",
+   "amount_note": "no dollar amount or financial details disclosed",
+   "relationship_note": "Not advisory work under ISS footnote 7, so tested as a transactional relationship.",
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64803/000130817926000201/cvs014969-def14a.htm#:~:text=Committee%20undertook%20its%20annual%20review%20of%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Ms. Norwalk",
+   "revenue_is_floor": false,
+   "source_label": "CVS DEF 14A 2026 \u00b6152"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including people, relationship, description of transaction, amount, and year. Please read the entire related person transaction section.",
+   "text": "- In March 2026, the Nominating and Corporate Governance Committee reviewed the Related Person Transaction Policy and determined that no 2025 transactions constituted reportable related person transactions under the policy. [S4]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy (DEF 14A). List all relationships the board considered, including payments to or from directors' other companies, charities, or law firms, and any amounts or percentages mentioned.",
+   "text": "- The Board determined that each of Mmes. DeCoudreaux and Finucane, Dr. Balser, and Messrs. Aguirre, Brown, Gallina, Kirby, Mahoney, Robbins, Sansone, and Shulman is independent under NYSE requirements and CVS Health's Corporate Governance Guidelines. [S26]\n- Mr. Joyner was determined not to be an independent director due to his employment as President and CEO of the Company. [S26]\n- Mr. Farah was determined not to be independent due to his former role as Executive Chair. [S26]\n- Ms. Norwalk was determined not to be currently independent in light of her past service as an expert witness in certain litigation involving the Company and its subsidiaries. [S26]\n- The N&CG Committee reviewed the Related Person Transaction Policy in March 2026 and determined that no 2025 transactions constituted reportable related person transactions. [S4]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K for CVS, specifically the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). List any transactions or relationships disclosed there.",
+   "text": "- During the year ended December 31, 2025, the Company made a charitable contribution of $50 million to the CVS Health Foundation, a non-profit entity focusing on health, education, and community involvement programs, recorded as an operating expense within the Corporate/Other segment [S18].\n- The N&CG Committee reviewed the Related Person Transaction Policy in March 2026 and determined that no 2025 transactions constituted reportable related person transactions under the policy [S4].\n- Korn Ferry, the independent compensation consultant to the MP&D Committee, also provided services to management (including leadership development, executive searches, and assessments, plus a licensed product) for fees totaling $1,295,817 in fiscal year 2025 [S35]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Please check Note 18 or the Note on Related Parties in the latest CVS 10-K to see if there are other related party transactions. Also, check if there is any amount or details disclosed for Ms. Norwalk's past service as an expert witness.",
+   "text": "* During the year ended December 31, 2025, the Company made a charitable contribution of $50 million to the CVS Health Foundation, a non-profit entity focusing on health, education, and community involvement programs, which was recorded as an operating expense within the Corporate/Other segment; no such contributions were made in 2024 or 2023 [S18].\n* The latest CVS 10-K Related Party Transactions note discloses no other related party transactions [S18].\n* Regarding Ms. Norwalk's past service as an expert witness in certain litigation involving the Company and its subsidiaries (which predates her election as a director in November 2024), the proxy statement discloses that this past service is the reason she is not currently considered an independent director, but it does not disclose any dollar amount or financial details related to that past service [S26, S46]."
+  }
+ ],
+ "verdict": "material",
+ "researchers": 4,
+ "tool_calls": 33,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 20313,
+   "output_tokens": 3632
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 168681,
+   "output_tokens": 2683
+  }
+ },
+ "seconds": 40.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:36Z"
+}

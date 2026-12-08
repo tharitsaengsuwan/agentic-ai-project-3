@@ -1,0 +1,135 @@
+{
+ "ticker": "AMGN",
+ "company": {
+  "ticker": "AMGN",
+  "cik": "318154",
+  "name": "AMGEN INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526145588/d13946ddef14a.htm",
+   "filed": "2026-04-07",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 372810.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$372,810 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "AMGN",
+   "transaction": "Grimaldi employment",
+   "related_person": "Dr. Leandro Grimaldi, son-in-law of executive officer Nancy A. Grygiel",
+   "source": "S1",
+   "amount_note": "consisted of $240,000 in base salary, $78,810 in annual cash incentive award, and restricted stock unit and performance unit grants valued at $54,000 on the grant date",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526145588/d13946ddef14a.htm#:~:text=Dr.%20Leandro%20Grimaldi%2C%20who%20is%20the%20son%2Din%2Dlaw",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dr. Leandro Grimaldi",
+   "revenue_is_floor": false,
+   "source_label": "AMGN DEF 14A 2026 \u00b6821"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "AMGN",
+   "transaction": "Duke University transactions and grants",
+   "related_person": "director Mary E. Klotman (Executive Vice President for Health Affairs and Dean of the School of Medicine at Duke University)",
+   "source": "S10",
+   "amount_note": "none of the business transactions, donations, or grants involved amounts exceeding the greater of 5% of the recipient entity's revenues or $200,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526145588/d13946ddef14a.htm#:~:text=Wanda%20M.%20Austin%2C%20Michael%20V.%20Drake%2C%20Brian",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Duke University",
+   "revenue_is_floor": false,
+   "source_label": "AMGN DEF 14A 2026 \u00b6226"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A). Include the person's name, relationship to the company, details of the transaction, the amount involved, and the year or period.",
+   "text": "- Dr. Leandro Grimaldi, son-in-law of executive officer Nancy A. Grygiel, is employed by Amgen as Business Performance Director [S1].\n- Dr. Leandro Grimaldi's compensation earned in fiscal year 2025 consisted of $240,000 in base salary, $78,810 in annual cash incentive award, and restricted stock unit and performance unit grants valued at $54,000 on the grant date [S1].\n- Dr. Leandro Grimaldi also participates in the Company's employee benefits programs [S2]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all transactions, relationships, or arrangements considered by the board in determining director independence in the latest proxy statement (DEF 14A). Note the director, the counterparty (other companies, charities, law firms, etc.), and any amounts or percentages mentioned.",
+   "text": "- The Board reviewed direct and indirect transactions and relationships between each non-employee director (or immediate family members) and Amgen, and determined that all non-employee directors (Wanda M. Austin, Michael V. Drake, Brian J. Druker, Robert A. Eckert, Greg C. Garland, Charles M. Holley, Jr., S. Omar Ishrak, Tyler Jacks, Mary E. Klotman, Ellen J. Kullman, and Amy E. Miles) were independent during 2025 [S11].\n- Independent directors or their immediate family members serve as professors, trustees, directors, or committee members for colleges, universities, or non-profit charitable organizations (including research/scientific institutions) to which the Amgen Foundation has made grants or matching donations under the employee/director matching gift program [S7].\n- Independent directors or their immediate family members serve on boards/trustee/advisory boards of entities with which Amgen has business transactions (such as purchasing scientific, office, and computing supplies/equipment, software licenses, repair/maintenance, clinical trials, R&D, healthcare sponsorships, internships, and conferences) or to which Amgen or the Amgen Foundation makes donations/grants [S9].\n- Directors Wanda M. Austin, Michael V. Drake, Brian J. Druker, and Tyler Jacks serve as professors for universities, and Mary E. Klotman serves as Duke University's Executive Vice President for Health Affairs and Dean of the School of Medicine, to which Amgen made payments for business transactions including license agreements, symposiums/conferences/exhibits, postdoctoral research programs, clinical trials, training, R&D, software licenses/maintenance, and Amgen Foundation grants [S10].\n- All reviewed transactions and arrangements were entered into in the ordinary course of business, and none of the business transactions, donations, or grants involved amounts exceeding the greater of 5% of the recipient entity's revenues or $200,000 for entities where a director/family member is an employee, officer, partner, director, or controlling shareholder, or exceeding $10,000 for professional/consulting services provided by entities where directors serve as professors or employees [S6].\n- None of the directors directly or indirectly provided professional or consulting services to Amgen, and none had a direct or indirect material interest in the reviewed transactions and arrangements [S8].\n- As part of the acquisition of Horizon Therapeutics plc on October 6, 2023, Amgen acquired pre-existing license agreements with academic institutions associated with certain directors [S20]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list every related party transaction disclosed in the related party transactions note in the financial statements or under Item 13 of the latest Form 10-K. Include details of the transactions and amounts involved.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find and list all related party transactions from Item 13 (Certain Relationships and Related Transactions, and Director Independence) or the related party footnote in the latest Form 10-K. If it incorporates the information by reference to the proxy statement, please state that.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Does Item 13 of the latest Form 10-K of Amgen (AMGN) incorporate by reference the info from the Proxy Statement, or does it list any specific related party transactions? Please check.",
+   "text": "- Item 13 of Amgen's latest Form 10-K incorporates by reference the information required for certain relationships and related transactions from the section entitled \"CERTAIN RELATIONSHIPS AND RELATED TRANSACTIONS\" in Amgen's Proxy Statement [S12].\n- Item 13 also incorporates by reference director independence information from the section entitled \"CORPORATE GOVERNANCE\u2014Director Independence\" in Amgen's Proxy Statement [S12].\n- Item 13 of Form 10-K does not itself list any specific related party transactions directly within the Form 10-K [S12]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 49,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 27338,
+   "output_tokens": 4864
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 43,
+   "input_tokens": 244731,
+   "output_tokens": 4276
+  }
+ },
+ "seconds": 52.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:01Z"
+}

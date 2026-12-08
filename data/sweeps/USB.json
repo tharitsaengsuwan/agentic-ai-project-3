@@ -1,0 +1,168 @@
+{
+ "ticker": "USB",
+ "company": {
+  "ticker": "USB",
+  "cik": "36104",
+  "name": "US BANCORP DE",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm",
+   "filed": "2026-03-10",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+   "filed": "2026-02-23",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 75000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$75,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 6636780000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $6,636,780,000 (recipient: MICROSOFT CORP (MSFT), revenue $331,839,000,000). $75,000,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "USB",
+   "transaction": "Microsoft software, server, cloud, and support services",
+   "related_person": "Yusuf I. Mehdi, Executive Vice President, Consumer Chief Marketing Officer at Microsoft Corporation",
+   "source": "S10",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm#:~:text=Transactions%20with%20entities%20or%20individuals%20affiliated%20with",
+   "recipient_revenue_source": "MICROSOFT CORP (MSFT, FY ending 2026-06-30)",
+   "recipient_revenue_usd": 331839000000.0,
+   "recipient_label": "MICROSOFT CORP (MSFT)",
+   "revenue_is_floor": false,
+   "source_label": "USB DEF 14A 2026 \u00b6214"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "USB",
+   "transaction": "Aircraft time-sharing and charter flight reimbursement agreement",
+   "related_person": "Gunjan Kedia, Executive Officer",
+   "source": "S17",
+   "amount_note": "Incremental costs of personal travel on company aircraft not separately quantified",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm#:~:text=U.S.%20Bancorp%20and%20Gunjan%20Kedia%20are%20parties",
+   "recipient_revenue_source": "US BANCORP DE (USB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 28656000000.0,
+   "recipient_label": "US BANCORP DE",
+   "revenue_is_floor": false,
+   "source_label": "USB DEF 14A 2026 \u00b6216"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "USB",
+   "transaction": "BlackRock investment management technology products and advisory services",
+   "related_person": "BlackRock, Inc., 5% holder",
+   "source": "S8",
+   "amount_note": "Ordinary course terms and fees not specified",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm#:~:text=Related%20person%20transactions%20Lending%20and%20other%20financial",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "USB DEF 14A 2026 \u00b6213"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Search the latest proxy statement (DEF 14A) for the director independence discussion. List all relationships, transactions, or payments considered by the board (such as payments to or from directors' other companies, charities, law firms, etc.) along with any amounts or percentages disclosed.",
+   "text": "- The Board determined that each of non-employee directors Warner L. Baxter, Dorothy Bridges, Elizabeth L. Buse, Alan B. Colberg, Kimberly N. Ellison-Taylor, Aleem Gillani, Roland A. Hernandez, Richard P. McKenney, Yusuf I. Mehdi, Loretta E. Reynolds, and John P. Wiehoff has no material relationship with U.S. Bancorp and is independent [S30].\n- The only relationship considered by the Board when assessing the independence of non-employee directors was between U.S. Bancorp and Microsoft Corporation, where director Yusuf I. Mehdi serves as Executive Vice President, Consumer Chief Marketing Officer [S16].\n- For services obtained from Microsoft in the ordinary course of business (desktop software, server and cloud enrollment, and support and development of products) in 2025, U.S. Bancorp paid approximately $75 million [S10].\n- U.S. Bancorp entered into a 6-year cloud computing services agreement and related implementation and migration contract with Microsoft in 2021, with expected aggregate payments over the term of $200 million to $300 million [S10].\n- Aggregate payments made by U.S. Bancorp in 2025 for all Microsoft products and services were less than 2% of each company's and Microsoft's 2025 consolidated gross revenue [S10].\n- The Board determined that the Microsoft relationship did not impair Mr. Mehdi's independence because the transaction amounts are immaterial to Microsoft's gross revenues and the relationships had no unique characteristics that could influence his impartial judgment [S16].\n- Under the Board's Corporate Governance Guidelines, categorically immaterial relationships that do not affect independence by themselves include: an ordinary banking relationship for services readily available from other large financial institutions; family employment with annual compensation not exceeding $120,000; and ordinary-course organizational relationships with an annual amount not exceeding $120,000 [S12], or where a director's or family member's executive role does not constitute their principal occupation [S31]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest 10-K filing for the related party transactions note in the financial statements and Item 13. List all related party transactions disclosed, including amounts.",
+   "text": "- In the latest 10-K filing (for the year ended December 31, 2025), Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") states that information in response to this item is incorporated by reference from the Proxy Statement under the headings \u201cCorporate governance \u2014 Director independence,\u201d \u201cCorporate Governance \u2014 Committee member qualifications,\u201d and \u201cCertain relationships and related transactions.\u201d [S1]\n- The 10-K incorporates by reference the financial statements and notes (including Note disclosures) from the 2025 Annual Report (pages 60 to 134), which are not set forth in full within the 10-K text itself. [S76]\n- Not found: Specific disclosures of related party transactions or financial statement notes detailing individual related party transactions within the text of the 10-K filing itself, as they are incorporated by reference to the Proxy Statement and Annual Report. [S1]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, description of transaction, amount, and year. Please read the entire Related Person Transactions section.",
+   "text": "- **Parties**: U.S. Bancorp and Microsoft Corporation.\n  **Relationship**: Director Yusuf I. Mehdi serves as Executive Vice President, Consumer Chief Marketing Officer, at Microsoft Corporation.\n  **Description of Transaction**: The company obtains services in the ordinary course of business from Microsoft, including desktop software, server and cloud enrollment, and support and development of products, as well as a 6-year cloud computing services agreement and related implementation and migration contract entered into in 2021.\n  **Amount**: Approximately $75 million paid in fiscal year 2025 for services, with expected aggregate payments of $200 million to $300 million over the 6-year term of the cloud services relationship; aggregate payments made in 2025 were less than 2% of each company's consolidated gross revenue [S10].\n  **Year**: 2025 [S10].\n\n- **Parties**: U.S. Bancorp and Gunjan Kedia.\n  **Relationship**: Gunjan Kedia is an executive officer / insider of U.S. Bancorp.\n  **Description of Transaction**: An aircraft time-sharing agreement and a charter flight reimbursement agreement providing a means under FAA regulations for Ms. Kedia to reimburse the company for incremental costs of permitted personal travel on company aircraft.\n  **Amount**: Reimbursement of incremental costs of personal travel (not separately quantified as a transaction amount; entrance into the agreements was approved due to potential usage exceeding the policy threshold over time) [S17].\n  **Year**: 2025 [S17].\n\n- **Parties**: U.S. Bancorp, its banking and broker-dealer subsidiaries, and BlackRock, Inc. and The Vanguard Group.\n  **Relationship**: BlackRock, Inc. and The Vanguard Group were beneficial owners of more than 5% of U.S. Bancorp's common stock on December 31, 2025.\n  **Description of Transaction**: Ordinary course transactions including the purchase of investment management technology products and advisory services from BlackRock and its affiliates, as well as mutual fund, exchange-traded fund, and other product investments and fee receipts by the company and its customers and those firms.\n  **Amount**: Not specified (ordinary course terms and fees) [S8].\n  **Year**: 2025 [S8]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List any loans, credit transactions, or credit card accounts with related persons, directors, executive officers, or 5% holders disclosed in the latest proxy statement, and any related paragraph stating they were made in the ordinary course of business.",
+   "text": "- During fiscal year 2025, U.S. Bancorp and its banking and broker-dealer subsidiaries engaged in lending and other financial services transactions (including loans and loan commitments) in the ordinary course of business with some of its directors, executive officers, 5% beneficial owners (BlackRock, Inc. and The Vanguard Group), and associated entities [S8].\n- All loans, loan commitments, and transactions involving other financial products and services with these related persons were made in the ordinary course of business, on substantially the same terms (including current interest rates and collateral) as those prevailing at the time for comparable transactions with others not related to the banking and broker-dealer subsidiaries, and did not involve more than the normal risk of collectability or present other unfavorable features [S8]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "List any family member employment or other transactions not already mentioned, or state if there are none, in the Related Person Transactions section of the latest proxy.",
+   "text": "* During 2025, U.S. Bancorp and its banking and broker-dealer subsidiaries engaged in ordinary course lending and financial services transactions with directors, executive officers, greater-than-5% beneficial owners (BlackRock, Inc. and The Vanguard Group), and their associated entities, including purchasing investment management technology products and advisory services from BlackRock and participating in affiliated mutual funds and exchange-traded funds [S8].\n* Director Yusuf I. Mehdi serves as Executive Vice President, Consumer Chief Marketing Officer at Microsoft Corporation; in 2025, the company paid approximately $75 million to Microsoft for ordinary course services (desktop software, server and cloud enrollment, and product support and development), alongside a 6-year cloud computing services agreement entered into in 2021 with expected aggregate payments of $200 million to $300 million [S10].\n* U.S. Bancorp and Gunjan Kedia are parties to an aircraft time-sharing agreement and a charter flight reimbursement agreement approved by the Compensation and Human Resources Committee and Governance Committee in April 2025, providing a means for Ms. Kedia to reimburse the company for incremental costs of permitted personal travel on company aircraft [S17].\n* Not found: No other family member employment or related person transactions were disclosed in the Related Person Transactions section of the proxy statement."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 42,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 31756,
+   "output_tokens": 3189
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 37,
+   "input_tokens": 193341,
+   "output_tokens": 3946
+  }
+ },
+ "seconds": 39.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:22:22Z"
+}

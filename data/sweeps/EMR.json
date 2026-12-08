@@ -1,0 +1,267 @@
+{
+ "ticker": "EMR",
+ "company": {
+  "ticker": "EMR",
+  "cik": "32604",
+  "name": "EMERSON ELECTRIC CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000103/emr-20251212.htm",
+   "filed": "2025-12-12",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
+   "filed": "2026-11-09",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 825000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$825,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$825,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "EMR",
+   "transaction": "Emerson contributions to Municipal Theatre Association of St. Louis",
+   "related_person": "Director Turley",
+   "source": "S24",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000103/emr-20251212.htm#:~:text=Turley%2C%20the%20annual%20amount%20of%20contributions%20by",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Municipal Theatre Association of St. Louis",
+   "revenue_is_floor": false,
+   "source_label": "EMR DEF 14A 2025 \u00b6131"
+  },
+  {
+   "amount_usd": 691666.67,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$691,667 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$691,667 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "EMR",
+   "transaction": "Emerson contributions to Forest Park Forever",
+   "related_person": "Director Turley",
+   "source": "S24",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000103/emr-20251212.htm#:~:text=Turley%2C%20the%20annual%20amount%20of%20contributions%20by",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Forest Park Forever",
+   "revenue_is_floor": false,
+   "source_label": "EMR DEF 14A 2025 \u00b6131"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "EMR",
+   "transaction": "Transactions with company where Lee is executive",
+   "related_person": "Director Lee",
+   "source": "S18",
+   "amount_note": "less than 0.08% of each company's annual revenue",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000103/emr-20251212.htm#:~:text=Butler%20and%20Lee%2C%20the%20annual%20amount%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "EMR DEF 14A 2025 \u00b6130"
+  },
+  {
+   "amount_usd": 86000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$86,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "EMR",
+   "transaction": "Copeland interest income",
+   "related_person": "Copeland",
+   "source": "S2",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm#:~:text=Interest%20income%20from%20related%20party%20was%20%2486",
+   "recipient_revenue_source": "EMERSON ELECTRIC CO (EMR, FY ending 2026-09-30)",
+   "recipient_revenue_usd": 18982000000.0,
+   "recipient_label": "EMERSON ELECTRIC CO",
+   "revenue_is_floor": false,
+   "source_label": "EMR 10-K 2026 \u00b6141"
+  },
+  {
+   "amount_usd": 1900000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,900,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "EMR",
+   "transaction": "Sale of note receivable to Copeland",
+   "related_person": "Copeland",
+   "source": "S7",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm#:~:text=On%20June%206%2C%202024%2C%20the%20Company%20entered",
+   "recipient_revenue_source": "EMERSON ELECTRIC CO (EMR, FY ending 2026-09-30)",
+   "recipient_revenue_usd": 18982000000.0,
+   "recipient_label": "EMERSON ELECTRIC CO",
+   "revenue_is_floor": false,
+   "source_label": "EMR 10-K 2026 \u00b6136"
+  },
+  {
+   "amount_usd": 1500000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,500,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "EMR",
+   "transaction": "Sale of 40 percent equity interest in Copeland to Blackstone",
+   "related_person": "Blackstone managed funds",
+   "source": "S7",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm#:~:text=On%20June%206%2C%202024%2C%20the%20Company%20entered",
+   "recipient_revenue_source": "EMERSON ELECTRIC CO (EMR, FY ending 2026-09-30)",
+   "recipient_revenue_usd": 18982000000.0,
+   "recipient_label": "EMERSON ELECTRIC CO",
+   "revenue_is_floor": false,
+   "source_label": "EMR 10-K 2026 \u00b6136"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify all related party transactions and disclosures in the latest 10-K, including the related party footnote to the financial statements and Item 13.",
+   "text": "- Emerson Electric Co.'s latest 10-K discloses in Item 13 that information regarding certain relationships and related transactions is incorporated by reference from its Proxy Statement [S1].\n- In fiscal year 2024, the Company recognized non-cash interest income from a related party (Copeland note receivable) of $86 million, which was capitalized to the carrying value of the note through the date of the sale agreement [S2].\n- On June 6, 2024, Emerson entered into definitive agreements to sell its note receivable to Copeland for $1.9 billion and its 40% non-controlling common equity interest in Copeland to private equity funds managed by Blackstone for $1.5 billion, with transactions completed in August 2024 [S7].\n- Upon entering into the Copeland note agreement in fiscal 2024, the Company recorded a pretax loss of $279 million ($217 million after-tax, or $0.38 per share) to adjust the carrying value of the note to $1.9 billion to reflect the transaction price [S4]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify all related person transactions disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years.",
+   "text": "- The latest proxy statement (DEF 14A) discloses that there were no transactions from October 1, 2024, through the date of the proxy statement, and no currently proposed transactions, exceeding $120,000 in which any Director, nominee, executive officer, immediate family member, or 5% beneficial holder had a direct or indirect material interest [S12]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify all relationships, payments, and transactions (including amounts or percentages) considered by the board during the director independence review in the latest proxy statement (DEF 14A).",
+   "text": "- For Directors Butler and Lee, the Board considered the annual amount of sales to Emerson by the company which each Director serves or served as an executive officer, and transactions by that company with Emerson, determining that in fiscal 2025 such amounts were less than 0.08% of each company's annual revenue, immaterial, and well below the threshold set in Emerson's independence standards [S18].\n- For Director Turley, the Board considered annual contributions by Emerson to charitable organizations for which the Director serves as a director, officer, or trustee, determining that they were immaterial, below the threshold set in Emerson's independence standards, made through the normal corporate charitable donation approval process, and not made on behalf of any Director [S24].\n- For Director Turley, specifically for fiscal 2025, the Board considered contributions of $825,000 to the Municipal Theatre Association of St. Louis and $691,666.67 to Forest Park Forever, noting these are prominent St. Louis civic organizations supported by Emerson for over 30 years, long before Mr. Turley joined the Emerson Board or the boards of these organizations [S24]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Get more details on the director independence relationships from the latest proxy, specifically: 1) Who are the companies that directors Butler and Lee serve/served as executive officers for? Are there any transactions/amounts mentioned? 2) For Turley, confirm his full name, role at Municipal Theatre Association of St. Louis and Forest Park Forever, and verify if Emerson pays these. 3) For the Copeland note and equity transaction in the latest 10-K, is Blackstone or Copeland considered a related party? If so, what was the exact relationship, and what are the exact amounts? Is Blackstone a 5% holder?",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy for the names of the companies that directors Butler and Lee serve or served as executive officers, and find any specific transaction amounts or details between these companies and Emerson.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 28,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 13,
+   "input_tokens": 79024,
+   "output_tokens": 7644
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 17,
+   "input_tokens": 65643,
+   "output_tokens": 1639
+  }
+ },
+ "seconds": 50.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:23:08Z"
+}

@@ -1,0 +1,96 @@
+{
+ "ticker": "REGN",
+ "company": {
+  "ticker": "REGN",
+  "cik": "872589",
+  "name": "REGENERON PHARMACEUTICALS, INC.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000130817926000340/regn-20260424.htm",
+   "filed": "2026-04-24",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000008/regn-20251231.htm",
+   "filed": "2026-02-04",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120000.0,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$120,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "REGN",
+   "transaction": "pre-clinical research project and payments from foundation established by Dr. Schleifer",
+   "related_person": "Dr. Leonard S. Schleifer, CEO and Director",
+   "source": "S44",
+   "amount_note": "approximately $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/872589/000130817926000340/regn-20260424.htm#:~:text=In%202025%20and%202026%20to%20date%2C%20the",
+   "recipient_revenue_source": "REGENERON PHARMACEUTICALS, INC. (REGN, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 14342900000.0,
+   "recipient_label": "REGENERON PHARMACEUTICALS, INC.",
+   "revenue_is_floor": false,
+   "source_label": "REGN DEF 14A 2026 \u00b6333"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe all relationships and transactions discussed in the director independence section of the latest proxy (DEF 14A), including payments to or from directors' other companies, charities, law firms, etc., and the amounts or percentages given.",
+   "text": "- The Board of Directors determined that the following currently serving directors are independent: Bonnie L. Bassler, Ph.D., Michael S. Brown, M.D., N. Anthony Coles, M.D., Joseph L. Goldstein, M.D., Kathryn Guarini, Ph.D., Christine A. Poon, Arthur F. Ryan, David P. Schenkein, M.D., George L. Sing, Craig B. Thompson, M.D., and Huda Y. Zoghbi, M.D [S16].\n- The Board considered that these independent directors are affiliated with numerous educational institutions, hospitals, charities, corporations, civic organizations, and professional associations, and determined that none of these affiliations conflicted with the interests of the Company or would impair a director's independence or judgment [S16].\n- The Board determined that Audit Committee members Drs. Coles and Guarini and Messrs. Ryan and Sing are independent under Nasdaq listing standards and SEC rules [S15].\n- The Board determined that Compensation Committee members Drs. Coles, Schenkein, and Zoghbi, Ms. Poon, and Mr. Sing meet the additional independence criteria for compensation committee members under Nasdaq listing standards and qualify as non-employee directors under Exchange Act Rule 16b-3 [S14]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list all related party transactions and relationships disclosed in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Not found: The company's latest 10-K (filed February 4, 2026) does not contain a separate related party transactions note in its financial statements and states under Item 13 that the information called for regarding certain relationships and related transactions is incorporated by reference from its definitive proxy statement for the 2026 Annual Meeting of Shareholders [S1]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, transaction details, amount, and year. Please read the entire Related Person Transactions section.",
+   "text": "- In 2025 and 2026 to date, the Company conducted a pre-clinical research project at the request of Dr. Schleifer (President and Chief Executive Officer) and received or is expected to receive payments totaling approximately $120,000 from a foundation established by Dr. Schleifer, representing the estimated fully burdened cost of the project (including allocable employee wages). [S44]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the entire 'Certain Relationships and Related Transactions' or 'Related Person Transactions' section of the latest proxy (DEF 14A) and list every transaction or relationship mentioned, including family member employment, compensation, and business transactions. Identify the person, relationship, and amount.",
+   "text": "- In 2025 and 2026 to date, the Company conducted a pre-clinical research project at the request of Dr. Leonard S. Schleifer (CEO and Director) and received or expects to receive payments totaling approximately $120,000 from a foundation established by Dr. Schleifer, representing the estimated fully burdened cost of the project including allocable employee wages [S44].\n- Not found: No other related person transactions, family member employment, or related business transactions were reported in the 'Transactions with Related Persons' section of the proxy statement."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Check if Sanofi or any other 5% holder has related person transactions disclosed in the latest proxy statement (DEF 14A), such as collaboration agreements, license agreements, or stock purchases. Identify the details, amounts, and years.",
+   "text": "- The latest proxy statement (DEF 14A) does not disclose any specific related person transactions between Regeneron and Sanofi (or any other 5% holder), nor does it disclose any material collaboration agreements, license agreements, or stock purchases with Sanofi as related person transactions [S9].\n- The proxy statement notes that Regeneron has commercial relationships with Sanofi, such as the global net product sales of Dupixent recorded by collaborator Sanofi, which increased 26% to $17.81 billion in full-year 2025 [S35].\n- The company's written related person transaction policy requires review and approval of transactions exceeding $10,000 in any calendar year where a director, officer, or holder of more than 5% of voting securities has a direct or indirect material interest, but provides standing pre-approval for transactions with passive institutional shareholders holding more than 5% of voting securities [S8].\n- Not found: Specific details, amounts, and years of any related person transactions involving Sanofi or other 5% holders beyond general mentions of commercial collaborations in the proxy statement [S9]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 43,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 11191,
+   "output_tokens": 1986
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 42,
+   "input_tokens": 222818,
+   "output_tokens": 3933
+  }
+ },
+ "seconds": 38.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:59Z"
+}

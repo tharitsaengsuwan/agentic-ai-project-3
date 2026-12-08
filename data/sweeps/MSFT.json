@@ -1,0 +1,63 @@
+{
+ "ticker": "MSFT",
+ "company": {
+  "ticker": "MSFT",
+  "cik": "789019",
+  "name": "MICROSOFT CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+   "filed": "2026-10-21",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "filed": "2026-07-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including people, relationship, transaction details, amount, and year.",
+   "text": "- During fiscal year 2026, Microsoft engaged in ordinary course transactions with certain related entities (such as the purchase of software licenses by companies of which a director is an executive officer, and purchases by Microsoft of goods and services from such companies), but none of these transactions constituted a related-party transaction requiring approval by the Audit and Finance Committee [S5]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy statement (DEF 14A) and list any relationships the board considered (such as payments to/from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- In making its independence determinations, the Board and the Governance and Nominating Committee considered ordinary course transactions between Microsoft and certain related entities, such as the purchase of software licenses by companies of which a director is an executive officer, and purchases by Microsoft of goods and services from such companies [S4].\n- No specific dollar amounts, percentages, or individual counterparties were disclosed in connection with these considered ordinary course transactions in the director independence discussion [S4].\n- The Board determined that Mses. List, MacGregor, Peterson, Pritzker, and Walmsley, and Messrs. Collison, Di Sibio, Hoffman, Johnston, Mason, Rainey, Scharf, and Stanton (as well as Carlos Rodriguez, whose Board service ended on December 5, 2025) meet the standards of independence under the company's Corporate Governance Guidelines, director independence guidelines, and Nasdaq listing standards [S4].\n- The proxy states that the company's director independence guidelines identify categories of relationships the Board determined would not affect a director's independence and therefore are not considered by the Board in determining director independence [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K for the related party transactions note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). List any transactions, amounts, and relationships disclosed there.",
+   "text": "- For fiscal year 2026, Microsoft recorded revenue from commercial arrangements with OpenAI (an equity-method investee and related party holding an approximate 25% interest on an as-converted basis), inclusive of revenue-sharing payments, of $24.1 billion, and accounts receivable from OpenAI as of June 30, 2026, of $6.0 billion [S22].\n- Microsoft made total funding commitments of $13.0 billion related to its investment in OpenAI, of which $11.9 billion has been funded as of June 30, 2026 [S22].\n- The latest DEF 14A proxy statement discloses that during fiscal year 2026, there were ordinary course transactions between Microsoft and certain related entities (such as software license purchases by companies of which a director is an executive officer, and purchases of goods and services by Microsoft from such companies), none of which constituted a related-party transaction requiring Audit and Finance Committee approval [S5]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the entire latest proxy statement (DEF 14A) for any family relationship or family member employment disclosures, such as relatives of directors or executive officers employed by Microsoft, and list them.",
+   "text": "- Not found: Microsoft's latest proxy statement (DEF 14A filed October 21, 2026) does not disclose any family relationships, family member employment, or specific related-party transactions involving directors, executive officers, or their immediate family members [S5]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 24,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8019,
+   "output_tokens": 1358
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 108527,
+   "output_tokens": 2001
+  }
+ },
+ "seconds": 23.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:37:36Z"
+}

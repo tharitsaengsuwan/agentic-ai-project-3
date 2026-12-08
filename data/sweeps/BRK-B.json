@@ -1,0 +1,234 @@
+{
+ "ticker": "BRK-B",
+ "company": {
+  "ticker": "BRK-B",
+  "cik": "1067983",
+  "name": "BERKSHIRE HATHAWAY INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm",
+   "filed": "2026-03-13",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+   "filed": "2026-03-02",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 50000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$50,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 7428880000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $7,428,880,000 (recipient: BERKSHIRE HATHAWAY INC, revenue $371,444,000,000). $50,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BRK-B",
+   "transaction": "Buffett reimbursement for personal expenses",
+   "related_person": "Warren Buffett, Chairman and CEO",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm#:~:text=Mr.%20Buffett%20on%20occasion%20utilized%20Berkshire%20personnel",
+   "recipient_revenue_source": "BERKSHIRE HATHAWAY INC (BRK-B, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 371444000000.0,
+   "recipient_label": "BERKSHIRE HATHAWAY INC",
+   "revenue_is_floor": false,
+   "source_label": "BRK-B DEF 14A 2026 \u00b661"
+  },
+  {
+   "amount_usd": 289488.0,
+   "relationship": "executive_compensation",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "BRK-B",
+   "transaction": "Buffett personal and home security services",
+   "related_person": "Warren Buffett, Chairman and CEO",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm#:~:text=Mr.%20Buffett%20on%20occasion%20utilized%20Berkshire%20personnel",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Warren Buffett",
+   "revenue_is_floor": false,
+   "source_label": "BRK-B DEF 14A 2026 \u00b661"
+  },
+  {
+   "amount_usd": 1296.0,
+   "relationship": "executive_compensation",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "BRK-B",
+   "transaction": "Hamburg personal aircraft use 2024",
+   "related_person": "Marc D. Hamburg, CFO",
+   "source": "S14",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm#:~:text=Represents%20contributions%20to%20subsidiary%20defined%20contribution%20plans.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Marc D. Hamburg",
+   "revenue_is_floor": false,
+   "source_label": "BRK-B DEF 14A 2026 \u00b674"
+  },
+  {
+   "amount_usd": 24461.0,
+   "relationship": "executive_compensation",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "BRK-B",
+   "transaction": "Hamburg personal aircraft use 2023",
+   "related_person": "Marc D. Hamburg, CFO",
+   "source": "S14",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm#:~:text=Represents%20contributions%20to%20subsidiary%20defined%20contribution%20plans.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Marc D. Hamburg",
+   "revenue_is_floor": false,
+   "source_label": "BRK-B DEF 14A 2026 \u00b674"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BRK-B",
+   "transaction": "Buffett NetJets fractional ownership",
+   "related_person": "Warren Buffett, Chairman and CEO",
+   "source": "S15",
+   "amount_note": "paying standard rates",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm#:~:text=Mr.%20Buffett%20on%20occasion%20utilized%20Berkshire%20personnel",
+   "recipient_revenue_source": "BERKSHIRE HATHAWAY INC (BRK-B, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 371444000000.0,
+   "recipient_label": "BERKSHIRE HATHAWAY INC",
+   "revenue_is_floor": false,
+   "source_label": "BRK-B DEF 14A 2026 \u00b661"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A) with the people, relationship, amount, year, and transaction details. Read the entire related person transactions section.",
+   "text": "- The Related Persons Transactions section in Berkshire Hathaway Inc.'s latest proxy statement (DEF 14A) outlines the Audit Committee's charter and procedures requiring the review, approval, or ratification of any Related Persons Transaction as defined by SEC regulations, under the oversight of the Audit Committee Chairperson and the full committee [S7].\n- The filing discloses no specific related person transactions under the Related Persons Transactions section [S7]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and the disclosures under Item 13 in the latest 10-K. Identify all transactions, entities, relationships, and amounts.",
+   "text": "- Not found: Berkshire Hathaway Inc.\u2019s latest 10-K and DEF 14A proxy statement do not disclose any specific related party transactions under Item 13 or in the financial statements note disclosures, other than the description of the Audit Committee\u2019s charter procedures for reviewing and approving related persons transactions [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify any relationships considered by the board in the director independence discussion in the latest proxy (DEF 14A), including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned.",
+   "text": "- The Governance Committee of Berkshire Hathaway Inc.'s Board of Directors concluded that the following directors are independent in accordance with SEC director independence standards (Item 407(a) of Regulation S-K): Stephen B. Burke, Kenneth I. Chenault, Christopher C. Davis, Susan L. Decker, Charlotte Guyman, Thomas S. Murphy, Jr., Wallace R. Weitz, and Meryl B. Witmer [S2].\n- The board determined that none of the independent directors have a material relationship with the Corporation that would impair their independence from management or compromise their ability to act as independent directors [S2].\n- Howard G. Buffett and Susan A. Buffett are noted as children of Warren E. Buffett [S1].\n- No specific payments to or from directors' other companies, charities, law firms, or other specific relationship amounts or percentages are disclosed in the director independence discussion or elsewhere in the proxy statement [S2]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the entire latest proxy statement (DEF 14A) and latest 10-K for the names of directors (Warren Buffett, Greg Abel, Ajit Jain, Howard Buffett, Susan Buffett, Stephen Burke, Kenneth Chenault, Christopher Davis, Susan Decker, Charlotte Guyman, Thomas Murphy, Wallace Weitz, Meryl Witmer, Ronald Olson) to see if there are any transactions, payments, or business relationships disclosed (for example, with Ronald Olson's law firm Munger, Tolles & Olson, or transactions involving Greg Abel or Ajit Jain).",
+   "text": "- Not found: The latest proxy statement (DEF 14A filed March 13, 2026) and latest 10-K (filed March 2, 2026) do not disclose any related person transactions, payments, or business relationships involving directors Warren Buffett, Greg Abel, Ajit Jain, Howard Buffett, Susan Buffett, Stephen Burke, Kenneth Chenault, Christopher Davis, Susan Decker, Charlotte Guyman, Thomas Murphy, Wallace Weitz, Meryl Witmer, Ronald Olson, or Ronald Olson's law firm Munger, Tolles & Olson [S7], [S66], [S13]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement and 10-K for 'Munger' or 'Tolles' or 'Olson' or 'legal services' or 'fees' or 'law firm' or 'partnership' or 'advertising' or 'NetJets' or 'aircraft' or 'charter' to see if there are any transactions or payments disclosed.",
+   "text": "- Berkshire Hathaway\u2019s proxy statement and 10-K report no related-person transactions with Tolles, Olson, or law firms/partnerships associated with them. [S7]\n- Warren Buffett reimbursed Berkshire $50,000 in 2025 for personal use of Berkshire personnel and minor personal items like postage/delivery fees. [S15]\n- Berkshire incurred $289,488 in 2025 for personal and home security services provided for Mr. Buffett, which the Board of Directors deemed a bona fide business expense due to his role and home-office work for Berkshire. [S15]\n- Warren Buffett is personally a fractional NetJets owner, paying standard rates, and used Berkshire-owned aircraft for business purposes only. [S15]\n- Marc D. Hamburg had personal aircraft use of $1,296 in 2024 and $24,461 in 2023. [S14]\n- Not found: No transactions or payments involving 'Tolles', 'Olson', 'law firm', or 'legal services' were disclosed in the proxy statement or 10-K. [S7]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 46,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 11,
+   "input_tokens": 47151,
+   "output_tokens": 4170
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 39,
+   "input_tokens": 198597,
+   "output_tokens": 3555
+  }
+ },
+ "seconds": 62.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:26:02Z"
+}

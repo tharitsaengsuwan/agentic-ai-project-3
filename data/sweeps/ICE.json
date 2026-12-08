@@ -1,0 +1,201 @@
+{
+ "ticker": "ICE",
+ "company": {
+  "ticker": "ICE",
+  "cik": "1571949",
+  "name": "Intercontinental Exchange, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526134700/ice-20260330.htm",
+   "filed": "2026-03-31",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1571949/000157194926000004/ice-20251231.htm",
+   "filed": "2026-02-05",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 267000.0,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$267,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "crossed",
+     "why": "$267,000 > $10,000 per year."
+    }
+   ],
+   "ticker": "ICE",
+   "transaction": "Consultancy Agreement with ICE Futures Europe",
+   "related_person": "Lord Hill of Oareford (Director)",
+   "source": "S31",
+   "amount_note": "aggregate payments totaling \u00a3198,000 excluding VAT in 2024 and \u00a390,000 excluding VAT in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526134700/ice-20260330.htm#:~:text=Lord%20Hill%20of%20Oareford%20was%20a%20party",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Lord Hill of Oareford",
+   "revenue_is_floor": false,
+   "source_label": "ICE DEF 14A 2026 \u00b6476"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "cannot_determine",
+     "why": "ISS's line for professional services is only $10,000 a year, but the filing does not say how much was paid, so the test needs the actual fees, which only the company and the firm know."
+    }
+   ],
+   "ticker": "ICE",
+   "transaction": "Lord Hill of Oareford Consultancy Agreement 2025",
+   "related_person": "Lord Hill of Oareford, director",
+   "source": "S31",
+   "amount_note": "\u00a390,000 excluding VAT",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526134700/ice-20260330.htm#:~:text=Lord%20Hill%20of%20Oareford%20was%20a%20party",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Lord Hill of Oareford",
+   "revenue_is_floor": false,
+   "source_label": "ICE DEF 14A 2026 \u00b6476"
+  },
+  {
+   "amount_usd": 1340630.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,340,630 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 252800000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $252,800,000 (recipient: Intercontinental Exchange, Inc., revenue $12,640,000,000). $1,340,630 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ICE",
+   "transaction": "Sprecher aircraft management and hangar services arrangement",
+   "related_person": "Mr. Sprecher (CEO) and Kelly Loeffler (wife)",
+   "source": "S64",
+   "amount_note": "$1,199,000 in operational costs and $141,630 for hangar use in 2025",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526134700/ice-20260330.htm#:~:text=As%20previously%20disclosed%2C%20beginning%20in%202020%2C%20ICE%E2%80%99s",
+   "recipient_revenue_source": "Intercontinental Exchange, Inc. (ICE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 12640000000.0,
+   "recipient_label": "Intercontinental Exchange, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "ICE DEF 14A 2026 \u00b6475"
+  },
+  {
+   "amount_usd": 4500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$4,500,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Continental Power Exchange, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ICE",
+   "transaction": "CPEX Registration Rights Agreement",
+   "related_person": "Mr. Sprecher, CEO (wholly owns CPEX)",
+   "source": "S63",
+   "amount_note": "Potential registration expenses up to a maximum of $4.5 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526134700/ice-20260330.htm#:~:text=As%20a%20part%20of%20the%20transactions%20surrounding",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Continental Power Exchange, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "ICE DEF 14A 2026 \u00b6474"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the proxy's (DEF 14A) director independence discussion: list any relationships the board considered, such as payments to or from directors' other companies, charities, or law firms, and the amounts or percentages given.",
+   "text": "- In making independence determinations, the Board of Directors and the Nominating & Corporate Governance Committee considered transactions between each non-employee director, new nominee, and ICE, and determined that there are no transactions giving rise to independence issues except for transactions with Lord Hill of Oareford [S1].\n- Lord Hill of Oareford is not considered an independent director due to aggregate payments exceeding $120,000 (and totaling \u00a3198,000 excluding VAT) received in 2024 from ICE Futures Europe (a subsidiary of the company) under a Consultancy Agreement for independent advisory services related to European policy developments regarding the U.K.'s exit from the EU [S1], [S31].\n- Under the Consultancy Agreement (which ran from October 1, 2018 through May 19, 2025), Lord Hill of Oareford was paid at a monthly rate of \u00a315,000 excluding VAT, and subsequently received aggregate payments of \u00a390,000 excluding VAT from January 1, 2025 through the date of termination [S31].\n- Aside from Lord Hill of Oareford, all other non-management directors and nominees were determined to be independent in accordance with NYSE listing standards, company bylaws, the Independence Policy, and Governance Guidelines [S22]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Analyze the latest 10-K: find the related party note in the financial statements and Item 13, listing any related party transactions, amounts, and relationships.",
+   "text": "- Intercontinental Exchange, Inc. (ICE) discloses in Item 13 of its latest Form 10-K that information regarding certain relationships and transactions between the company and its affiliates is incorporated by reference from its 2026 Proxy Statement [S16].\n- The company's DEF 14A proxy statement outlines its formal, written related-party transactions approval policy requiring review and approval for transactions exceeding $120,000 in which any director, executive officer, 5% stockholder, or immediate family member has a direct or indirect material interest [S5].\n- Not found: The ICE Form 10-K financial statements and Item 13 do not disclose any specific related party transactions or specific related party note amounts requiring separate itemization or reporting beyond incorporating the proxy statement disclosures by reference."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy (DEF 14A) and extract the entire section titled 'Certain Relationships and Related Transactions' or similar related person transactions section. List every transaction, the person, relationship, amount, and year.",
+   "text": "- **Lord Hill of Oareford** (Director) was party to a Consultancy Agreement with subsidiary ICE Futures Europe from October 1, 2018 through May 19, 2025, providing independent consulting and advocacy services regarding European policy developments, for which he received aggregate payments totaling \u00a3198,000 excluding VAT in 2024 and \u00a390,000 excluding VAT from January 1, 2025 through termination. [S31]\n- **Mr. Sprecher** (CEO) and his wife **Kelly Loeffler**, as 4% minority owners of a majority-owned ICE aircraft management subsidiary, participated in a private aircraft arrangement in which they paid $1,199,000 in operational costs and $141,630 for hangar use in 2025 (with no credits provided to them for 2024). [S64]\n- **CPEX** (wholly owned by CEO Mr. Sprecher, holding 1,651,705 shares of Common Stock as of March 19, 2026) holds registration rights under a May 11, 2000 agreement (as amended) entitling it to require the company to register its shares for public resale upon termination of Mr. Sprecher's employment, with the company potentially obligated to pay registration expenses including underwriters' discounts up to a maximum of $4.5 million. [S63]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Retrieve the complete exact text of the disclosures in the latest proxy regarding Lord Hill of Oareford, Mr. Sprecher and Kelly Loeffler, and CPEX, so we can see the exact dollar or foreign currency amounts, dates, and terms mentioned.",
+   "text": "- **Lord Hill of Oareford (Consultancy Agreement):** Lord Hill of Oareford was party to a Consultancy Agreement with ICE Futures Europe from October 1, 2018 through May 19, 2025, providing independent consulting services related to ICE\u2019s advocacy efforts regarding European policy developments concerning the U.K.\u2019s exit from the EU, at a monthly rate of \u00a315,000 excluding VAT [S31].\n- **Lord Hill of Oareford (Payments):** Lord Hill of Oareford received aggregate payments totaling \u00a3198,000 excluding VAT in 2024, and \u00a390,000 excluding VAT from January 1, 2025 through the date of termination [S31].\n- **Lord Hill of Oareford (Independence Determination):** The Board and Nominating & Corporate Governance Committee determined that due to aggregate payments exceeding $120,000 (and less than \u00a3200,000) from ICE Futures Europe in 2024, Lord Hill of Oareford does not qualify as an independent director [S1, S31].\n- **Mr. Sprecher and Kelly Loeffler (Private Aircraft Arrangement):** Since 2020, an arrangement approved by the Nominating & Corporate Governance Committee permits a private aircraft owned by Mr. Sprecher and his wife, Kelly Loeffler, to be included in a pool of aircraft managed by a majority-owned ICE subsidiary that manages aircraft owned by ICE, unaffiliated third parties, and Mr. Sprecher and his wife [S64].\n- **Mr. Sprecher and Kelly Loeffler (Ownership and Fees):** Mr. Sprecher and Ms. Loeffler own a 4% interest in the management company alongside four unaffiliated third parties (each also owning 4%), pay commercial rates for hangar services and fixed operational costs, and in 2025 paid $1,199,000 in operational costs and $141,630 for hangar use, with no credits provided to them from 2024 [S64].\n- **CPEX (Registration Rights and Formation):** On May 11, 2000, ICE entered into an agreement with its predecessor company, Continental Power Exchange, Inc. (CPEX)\u2014all of whose equity interests are owned by Mr. Sprecher\u2014whereby CPEX conveyed assets (including intellectual property used for ICE's electronic platform) in exchange for an equity interest and a put option [S63, S65].\n- **CPEX (Put Option Termination and Registration Rights):** The put option was terminated upon ICE's October 2005 initial public offering, and registration rights were amended; as of March 19, 2026, CPEX owns 1,651,705 shares of ICE Common Stock and is entitled to require ICE to register them for resale if Mr. Sprecher's employment is terminated, with ICE potentially obligated to pay registration expenses including underwriters' discounts up to a maximum of $4.5 million [S46, S63]."
+  }
+ ],
+ "verdict": "material",
+ "researchers": 5,
+ "tool_calls": 50,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 10,
+   "input_tokens": 51547,
+   "output_tokens": 5857
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 43,
+   "input_tokens": 251621,
+   "output_tokens": 4837
+  }
+ },
+ "seconds": 54.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:43Z"
+}

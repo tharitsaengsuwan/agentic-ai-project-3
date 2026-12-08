@@ -1,0 +1,257 @@
+{
+ "ticker": "UNP",
+ "company": {
+  "ticker": "UNP",
+  "cik": "100885",
+  "name": "UNION PACIFIC CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/unp-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 165128.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$165,128 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "UNP",
+   "transaction": "Employment of April Rocker as Senior Manager Signal Design",
+   "related_person": "April Rocker, spouse of Executive VP Kenny G. Rocker",
+   "source": "S11",
+   "amount_note": "$165,128",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm#:~:text=April%20Rocker%2C%20Senior%20Manager%20Signal%20Design%2C%20is",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "April Rocker",
+   "revenue_is_floor": false,
+   "source_label": "UNP DEF 14A 2026 \u00b6120"
+  },
+  {
+   "amount_usd": 21000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$21,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$21,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Omaha Track (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "UNP",
+   "transaction": "tie disposal services, on-track scrap metal removal, and railcar repairs",
+   "related_person": "Kelvin Whited, spouse of Elizabeth F. Whited (President of the Company until May 8, 2025 and Special Advisor until February 28, 2026)",
+   "source": "S8",
+   "amount_note": "approximately $21 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm#:~:text=In%202025%2C%20the%20Railroad%20paid%20Omaha%20Track",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Omaha Track",
+   "revenue_is_floor": false,
+   "source_label": "UNP DEF 14A 2026 \u00b6117"
+  },
+  {
+   "amount_usd": 3300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$3,300,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Omaha Track (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "UNP",
+   "transaction": "transload services",
+   "related_person": "Kelvin Whited, spouse of Elizabeth F. Whited (President of the Company until May 8, 2025 and Special Advisor until February 28, 2026)",
+   "source": "S9",
+   "amount_note": "approximately $3.3 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm#:~:text=Omaha%20Track%20has%20been%20a%20transload%20provider",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Omaha Track",
+   "revenue_is_floor": false,
+   "source_label": "UNP DEF 14A 2026 \u00b6118"
+  },
+  {
+   "amount_usd": 83000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$83,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 490200000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $490,200,000 (recipient: UNION PACIFIC CORP, revenue $24,510,000,000). $83,000,000 is 0.34% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNP",
+   "transaction": "transportation services",
+   "related_person": "William A. Will, director of the Company and former President and CEO of CF Industries",
+   "source": "S16",
+   "amount_note": "approximately $83 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm#:~:text=The%20Board%27s%20independence%20determination%20included%20a%20review",
+   "recipient_revenue_source": "UNION PACIFIC CORP (UNP, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24510000000.0,
+   "recipient_label": "UNION PACIFIC CORP",
+   "revenue_is_floor": false,
+   "source_label": "UNP DEF 14A 2026 \u00b6101"
+  },
+  {
+   "amount_usd": 78000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$78,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 490200000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $490,200,000 (recipient: UNION PACIFIC CORP, revenue $24,510,000,000). $78,000,000 is 0.32% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNP",
+   "transaction": "CF Industries transportation services 2024",
+   "related_person": "director W. Anthony Will",
+   "source": "S16",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm#:~:text=The%20Board%27s%20independence%20determination%20included%20a%20review",
+   "recipient_revenue_source": "UNION PACIFIC CORP (UNP, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24510000000.0,
+   "recipient_label": "UNION PACIFIC CORP",
+   "revenue_is_floor": false,
+   "source_label": "UNP DEF 14A 2026 \u00b6101"
+  },
+  {
+   "amount_usd": 86000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$86,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 490200000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $490,200,000 (recipient: UNION PACIFIC CORP, revenue $24,510,000,000). $86,000,000 is 0.35% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNP",
+   "transaction": "CF Industries transportation services 2023",
+   "related_person": "director W. Anthony Will",
+   "source": "S16",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm#:~:text=The%20Board%27s%20independence%20determination%20included%20a%20review",
+   "recipient_revenue_source": "UNION PACIFIC CORP (UNP, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24510000000.0,
+   "recipient_label": "UNION PACIFIC CORP",
+   "revenue_is_floor": false,
+   "source_label": "UNP DEF 14A 2026 \u00b6101"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "* The Board reviewed payments between Union Pacific Railroad Company and CF Industries Holdings, Inc. (CF Industries), where director Mr. Will is the former President and Chief Executive Officer and served as Senior Advisor until March 15, 2026; CF Industries paid the Railroad approximately $83 million in 2025, $78 million in 2024, and $86 million in 2023 for transportation services, representing 1.2% in 2025, 1.3% in 2024, and 1.3% in 2023 of CF Industries' consolidated gross revenues [S16]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and description. Read the whole section.",
+   "text": "- In fiscal year 2025, the Railroad paid Omaha Track, Inc. or its affiliates approximately $21 million for tie disposal services, on-track scrap metal removal, and railcar repairs; Kelvin Whited, CFO of Omaha Track until April 2025, is the spouse of Elizabeth F. Whited, the Company's President until May 8, 2025 and Special Advisor until February 28, 2026 [S7, S8].\n- In fiscal year 2025, the Railroad paid Omaha Track approximately $3.3 million in connection with transload shipments provided to customers of the Railroad [S9].\n- In fiscal year 2025, April Rocker (Senior Manager Signal Design, employed since March 1, 2004) received $165,128 in taxable compensation; she is the spouse of Kenny G. Rocker, the Company's Executive Vice President Marketing and Sales [S11].\n- In fiscal years 2025, 2024, and 2023, CF Industries paid the Railroad approximately $83 million, $78 million, and $86 million, respectively, for transportation services; W. Anthony Will, a director of the Company, was President and CEO of CF Industries, served as Senior Advisor until March 15, 2026, and is a director of CF Industries [S10, S16]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Look at the latest 10-K: the related party note in the financial statements and Item 13, and summarize any disclosed related party transactions with amounts and years.",
+   "text": "- In 2025, the Railroad paid Omaha Track or its affiliates approximately $21 million for tie disposal services, on-track scrap metal removal, and railcar repairs. Kelvin Whited, who served as Chief Financial Officer of Omaha Track until April 2025, is the spouse of Elizabeth F. Whited, who was the Company's President until May 8, 2025, and Special Advisor until February 28, 2026 [S7, S8].\n- In 2025, the Railroad paid Omaha Track approximately $3.3 million in connection with transload services provided to customers of the Railroad [S9].\n- CF Industries paid the Railroad approximately $83 million, $78 million, and $86 million for transportation services in 2025, 2024, and 2023, respectively. W. Alan Will, a director of the Company, is the former President and Chief Executive Officer of CF Industries and served as Senior Advisor at CF Industries until March 15, 2026 [S10, S16].\n- April Rocker, Senior Manager Signal Design, received taxable compensation of $165,128 from the Railroad in 2025. She is the spouse of Kenny G. Rocker, the Company's Executive Vice President Marketing and Sales [S11].\n- In Item 13 of the Company's latest 10-K, Union Pacific Corp. reported that information on related transactions is set forth in the Related Party Policy and Procedures segment of the Proxy Statement, and stated that the company does not have any relationship with any outside third-party that would enable such a party to negotiate terms of a material transaction that may not be available to, or available from, other parties on an arm\u2019s-length basis [S1]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 30,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 12021,
+   "output_tokens": 3950
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 25,
+   "input_tokens": 137354,
+   "output_tokens": 2913
+  }
+ },
+ "seconds": 28.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:00Z"
+}

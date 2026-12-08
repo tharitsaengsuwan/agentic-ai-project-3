@@ -1,0 +1,58 @@
+{
+ "ticker": "PLD",
+ "company": {
+  "ticker": "PLD",
+  "cik": "1045609",
+  "name": "Prologis, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526115132/d36709ddef14a.htm",
+   "filed": "2026-03-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526051453/pld-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- The latest proxy statement (DEF 14A) filed on March 19, 2026, discloses that Prologis, Inc. did not have any related party transactions to report under relevant SEC rules and regulations [S5]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board determined that all directors nominated for election at the 2026 Annual Meeting are independent, with the exception of Mr. Moghadam and Mr. Letter [S2].\n- The Board's independence determinations were made after considering all relevant facts and circumstances, reviewing director questionnaires, and considering transactions and relationships between the company, its affiliates, executive officers, and each director, immediate family member, and affiliate [S3].\n- The company states it does not have any related party transactions to report under relevant SEC rules and regulations [S5].\n- No member of the Compensation Committee had any material interest in a transaction with the company, business relationship with the company, or indebtedness to the company, and no interlocking relationships existed [S32].\n- The company's charitable foundation matches eligible charitable contributions made by directors and employees up to an annual maximum of $12,500 per director [S17]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "* Prologis, Inc.\u2019s 2026 Proxy Statement (incorporating Item 13 by reference) and 2025 Form 10-K state that the company has no related party transactions to report under relevant SEC rules and regulations [S5, S25, S30].\n* The company notes that it co-invests in entities that own multiple properties with partners and investors (referred to as co-investment ventures), which are considered related parties and accounted for using the equity method of accounting [S26].\n* At December 31, 2025, Prologis had investments in and advances to its unconsolidated co-investment ventures of $10.3 billion, and these ventures had total third-party debt of $19.7 billion with a weighted average remaining term of 6 years and weighted average interest rate of 3.5% [S40]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 26,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4668,
+   "output_tokens": 698
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 25,
+   "input_tokens": 124237,
+   "output_tokens": 2261
+  }
+ },
+ "seconds": 15.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:17:08Z"
+}

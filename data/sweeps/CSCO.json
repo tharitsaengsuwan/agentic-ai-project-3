@@ -1,0 +1,163 @@
+{
+ "ticker": "CSCO",
+ "company": {
+  "ticker": "CSCO",
+  "cik": "858877",
+  "name": "CISCO SYSTEMS, INC.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm",
+   "filed": "2026-10-29",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm",
+   "filed": "2026-09-02",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 507000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$507,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CSCO",
+   "transaction": "Patterson daughter employment",
+   "related_person": "daughter of Mark Patterson (EVP and CFO)",
+   "source": "S10",
+   "amount_note": "approximately $507,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm#:~:text=A%20daughter%20of%20Mr.%20Patterson%20is%20employed",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "daughter of Mr. Patterson",
+   "revenue_is_floor": false,
+   "source_label": "CSCO DEF 14A 2026 \u00b6443"
+  },
+  {
+   "amount_usd": 376000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$376,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CSCO",
+   "transaction": "Robbins son employment",
+   "related_person": "son of Charles H. Robbins (Chair and CEO)",
+   "source": "S11",
+   "amount_note": "approximately $376,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm#:~:text=A%20son%20of%20Mr.%20Robbins%20is%20employed",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "son of Mr. Robbins",
+   "revenue_is_floor": false,
+   "source_label": "CSCO DEF 14A 2026 \u00b6444"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "CSCO",
+   "transaction": "Commercial relationships with Flex Ltd.",
+   "related_person": "outside director John D. Harris II (director of Flex Ltd.) and former director Michael D. Capellas (former director of Flex Ltd.)",
+   "source": "S23",
+   "amount_note": "exceeded 1% of the annual revenues of Flex in each of Cisco's past three fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm#:~:text=l%20Mr.%20Harris%20serves%20on%20the%20board",
+   "recipient_revenue_source": "FLEX LTD. (FLEX, FY ending 2026-03-31)",
+   "recipient_revenue_usd": 27914000000.0,
+   "recipient_label": "FLEX LTD. (FLEX)",
+   "revenue_is_floor": false,
+   "source_label": "CSCO DEF 14A 2026 \u00b6123"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, transaction details, amount, and year. Read the entire related person transactions section.",
+   "text": "- A daughter of Mr. Patterson is employed by Cisco as an account manager in Cisco\u2019s sales organization, receiving total compensation of approximately $507,000 for fiscal 2026 (including salary, commissions, and other compensation) [S10].\n- A son of Mr. Robbins is employed by Cisco as an account manager in Cisco\u2019s sales organization, receiving total compensation of approximately $376,000 for fiscal 2026 (including salary, commissions, and other compensation) [S11]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A). List all relationships, transactions, or payments considered by the board (such as payments to or from directors' other employers, companies, charities, or law firms) and any amounts or percentages mentioned.",
+   "text": "- In making independence determinations, the Board generally considers commercial, financial services, charitable, and other transactions, as well as other relationships between Cisco and each director and nominee and their family members and affiliated entities [S13].\n- The Nomination and Governance Committee reviewed transactions between Cisco and other organizations where independent directors or nominees serve as executive officers or directors, none of which exceeded 1% of the recipient's annual revenues during the relevant periods, except for commercial relationships with Flex Ltd. [S13].\n- Mr. Harris serves on the board of directors of Flex Ltd. (\u201cFlex\u201d), and Mr. Capellas previously served on the board of directors of Flex until August 2024 [S23].\n- Cisco has ordinary course commercial relationships with Flex, and payments by Cisco to Flex exceeded 1% of the annual revenues of Flex in each of Cisco's past three fiscal years [S23].\n- The Board determined that none of the transactions or relationships exceeded Nasdaq objective standards or would otherwise interfere with the exercise of independent judgment by any director [S21]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party note in the financial statements and Item 13 of the latest 10-K. List any related party transactions, agreements, or balances, including amounts and details.",
+   "text": "- Not found: The latest 10-K (filed September 2, 2026) for Cisco Systems, Inc. does not include a separate \"Related Party Transactions\" note in the financial statements or disclose specific related party transactions under Item 13; instead, Item 13 incorporates such information by reference to the Proxy Statement for the upcoming Annual Meeting of Stockholders. [S36]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the full names and insider roles (e.g. director, executive officer) of Mr. Patterson and Mr. Robbins whose children are employed by Cisco.",
+   "text": "- Mr. Mark Patterson is an executive officer of Cisco Systems, Inc., serving as Executive Vice President and Chief Financial Officer [S56].\n- A daughter of Mr. Patterson is employed by Cisco as an account manager in Cisco\u2019s sales organization and received total compensation of approximately $507,000 for fiscal 2026 [S10].\n- Mr. Charles H. Robbins is an executive officer and director of Cisco Systems, Inc., serving as Chair and Chief Executive Officer [S54].\n- A son of Mr. Robbins is employed by Cisco as an account manager in Cisco\u2019s sales organization and received total compensation of approximately $376,000 for fiscal 2026 [S11]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 28,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 24658,
+   "output_tokens": 2920
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 104041,
+   "output_tokens": 2240
+  }
+ },
+ "seconds": 29.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:05:40Z"
+}

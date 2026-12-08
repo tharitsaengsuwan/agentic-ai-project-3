@@ -1,0 +1,58 @@
+{
+ "ticker": "MCD",
+ "company": {
+  "ticker": "MCD",
+  "cik": "63908",
+  "name": "MCDONALDS CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm",
+   "filed": "2026-04-07",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, relationship, description of transaction, amount, and fiscal year. Read the entire related person transaction section.",
+   "text": "- The proxy statement discloses that since January 1, 2025, there were no related person transactions within the meaning of SEC rules [S16]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify any related party transactions or notes disclosed in the financial statements (or Item 13) of the latest Form 10-K.",
+   "text": "- Not found: No related party transactions or related party notes were disclosed in the financial statements or Item 13 of McDonald's Corporation's latest Form 10-K (filed February 24, 2026)."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify relationships or transactions discussed in the director independence section of the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, or law firms, and any amounts or percentages mentioned.",
+   "text": "- The Board reviewed commercial relationships involving companies at which Directors or their immediate family members served as employees, officers, partners, or 10% or more shareholders, which involved purchases of products and services in the ordinary course of business on arm's-length terms in amounts and circumstances that did not affect director independence [S5].\n- The Board determined that all non-management Directors (Anthony Capuano, Kareem Daniel, Lloyd Dean, Catherine Engelbert, James Farley, Jr., Margaret Georgiadis, Michael Hsu, Jennifer Taubert, Paul Walsh, Amy Weaver, and Miles White) are independent [S6].\n- Christopher Kempczinski was determined not to be independent due to his role as CEO [S6].\n- John Mulligan, who served as a non-management Director until his retirement in May 2025, was previously determined to be independent [S6].\n- The filing states that since January 1, 2025, there were no related person transactions within the meaning of SEC rules [S16]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 20,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4560,
+   "output_tokens": 812
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 19,
+   "input_tokens": 85248,
+   "output_tokens": 1452
+  }
+ },
+ "seconds": 46.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:30Z"
+}

@@ -1,0 +1,267 @@
+{
+ "ticker": "INTC",
+ "company": {
+  "ticker": "INTC",
+  "cik": "50863",
+  "name": "INTEL CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "filed": "2026-01-23",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 3000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Company A (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "INTC",
+   "transaction": "Company A April 2025 note investment",
+   "related_person": "Lip-Bu Tan (CEO, board member, and founder/Chairman of Walden International)",
+   "source": "S2",
+   "amount_note": "$3 million convertible bridge note investment by Intel Capital and Walden in Company A",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm#:~:text=%2D%20In%20April%202025%2C%20Intel%20Capital%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Company A",
+   "revenue_is_floor": false,
+   "source_label": "INTC DEF 14A 2026 \u00b6252"
+  },
+  {
+   "amount_usd": 5000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$5,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Company A (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "INTC",
+   "transaction": "Company A March 2026 Series D investment",
+   "related_person": "Lip-Bu Tan (CEO, board member, and founder/Chairman of Walden International)",
+   "source": "S3",
+   "amount_note": "$5 million investment by Intel Capital and $8 million by Walden in Company A Series D preferred stock financing",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm#:~:text=In%20March%202026%2C%20Intel%20Capital%20invested%20%245",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Company A",
+   "revenue_is_floor": false,
+   "source_label": "INTC DEF 14A 2026 \u00b6253"
+  },
+  {
+   "amount_usd": 3400000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,400,000 is above the $200,000 floor, so the test turns on the annual revenue of Company B (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "INTC",
+   "transaction": "Company B January 2026 Series A investment",
+   "related_person": "Lip-Bu Tan (CEO, board member, and founder/Chairman of Walden International; son Andrew Tan is board member of Company B)",
+   "source": "S4",
+   "amount_note": "$3.4 million investment by Intel Capital in Company B Series A preferred stock financing",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm#:~:text=%2D%20In%20January%202026%2C%20Intel%20Capital%20invested",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Company B",
+   "revenue_is_floor": false,
+   "source_label": "INTC DEF 14A 2026 \u00b6254"
+  },
+  {
+   "amount_usd": 45000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$45,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$45,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Company D (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "INTC",
+   "transaction": "Intel Capital SAFE financing and subsequent Series E preferred stock financing investment in Company D",
+   "related_person": "Lip-Bu Tan (CEO and Chairman of Walden International/Chairman of Company D's board)",
+   "source": "S6",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm#:~:text=%2D%20In%20October%202025%2C%20Intel%20Capital%20invested",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Company D",
+   "revenue_is_floor": false,
+   "source_label": "INTC DEF 14A 2026 \u00b6256"
+  },
+  {
+   "amount_usd": 2300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$2,300,000 is above the $200,000 floor, so the test turns on the annual revenue of Company C (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "INTC",
+   "transaction": "Company C January 2026 Series B investment",
+   "related_person": "Lip-Bu Tan (CEO, board member, and founder/Chairman of Walden International)",
+   "source": "S5",
+   "amount_note": "$2.3 million investment by Intel Capital and $2 million by Walden in Company C Series B preferred stock financing",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm#:~:text=%2D%20In%20January%202026%2C%20Intel%20Capital%20invested",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Company C",
+   "revenue_is_floor": false,
+   "source_label": "INTC DEF 14A 2026 \u00b6255"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$10,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Company D (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "INTC",
+   "transaction": "Company D October 2025 SAFE and February 2026 Series E investment",
+   "related_person": "Lip-Bu Tan (CEO, board member, and founder/Chairman of Walden International; Chairman of Company D's board)",
+   "source": "S6",
+   "amount_note": "$10 million investment by Intel Capital in Company D SAFE financing and additional $35 million in Series E preferred stock financing",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000061/proxy2026.htm#:~:text=%2D%20In%20October%202025%2C%20Intel%20Capital%20invested",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Company D",
+   "revenue_is_floor": false,
+   "source_label": "INTC DEF 14A 2026 \u00b6256"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships and transactions discussed in the director independence section of the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, or other entities, and any amounts or percentages mentioned.",
+   "text": "- Ten of the eleven director nominees were determined by the Board to qualify as \"independent directors\" under Nasdaq rules [S9].\n- Lip-Bu Tan was not deemed to be independent under Nasdaq rules due to his service as Intel's CEO [S9].\n- The Board and Governance Committee reviewed business and personal activities and considered transactions occurring since the beginning of 2023 between Intel and entities associated with directors or immediate family members [S10].\n- Transactions considered for director independence included ordinary course supplier or customer business dealings or charitable contributions [S10].\n- Reviewed transactions did not exceed the greater of $200,000 or 1% of each of Intel's and the recipient's annual revenue in each of the past three years [S10].\n- The Board determined that based on the nature of the directors' relationships and/or amounts involved, no relationships exist that impair the directors' independence [S10].\n- There are no family relationships among any of Intel's directors or executive officers [S9].\n- Former director Mr. Yeary, who did not stand for re-election at the Annual Meeting, was deemed to be independent under Nasdaq rules [S9].\n- All directors serving on the Audit Committee and Compensation Committee satisfy heightened SEC and Nasdaq independence requirements [S12]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A), including the name of the related person, their relationship to Intel, the description of the transaction, the amount involved, and the year. Read the entire related transactions section.",
+   "text": "* In April 2025, Intel Capital invested $3 million in a 6.0% convertible bridge note issued by Company A, an advanced packaging substrate solution provider where CEO and Board member Lip-Bu Tan's venture capital fund Walden International also invested $3 million [S2].\n* In March 2026, Intel Capital invested $5 million in a Series D preferred stock financing by Company A and converted its April 2025 notes (plus accrued interest) into additional shares of Series D preferred stock, alongside Walden International which invested $8 million [S3].\n* In January 2026, Intel Capital invested $3.4 million in a Series A preferred stock financing by Company B, a power management integrated circuits company where Mr. Tan's son, Andrew Tan, serves as a member of the board of directors and where Walden and an affiliated fund (Lambda Ventures Fund) previously and concurrently invested [S4].\n* In January 2026, Intel Capital invested $2.3 million in a Series B preferred stock financing by Company C, an AI technology company, alongside Walden International and an affiliated fund (Factory HQ Fund) which invested $2 million [S5].\n* In October 2025, Intel Capital invested $10 million in a SAFE financing by Company D, an AI infrastructure company where Mr. Tan has served as Chairman of the board of directors since November 2017, and subsequently converted the SAFE and invested an additional $35 million (totaling $45 million) in a Series E preferred stock financing in February 2026 [S6]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and relationships disclosed in the latest 10-K, including the related party transactions note in the financial statements and Item 13 (Related Transactions and Director Independence).",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Check the latest 10-K for any related party transactions. Specifically, check the Notes to Consolidated Financial Statements (such as a 'Related Party' or 'Related Transactions' note) and Item 13 of the 10-K, and list any transactions, agreements, or balances disclosed, with the amounts and parties involved.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Who is Intel's CEO and what is Lip-Bu Tan's role at Intel? Also, clarify if Lip-Bu Tan is an executive or outside director of Intel.",
+   "text": "* Intel's CEO is Lip-Bu Tan, who was appointed CEO in March 2025 [S84, S85].\n* Lip-Bu Tan serves as Intel's Chief Executive Officer and is also a member of Intel's Board of Directors (having been reappointed to the Board upon becoming CEO, after previously serving as a director from 2022 through August 2024) [S85].\n* Because he serves as Chief Executive Officer, Lip-Bu Tan is an executive (employee director) of Intel rather than an outside (independent) director [S85]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 47,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 20167,
+   "output_tokens": 4444
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 43,
+   "input_tokens": 289830,
+   "output_tokens": 4460
+  }
+ },
+ "seconds": 47.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:08Z"
+}

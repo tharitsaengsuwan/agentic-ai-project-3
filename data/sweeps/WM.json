@@ -1,0 +1,130 @@
+{
+ "ticker": "WM",
+ "company": {
+  "ticker": "WM",
+  "cik": "823768",
+  "name": "WASTE MANAGEMENT INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926037381/tm261369-1_def14a.htm",
+   "filed": "2026-03-31",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926012049/wm-20251231x10k.htm",
+   "filed": "2026-02-09",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "WM",
+   "transaction": "ordinary course waste management services and purchases of goods and services with The AES Corporation",
+   "related_person": "Andr\u00e9s R. Gluski (Chief Executive Officer of The AES Corporation for 2025)",
+   "source": "S8",
+   "amount_note": "ordinary course of business commercial dealings with no specific dollar amount disclosed",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926037381/tm261369-1_def14a.htm#:~:text=The%20Board%20reviewed%20all%20commercial%20and%20non%2Dprofit",
+   "recipient_revenue_source": "AES CORP (AES, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 12233000000.0,
+   "recipient_label": "AES CORP (AES)",
+   "revenue_is_floor": false,
+   "source_label": "WM DEF 14A 2026 \u00b653"
+  },
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WM",
+   "transaction": "Brother-in-law of John Morris employment",
+   "related_person": "brother-in-law of John Morris, President and Chief Operating Officer",
+   "source": "S22",
+   "amount_note": "in excess of $120,000, but less than $230,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/823768/000110465926037381/tm261369-1_def14a.htm#:~:text=John%20Morris%20is%20our%20President%20and%20Chief",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "a subsidiary of Waste Management, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "WM DEF 14A 2026 \u00b6111"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- **John Morris\u2019s Brother-in-Law**: The brother-in-law of John Morris (President and Chief Operating Officer) is employed by a subsidiary of Waste Management, Inc. as a Senior Manager of Talent Management & Learning Optimization. In fiscal year 2025, he received total cash compensation \"in excess of $120,000, but less than $230,000\" [S22]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- The brother-in-law of John Morris, President and Chief Operating Officer, is employed by a subsidiary of Waste Management, Inc. as a Senior Manager of Talent Management & Learning Optimization, receiving total cash compensation in 2025 in excess of $120,000, but less than $230,000 [S22].\n- The Board reviewed commercial dealings with Graybar Electric Company, Inc., The AES Corporation, and Breakthru Beverage Group, LLC, where directors Ms. Mazzarella, Mr. Gluski, and Mr. Ben\u00e9 served as chief executive officer, respectively, during 2025, and concluded that no transactions were prohibited by categorical independence standards or gave rise to a material direct or indirect interest [S8].\n- The company's 2025 Form 10-K (Item 13 and the notes to consolidated financial statements) incorporates information required by Item 13 by reference to the 2026 Proxy Statement [S3]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "What are the details (and amounts, if any, or lack thereof) of the transactions or commercial dealings considered during director independence reviews in the latest proxy statement, specifically mentioning Kathleen M. Mazzarella (Graybar Electric Company), Andr\u00e9s R. Gluski (The AES Corporation), and Charles C. Ben\u00e9 (Breakthru Beverage Group)?",
+   "text": "* To determine director independence, the Board reviewed all commercial and non-profit affiliations of each non-employee director and the dollar amounts of transactions between the Company and each affiliated entity [S8].\n* The commercial dealings reviewed included transactions with Graybar Electric Company, Inc. (affiliated with Kathleen M. Mazzarella, who served as chief executive officer for 2025) [S8].\n* Commercial dealings reviewed also included transactions with The AES Corporation (affiliated with Andr\u00e9s R. Gluski, who served as chief executive officer for 2025) [S8].\n* Commercial dealings reviewed also included transactions with Breakthru Beverage Group, LLC (affiliated with Thomas L. Ben\u00e9, referred to as Charles C. Ben\u00e9 in the prompt, who served as chief executive officer for 2025) [S8, S19].\n* The transactions consisted of the Company, through its subsidiaries, providing waste management services in the ordinary course of business, as well as the Company\u2019s subsidiaries purchasing goods and services in the ordinary course of business [S8].\n* The filing does not disclose specific dollar figures or amounts for these transactions, stating instead that the Board reviewed the dollar amounts and concluded that there were no transactions prohibited by categorical standards or giving rise to a material direct or indirect interest, and that each non-employee director candidate meets the categorical standards of independence [S8]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 37,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 18760,
+   "output_tokens": 3401
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 33,
+   "input_tokens": 184713,
+   "output_tokens": 2831
+  }
+ },
+ "seconds": 29.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:53Z"
+}

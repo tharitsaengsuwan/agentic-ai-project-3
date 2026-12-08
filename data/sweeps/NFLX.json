@@ -1,0 +1,158 @@
+{
+ "ticker": "NFLX",
+ "company": {
+  "ticker": "NFLX",
+  "cik": "1065280",
+  "name": "NETFLIX INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm",
+   "filed": "2026-04-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+   "filed": "2026-01-23",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "NFLX",
+   "transaction": "Employment of Mr. Sarandos' son as a film editor on Netflix content productions",
+   "related_person": "son of Mr. Sarandos",
+   "source": "S33",
+   "amount_note": "exceeded the $120,000 reporting threshold",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm#:~:text=In%202025%2C%20Mr.%20Sarandos%E2%80%99%20son%2C%20a%20working",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "NFLX DEF 14A 2026 \u00b6163"
+  },
+  {
+   "amount_usd": 6250.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$6,250 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$6,250 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "NFLX",
+   "transaction": "Engagement of Mr. Sarandos' wife as a producer on first Netflix content production",
+   "related_person": "wife of Mr. Sarandos",
+   "source": "S34",
+   "amount_note": "eligible to be compensated up to $500,000, contingent upon milestones; to date received $6,250",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm#:~:text=In%202025%2C%20Mr.%20Sarandos%E2%80%99%20wife%2C%20an%20award%2Dwinning",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "NFLX DEF 14A 2026 \u00b6164"
+  },
+  {
+   "amount_usd": 0.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$0 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$0 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "NFLX",
+   "transaction": "Engagement of Mr. Sarandos' wife as a producer on second Netflix content production",
+   "related_person": "wife of Mr. Sarandos",
+   "source": "S34",
+   "amount_note": "eligible to be compensated up to $800,000, contingent upon milestones; to date received $0",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm#:~:text=In%202025%2C%20Mr.%20Sarandos%E2%80%99%20wife%2C%20an%20award%2Dwinning",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "NFLX DEF 14A 2026 \u00b6164"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transactions note in the financial statements and Item 13 from the latest 10-K. List any transactions, relationships, and amounts disclosed.",
+   "text": "- Item 13 of the latest 10-K incorporates information required by Item 13 by reference from the sections \"Certain Relationships and Related Transactions\" and \"Director Independence\" in the Proxy Statement [S2].\n- The latest 10-K (Part II, Item 8) contains no separate related party transactions note in the financial statements disclosing any related party transactions.\n- The Proxy Statement states that potential related party transactions are identified through an internal review process and those determined to be related party transactions under Item 404 of Regulation S-K are submitted for review by the Audit Committee for approval and conflicts-of-interest analysis [S8].\n- Not found: The 10-K and proxy filings disclose no specific related-party transactions or relationships subject to Item 404 reporting for the fiscal year."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years.",
+   "text": "* In fiscal year 2025, Mr. Sarandos\u2019 son (a working film editor) was engaged as an editor on various Netflix content productions, with total compensation exceeding the $120,000 reporting threshold [S33].\n* In fiscal year 2025, Mr. Sarandos\u2019 wife (an award-winning producer) was engaged as a producer on two Netflix content productions: for the first production she is eligible to be compensated up to $500,000 contingent upon milestones (of which $6,250 has been received to date), and for the second production she is eligible to be compensated up to $800,000 contingent upon milestones (with $0 received to date) [S34]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence section of the latest proxy statement (DEF 14A). List all transactions, relationships, or payments considered by the board (such as payments to/from directors' other companies, charities, or law firms), including any amounts or percentages mentioned.",
+   "text": "- The Board determined that each of Messrs. Barton, D\u00f6pfner, Hoag, Masiyiwa and Smith, Mses. Kilgore, Mather, Mertz, and Sweeney and Ambassador Rice are independent under the applicable rules of the SEC and the listing standards of the Nasdaq Stock Market [S1].\n- The Board additionally determined that Mr. Haley was independent during the time he served on the Board [S1].\n- Every member of the Audit Committee, Compensation Committee, and Nominating and Governance Committee is an independent director in accordance with SEC and Nasdaq standards [S1].\n- Not found: The proxy statement's director independence section discloses no specific transactions, relationships, or payments considered by the board regarding directors' other companies, charities, or law firms."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 27,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4906,
+   "output_tokens": 1745
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 26,
+   "input_tokens": 135677,
+   "output_tokens": 2444
+  }
+ },
+ "seconds": 21.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:13Z"
+}

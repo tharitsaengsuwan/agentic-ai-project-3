@@ -1,0 +1,234 @@
+{
+ "ticker": "IBKR",
+ "company": {
+  "ticker": "IBKR",
+  "cik": "1381197",
+  "name": "Interactive Brokers Group, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm",
+   "filed": "2026-03-11",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000072/ibkr-20251231.htm",
+   "filed": "2026-03-31",
+   "form": "10-K/A"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 3000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 122000000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $122,000,000 (recipient: Interactive Brokers Group, Inc., revenue $2,440,000,000). $3,000,000 is 0.12% of the recipient's revenue."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Non-cash capital contributions to fund advertising campaigns pursuant to agreements paid by Thomas Peterffy's affiliate",
+   "related_person": "Thomas Peterffy (founder and Chairman, through an affiliate)",
+   "source": "S19",
+   "amount_note": "totaling $3 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm#:~:text=During%20the%20year%20ended%20December%2031%2C%202025%2C",
+   "recipient_revenue_source": "Interactive Brokers Group, Inc. (IBKR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 2440000000.0,
+   "recipient_label": "Interactive Brokers Group, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "IBKR 10-K 2026 \u00b6685"
+  },
+  {
+   "amount_usd": 1249000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,249,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,249,000 is above the $200,000 floor, so the test turns on the annual revenue of directors, officers, and their affiliates (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Margin loans/receivables from related parties",
+   "related_person": "directors, officers, and their affiliates",
+   "source": "S42",
+   "amount_note": "$1,249 thousand as of December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm#:~:text=The%20table%20below%20presents%20the%20receivables%20from",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "directors, officers, and their affiliates",
+   "revenue_is_floor": false,
+   "source_label": "IBKR 10-K 2026 \u00b6683"
+  },
+  {
+   "amount_usd": 1320000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,320,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 122000000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $122,000,000 (recipient: Interactive Brokers Group, Inc., revenue $2,440,000,000). $1,320,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Customer deposits/payables to related parties",
+   "related_person": "directors, officers, and their affiliates",
+   "source": "S42",
+   "amount_note": "$1,320 thousand as of December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm#:~:text=The%20table%20below%20presents%20the%20receivables%20from",
+   "recipient_revenue_source": "Interactive Brokers Group, Inc. (IBKR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 2440000000.0,
+   "recipient_label": "Interactive Brokers Group, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "IBKR 10-K 2026 \u00b6683"
+  },
+  {
+   "amount_usd": 217000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$217,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$217,000,000 is above the $200,000 floor, so the test turns on the annual revenue of IBG Holdings LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Tax Receivable Agreement payable balance",
+   "related_person": "IBG Holdings LLC (affiliate of Thomas Peterffy)",
+   "source": "S64",
+   "amount_note": "$217 million payable as of December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm#:~:text=As%20of%20December%2031%2C%202025%20and%202024",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "IBG Holdings LLC",
+   "revenue_is_floor": false,
+   "source_label": "IBKR 10-K 2026 \u00b6690"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "professional_services",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "cannot_determine",
+     "why": "ISS's line for professional services is only $10,000 a year, but the filing does not say how much was paid, so the test needs the actual fees, which only the company and the firm know."
+    }
+   ],
+   "ticker": "IBKR",
+   "transaction": "Legal fees paid to Dechert LLP",
+   "related_person": "Earl H. Nemser (Vice Chairman and director) is an unpaid Independent Advisor to Dechert LLP",
+   "source": "S45",
+   "amount_note": "unspecified legal fees",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm#:~:text=We%20utilize%20a%20number%20of%20law%20firms",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dechert LLP",
+   "revenue_is_floor": false,
+   "source_label": "IBKR DEF 14A 2026 \u00b6202"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the people, relationship, transactions, amounts, and years.",
+   "text": "- During the year ended December 31, 2025, Mr. Thomas Peterffy (a related party/holder) made additional non-cash capital contributions to IB LLC totaling $3 million to fund advertising campaigns pursuant to agreements entered into by an affiliate of Mr. Peterffy to fund advertising campaigns on behalf of IB LLC [S36].\n- During the year ended December 31, 2025, subsidiary Interactive Brokers LLC (\u201cIB LLC\u201d) may have extended margin loans in the ordinary course of business to certain of directors, officers, and their affiliates, on substantially the same terms as comparable loans with non-related persons [S37].\n- The Company utilizes a number of law firms as independent counsel, including Dechert LLP, to which Mr. Earl H. Nemser (Vice Chairman and director) serves as an unpaid Independent Advisor (and previously served as Special Counsel from January 2005 to October 2018) [S45]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A), specifically listing any relationships or transactions the board considered (such as payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- The Board determined that Dr. Lawrence Harris, Ms. Nicole Yuen, Ms. Jill Bright, Mr. Richard Repetto, and Ms. Lori Conkling are independent under Nasdaq listing standards and SEC rules [S22].\n- The Company operates as a \"controlled company\" under Nasdaq Rules due to Mr. Thomas Peterffy\u2019s substantial ownership, and therefore is not required to have a majority of independent directors or independent compensation and nominating/corporate governance committees [S20].\n- The Board considered legal representation relationships, including the Company's utilization of law firms as independent counsel such as Dechert LLP, to which Mr. Earl H. Nemser (Vice Chairman and director) serves as an unpaid Independent Advisor (and formerly served as Special Counsel) [S45].\n- The Board considered margin loans extended by subsidiary Interactive Brokers LLC in the ordinary course of business to certain directors, officers, and their affiliates, which were made on substantially the same terms as prevailing comparable loans and did not involve more than normal risk of collectability [S37].\n- The Board considered related-party advertising contributions where an affiliate of Mr. Thomas Peterffy funded advertising campaigns on behalf of IB LLC, and Mr. Peterffy made additional non-cash capital contributions totaling $3 million during the year ended December 31, 2025, to offset those expenses [S36]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transaction note in the financial statements and Item 13 of the latest 10-K, and list all transactions, balances, and relationships described, with amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Identify and list all transactions and balances with related parties disclosed in the Related Party Transactions note to the consolidated financial statements (and Item 13) in the latest 10-K, including any specific amounts or names.",
+   "text": "- Note 17 (Related Party Transactions) discloses that receivable from affiliate, reported in \"Other assets\" in the consolidated statements of financial condition, represents amounts advanced to Holdings, and payable to affiliate represents amounts payable to Holdings under the Tax Receivable Agreement [S28].\n- Receivables from directors, officers, and their affiliates reported in receivables from customers were $1,249 (in millions, presumably) and payables to directors, officers, and their affiliates reported in payables to customers were $1,320 as of December 31, 2025 [S42].\n- Margin and securities loans extended to these related parties are made in the ordinary course of business, on substantially the same terms (including interest rates and collateral) as those prevailing at the time for comparable loans with unrelated persons, and do not involve more than normal risk of collectability or other unfavorable features [S16].\n- During the year ended December 31, 2025, an affiliate of founder and Chairman Mr. Thomas Peterffy entered into agreements to fund certain advertising campaigns on behalf of IB LLC, with fees paid directly by Mr. Peterffy's affiliate [S19].\n- On September 30, 2025, IB LLC amended its operating agreement to allow Mr. Peterffy to make additional capital contributions to IB LLC not altering his ownership percentage interests and made for the benefit of IB LLC to offset certain expenses Mr. Peterffy or his affiliates contractually agreed to pay [S19].\n- During the year ended December 31, 2025, Mr. Peterffy made additional non-cash capital contributions to IB LLC totaling $3 million to fund advertising campaigns pursuant to the Agreements, which contributions were not pursuant to any contractual obligation requiring repayment by the Company [S19].\n- These contributions are reported in \"Noncontrolling interest\" in the consolidated statements of financial condition and related advertising expenses are reported in \"General and administrative\" and allocated 100% to \"Income attributable to non-controlling interest\" in the consolidated statements of comprehensive income [S71]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "In the latest 10-K or proxy, find: 1) the unit of measure for the $1,249 and $1,320 of receivables/payables (e.g. thousands or millions? Or are they actual dollars?), 2) the amount payable under the Tax Receivable Agreement (TRA) or paid under the TRA in 2025, 3) the fees paid to Dechert LLP, if any, and 4) any other related party transactions or balances.",
+   "text": "* The $1,249 (thousands) and $1,320 (thousands) of receivables and payables relating to directors, officers, and their affiliates are expressed in **thousands** of dollars, as shown in the consolidated financial statement tables of the Form 10-K [S16].\n* As of December 31, 2025, contractual amounts owed under the Tax Receivable Agreement (TRA) were **$217 million**, and cumulative cash payments made under the TRA through December 31, 2025 were **$308 million** [S61].\n* The proxy statement and Form 10-K do not disclose specific dollar fee amounts paid to Dechert LLP; however, the proxy states that the company utilizes Dechert LLP as independent counsel and that Mr. Earl H. Nemser (Vice Chairman and director) serves as an **unpaid** Independent Advisor to the firm [S45].\n* During the year ended December 31, 2025, Mr. Thomas Peterffy (Founder and Chairman) or his affiliate funded advertising campaigns on behalf of IB LLC, and Mr. Peterffy made additional non-cash capital contributions to IB LLC totaling **$3 million** to offset these expenses [S36].\n* As of December 31, 2025 and 2024, the company reported payables to affiliates of **$217 million** and **$195 million**, respectively, consisting primarily of amounts payable to Holdings under the Tax Receivable Agreement [S64].\n* Mr. William Peterffy, the son of Mr. Thomas Peterffy, serves as a director/officer (making them related parties as family members of a 5% holder/founder) [S9]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 51,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 24297,
+   "output_tokens": 3863
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 44,
+   "input_tokens": 217443,
+   "output_tokens": 4547
+  }
+ },
+ "seconds": 49.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:22Z"
+}

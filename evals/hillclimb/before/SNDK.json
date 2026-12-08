@@ -1,0 +1,399 @@
+{
+ "ticker": "SNDK",
+ "company": {
+  "ticker": "SNDK",
+  "cik": "2023554",
+  "name": "Sandisk Corp",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm",
+   "filed": "2026-10-06",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm",
+   "filed": "2026-08-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 2000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 645950000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $645,950,000 (recipient: WESTERN DIGITAL CORP (WDC), revenue $12,919,000,000). $2,000,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Transition Services Agreement (TSA) expenses with WDC",
+   "related_person": "Western Digital Corporation (former parent and 5% holder during a portion of fiscal 2026)",
+   "source": "S6",
+   "amount_note": "$2 million for the year ended July 3, 2026 and $5 million for the year ended June 27, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=For%20the%20years%20ended%20July%203%2C%202026",
+   "recipient_revenue_source": "WESTERN DIGITAL CORP (WDC, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 12919000000.0,
+   "recipient_label": "WESTERN DIGITAL CORP (WDC)",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6513"
+  },
+  {
+   "amount_usd": 22000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$22,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1012400000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,012,400,000 (recipient: Sandisk Corp, revenue $20,248,000,000). $22,000,000 is 0.11% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Employee Matters Agreement short-term incentive reimbursement from WDC",
+   "related_person": "Western Digital Corporation (former parent and 5% holder during a portion of fiscal 2026)",
+   "source": "S25",
+   "amount_note": "$22 million reimbursement received from WDC",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=The%20Employee%20Matters%20Agreement%20allocates%20liabilities%20and",
+   "recipient_revenue_source": "Sandisk Corp (SNDK, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 20248000000.0,
+   "recipient_label": "Sandisk Corp",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6511"
+  },
+  {
+   "amount_usd": 250000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$250,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Child of Luis Visoso employment",
+   "related_person": "A child of Luis Visoso, our Executive Vice President and CFO",
+   "source": "S17",
+   "amount_note": "less than $250,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm#:~:text=A%20child%20of%20Luis%20Visoso%2C%20our%20Executive",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "None",
+   "revenue_is_floor": false,
+   "source_label": "SNDK DEF 14A 2026 \u00b6168"
+  },
+  {
+   "amount_usd": 4700000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 645950000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $645,950,000 (recipient: WESTERN DIGITAL CORP (WDC), revenue $12,919,000,000). $4,700,000 is 0.04% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Stockholder\u2019s and Registration Rights Agreement secondary offering and exchange costs",
+   "related_person": "Western Digital Corporation (WDC), former 5% holder / parent company",
+   "source": "S21",
+   "amount_note": "estimated to be $4.7 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm#:~:text=WDC%20reduced%20its%20ownership%20in%20Sandisk%20through",
+   "recipient_revenue_source": "WESTERN DIGITAL CORP (WDC, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 12919000000.0,
+   "recipient_label": "WESTERN DIGITAL CORP (WDC)",
+   "revenue_is_floor": false,
+   "source_label": "SNDK DEF 14A 2026 \u00b6166"
+  },
+  {
+   "amount_usd": 128000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$128,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 645950000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $645,950,000 (recipient: WESTERN DIGITAL CORP (WDC), revenue $12,919,000,000). $128,000,000 is 0.99% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Tax Matters Agreement tax indemnification",
+   "related_person": "Western Digital Corporation, former parent and holder",
+   "source": "S27",
+   "amount_note": "liability of $128 million classified under Other liabilities as of July 3, 2026",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=As%20a%20result%20of%20this%20agreement%2C%20the",
+   "recipient_revenue_source": "WESTERN DIGITAL CORP (WDC, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 12919000000.0,
+   "recipient_label": "WESTERN DIGITAL CORP (WDC)",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6514"
+  },
+  {
+   "amount_usd": 553000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$553,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 645950000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $645,950,000 (recipient: WESTERN DIGITAL CORP (WDC), revenue $12,919,000,000). $553,000,000 is 4.28% of the recipient's revenue. Under the NYSE test (greater of $1,000,000 or 2%) the line would be $258,380,000, and this deal would cross it."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Settlement of borrowings due to WDC",
+   "related_person": "Western Digital Corporation, former parent and holder",
+   "source": "S28",
+   "amount_note": "outstanding borrowings of $553 million settled via $550 million contribution and $6 million cash repayment",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=Prior%20to%20the%20separation%2C%20the%20Company%20received",
+   "recipient_revenue_source": "WESTERN DIGITAL CORP (WDC, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 12919000000.0,
+   "recipient_label": "WESTERN DIGITAL CORP (WDC)",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6515"
+  },
+  {
+   "amount_usd": 7000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$7,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 645950000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $645,950,000 (recipient: WESTERN DIGITAL CORP (WDC), revenue $12,919,000,000). $7,000,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Interest expense on notes due to WDC",
+   "related_person": "Western Digital Corporation, former parent and holder",
+   "source": "S31",
+   "amount_note": "$7 million interest expense for the year ended June 27, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=Interest%20income%20on%20notes%20due%20from%20Western",
+   "recipient_revenue_source": "WESTERN DIGITAL CORP (WDC, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 12919000000.0,
+   "recipient_label": "WESTERN DIGITAL CORP (WDC)",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6518"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1012400000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,012,400,000 (recipient: Sandisk Corp, revenue $20,248,000,000). $1,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Interest income on notes due from WDC",
+   "related_person": "Western Digital Corporation, former parent and holder",
+   "source": "S31",
+   "amount_note": "$1 million interest income for the year ended June 27, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=Interest%20income%20on%20notes%20due%20from%20Western",
+   "recipient_revenue_source": "Sandisk Corp (SNDK, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 20248000000.0,
+   "recipient_label": "Sandisk Corp",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6518"
+  },
+  {
+   "amount_usd": 600000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$600,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 645950000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $645,950,000 (recipient: WESTERN DIGITAL CORP (WDC), revenue $12,919,000,000). $600,000,000 is 4.64% of the recipient's revenue. Under the NYSE test (greater of $1,000,000 or 2%) the line would be $258,380,000, and this deal would cross it."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Separation-related adjustments to net assets",
+   "related_person": "Western Digital Corporation, former parent and holder",
+   "source": "S5",
+   "amount_note": "decrease to net assets and total equity of $0.6 billion for the year ended June 27, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm#:~:text=Separation%2Drelated%20adjustments%20resulted%20in%20a%20decrease%20to",
+   "recipient_revenue_source": "WESTERN DIGITAL CORP (WDC, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 12919000000.0,
+   "recipient_label": "WESTERN DIGITAL CORP (WDC)",
+   "revenue_is_floor": false,
+   "source_label": "SNDK 10-K 2026 \u00b6510"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SNDK",
+   "transaction": "Transitional Trademark License Agreement",
+   "related_person": "Western Digital Corporation, former parent and holder",
+   "source": "S44",
+   "amount_note": "non-exclusive, worldwide, non-transferable licenses for specified transitional periods; no dollar amount disclosed",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000130817926000423/sndk-20261005.htm#:~:text=WDC%20and%20Sandisk%20entered%20into%20a%20Transitional",
+   "recipient_revenue_source": "Sandisk Corp (SNDK, FY ending 2026-07-03)",
+   "recipient_revenue_usd": 20248000000.0,
+   "recipient_label": "Sandisk Corp",
+   "revenue_is_floor": false,
+   "source_label": "SNDK DEF 14A 2026 \u00b6164"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, transaction description, amount, and year. Read the entire related transactions section.",
+   "text": "- A child of Luis Visoso, Executive Vice President and CFO of Sandisk Corp, is employed by the company in a technical product management role with a total target compensation of less than $250,000 for fiscal 2026. [S17]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K, specifically the related party transactions note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). List all transactions, amounts, and relationships disclosed.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy (DEF 14A). List all relationships and transactions the board considered (such as payments to/from directors' other companies, charities, law firms) and any amounts or percentages mentioned.",
+   "text": "- The board reviewed information regarding each director's and immediate family member's business and personal activities to determine independence under Nasdaq listing standards [S9].\n- The board affirmatively determined that all non-employee director nominees (Messrs. Bradley, Cassidy, Caulfield, Kumar, and Sayiner, and Mses. Shook and Suzuki) qualify as independent and have no relationships that would interfere with the exercise of independent judgment, except for serving as members of the board [S9].\n- Former non-employee directors Kimberly E. Alexy and Matthew E. Massengill (who served until November 2025) were also determined to have qualified as independent during their respective service periods in fiscal 2026 [S9].\n- Mr. Goeckeler is not independent because he is a full-time, executive-level employee (CEO) of the company [S9].\n- The board considered secondary offerings and related debt-for-equity exchanges involving WDC shares in June 2025 and February 2026 under the Stockholder's and Registration Rights Agreement (SRRA), with Sandisk bearing an estimated $4.7 million in transaction costs; WDC no longer held Sandisk shares as of July 3, 2026 [S21].\n- The board considered a Transitional Trademark License Agreement between WDC and Sandisk granting non-exclusive, worldwide, non-transferable licenses for specified transitional periods [S44].\n- The board considered the employment of a child of Luis Visoso (Executive Vice President and CFO) by the company in a technical product management role with a total target compensation of less than $250,000 [S17]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the related party note in the financial statements and Item 13 in the latest 10-K of SNDK. List all transactions, counterparties, relationships, and amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "What are the related party transactions disclosed in the latest Form 10-K (or Form 10 or S-1 if 10-K is not available) for SNDK? List all agreements with Western Digital (WDC), including Transition Services Agreement, Tax Matters Agreement, Employee Matters Agreement, and others, and any amounts paid or received.",
+   "text": "- In connection with the spin-off, Sandisk Corp. entered into definitive agreements with Western Digital Corporation (WDC) on February 21, 2025, including a Separation and Distribution Agreement, Transition Services Agreement (TSA), Tax Matters Agreement, Employee Matters Agreement, Intellectual Property Cross-License Agreement, Transitional Trademark License Agreement, and Stockholder and Registration Rights Agreement [S65].\n- Under the Separation and Distribution Agreement, separation-related adjustments resulted in a decrease to net assets and total equity of $0.6 billion for the year ended June 27, 2025, and as of July 3, 2026, the separation has been finalized with no further adjustments expected [S5].\n- Under the Employee Matters Agreement, the company received reimbursement of short-term employee incentives totaling $22 million from WDC during the year ended July 3, 2026, and $0 for the year ended June 27, 2025 [S25].\n- Under the Transition Services Agreement (TSA), the company recognized $2 million and $5 million in expenses related to the TSA for the years ended July 3, 2026 and June 27, 2025, respectively [S6].\n- Under the Tax Matters Agreement, the company recorded a tax indemnification liability of $112 million on February 21, 2025, with a liability classified under Other liabilities of $128 million as of July 3, 2026, and $110 million as of June 27, 2025 [S27].\n- Regarding notes and financing arrangements with WDC subsidiaries prior to the separation, the company had outstanding borrowings due to WDC of $553 million (inclusive of interest), which were settled as part of the separation via a $550 million contribution from WDC and a $6 million cash repayment [S28, S29].\n- Interest expense on notes due to WDC was $7 million for the year ended June 27, 2025, and $6 million for the year ended June 28, 2024 ($0 for July 3, 2026) [S31], while interest income on notes due from WDC was $1 million for the year ended June 27, 2025, and $37 million for the year ended June 28, 2024 ($0 for July 3, 2026) [S31]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 51,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 32221,
+   "output_tokens": 6278
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 42,
+   "input_tokens": 236292,
+   "output_tokens": 4357
+  }
+ },
+ "seconds": 56.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:18:50Z"
+}

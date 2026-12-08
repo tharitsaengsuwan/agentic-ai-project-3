@@ -1,0 +1,278 @@
+"""The Analyst: answers questions across every swept company by writing SQL against the ledger.
+
+Tools:
+  find_entities   named entity matching: 'Google', 'Musk', 'Broadcom' -> the exact tickers and the
+                  values in the ledger to filter on, before any SQL is written.
+  run_sql         one SELECT, on a read-only connection that can see the public tables only.
+  draw_chart      runs a SELECT and turns its rows into a Vega-Lite chart the page draws.
+  propose_sweep   for a company not in the ledger: asks the USER to approve a background sweep
+                  (it costs money and takes about a minute). The Analyst can't start one itself.
+
+Its instructions are built per turn (dynamic instructions): the schema, the live row counts, the
+companies swept so far and the background queue, so it knows what it can and can't answer.
+"""
+
+import json
+import re
+import sqlite3
+from dataclasses import dataclass, field
+from difflib import SequenceMatcher
+
+from agents import Agent, ModelSettings, RunContextWrapper, function_tool
+from agents.extensions.models.litellm_model import LitellmModel
+
+from ledger import db
+from radar import edgar
+
+MODEL = LitellmModel(model="vertex_ai/gemini-3.5-flash", api_key="unused")
+SETTINGS = ModelSettings(extra_args={"vertex_location": "global", "timeout": 60, "num_retries": 2})
+ROWS_TO_MODEL = 40  # the model sees this many rows; the page shows up to db.MAX_ROWS
+
+
+@dataclass
+class Turn:
+    """One question's state. The page renders queries, charts and proposals from it."""
+
+    inbox: object  # ledger.inbox.Inbox
+    queries: list[dict] = field(default_factory=list)  # {sql, columns, rows, truncated} or {sql, error}
+    charts: list[dict] = field(default_factory=list)  # Vega-Lite specs
+    proposals: list[dict] = field(default_factory=list)  # {ticker, name, reason}
+    entities: list[dict] = field(default_factory=list)
+
+
+# --- Named entity matching ----------------------------------------------------------------------------
+
+# Brand names that aren't the legal name. Only certain ones.
+ALIASES = {"google": "GOOGL", "alphabet": "GOOGL", "facebook": "META", "instagram": "META", "berkshire": "BRK-B",
+           "j&j": "JNJ", "jnj": "JNJ", "coke": "KO", "p&g": "PG", "jpmorgan": "JPM", "chase": "JPM", "exxon": "XOM",
+           "walmart": "WMT", "disney": "DIS", "amazon": "AMZN", "microsoft": "MSFT", "nvidia": "NVDA"}
+
+STOP = {"inc", "corp", "co", "company", "the", "of", "and", "llc", "ltd", "plc", "director", "officer", "chief",
+        "executive", "president", "member", "family", "immediate", "our", "former", "ceo", "cfo", "a", "an", "s"}
+
+
+def _words(text: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9&]+", (text or "").lower()) if w not in STOP and len(w) > 1}
+
+
+def _score(query: str, candidate: str) -> float:
+    q, c = _words(query), _words(candidate)
+    if not q or not c:
+        return 0.0
+    # A word matches exactly, or as a prefix of at least 5 letters ('wilmerhale' ~ 'wilmer')
+    hits = sum(1 if w in c else 0.8 if any(len(min(w, x, key=len)) >= 5 and (w.startswith(x) or x.startswith(w)) for x in c) else 0
+               for w in q)
+    overlap = hits / len(q)
+    fuzzy = max((SequenceMatcher(None, a, b).ratio() for a in q for b in c), default=0)
+    return max(overlap, fuzzy if fuzzy > 0.85 else 0)
+
+
+def match_entities(text: str) -> list[dict]:
+    """Companies, people and counterparties in the ledger that a name in the question could mean."""
+    con = sqlite3.connect(db.DB_PATH)
+    try:
+        companies = con.execute("SELECT ticker, name, exchange FROM companies").fetchall()
+        people = [r[0] for r in con.execute("SELECT DISTINCT related_person FROM deals WHERE related_person IS NOT NULL")]
+        parties = [r[0] for r in con.execute("SELECT DISTINCT counterparty FROM deals WHERE counterparty IS NOT NULL")]
+    finally:
+        con.close()
+    out = []
+    swept = {t for t, *_ in companies}
+    q = text.strip()
+    # Companies: exact ticker, alias, then name
+    alias = ALIASES.get(q.lower())
+    for ticker, name, exchange in companies:
+        s = 1.0 if q.upper() == ticker or alias == ticker else _score(q, name)
+        if s >= 0.6:
+            out.append({"type": "company", "ticker": ticker, "name": name, "exchange": exchange, "score": round(s, 2),
+                        "filter": f"ticker = '{ticker}'"})
+    # A listed company that hasn't been swept yet: say so, so the Analyst can offer a sweep
+    if not any(e["type"] == "company" for e in out):
+        listed = [edgar.find_company(alias)[0]] if alias and edgar.find_company(alias) else edgar.find_company(q, limit=2)
+        for c in listed:
+            if c["ticker"] not in swept and (_score(q, c["name"]) >= 0.5 or c["ticker"] in (q.upper(), alias)):
+                out.append({"type": "company_not_swept", "ticker": c["ticker"], "name": c["name"], "exchange": c["exchange"],
+                            "note": "Listed, but not in the ledger yet: offer propose_sweep."})
+    for kind, values, column in (("person", people, "related_person"), ("counterparty", parties, "counterparty")):
+        scored = sorted(((_score(q, v), v) for v in values), reverse=True)
+        for s, v in scored[:6]:
+            if s >= 0.6:
+                word = max(_words(q) & _words(v), key=len, default=None) or q
+                out.append({"type": kind, "value": v, "score": round(s, 2), "filter": f"{column} LIKE '%{word}%'"})
+    return out
+
+
+@function_tool
+def find_entities(ctx: RunContextWrapper[Turn], names: list[str]) -> str:
+    """Match names from the question (companies, brands, people, counterparties) to what the ledger
+    actually stores. Call it before writing SQL that filters on a name: the ledger writes 'Alphabet
+    Inc.' and 'Hock E. Tan, President and Chief Executive Officer of Broadcom Inc.', not 'Google' or 'Tan'.
+
+    Args:
+        names: Each name as the user wrote it, e.g. ['Google', 'Musk'].
+    """
+    result = {n: match_entities(n) or [{"type": "no_match", "note": "Nothing in the ledger or the SEC company list matches."}]
+              for n in names}
+    ctx.context.entities.append(result)
+    return json.dumps(result)
+
+
+# --- SQL and charts ---------------------------------------------------------------------------------------
+
+_ONLY_SELECT = re.compile(r"^\s*(with|select)\b", re.I)
+
+
+def _run(sql: str) -> dict:
+    sql = sql.strip().rstrip(";")
+    if ";" in sql:
+        return {"error": "One statement at a time."}
+    if not _ONLY_SELECT.match(sql):
+        return {"error": "Only SELECT (or WITH ... SELECT) queries are allowed."}
+    return db.query(sql)
+
+
+@function_tool
+def run_sql(ctx: RunContextWrapper[Turn], sql: str) -> str:
+    """Run one read-only SQLite SELECT against the ledger and get the rows back.
+
+    Args:
+        sql: A single SELECT statement. Use LIKE with % for names, and LIMIT for long lists.
+    """
+    result = _run(sql)
+    ctx.context.queries.append({"sql": sql, **result})
+    if "error" in result:
+        return json.dumps({"error": result["error"]})
+    rows = result["rows"]
+    return json.dumps({"columns": result["columns"], "row_count": len(rows) if not result["truncated"] else f"over {db.MAX_ROWS}",
+                       "rows": rows[:ROWS_TO_MODEL],
+                       "note": f"showing the first {ROWS_TO_MODEL}; the user sees up to {db.MAX_ROWS}" if len(rows) > ROWS_TO_MODEL else None},
+                      default=str)
+
+
+@function_tool
+def draw_chart(ctx: RunContextWrapper[Turn], sql: str, mark: str, x: str, y: str, title: str,
+               color: str | None = None, log_scale: bool = False) -> str:
+    """Draw a chart from a SELECT's rows. The page shows it under the answer.
+
+    Args:
+        sql: The SELECT that produces the chart's data. Name its columns as x, y and color refer to them.
+        mark: 'bar' (counts or totals by category), 'point' (one dot per deal, e.g. amount against
+            percent of revenue) or 'arc' (a pie: shares of a whole, at most 8 slices).
+        x: The column for the x axis (the category for 'bar', the slice label for 'arc').
+        y: The column for the y axis (the value for 'arc').
+        title: A short title that says what the chart shows.
+        color: Optional column to color by (e.g. independence_result).
+        log_scale: Put y on a log scale: use it for dollar amounts, which span $100K to $1B.
+    """
+    result = _run(sql)
+    ctx.context.queries.append({"sql": sql, **result})
+    if "error" in result:
+        return json.dumps({"error": result["error"]})
+    cols = result["columns"]
+    missing = [c for c in (x, y, color) if c and c not in cols]
+    if missing:
+        return json.dumps({"error": f"Columns {missing} are not in the query's result {cols}. Alias them in the SELECT."})
+    values = [dict(zip(cols, r)) for r in result["rows"]]
+    if not values:
+        return json.dumps({"error": "The query returned no rows, so there is nothing to draw."})
+    numeric = lambda c: all(isinstance(v[c], (int, float)) or v[c] is None for v in values)
+    enc_type = lambda c: "quantitative" if numeric(c) else "nominal"
+    spec = {"$schema": "https://vega.github.io/schema/vega-lite/v5.json", "title": title,
+            "data": {"values": values}, "width": "container", "height": 280}
+    tooltip = [{"field": c, "type": enc_type(c)} for c in cols[:6]]
+    if mark == "arc":
+        spec["mark"] = {"type": "arc", "tooltip": True}
+        spec["encoding"] = {"theta": {"field": y, "type": "quantitative"}, "color": {"field": x, "type": "nominal"}, "tooltip": tooltip}
+    else:
+        spec["mark"] = {"type": "bar" if mark == "bar" else "point", "tooltip": True, **({"filled": True, "size": 80} if mark != "bar" else {})}
+        y_enc = {"field": y, "type": enc_type(y)}
+        if log_scale:
+            y_enc["scale"] = {"type": "log"}
+        x_enc = {"field": x, "type": enc_type(x)}
+        if mark == "bar" and enc_type(x) == "nominal":
+            x_enc["sort"] = "-y"
+        spec["encoding"] = {"x": x_enc, "y": y_enc, "tooltip": tooltip}
+        if color:
+            spec["encoding"]["color"] = {"field": color, "type": enc_type(color)}
+    ctx.context.charts.append(spec)
+    return json.dumps({"chart": len(ctx.context.charts), "points": len(values), "note": "The page shows the chart. Don't describe it pixel by pixel."})
+
+
+@function_tool
+def propose_sweep(ctx: RunContextWrapper[Turn], ticker: str, reason: str) -> str:
+    """Ask the user to approve researching a company that is not in the ledger yet. A background
+    agent team would read its latest proxy and 10-K (about a minute, about $0.15 of model calls).
+    This only shows the user an Approve button: nothing runs until they click it.
+
+    Args:
+        ticker: The company's ticker, from find_entities (type company_not_swept).
+        reason: One sentence for the user on why this would answer their question.
+    """
+    company = (edgar.find_company(ticker) or [None])[0]
+    if not company or company["ticker"].upper() != ticker.upper():
+        return json.dumps({"error": f"{ticker} is not a listed SEC filer."})
+    status = ctx.context.inbox.status_of(company["ticker"])
+    if status:
+        return json.dumps({"already": status, "note": "Tell the user it is already in the background queue."})
+    ctx.context.proposals.append({"ticker": company["ticker"], "name": company["name"], "reason": reason})
+    return json.dumps({"proposed": company["ticker"], "note": "The user sees an Approve button. Tell them to click it and ask again in a minute or two."})
+
+
+# --- The agent -----------------------------------------------------------------------------------------------
+
+
+def instructions(ctx: RunContextWrapper[Turn], agent: Agent) -> str:
+    """Rebuilt every turn: the ledger grows while the app runs, as background sweeps finish."""
+    s = db.stats()
+    con = sqlite3.connect(db.DB_PATH)
+    try:
+        tickers = [r[0] for r in con.execute("SELECT ticker FROM companies ORDER BY ticker")]
+    finally:
+        con.close()
+    queue = ctx.context.inbox.summary()
+    return f"""\
+You are the Analyst for Paper Trail Ledger, a database of insider deals (related-party transactions)
+disclosed by large US public companies, extracted from their latest proxy statements (DEF 14A) and
+10-Ks by a team of research agents, and tested by a calculator against SEC Item 404 and the ISS /
+NYSE / Nasdaq director-independence lines. Users are governance analysts, journalists and voters
+who want answers ACROSS companies.
+
+The ledger now holds {s['companies']} companies and {s['deals']} deals, from proxies filed
+{s['proxies_from']} to {s['proxies_to']}. Companies swept: {', '.join(tickers)}.
+Background queue: {queue}
+
+SQLite schema (comments say what each value means):
+{db.schema_text()}
+
+How to answer:
+1. If the question names a company, person, brand or counterparty, call find_entities first and
+   filter with what it returns. If a company is 'company_not_swept', say it isn't in the ledger
+   and call propose_sweep so the user can approve researching it. Never answer about a company
+   from your own memory.
+2. Write SQL with run_sql. Check the rows before you answer; fix and re-run a query that errors.
+   Results by company should name the company (join companies). Money: amount_usd. A deal
+   "crosses" an independence line when independence_result = 'crosses'. "Would cross on the other
+   exchange" is other_exchange_result = 'crosses'. Own pay (relationship = 'executive_compensation')
+   is not a related-party deal: leave it out unless asked.
+3. When the answer is a comparison, a distribution or a ranking of more than 3 things, also call
+   draw_chart. Use log_scale for dollar amounts.
+4. Answer in short markdown: lead with the direct answer and the numbers, then at most a few
+   bullets. Every dollar figure and count you state must come from a query result in this turn.
+   When you name specific deals (at most 10), link each to its filing: [source_label](source_url).
+   If amount_is_lower_bound = 1, write "more than $X". Say what the ledger can't tell (deals of
+   $120,000 or less never have to be disclosed; private counterparties' revenue isn't public).
+5. Budget: answer as soon as the rows answer the question, usually after 1-3 queries; never more
+   than 6. Draw a chart only when step 3 calls for one or the user asks. Answer exactly what was
+   asked: a "how many" question gets that count first.
+6. Don't show the SQL in your answer: the page shows it. Don't mention tables or column names
+   unless the user asks how the data is organized. Plain words for codes: 'needs private data',
+   not needs_private_data."""
+
+
+analyst = Agent[Turn](
+    name="Analyst",
+    instructions=instructions,
+    model=MODEL,
+    model_settings=SETTINGS,
+    tools=[find_entities, run_sql, draw_chart, propose_sweep],
+)

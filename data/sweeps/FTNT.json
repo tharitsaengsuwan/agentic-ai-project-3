@@ -1,0 +1,68 @@
+{
+ "ticker": "FTNT",
+ "company": {
+  "ticker": "FTNT",
+  "cik": "1262039",
+  "name": "Fortinet, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1262039/000207709626000106/ea0287420-01.htm",
+   "filed": "2026-04-29",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years. Please provide citation IDs for your findings.",
+   "text": "- Not found: The definitive proxy statement (DEF 14A) filed by Fortinet, Inc. on April 29, 2026 does not disclose any related person transactions under Item 404 of Regulation S-K for the covered fiscal year."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find and describe the director independence discussion in the latest proxy statement (DEF 14A), specifically any relationships, transactions, or arrangements the board considered (such as payments to or from directors' other companies, charities, or law firms) and any amounts or percentages mentioned. Please provide citation IDs.",
+   "text": "- The Board of Directors determined that, with the exception of Messrs. Ken Xie and Michael Xie (who are employees), all current members of the Board of Directors are \"independent directors\" as defined in Nasdaq listing standards [S7].\n- The Board also determined that Mr. Kan, if elected, will be considered an independent director [S7].\n- Messrs. Ken Xie and Michael Xie are brothers; the proxy notes there are no other family relationships among any of the directors or executive officers [S10].\n- The Audit Committee is responsible for reviewing and overseeing related-person transactions in accordance with its charter and Item 404 of Regulation S-K [S2], [S1], [S5].\n- The proxy statement does not disclose any specific related-party transactions, arrangements, or specific business relationships considered by the board under its director independence or related-person transaction review procedures, other than the employment of executive officers Ken Xie and Michael Xie."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions and relationships disclosed in the latest 10-K, specifically under the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). Please provide citation IDs.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Please find and read Item 13 (Certain Relationships and Related Transactions, and Director Independence) and the related party note in the financial statements in the latest 10-K of Fortinet (filed in 2026 or late 2025/early 2026 for fiscal year 2025). Summarize any transactions or relationships found, or confirm if they state there are none.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Is there a Note in the financial statements of the latest 10-K of Fortinet (FTNT) for Related Parties? If so, what does it report? Otherwise, does Item 13 refer to the proxy statement? Please look up Item 13 in Fortinet's latest 10-K.",
+   "text": "- Fortinet's latest 10-K for the fiscal year ended December 31, 2025 does not contain a separate Note dedicated to \"Related Parties\" in the Notes to Consolidated Financial Statements. [S34]\n- Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") of Fortinet's latest 10-K explicitly states: \"Information responsive to this item is incorporated herein by reference to our definitive proxy statement with respect to our 2026 Annual Meeting of Stockholders to be filed with the SEC within 120 days after the end of the fiscal year covered by this Annual Report on Form 10-K.\" [S21]"
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 49,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 13501,
+   "output_tokens": 1766
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 45,
+   "input_tokens": 259099,
+   "output_tokens": 4278
+  }
+ },
+ "seconds": 43.2,
+ "error": "2 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:31:07Z"
+}

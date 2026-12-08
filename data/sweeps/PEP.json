@@ -1,0 +1,295 @@
+{
+ "ticker": "PEP",
+ "company": {
+  "ticker": "PEP",
+  "cik": "77476",
+  "name": "PEPSICO INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+   "filed": "2026-02-03",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1045000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,045,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,045,000 is above the $200,000 floor, so the test turns on the annual revenue of Minnesota Twins (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Minnesota Twins sponsorship and product sales agreements",
+   "related_person": "Robert C. Pohlad (director, and family members including son Thomas Pohlad)",
+   "source": "S18",
+   "amount_note": "approximately $1,045,000 in connection with sponsorship agreements and approximately $1,366,000 received from the Minnesota Twins and independent third parties; less than 1% of the annual revenues of the Minnesota Twins and PepsiCo for each of 2025, 2024 and 2023",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=Mr.%20Pohlad%20and%20his%20immediate%20family%20members",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Minnesota Twins",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6178"
+  },
+  {
+   "amount_usd": 1366000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,366,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4696250000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,696,250,000 (recipient: PEPSICO INC, revenue $93,925,000,000). $1,366,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Minnesota Twins stadium product sales",
+   "related_person": "Robert C. Pohlad (and immediate family)",
+   "source": "S18",
+   "amount_note": "less than 1% of the annual revenues of PepsiCo for each of 2025, 2024 and 2023",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=Mr.%20Pohlad%20and%20his%20immediate%20family%20members",
+   "recipient_revenue_source": "PEPSICO INC (PEP, FY ending 2025-12-27)",
+   "recipient_revenue_usd": 93925000000.0,
+   "recipient_label": "PEPSICO INC",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6178"
+  },
+  {
+   "amount_usd": 190000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$190,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$190,000 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Minnesota United sponsorship agreement",
+   "related_person": "Robert C. Pohlad (and brothers)",
+   "source": "S19",
+   "amount_note": "less than 1% of the annual revenues of Minnesota United for each of 2025, 2024 and 2023",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=Mr.%20Pohlad%20and%20his%20brothers%20indirectly%20own",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Minnesota United",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6179"
+  },
+  {
+   "amount_usd": 1413000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,413,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4696250000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,696,250,000 (recipient: PEPSICO INC, revenue $93,925,000,000). $1,413,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Pohlad Little Caesars Franchises beverage sales",
+   "related_person": "Robert C. Pohlad (and immediate family)",
+   "source": "S20",
+   "amount_note": "less than 1% of the annual revenues of PepsiCo for each of 2025 and 2024",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=Mr.%20Pohlad%20and%20his%20immediate%20family%20members",
+   "recipient_revenue_source": "PEPSICO INC (PEP, FY ending 2025-12-27)",
+   "recipient_revenue_usd": 93925000000.0,
+   "recipient_label": "PEPSICO INC",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6180"
+  },
+  {
+   "amount_usd": 136000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$136,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$136,000 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Pohlad Little Caesars Franchises rebate payments",
+   "related_person": "Robert C. Pohlad (and immediate family)",
+   "source": "S20",
+   "amount_note": "less than 1% of the aggregate annual revenues of these Little Caesars franchises for each of 2025 and 2024",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=Mr.%20Pohlad%20and%20his%20immediate%20family%20members",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Pohlad Little Caesars Franchises",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6180"
+  },
+  {
+   "amount_usd": 186800.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$186,800 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Meaghan Spillane employment compensation",
+   "related_person": "Meaghan Spillane, daughter of former Senior Vice President and Controller Marie T. Gallagher",
+   "source": "S21",
+   "amount_note": "approximately $186,800 in fiscal year 2025",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=In%20addition%2C%20Meaghan%20Spillane%20is%20a%20Key",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Meaghan Spillane",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6182"
+  },
+  {
+   "amount_usd": 220000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$220,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4696250000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,696,250,000 (recipient: PEPSICO INC, revenue $93,925,000,000). $220,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "PEP",
+   "transaction": "Minnesota United stadium product sales",
+   "related_person": "brothers of director Robert C. Pohlad",
+   "source": "S19",
+   "amount_note": "approximately $220,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/77476/000130817926000169/pep015012_def14a.htm#:~:text=Mr.%20Pohlad%20and%20his%20brothers%20indirectly%20own",
+   "recipient_revenue_source": "PEPSICO INC (PEP, FY ending 2025-12-27)",
+   "recipient_revenue_usd": 93925000000.0,
+   "recipient_label": "PEPSICO INC",
+   "revenue_is_floor": false,
+   "source_label": "PEP DEF 14A 2026 \u00b6179"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K (Item 13 and the related party transactions note in the financial statements). List all related party transactions disclosed, including the parties, relationships, transactions, amounts, and years.",
+   "text": "* Item 13 of PepsiCo's 2025 Form 10-K incorporates information regarding related-person transactions and director independence by reference from its 2026 Proxy Statement, stating that no separate related-party transaction disclosures are contained within the Form 10-K itself outside of incorporating the proxy statement by reference [S10]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A). Include the names of the related persons, their relationship to the company, the transaction details, the amount, and the year.",
+   "text": "* Director Robert C. Pohlad and his family members indirectly own a majority of equity interests in the Minnesota Twins (Major League Baseball team), where his son Thomas Pohlad serves as Executive Chair; in 2025, PepsiCo made payments of approximately $1,045,000 to the Minnesota Twins under sponsorship agreements and received approximately $1,366,000 from the Minnesota Twins and independent third parties for product sales, with each representing less than 1% of annual revenues [S18].\n* Director Robert C. Pohlad and his brothers indirectly own an approximately 13% equity interest in Minnesota United (Major League Soccer team); in 2025, PepsiCo made payments of approximately $190,000 under a sponsorship agreement and received approximately $220,000 from an independent third party for product sales, each representing less than 1% of annual revenues [S19].\n* Director Robert C. Pohlad and his family members indirectly own an approximately 90% equity interest in an entity owning Little Caesars franchises; in 2025, those franchises made beverage purchase payments of approximately $1,413,000 to PepsiCo and received approximately $136,000 in rebate payments from PepsiCo, each representing less than 1% of annual revenues [S20].\n* Meaghan Spillane, daughter of former Senior Vice President and Controller Marie T. Gallagher, is employed by PepsiCo as a Key Account Manager in PepsiCo Beverages North America (PBNA) and received total compensation of approximately $186,800 in fiscal year 2025 [S21]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy statement (DEF 14A). List any relationships, transactions, or payments considered by the board in making independence determinations, including the names of the directors, counterparties, and any amounts or percentages mentioned.",
+   "text": "- The Board considered ongoing transactions indirectly related to director Robert C. Pohlad involving the Minnesota Twins (a Major League Baseball team where Mr. Pohlad and his immediate family members indirectly own a majority equity interest and his son Thomas Pohlad is Executive Chair), and determined they do not impair Mr. Pohlad's independence [S18, S1, S2].\n- In fiscal year 2025, PepsiCo made payments of approximately $1,045,000 to the Minnesota Twins under sponsorship agreements, representing less than 1% of the annual revenues of both entities for each of 2025, 2024, and 2023 [S18].\n- In fiscal year 2025, PepsiCo received approximately $1,366,000 from the Minnesota Twins and independent third parties for the sale of PepsiCo products at the Minnesota Twins' stadium, representing less than 1% of the annual revenues of both entities for each of 2025, 2024, and 2023 [S18].\n- The Board considered ongoing transactions indirectly related to director Robert C. Pohlad involving Minnesota United (a Major League Soccer team where Mr. Pohlad and his brothers indirectly own approximately a 13% equity interest), and determined they do not impair Mr. Pohlad's independence [S19, S1, S2].\n- In fiscal year 2025, PepsiCo made payments of approximately $190,000 to Minnesota United under a sponsorship agreement, and received approximately $220,000 from an independent third party for product sales at the Minnesota United stadium, each representing less than 1% of the annual revenues of PepsiCo and Minnesota United for each of 2025, 2024, and 2023 [S19].\n- The Board considered ongoing transactions indirectly related to director Robert C. Pohlad involving Little Caesars franchises (where Mr. Pohlad and immediate family members indirectly own an approximate 90% equity interest in the owning entity), and determined they do not impair Mr. Pohlad's independence [S20, S1, S2].\n- In fiscal year 2025, the Pohlad Little Caesars Franchises made payments of approximately $1,413,000 to PepsiCo for beverage sales, and PepsiCo made rebate payments of approximately $136,000 to these franchises, each representing less than 1% of the annual revenues of PepsiCo and the franchises for 2025 and 2024 [S20].\n- The Board considered that Meaghan Spillane, daughter of former Senior Vice President and Controller Marie T. Gallagher, is employed by PepsiCo as a Key Account Manager, PepsiCo Beverages North America (PBNA), receiving total compensation of approximately $186,800 in fiscal year 2025 [S21]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy statement (DEF 14A) for any transactions with 5% holders, such as BlackRock, Vanguard, State Street, or others, and list them.",
+   "text": "- The proxy statement discloses that The Vanguard Group and BlackRock, Inc. are 5% beneficial owners of PepsiCo Common Stock, holding approximately 10.1% and 8.2% of the shares, respectively [S38].\n- State Street is not listed among the 5% beneficial owners of PepsiCo Common Stock in the proxy statement.\n- The proxy statement does not disclose any specific related-person transactions between PepsiCo and 5% beneficial owners such as BlackRock, Vanguard, or State Street, other than mentioning that the written Related Person Transaction Policies and Procedures apply to transactions involving greater than five percent beneficial owners [S8].\n- Not found: Any specific related person transactions or commercial/financial transactions with 5% holders (BlackRock, Vanguard, State Street) in the proxy statement."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 23934,
+   "output_tokens": 6526
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 125681,
+   "output_tokens": 3726
+  }
+ },
+ "seconds": 42.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:45Z"
+}

@@ -1,0 +1,191 @@
+{
+ "ticker": "NEE",
+ "company": {
+  "ticker": "NEE",
+  "cik": "753308",
+  "name": "NEXTERA ENERGY INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm",
+   "filed": "2026-04-01",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 516000000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $516,000,000 (recipient: NEXTERA ENERGY INC, revenue $25,800,000,000). $1,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "BlackRock investment management and administrative services",
+   "related_person": "BlackRock (5% beneficial owner)",
+   "source": "S8",
+   "amount_note": "approximately $1.0 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=BlackRock%20provided%20investment%20management%20services%20to%20the",
+   "recipient_revenue_source": "NEXTERA ENERGY INC (NEE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 25800000000.0,
+   "recipient_label": "NEXTERA ENERGY INC",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6222"
+  },
+  {
+   "amount_usd": 700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 516000000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $516,000,000 (recipient: NEXTERA ENERGY INC, revenue $25,800,000,000). $700,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "State Street investment management and administrative services",
+   "related_person": "State Street Corporation (5% beneficial owner)",
+   "source": "S9",
+   "amount_note": "approximately $0.7 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=State%20Street%20provided%20investment%20management%20and%20administrative",
+   "recipient_revenue_source": "NEXTERA ENERGY INC (NEE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 25800000000.0,
+   "recipient_label": "NEXTERA ENERGY INC",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6223"
+  },
+  {
+   "amount_usd": 1200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 516000000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $516,000,000 (recipient: NEXTERA ENERGY INC, revenue $25,800,000,000). $1,200,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Vanguard investment management and administrative services",
+   "related_person": "The Vanguard Group, Inc. (5% beneficial owner)",
+   "source": "S9",
+   "amount_note": "approximately $1.2 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=State%20Street%20provided%20investment%20management%20and%20administrative",
+   "recipient_revenue_source": "NEXTERA ENERGY INC (NEE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 25800000000.0,
+   "recipient_label": "NEXTERA ENERGY INC",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6223"
+  },
+  {
+   "amount_usd": 230000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$230,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Camaren son-in-law employment",
+   "related_person": "son-in-law of director James L. Camaren",
+   "source": "S18",
+   "amount_note": "approximately $230,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=In%20determining%20that%20Mr.%20Camaren%20is%20independent%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "NextEra Energy Subsidiary",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6184"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List all related person transactions disclosed in the latest proxy statement (DEF 14A) under 'Related Person Transactions' or similar sections, including the names of the related persons, their relationships, the transaction details, amounts, and years.",
+   "text": "* BlackRock, a beneficial owner of more than 5% of NextEra Energy's outstanding common stock during 2025, provided investment management, money market fund management, cash management, and decommissioning trust fund investment services, receiving approximately $1.0 million in fees for 2025 [S8].\n* State Street Corporation, a beneficial owner of more than 5% of NextEra Energy's outstanding common stock during 2025, provided investment management, administrative, and nuclear decommissioning trust fund investment services, receiving approximately $0.7 million in fees for 2025 [S9].\n* The Vanguard Group, Inc., a beneficial owner of more than 5% of NextEra Energy's outstanding common stock during 2025, provided investment management and administrative services to the employee retirement savings plan, receiving approximately $1.2 million in fees for 2025 [S9].\n* The adult son-in-law of director James L. Camaren was employed as a manager of strategic initiatives by a Company subsidiary during 2025, receiving total compensation of approximately $230,000 for 2025 [S10]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest Annual Report (10-K) for the related party transactions footnote in the financial statements and Item 13. Identify any related person transactions, including the counterparties, amounts, and descriptions. Exclude transactions with equity-method investees or joint ventures unless a related person (director, executive, or 5% holder) is involved.",
+   "text": "- In its Annual Report (10-K) for the year ended December 31, 2025, under Item 13 (Certain Relationships and Related Transactions, and Director Independence), NextEra Energy, Inc. (NEE) states that the information required by this item is incorporated by reference from its Proxy Statement [S12].\n- In Note 16 (Segment Information) and MD&A discussions regarding XPLR Infrastructure Partners, LP (XPLR, formerly NextEra Energy Partners, LP), an equity-method investee in which NEE holds an approximately 52.5% noncontrolling interest, NextEra Energy Resources provides operations and maintenance, administrative, and management services under related party service agreements [S16].\n- Under these service agreements with XPLR, NextEra Energy Resources incurred costs of approximately $1,387 million, $255 million, and $141 million for the years ended December 31, 2025, 2024, and 2023, respectively, primarily in connection with wind repowering, which have been or will be reimbursed by XPLR [S16]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy statement (DEF 14A). List all relationships considered by the Board (such as payments to or from companies where directors serve as executives or have other roles, charities, or law firms) and provide any specific amounts or percentages mentioned.",
+   "text": "- The Board conducts an annual review of director independence based on NYSE standards and the Governance Guidelines, requiring that a majority of directors be independent and have no material relationship with NextEra Energy. Material relationships considered include commercial, industrial, banking, consulting, legal, accounting, charitable, and familial relationships [S19].\n- The Board determined that all 11 non-employee directors (Nicole S. Arnaboldi, James L. Camaren, Naren K. Gursahaney, Kirk S. Hachigian, Maria G. Henry, Amy B. Lane, Geoffrey S. Martha, David L. Porges, Dev Stahlkopf, John A. Stall, and Darryl L. Wilson) are independent [S20].\n- In determining Mr. James L. Camaren's independence, the Board considered that a NextEra Energy subsidiary has employed Mr. Camaren's son-in-law since 2021 in a non-executive business role (manager of strategic initiatives), with total compensation for 2025 of approximately $230,000 [S18, S10].\n- Under the company's categorical standards for independence and related person transactions, certain commercial transactions with companies where a related person is only an employee (other than an executive officer), partner, or principal are immaterial if the aggregate amount does not exceed the greater of $1,000,000 or 2% of the other company's gross annual revenues [S6].\n- Under the company's categorical standards, charitable contributions, grants, or endowments to organizations where a related person is only an employee (other than an executive officer) or a trustee are immaterial if the aggregate amount does not exceed the lesser of $500,000 or 2% of the organization's total annual receipts [S6]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5601,
+   "output_tokens": 2262
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 35,
+   "input_tokens": 146168,
+   "output_tokens": 4105
+  }
+ },
+ "seconds": 109.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:45:23Z"
+}

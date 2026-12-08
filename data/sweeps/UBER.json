@@ -1,0 +1,130 @@
+{
+ "ticker": "UBER",
+ "company": {
+  "ticker": "UBER",
+  "cik": "1543151",
+  "name": "Uber Technologies, Inc",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 119000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$119,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 16700040.0,
+     "status": "cannot_determine",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue. Neutron Holdings, Inc. (LIME) has no full fiscal year in SEC data yet (year-to-date revenue $835,002,000, line at least $16,700,040). $119,000,000 is above that floor, so the answer needs its full-year revenue, which its first 10-K will disclose."
+    }
+   ],
+   "ticker": "UBER",
+   "transaction": "Lime Convertible Note investment",
+   "related_person": "Neutron Holdings, Inc. (\"Lime\"), related party due to Uber's equity investment",
+   "source": "S11",
+   "amount_note": "Carrying value of Lime Convertible Note as of December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm#:~:text=Non%2Dmarketable%20equity%20securities%3A%20Didi%20%24%202%2C602%20%24",
+   "recipient_revenue_source": "Neutron Holdings, Inc. (LIME, 2026-01-01 to 2026-09-30)",
+   "recipient_revenue_usd": 835002000.0,
+   "recipient_label": "Neutron Holdings, Inc. (LIME)",
+   "revenue_is_floor": true,
+   "source_label": "UBER 10-K 2026 \u00b6655"
+  },
+  {
+   "amount_usd": 171000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$171,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$171,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Careem Technologies (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "UBER",
+   "transaction": "Careem Technologies equity investment",
+   "related_person": "Careem Technologies, related party due to Uber's equity investment",
+   "source": "S67",
+   "amount_note": "Carrying value of Uber's equity method investment in Careem Technologies as of December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/uber-20251231.htm#:~:text=The%20carrying%20value%20of%20our%20equity%20method",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Careem Technologies",
+   "revenue_is_floor": false,
+   "source_label": "UBER 10-K 2026 \u00b6689"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, what, and year. Please read the entire Related Person Transactions section.",
+   "text": "- The latest proxy statement (DEF 14A) filed on March 23, 2026, states that other than executive officer and director compensation arrangements and standard indemnification agreements, there are no related person transactions to report since January 1, 2025 in which the company participated or will participate where the amount involved exceeded $120,000 and a director, executive officer, 5% stockholder, or immediate family member had a direct or indirect material interest [S13, S14, S26, S27]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest 10-K for the related party transactions note in the financial statements and Item 13. List every related party transaction disclosed with amounts, who, relationship, and what.",
+   "text": "- In the notes to the consolidated financial statements (Note 2 \u2013 Investments and Fair Value Measurement), Uber disclosed that Neutron Holdings, Inc. (\"Lime\") is considered a related party as a result of Uber's investment in Lime Common Stock, with notes receivable from a related party (consisting of the Lime Convertible Note) valued at $144 million as of December 31, 2024, and $119 million as of December 31, 2025 [S7, S11].\n- In April 2023, Uber entered into agreements with Emirates Telecommunication Group Company (\"e&\") where e& contributed $400 million into Careem's non-ridesharing business (\"Careem Technologies\") in exchange for a majority equity interest, and following the transaction closing in December 2023, Careem Technologies is considered a related party to Uber [S12].\n- In Item 13 (Certain Relationships and Related Transactions, and Director Independence) of the Form 10-K, Uber incorporated by reference the required information from the headers \"Corporate Governance-Certain Relationships & Related Person Transactions\" and \"Corporate Governance-Director Independence Determination\" in the 2026 Proxy Statement [S15]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the relationships the board considered for director independence in the latest proxy (DEF 14A), including payments to or from directors' other companies, charities, law firms, etc. and the amounts or percentages given.",
+   "text": "- The Board determined that applying the standards adopted by the NYSE, each of the following directors is independent: Rolando A. Alonzo, Ronald D. Sugar, Antoinette Brennan, Ursula M. Burns, Robert Eckert, Nelson Chai, Dara Khosrowshahi (not independent), and others listed in the proxy statement. [S1], [S2]\n- The proxy statement and Form 10-K note that information regarding related party transactions and director independence is incorporated by reference from the 2026 Proxy Statement, which states that other than standard executive and director compensation arrangements, there were no related person transactions exceeding $120,000 requiring disclosure under Item 404. [S13], [S14], [S15]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest 10-K for 'related party' or 'related parties' in the financial statements notes. Does Uber have a dedicated Related Parties note? If so, what transactions, balances, or agreements are disclosed with what amounts? Let's get the text and details of Note 22, 23, or any related party transactions note, and transactions with Lime or Careem.",
+   "text": "- Uber does not have a dedicated, standalone \"Related Parties\" note in the notes to its consolidated financial statements in the latest 10-K [S15].\n- Neutron Holdings, Inc. (\"Lime\") is considered a related party as a result of Uber's investment in Lime Common Stock [S7].\n- Uber holds the Lime Convertible Note, which is included in notes receivable from a related party with a carrying value of $144 million as of December 31, 2024, and $119 million as of December 31, 2025 [S11, S62].\n- Following the December 2023 transaction where Emirates Telecommunication Group Company (\u201ce&\u201d) contributed $400 million to Careem\u2019s non-ridesharing business (\"Careem Technologies\") for a majority equity interest, Careem Technologies is considered a related party to Uber [S12, S32].\n- Uber retained a minority ownership interest (approximately 42% equity ownership consisting of common stock) in Careem Technologies and two seats on Careem Technologies\u2019 board, accounting for it as an equity method investment [S69].\n- The carrying value of Uber's equity method investment in Careem Technologies was $241 million as of December 31, 2024, and $171 million as of December 31, 2025 [S67].\n- Information regarding related person transactions required by Item 13 of the 10-K is incorporated by reference to Uber's 2026 Proxy Statement under the headers \u201cCorporate Governance-Certain Relationships & Related Person Transactions\u201d and \u201cCorporate Governance-Director Independence Determination\u201d [S15]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 34,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 19547,
+   "output_tokens": 3337
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 31,
+   "input_tokens": 154290,
+   "output_tokens": 3061
+  }
+ },
+ "seconds": 33.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:14:18Z"
+}

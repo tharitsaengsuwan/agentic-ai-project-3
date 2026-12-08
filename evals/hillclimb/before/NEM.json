@@ -1,0 +1,234 @@
+{
+ "ticker": "NEM",
+ "company": {
+  "ticker": "NEM",
+  "cik": "1164727",
+  "name": "NEWMONT Corp /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm",
+   "filed": "2026-03-26",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1000000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$1,000,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Donations to Lowell Institute for Mineral Resources",
+   "related_person": "Director Mr. Boyce",
+   "source": "S26",
+   "amount_note": "less than $1,000,000 in the three most recent fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=In%20making%20its%20independence%20determinations%2C%20the%20Board",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "University of Arizona\u2019s Lowell Institute for Mineral Resources",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6165"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Imdex drilling and mining technology solutions",
+   "related_person": "director Ms. Layman (non-executive director at Imdex Limited)",
+   "source": "S21",
+   "amount_note": "less than $1 million or two percent of the gross revenues or sales of the supplier, whichever is greater",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=Ms.%20Layman%20serves%20as%20a%20non%2Dexecutive%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Imdex Limited",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6166"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Explosives supply",
+   "related_person": "director Mr. Brook (non-executive director at Dyno Nobel Limited)",
+   "source": "S3",
+   "amount_note": "less than $1 million or two percent of the gross revenues or sales of the supplier, whichever is greater",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=Mr.%20Brook%20serves%20as%20a%20non%2Dexecutive%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dyno Nobel Limited",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6167"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Charitable donations",
+   "related_person": "director Mr. Boyce (Chair of the advisory board)",
+   "source": "S26",
+   "amount_note": "donated less than $1,000,000 in the three most recent fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=In%20making%20its%20independence%20determinations%2C%20the%20Board",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Lowell Institute for Mineral Resources",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6165"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Payments to Worsley Joint Venture for waiver of rights",
+   "related_person": "director Ms. Nelson (non-executive director at South32)",
+   "source": "S4",
+   "amount_note": "payments related to the waiver of certain rights within the cross-operational agreement did not exceed 2% of South32's gross revenues in any of the last three fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=Ms.%20Nelson%20serves%20as%20a%20non%2Dexecutive%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "South32",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6168"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the people, relationship, what the transaction was, the amount, and the year. Read the whole section.",
+   "text": "- Not found: The proxy statement (DEF 14A) does not disclose any specific related person transactions under Item 404 of Regulation S-K; it only outlines the Board's written policies and procedures for reviewing and approving related person transactions [S2]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence discussion from the latest proxy (DEF 14A), focusing on relationships the board considered (such as payments to or from directors' other companies, charities, or law firms) and any amounts or percentages mentioned.",
+   "text": "- The Board determined that all current members of the Board except the President and CEO are independent, and all nominees for election pursuant to Proposal One are independent [S20].\n- The Board adopted categorical independence standards, including that service as an officer, employee, or trustee in a supplier of goods or services is immaterial if annual sales to the Company are less than $1 million or 2% of the supplier's gross revenues [S22].\n- Director Ms. Layman serves as a non-executive director at Imdex Limited, which provides mining and drilling technology solutions to the Company; the Board determined the relationship was immaterial and met NYSE categorical standards [S21].\n- Director Mr. Brook serves as a non-executive director at Dyno Nobel Limited, which engages in commercial transactions supplying explosives to the Company; the Board determined the relationship was immaterial [S3].\n- Director Mr. Boyce serves as Chair of the advisory board for the University of Arizona's Lowell Institute for Mineral Resources (uncompensated), and the Company donated less than $1,000,000 to the institute in the three most recent fiscal years; the Board determined this did not affect his independence [S26].\n- Director Ms. Nelson serves as a non-executive director at South32, which holds mining leases at Newmont's Boddington operations through the Worsley Joint Venture; Newmont made payments to the Worsley JV in 2025 related to the waiver of certain rights, which did not exceed 2% of South32's gross revenues in any of the last three fiscal years [S4]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transactions note in the financial statements and Item 13 from the latest Form 10-K.",
+   "text": "- Form 10-K Item 13 states that the information required by Item 404 of Regulation S-K is incorporated by reference from the 2026 Proxy Statement [S8].\n- Form 10-K Item 13 states that the information required by Item 407(a) of Regulation S-K regarding director independence is incorporated by reference from the 2026 Proxy Statement [S10].\n- The Consolidated Financial Statements in the Form 10-K do not contain a separate discrete footnote specifically titled \"Related Party Transactions\"; however, the DEF 14A proxy statement discloses that the Board has adopted written policies and procedures for approving related person transactions for any transaction involving aggregate amounts of $120,000 or more [S2].\n- Director Bruce Brook serves as a non-executive director at Dyno Nobel Limited (formerly Incitec Pivot Limited), which engages in commercial transactions with Newmont related to the supply of explosives; this relationship was determined not to be material under NYSE independence standards [S3].\n- Director Susan Nelson serves as a non-executive director at South32, which owns the Worsley Joint Venture that holds certain mining leases subleased to Newmont at the Boddington operations [S4].\n- In 2025, Newmont made payments to the Worsley Joint Venture related to the waiver of certain rights within a cross-operational agreement conferring priority to bauxite operations at the Boddington mine, which was reviewed and determined by the Corporate Governance and Nominating Committee not to exceed 2% of South32's gross revenues [S4]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Retrieve the exact paragraphs of the director independence discussion in the latest proxy statement (DEF 14A) describing the relationships with Imdex Limited, Dyno Nobel Limited, Lowell Institute for Mineral Resources, and South32 / Worsley Joint Venture.",
+   "text": "- **Imdex Limited**: Ms. Layman serves as a non-executive director at Imdex Limited (\u201cImdex\u201d), which, indirectly through its subsidiaries, provides certain mining and drilling technology solutions to the Company. Ms. Layman is not an employee of Imdex. The relationship with Imdex was considered by the Corporate Governance and Nominating Committee and the Board and determined to meet the NYSE categorical independence standard, which provides that service as an employee of a supplier of goods or services is not considered to be a material relationship for purposes of assessing independence if the annual sales to the Company are less than $1 million or two percent of the gross revenues or sales of the supplier, whichever is greater. Given that the relationship arises only as a result of Ms. Layman\u2019s position as an independent director and that no employment relationship or other financial, personal or other relationship exists that might influence a reasonable person\u2019s objectivity, the Corporate Governance and Nominating Committee and the Board determined that the relationship was not material for independence purposes. [S21]\n\n- **Dyno Nobel Limited**: Mr. Brook serves as a non-executive director at Dyno Nobel Limited (formerly known as Incitec Pivot Limited), which, indirectly through its subsidiaries and joint ventures, engages in commercial transactions with the Company related to the supply of explosives. Mr. Brook is not an employee of Dyno Nobel Limited. The relationship was considered by the Corporate Governance and Nominating Committee and the Board and determined to meet the categorical NYSE independence standard, which provides that service as an employee of a supplier of goods or services is not considered to be a material relationship for purposes of assessing independence if the annual sales to the Company are less than $1 million or two percent of the gross revenues or sales of the supplier, whichever is greater. Given that the relationship arises only as a result of Mr. Brook\u2019s position as an independent director and that no employment relationship or other financial, personal, or other relationship exists that might influence a reasonable person\u2019s objectivity, the Corporate Governance and Nominating Committee and the Board determined that the relationship was not material for independence purposes. [S3]\n\n- **Lowell Institute for Mineral Resources**: Mr. Boyce serves as the Chair of the advisory board for the University of Arizona\u2019s Lowell Institute for Mineral Resources. Mr. Boyce is not an employee of the Lowell Institute, and the advisory board is not compensated for such service. The Company donated less than $1,000,000 to the Lowell Mineral Institute in the three most recent fiscal years. Mr. Boyce\u2019s appointment to the advisory board was not related to Newmont\u2019s donations or involvement. The Company\u2019s donation reflects its interest in promoting technological mining research and advancing the sustainable development of mineral resources. The relationship with the Lowell Institute meets the NYSE categorical independence standard, which provides that donations do not constitute payments to tax exempt organizations for purposes of this standard, provided that a company discloses any payments to any organization where its director serves as an executive officer if the total amount of the Company\u2019s annual charitable contributions to the organization is less than $1 million or two percent of that organization\u2019s total annual gross revenues. [S26]\n\n- **South32 / Worsley Joint Venture**: Ms. Nelson serves as a non-executive director at South32, which is a producer of bauxite, alumina, aluminum, copper, silver, lead, zinc, nickel, metallurgical coal, and manganese at certain operations in Australia, Southern Africa, and South America. Ms. Nelson is not an employee of South32. The relationship with South32 meets the NYSE categorical independence standard and was considered by the Corporate Governance and Nominating Committee and the Board. Certain mining leases at Newmont\u2019s Boddington operations are held by the Worsley Joint Venture, which is owned by South32, and subleased to the Company. Such lease arrangements predate Ms. Nelson\u2019s appointment to both the Newmont and South32 Board, and she receives no direct or indirect benefit from such arrangement. In 2025, Newmont made payments to the Worsley JV related to the waiver of certain rights within the cross-operational agreement that confers priority to the bauxite operations at the Boddington mine. The Corporate Governance and Nominating Committee has considered this relationship and determined that South32 has not received payments from the Company exceeding 2% of gross revenues of South32 in any of the last three fiscal years. [S4]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the proxy statement (DEF 14A) for any of the following terms: \"family\", \"employment\", \"immediate family\", \"5%\", \"holder\", \"BlackRock\", \"Vanguard\", \"State Street\" to ensure no other transactions or related person relationships are mentioned that need assessment.",
+   "text": "- The proxy statement discloses that the Board has adopted written policies and procedures for approving related person transactions, which apply to all Executive Officers, Directors, and their family members and entities in which any of these individuals has a substantial ownership interest or control [S2].\n- No specific related person transactions involving family members, employment, or other reportable transactions under Item 404(a) are disclosed beyond the policies themselves [S2].\n- BlackRock, Inc. held 138,062,180 shares (11.97%) of the company's common stock as of March 31, 2025, based on its Schedule 13G/A [S70].\n- The Vanguard Group held beneficial ownership reflecting sole and shared dispositive/voting power as reported in its Schedule 13G/A [S71].\n- Not found: No other related person transactions or family employment relationships are mentioned in the proxy statement that require assessment."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 46,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 9,
+   "input_tokens": 42036,
+   "output_tokens": 3041
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 38,
+   "input_tokens": 198589,
+   "output_tokens": 4747
+  }
+ },
+ "seconds": 45.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:17:12Z"
+}

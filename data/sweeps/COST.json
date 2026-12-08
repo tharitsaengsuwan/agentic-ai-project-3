@@ -1,0 +1,262 @@
+{
+ "ticker": "COST",
+ "company": {
+  "ticker": "COST",
+  "cik": "909832",
+  "name": "COSTCO WHOLESALE CORP /NEW",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm",
+   "filed": "2025-12-04",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+   "filed": "2026-10-07",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 199259.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$199,259 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COST",
+   "transaction": "Jim Klauer daughter-in-law employment",
+   "related_person": "daughter-in-law of Executive Vice President Jim Klauer",
+   "source": "S1",
+   "amount_note": "annual compensation of $199,259",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm#:~:text=Jim%20Klauer%2C%20Executive%20Vice%20President%2C%20Chief%20Operating",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jim Klauer's daughter-in-law",
+   "revenue_is_floor": false,
+   "source_label": "COST DEF 14A 2025 \u00b6185"
+  },
+  {
+   "amount_usd": 251480.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$251,480 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COST",
+   "transaction": "Teresa Jones first brother employment",
+   "related_person": "first brother of Executive Vice President Teresa Jones",
+   "source": "S1",
+   "amount_note": "annual compensation of $251,480 and a grant of 555 RSUs",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm#:~:text=Jim%20Klauer%2C%20Executive%20Vice%20President%2C%20Chief%20Operating",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Teresa Jones's first brother",
+   "revenue_is_floor": false,
+   "source_label": "COST DEF 14A 2025 \u00b6185"
+  },
+  {
+   "amount_usd": 156662.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$156,662 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COST",
+   "transaction": "Teresa Jones second brother employment",
+   "related_person": "second brother of Executive Vice President Teresa Jones",
+   "source": "S1",
+   "amount_note": "annual compensation of $156,662 and a grant of 139 RSUs",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm#:~:text=Jim%20Klauer%2C%20Executive%20Vice%20President%2C%20Chief%20Operating",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Teresa Jones's second brother",
+   "revenue_is_floor": false,
+   "source_label": "COST DEF 14A 2025 \u00b6185"
+  },
+  {
+   "amount_usd": 141399.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$141,399 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COST",
+   "transaction": "Teresa Jones third brother employment",
+   "related_person": "third brother of Executive Vice President Teresa Jones",
+   "source": "S1",
+   "amount_note": "annual compensation of $141,399 and a grant of 139 RSUs",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm#:~:text=Jim%20Klauer%2C%20Executive%20Vice%20President%2C%20Chief%20Operating",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Teresa Jones's third brother",
+   "revenue_is_floor": false,
+   "source_label": "COST DEF 14A 2025 \u00b6185"
+  },
+  {
+   "amount_usd": 113038.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$113,038 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COST",
+   "transaction": "W. Richard Wilcox son employment",
+   "related_person": "son of Executive Vice President W. Richard Wilcox",
+   "source": "S4",
+   "amount_note": "annual compensation of $113,038 and a grant of 20 RSUs",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm#:~:text=W.%20Richard%20Wilcox%2C%20Executive%20Vice%20President%2C%20Chief",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "W. Richard Wilcox's son",
+   "revenue_is_floor": false,
+   "source_label": "COST DEF 14A 2025 \u00b6186"
+  },
+  {
+   "amount_usd": 8600000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$8,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "COST",
+   "transaction": "product purchases from vendor employing Richard Galanti's son",
+   "related_person": "son of former CFO and former director Richard Galanti",
+   "source": "S5",
+   "amount_note": "purchased approximately $8.6 million of product during fiscal 2025; son received approximately $204,282 in related commissions from the vendor",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000159/cost-20251204.htm#:~:text=Richard%20Galanti%2C%20former%20Chief%20Financial%20Officer%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "a vendor of the Company",
+   "revenue_is_floor": false,
+   "source_label": "COST DEF 14A 2025 \u00b6187"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the proxy's director independence discussion: list the relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- Not found: The proxy's director independence discussion does not list specific relationships, payments to or from directors' other companies, charities, or law firms that the board considered in determining director independence."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "* Jim Klauer's daughter-in-law was employed by the Company during fiscal 2025, receiving annual compensation of $199,259 [S1].\n* Teresa Jones's first brother was employed by the Company during fiscal 2025, receiving annual compensation of $251,480 and a grant of 555 RSUs [S1].\n* Teresa Jones's second brother was employed by the Company during fiscal 2025, receiving annual compensation of $156,662 and a grant of 139 RSUs [S1].\n* Teresa Jones's third brother was employed by the Company during fiscal 2025, receiving annual compensation of $141,399 and a grant of 139 RSUs [S1].\n* W. Richard Wilcox's son was employed by the Company during fiscal 2025, receiving annual compensation of $113,038 and a grant of 20 RSUs [S4].\n* Richard Galanti's son was employed by a vendor of the Company from which the Company purchased approximately $8.6 million of product during fiscal 2025, and the son received approximately $204,282 in related commissions from the vendor [S5]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K: list every related party transaction or relationship mentioned in the related party note in the financial statements and Item 13.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest 10-K for related party transactions. Find Item 13 and any related party footnote in the financial statements. Summarize any transactions or relationships mentioned and their amounts.",
+   "text": "- In Item 13 of the latest Form 10-K, Costco Wholesale Corporation reports that information regarding certain relationships and related transactions is incorporated by reference from its Proxy Statement [S7]. No separate related party footnote appears in the financial statements.\n- Jim Klauer, Executive Vice President, Chief Operating Officer, Northern Division, has a daughter-in-law employed by the company during fiscal 2025 with annual compensation of $199,259 [S1].\n- Teresa Jones, Executive Vice President, Global Depots and Traffic, has three brothers employed by the company during fiscal 2025: one with annual compensation of $251,480 and 555 RSUs, one with $156,662 and 139 RSUs, and one with $141,399 and 139 RSUs [S1].\n- W. Richard Wilcox, Executive Vice President, Chief Operating Officer, Southwest Division, has a son employed by the company during fiscal 2025 with annual compensation of $113,038 and 20 RSUs [S4].\n- Richard Galanti, former Chief Financial Officer and former director, has a son employed by a vendor of the company from which Costco purchased approximately $8.6 million of products during fiscal 2025, and the son received approximately $204,282 in related commissions [S5]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 4,
+ "tool_calls": 47,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 14594,
+   "output_tokens": 3195
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 39,
+   "input_tokens": 212364,
+   "output_tokens": 4243
+  }
+ },
+ "seconds": 53.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:05:13Z"
+}

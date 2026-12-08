@@ -1,0 +1,229 @@
+{
+ "ticker": "BAC",
+ "company": {
+  "ticker": "BAC",
+  "cik": "70858",
+  "name": "BANK OF AMERICA CORP /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 230000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$230,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "BAC",
+   "transaction": "employment of retired executive officer's son",
+   "related_person": "son of Mr. D. Steve Boland (retired executive officer)",
+   "source": "S37",
+   "amount_note": "approximately $230,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm#:~:text=Occasionally%2C%20we%20may%20have%20employees%20who%20are",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "BAC DEF 14A 2026 \u00b6235"
+  },
+  {
+   "amount_usd": 560000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$560,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "BAC",
+   "transaction": "employment of director's brother",
+   "related_person": "brother of Dr. Zuber (director and nominee)",
+   "source": "S37",
+   "amount_note": "approximately $560,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm#:~:text=Occasionally%2C%20we%20may%20have%20employees%20who%20are",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "BAC DEF 14A 2026 \u00b6235"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BAC",
+   "transaction": "Moynihan aircraft time-sharing agreement",
+   "related_person": "CEO Brian T. Moynihan",
+   "source": "S21",
+   "amount_note": "enables reimbursement to the company for incremental costs of permitted personal travel on company aircraft",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm#:~:text=Our%20company%20and%20Mr.%20Moynihan%20are%20parties",
+   "recipient_revenue_source": "BANK OF AMERICA CORP /DE/ (BAC, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 113097000000.0,
+   "recipient_label": "BANK OF AMERICA CORP /DE/",
+   "revenue_is_floor": false,
+   "source_label": "BAC DEF 14A 2026 \u00b6236"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BAC",
+   "transaction": "Vanguard services",
+   "related_person": "The Vanguard Group, a 5% holder",
+   "source": "S51",
+   "amount_note": "provided financial advisory, sales and trading, treasury, and other financial or administrative services on an arm's-length basis with customary terms and conditions",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm#:~:text=Based%20on%20information%20contained%20in%20separate%20Schedule",
+   "recipient_revenue_source": "BANK OF AMERICA CORP /DE/ (BAC, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 113097000000.0,
+   "recipient_label": "BANK OF AMERICA CORP /DE/",
+   "revenue_is_floor": false,
+   "source_label": "BAC DEF 14A 2026 \u00b6237"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BAC",
+   "transaction": "BlackRock fund investments",
+   "related_person": "BlackRock, Inc., a 5% holder",
+   "source": "S52",
+   "amount_note": "may invest in BlackRock funds or other products, or buy or sell assets to or from BlackRock funds and separate accounts",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/70858/000119312526118929/d43888ddef14a.htm#:~:text=These%20and%20other%20routine%20business%20transactions%20between",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "BAC DEF 14A 2026 \u00b6238"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy (DEF 14A), specifically identifying relationships the board considered (such as payments to or from directors' other companies, charities, law firms) and any amounts or percentages given.",
+   "text": "- The Board evaluated relevant relationships between each director or director nominee (and their immediate family members and affiliates) and Bank of America Corporation and its subsidiaries, affirmatively determining that all directors and nominees are independent under NYSE listing standards and the company's Categorical Standards, except for Mr. Moynihan due to his employment [S22].\n- The independent directors and nominees identified are: Ms. Allen, Mr. Almeida, Mr. de Weck, Mr. Donald, Ms. Hudson, Ms. Martinez, Ms. Lozano, Mr. Nowell, Ms. Ramos, Dr. Rose, Mr. White, Mr. Woods, and Dr. Zuber [S22].\n- The Board considered ordinary-course, non-preferential financial products and services provided by Bank of America or its subsidiaries to all directors and director nominees, some immediate family members, and affiliated entities (specifically those affiliated with family members of Mr. Almeida, Mr. de Weck, and Dr. Rose) [S2].\n- Regarding the financial products and services provided, fees received were below the thresholds of NYSE listing standards and the company's Categorical Standards, and, where applicable, were less than 2% of the consolidated gross annual revenues of Bank of America and the other entity [S2].\n- The Board considered ordinary-course purchases of products or services by Bank of America or its subsidiaries from entities where certain directors and director nominees are executive officers or employees, or where their immediate family members (specifically those of Mr. Almeida, Ms. Martinez, and Dr. Rose) serve or served in the past three years as executive officers [S1].\n- Regarding the purchases of products or services from entities associated with directors or their family members, the fees paid to each entity were below the thresholds of the NYSE listing standards and the company's Categorical Standards [S1]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, transaction details, amount, and year. Read the entire related person transactions section.",
+   "text": "- The son of Mr. D. Steve Boland (who retired from his role as an executive officer in 2025) was employed by the company in a non-executive position, receiving compensation in 2025 of approximately $230,000 [S37].\n- The brother of Dr. Zuber (a director and nominee) was employed by the company in a non-executive, primarily commission-based financial advisor position, receiving compensation in 2025 of approximately $560,000 [S37]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related party transaction disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Provide details of who, relationship, transaction, amount, and year.",
+   "text": "- The son of Mr. D. Steve Boland (who retired from his role as an executive officer in 2025) is employed by the company in a non-executive position, and received compensation in 2025 of approximately $230,000 [S37].\n- The brother of Dr. Zuber (a director and nominee) is employed by the company as a financial advisor in a non-executive position, and received commission-based compensation in 2025 of approximately $560,000, determined consistently with other financial advisors [S37].\n- The company and Mr. Moynihan are parties to an aircraft time-sharing agreement (alongside similar nonexclusive aircraft time-sharing agreements with each executive officer) that enables reimbursement to the company for incremental costs of permitted personal travel on company aircraft [S21].\n- In the ordinary course of business during 2025, the company's subsidiaries provided financial advisory, sales and trading, treasury, and other financial or administrative services to Berkshire Hathaway, BlackRock, and Vanguard, which reported beneficial ownership of more than 5% of the company's common stock [S51].\n- Note: Regarding the financial statements note in the 10-K, intercompany accounts and transactions are eliminated in consolidation [S10], and Item 13 of the 10-K incorporates related person transactions by reference to the proxy statement [S9]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the entire 'Related Person Transactions' section of the latest proxy (DEF 14A) and list all other transactions, agreements, or relationships described, including the aircraft time-sharing agreements and transactions with 5% holders (Berkshire Hathaway, BlackRock, Vanguard, etc.), with any amounts or descriptions.",
+   "text": "- The son of D. Steve Boland (who retired as an executive officer in 2025) was employed by Bank of America in a non-executive position in 2025, receiving compensation of approximately $230,000 [S37].\n- The brother of Dr. Zuber (a director and nominee) was employed by Bank of America as a financial advisor in a non-executive position in 2025, receiving compensation of approximately $560,000, which was primarily commission-based and calculated consistently with other financial advisors in similar roles [S37].\n- Bank of America and CEO Brian T. Moynihan are parties to an aircraft time-sharing agreement (approved by the Corporate Governance Committee in December 2010), and the company has entered into nonexclusive aircraft time-sharing agreements with each of its executive officers to allow reimbursement of incremental costs for permitted personal travel [S21].\n- Warren E. Buffett/Berkshire Hathaway Inc., BlackRock, Inc., and The Vanguard Group each beneficially owned more than 5% of Bank of America's common stock as of December 31, 2025 [S51].\n- In the ordinary course of business during 2025, Bank of America subsidiaries provided financial advisory, sales and trading, treasury, and other financial or administrative services to Berkshire Hathaway, BlackRock, and Vanguard and their subsidiaries on an arm's-length basis with customary terms and conditions [S51, S52].\n- Bank of America and its subsidiaries may also, in the ordinary course, invest in BlackRock or Vanguard funds or other products, or buy or sell assets to or from BlackRock or Vanguard funds and separate accounts [S52].\n- Directors, director nominees, executive officers, and their family members and associated business organizations are or have been clients of Bank of America's banking subsidiaries, with all extensions of credit made in the ordinary course of business on substantially the same terms (including interest rates and collateral) as comparable transactions with non-related persons and involving no more than normal collection risk [S36]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 40,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 10,
+   "input_tokens": 58346,
+   "output_tokens": 5010
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 33,
+   "input_tokens": 176435,
+   "output_tokens": 3737
+  }
+ },
+ "seconds": 45.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:06:20Z"
+}

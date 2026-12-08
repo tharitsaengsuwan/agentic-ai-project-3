@@ -1,0 +1,191 @@
+{
+ "ticker": "CRWD",
+ "company": {
+  "ticker": "CRWD",
+  "cik": "1535527",
+  "name": "CrowdStrike Holdings, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm",
+   "filed": "2026-05-05",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm",
+   "filed": "2026-03-05",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 6000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$6,000,000 is above the $200,000 floor, so the test turns on the annual revenue of CrowdStrike Falcon Fund II LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CRWD",
+   "transaction": "Falcon Fund II capital contributions",
+   "related_person": "Sameer K. Gandhi (affiliate of Accel, investor in Falcon Fund II)",
+   "source": "S33",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm#:~:text=In%20December%202021%2C%20we%20agreed%20to%20commit",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "CrowdStrike Falcon Fund II LLC",
+   "revenue_is_floor": false,
+   "source_label": "CRWD DEF 14A 2026 \u00b6436"
+  },
+  {
+   "amount_usd": 6690200.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,690,200 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$6,690,200 is above the $200,000 floor, so the test turns on the annual revenue of Aircraft LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CRWD",
+   "transaction": "Leased aircraft usage payments",
+   "related_person": "Mr. Kurtz (Chief Executive Officer / Director)",
+   "source": "S34",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm#:~:text=Mr.%20Kurtz%20beneficially%20owns%20aircraft%20through%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Aircraft LLC",
+   "revenue_is_floor": false,
+   "source_label": "CRWD DEF 14A 2026 \u00b6437"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "CRWD",
+   "transaction": "Hotel accommodations and dining expenses",
+   "related_person": "Mr. Kurtz (Chief Executive Officer / Director)",
+   "source": "S35",
+   "amount_note": "approximately $77,420",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm#:~:text=Mr.%20Kurtz%20has%20a%20beneficial%20ownership%20interest",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Hotel LLC",
+   "revenue_is_floor": false,
+   "source_label": "CRWD DEF 14A 2026 \u00b6438"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$2,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Real Estate LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CRWD",
+   "transaction": "Office space lease",
+   "related_person": "George Kurtz (CEO/Director)",
+   "source": "S50",
+   "amount_note": "approximately $2 million annually in rent and capital expenditure costs",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm#:~:text=Mr.%20Kurtz%20beneficially%20owns%20certain%20commercial%20real",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Real Estate LLC",
+   "revenue_is_floor": false,
+   "source_label": "CRWD DEF 14A 2026 \u00b6439"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "List all transactions and relationships discussed in the latest proxy's (DEF 14A) director independence section, including payments to or from directors' other companies, charities, or law firms, with the related person, counterparty, amounts or percentages given.",
+   "text": "- Roxanne S. Austin, Cary J. Davis, Johanna Flower, Sameer K. Gandhi, Denis J. O'Leary, Laura J. Schumacher, Godfrey R. Sullivan, and Gerhard Watzinger were determined by the Board to be independent directors [S8].\n- In July 2019, CrowdStrike committed up to $10.0 million to CrowdStrike Falcon Fund LLC in exchange for a 50% sharing percentage, with Accel entities committing up to $10.0 million for the remaining 50%; Sameer K. Gandhi is a member of the Board and an affiliate of Accel [S32].\n- In December 2021, CrowdStrike committed up to $50.0 million to CrowdStrike Falcon Fund II LLC in exchange for a 50% sharing percentage, with Accel entities committing up to $50.0 million for the remaining 50%; Sameer K. Gandhi is affiliated with Accel, and CrowdStrike made contributions totaling $6.0 million to Falcon Fund II from February 1, 2025 to January 31, 2026 [S33].\n- Mr. Kurtz beneficially owns aircraft through an Aircraft LLC from which CrowdStrike leases aircraft on a non-exclusive basis; CrowdStrike paid an aggregate of $6,690,200 to the Aircraft LLC for aircraft usage from February 1, 2025 to January 31, 2026 [S34].\n- Mr. Kurtz has a 50% ownership interest in a Hotel LLC; CrowdStrike paid an aggregate of approximately $77,420 to the Hotel LLC for lodging, dining, and related event expenses from February 1, 2025 to January 31, 2026 [S35].\n- Mr. Kurtz beneficially owns commercial real estate through a Real Estate LLC; CrowdStrike expects to enter into a lease commencing February 1, 2027 for office space to pay approximately $2 million annually in rent and capital expenditure costs [S50]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): the related person, relationship, transaction details, direction of payments, amount, and year. Read the whole section.",
+   "text": "* **Falcon Fund II:** Related person Sameer K. Gandhi (a member of CrowdStrike's Board and an affiliate of Accel) had an indirect interest in capital commitments and contributions to CrowdStrike Falcon Fund II LLC, in which entities associated with Accel also committed up to $50.0 million. CrowdStrike made capital contributions totaling $6.0 million to Falcon Fund II during the fiscal year ended January 31, 2026. [S33]\n* **Leased Aircraft:** Related person Mr. Kurtz (an executive officer) beneficially owns aircraft through a limited liability company (the \"Aircraft LLC\"). CrowdStrike leases the aircraft on a non-exclusive basis for business-related travel, and paid an aggregate of $6,690,200 to the Aircraft LLC from February 1, 2025 to January 31, 2026. [S34]\n* **Hotel Accommodations:** Related person Mr. Kurtz has a 50% beneficial ownership interest in commercial real estate through a limited liability company (the \"Hotel LLC\"). CrowdStrike employees lodged at a hotel owned by the Hotel LLC and dined on premises for business-related travel, with CrowdStrike paying an aggregate of approximately $77,420 to the Hotel LLC from February 1, 2025 to January 31, 2026. [S35]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related-party transactions disclosed in the latest annual report (10-K), including the related party note in the financial statements and Item 13, with details on the related person, transaction, amount, and direction of payments.",
+   "text": "- In Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") of the latest annual report (10-K), CrowdStrike Holdings, Inc. incorporated by reference the information required by Item 13 from its 2026 Proxy Statement [S1].\n- In the 2026 Proxy Statement, CrowdStrike disclosed that since February 1, 2025, it made capital contributions totaling $6.0 million to CrowdShield Falcon Fund II LLC, in which entities associated with Accel committed funds and Sameer K. Gandhi, a director of CrowdStrike, is an affiliate of Accel [S33].\n- CrowdStrike disclosed that from February 1, 2025 to January 31, 2026, it paid an aggregate of $6,690,200 to an aircraft limited liability company beneficially owned by Mr. Kurtz (Chief Executive Officer and Director) for non-exclusive aircraft usage for business-related travel [S34].\n- CrowdStrike disclosed that from February 1, 2025 to January 31, 2026, it paid an aggregate of approximately $77,420 to a commercial real estate limited liability company in which Mr. Kurtz holds a 50% ownership interest for employee hotel accommodations, dining, and related event expenses [S35].\n- CrowdStrike disclosed that in fiscal 2027, it expects to enter into a lease agreement for office space in a building owned by a limited liability company beneficially owned by Mr. Kurtz (Real Estate LLC), with an expected commencement date of February 1, 2027, and expected payments of approximately $2 million annually in rent and capital expenditure costs [S50]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 31,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 12229,
+   "output_tokens": 4712
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 29,
+   "input_tokens": 168325,
+   "output_tokens": 3273
+  }
+ },
+ "seconds": 60.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:41Z"
+}

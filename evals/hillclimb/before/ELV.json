@@ -1,0 +1,328 @@
+{
+ "ticker": "ELV",
+ "company": {
+  "ticker": "ELV",
+  "cik": "1156039",
+  "name": "Elevance Health, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000031/elv-20260326.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 583000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$583,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$583,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Liberty Dental (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Liberty Dental capitated administrative services 2025",
+   "related_person": "Liberty Dental (40%-owned joint venture with Welsh, Carson, Anderson & Stowe)",
+   "source": "S1",
+   "amount_note": "$583 million in 2025",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=%2D91%2D%20In%20January%202023%2C%20we%20made%20an",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Liberty Dental",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6571"
+  },
+  {
+   "amount_usd": 250000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$250,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$250,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Liberty Dental (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Liberty Dental preferred equity commitment",
+   "related_person": "Liberty Dental (40%-owned joint venture with Welsh, Carson, Anderson & Stowe)",
+   "source": "S1",
+   "amount_note": "Up to $250 million commitment",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=%2D91%2D%20In%20January%202023%2C%20we%20made%20an",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Liberty Dental",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6571"
+  },
+  {
+   "amount_usd": 519000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$519,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$519,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Liberty Dental (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Liberty Dental capitated administrative services 2024",
+   "related_person": "Liberty Dental (40%-owned joint venture with Welsh, Carson, Anderson & Stowe)",
+   "source": "S1",
+   "amount_note": "$519 million in 2024",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=%2D91%2D%20In%20January%202023%2C%20we%20made%20an",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Liberty Dental",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6571"
+  },
+  {
+   "amount_usd": 732000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$732,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$732,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Mosaic Health (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Mosaic Health care delivery services 2025",
+   "related_person": "Mosaic Health (Augusta Topco Holdings, L.P., a 40%-owned joint venture with Clayton, Dubilier & Rice)",
+   "source": "S2",
+   "amount_note": "$732 million in 2025",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=In%20connection%20with%20our%20equity%20method%20investment",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mosaic Health",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6570"
+  },
+  {
+   "amount_usd": 700000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$700,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$700,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Mosaic Health (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Mosaic Health financing agreement commitment",
+   "related_person": "Mosaic Health (Augusta Topco Holdings, L.P., a 40%-owned joint venture with Clayton, Dubilier & Rice)",
+   "source": "S2",
+   "amount_note": "Financing agreement providing a $200 million term loan and up to $500 million line of credit",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=In%20connection%20with%20our%20equity%20method%20investment",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mosaic Health",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6570"
+  },
+  {
+   "amount_usd": 18000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$18,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3982500000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,982,500,000 (recipient: Elevance Health, Inc., revenue $199,125,000,000). $18,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Mosaic Health loan interest income 2025",
+   "related_person": "Mosaic Health (Augusta Topco Holdings, L.P., a 40%-owned joint venture with Clayton, Dubilier & Rice)",
+   "source": "S2",
+   "amount_note": "$18 million interest income in 2025",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=In%20connection%20with%20our%20equity%20method%20investment",
+   "recipient_revenue_source": "Elevance Health, Inc. (ELV, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 199125000000.0,
+   "recipient_label": "Elevance Health, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6570"
+  },
+  {
+   "amount_usd": 7000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$7,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3982500000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,982,500,000 (recipient: Elevance Health, Inc., revenue $199,125,000,000). $7,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Mosaic Health loan interest income 2024",
+   "related_person": "Mosaic Health (Augusta Topco Holdings, L.P., a 40%-owned joint venture with Clayton, Dubilier & Rice)",
+   "source": "S2",
+   "amount_note": "$7 million interest income in 2024",
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm#:~:text=In%20connection%20with%20our%20equity%20method%20investment",
+   "recipient_revenue_source": "Elevance Health, Inc. (ELV, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 199125000000.0,
+   "recipient_label": "Elevance Health, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "ELV 10-K 2026 \u00b6570"
+  },
+  {
+   "amount_usd": 10000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$10,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$10,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ELV",
+   "transaction": "Director Foundation matching gift program",
+   "related_person": "Elevance Health Directors",
+   "source": "S10",
+   "amount_note": "Foundation matches 100% of charitable donations up to a maximum of $10,000 per year per director",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000031/elv-20260326.htm#:~:text=Directors%20are%20eligible%20to%20participate%20in%20our",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Qualified Entities",
+   "revenue_is_floor": false,
+   "source_label": "ELV DEF 14A 2026 \u00b6256"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K: find the related party note in the financial statements and Item 13, and summarize any transactions or relationships disclosed there with amounts.",
+   "text": "- Item 13 of the 10-K incorporates by reference the information concerning certain relationships, related transactions, and director independence from the definitive Proxy Statement for the 2026 Annual Meeting of Shareholders [S3].\n- In Note 5 (Investments) of the financial statements, the company discloses related party transactions with Liberty Dental (a 40%-owned joint venture with Welsh, Carson, Anderson & Stowe): administrative services provided to Medicare Advantage members under a capitated arrangement amounted to $583 million in 2025 and $519 million in 2024 (included in \"Benefit expense\") [S1].\n- In connection with Liberty Dental, the company committed to provide up to $250 million in mandatorily redeemable preferred equity, of which $165 million and $87 million was disbursed as of December 31, 2025 and 2024, respectively [S1].\n- In Note 5, the company discloses related party transactions with Mosaic Health (Augusta Topco Holdings, L.P., a 40%-owned joint venture with Clayton, Dubilier & Rice): care delivery and enablement services provided to Elevance Health subsidiaries amounted to $732 million in 2025 (reported in benefit expense), while 2024 services were not material [S2].\n- In connection with Mosaic Health, the company entered into a financing agreement providing a $200 million term loan and a line of credit up to $500 million (of which $100 million was borrowed by Mosaic Health in December 2025), recognizing $18 million and $7 million in interest income during the years ended December 31, 2025 and 2024, respectively [S2]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the proxy's director independence discussion: describe all relationships the board considered (such as payments to or from directors' other companies, charities, or law firms) and the amounts or percentages given.",
+   "text": "- The Board determined that all directors and nominees\u2014other than Ms. Boudreaux\u2014meet the Board's independence standards, have no material relationship with the Company, and are \"independent\" under NYSE listing standards and SEC rules [S11].\n- The Board considered that in the ordinary course of business, the Company may from time to time engage in transactions with other companies whose officers or directors are also directors or immediate family members of directors of the Company [S15].\n- All such transactions in 2025 were conducted on an arm\u2019s length basis and either fell within the Governance Committee's pre-approval procedures or the Committee determined that the relevant director did not have a material direct or indirect interest in the transaction [S15].\n- The Company's related person transactions policy and pre-approval guidelines cover transactions exceeding $120,000, and include standing pre-approved categories such as competitive bids, certain banking-related services, ordinary course transactions under $750,000, and transactions involving amounts not exceeding the greater of $1 million or 2% of the counterparty's total annual gross revenues [S13, S14].\n- Directors are eligible to participate in the Foundation matching gift program, under which the Foundation matches 100% of charitable donations to qualified entities up to a maximum of $10,000 per year per director [S10]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, and year. Read the whole section.",
+   "text": "- The latest proxy statement (DEF 14A) for fiscal year 2025 discloses that the company engages from time to time in ordinary course transactions with other companies whose officers or directors are also directors or immediate family members of directors of Elevance Health, Inc. [S15].\n- The filing states that all such transactions in 2025 were conducted on an arm\u2019s length basis and either came within the standing pre-approval procedures of the Governance Committee or the Governance Committee determined that the director did not have a material direct or indirect interest in the transaction [S15].\n- Not found: The proxy statement does not disclose any specific named related person transactions, individual counterparty names, specific relationships, or individual transaction amounts exceeding $120,000 for fiscal year 2025 [S15]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Who are Welsh, Carson, Anderson & Stowe (WCAS) and Clayton, Dubilier & Rice (CD&R) to Elevance Health? Do they have director seats or own 5%? What does the 10-K say about these joint ventures (Liberty Dental and Mosaic Health/Augusta Topco)?",
+   "text": "- Welsh, Carson, Anderson & Stowe (WCAS) is a private equity firm that is Elevance Health's joint venture partner in Liberty Dental (Project Freedom Holdings, LLC), in which Elevance Health holds an approximate 40% minority interest [S31, S56].\n- Clayton, Dubilier & Rice (CD&R) is a private equity investment firm that is Elevance Health's joint venture partner in Augusta Topco Holdings, L.P. (\"Mosaic Health\"), in which Elevance Health holds an approximate 40% minority interest [S31, S57].\n- CD&R has ties to the Elevance Health board through Mr. Hay, who serves as an operating advisor to CD&R [S55]. \n- The DEF 14A and 10-K do not state that WCAS or CD&R own 5% of Elevance Health's common stock.\n- Regarding Liberty Dental (Project Freedom Holdings, LLC), Elevance Health made an equity investment in January 2023, committed up to $250 million in mandatorily redeemable preferred equity ($165 million disbursed as of December 31, 2025), and engages in related-party administrative services for Medicare Advantage members under a capitated arrangement amounting to $583 million in 2025 and $519 million in 2024 [S1, S31, S56].\n- Regarding Mosaic Health (Augusta Topco Holdings, L.P.), Elevance Health made an equity investment of $2,580 million on August 6, 2024, combined with care delivery and enablement assets of Carelon Management Services (CMSI Assets) on January 1, 2025 for an additional 5% ownership, bringing its minority interest to approximately 40% [S19, S31].\n- Elevance Health also provided Mosaic Health with a $200 million term loan and a $500 million line of credit ($100 million borrowed as of December 31, 2025), earning $18 million in interest income in 2025 and $7 million in 2024 [S2].\n- Both joint ventures involve put, call, and purchase price true-up options accounted for as derivative financial instruments, with net put option fair values recorded in Elevance Health's financial statements [S32, S33, S628]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 12,
+   "input_tokens": 67806,
+   "output_tokens": 4159
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 124348,
+   "output_tokens": 3265
+  }
+ },
+ "seconds": 39.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:22:23Z"
+}

@@ -1,0 +1,262 @@
+{
+ "ticker": "T",
+ "company": {
+  "ticker": "T",
+  "cik": "732717",
+  "name": "AT&T INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
+   "filed": "2026-02-09",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 174671.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$174,671 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "Employment of CEO John Stankey's daughter",
+   "related_person": "daughter of John Stankey, Chairman, Chief Executive Officer and President",
+   "source": "S33",
+   "amount_note": "approximate annual gross compensation, including incentive awards, of $174,671",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000073271725000013/",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "AT&T subsidiary",
+   "revenue_is_floor": false,
+   "source_label": "T 10-K FY2023 total assets"
+  },
+  {
+   "amount_usd": 240000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$240,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "DIRECTV commercial arrangements and transition services",
+   "related_person": "DIRECTV (equity method affiliate)",
+   "source": "S12",
+   "amount_note": "approximately $240 million",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm#:~:text=DIRECTV%E2%80%99s%20earnings%20included%20in%20Equity%20in%20net",
+   "recipient_revenue_source": "AT&T INC. (T, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 125648000000.0,
+   "recipient_label": "AT&T INC.",
+   "revenue_is_floor": false,
+   "source_label": "T 10-K 2026 \u00b6648"
+  },
+  {
+   "amount_usd": 1926000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,926,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "DIRECTV cash distributions",
+   "related_person": "DIRECTV (equity method affiliate)",
+   "source": "S12",
+   "amount_note": "total cash distributions of $1,926 million",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm#:~:text=DIRECTV%E2%80%99s%20earnings%20included%20in%20Equity%20in%20net",
+   "recipient_revenue_source": "AT&T INC. (T, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 125648000000.0,
+   "recipient_label": "AT&T INC.",
+   "revenue_is_floor": false,
+   "source_label": "T 10-K 2026 \u00b6648"
+  },
+  {
+   "amount_usd": 4100000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,100,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "Sale of remaining interest in DIRECTV",
+   "related_person": "DIRECTV (equity method affiliate)",
+   "source": "S48",
+   "amount_note": "current note receivable of approximately $3,600 million and a long-term receivable of $500 million",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm#:~:text=Upon%20the%20sale%20of%20our%20interests%20in",
+   "recipient_revenue_source": "AT&T INC. (T, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 125648000000.0,
+   "recipient_label": "AT&T INC.",
+   "revenue_is_floor": false,
+   "source_label": "T 10-K 2026 \u00b6477"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "Cynthia B. Taylor employer communications services purchases",
+   "related_person": "Cynthia B. Taylor (outside director)",
+   "source": "S21",
+   "amount_note": "less than 1% of consolidated gross revenues of each company",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm#:~:text=The%20relevant%20products%20and%20services%20were%20provided",
+   "recipient_revenue_source": "AT&T INC. (T, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 125648000000.0,
+   "recipient_label": "AT&T INC.",
+   "revenue_is_floor": false,
+   "source_label": "T DEF 14A 2026 \u00b6230"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "William E. Kennard investee commercial transactions",
+   "related_person": "William E. Kennard (outside director)",
+   "source": "S25",
+   "amount_note": "not material",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm#:~:text=In%20addition%2C%20Mr.%20Kennard%2C%20through%20a%20private",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "T DEF 14A 2026 \u00b6231"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, description of transaction, amount, and year. Please read the entire Related Person Transactions section.",
+   "text": "- During 2025, the daughter of John Stankey, Chairman, Chief Executive Officer and President, was employed by an AT&T subsidiary with approximate annual gross compensation, including incentive awards, of $174,671 [S3]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K (including the related party note in the financial statements and Item 13) and extract any related party transactions, agreements, or balances, including amounts and years.",
+   "text": "- **DIRECTV Transactions**: Prior to the sale of AT&T's interest in DIRECTV to TPG on July 2, 2025, DIRECTV was considered a related party; AT&T billed DIRECTV approximately $240 million for the year ended December 31, 2025 ($536 million for 2024; $730 million for 2023) under commercial arrangements and transition service agreements, recorded as a reduction to operations and support expenses [S12].\n- **DIRECTV Earnings and Distributions**: AT&T recorded its share of DIRECTV\u2019s earnings in \"Equity in net income of affiliates\" of $1,926 million for 2025 ($2,027 million for 2024; $1,666 million for 2023) and received cash distributions of $1,926 million for 2025 ($2,955 million for 2024; $3,715 million for 2023) [S12].\n- **CEO Family Employment**: During 2025, the daughter of John Stankey (Chairman, Chief Executive Officer and President) was employed by an AT&T subsidiary with approximate annual gross compensation, including incentive awards, of $174,671, which was approved by the Governance and Policy Committee [S3]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Extract information from the latest proxy statement (DEF 14A) regarding director independence and any relationships or transactions considered by the board (such as payments to/from directors' employers, other companies, charities, law firms) and any amounts or percentages mentioned.",
+   "text": "- The board requires that a substantial majority of directors be independent under Corporate Governance Guidelines and NYSE listing standards [S14].\n- The board considered commercial relationships where companies at which directors serve as executive officers or employees purchased communications services from AT&T subsidiaries during fiscal year 2025 [S15].\n- For Cynthia B. Taylor, the entity where she serves as an executive officer purchased communications services from AT&T subsidiaries in 2025 on arm's length, ordinary course terms where total payments were less than 1% of consolidated gross revenues of each company [S21].\n- For Vernon E. Jordan, Jr. (or noted regarding Mr. Kennard), Mr. Kennard invests through a private equity investment management company (in which he has a less than 5% equity interest) in a company that engages in commercial transactions with AT&T; the board determined Mr. Kennard is independent given his limited ownership, lack of executive role, and because AT&T's revenues and spending with the investee company are not material [S25].\n- Under the Related Person Transactions policy, the Governance and Policy Committee approved the employment of the daughter of John Stankey (Chairman, CEO, and President), who was employed by an AT&T subsidiary in fiscal year 2025 with approximate annual gross compensation, including incentive awards, of $174,671 [S3]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the details of the sale of AT&T's interest in DIRECTV to TPG in 2025, including the sale price or transaction amount and terms.",
+   "text": "- On July 2, 2025, AT&T completed the sale of its remaining interest in DIRECTV to TPG Capital (TPG). [S43]\n- Upon the sale, AT&T recorded a current note receivable of approximately $3,600 million and a long-term receivable of $500 million. [S48]\n- AT&T recorded a gain on the sale of DIRECTV of approximately $5,600 million (which includes the impact of the transfer of deferred tax liabilities, indemnification liabilities, and unfavorable contracts) in \"Other income (expense) \u2013 net\" in the 2025 consolidated statements of income. [S48]\n- The disposition of DIRECTV resulted in the release of approximately $2,900 million of historical deferred tax liabilities. [S48]\n- As of December 31, 2025, AT&T received $3,100 million in cash on the current note receivable, included in \"Dispositions\" in the consolidated statements of cash flows. [S48]\n- Prior to the sale during 2025, AT&T recognized $1,926 million of equity in net income of affiliates and received total cash distributions of $1,926 million from DIRECTV. [S47]\n- The book value of AT&T's investment in DIRECTV was $0 at December 31, 2025 and 2024, because cumulative cash receipts had previously reduced the investment balance to zero. [S46, S47]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 31059,
+   "output_tokens": 6675
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 22,
+   "input_tokens": 93811,
+   "output_tokens": 2566
+  }
+ },
+ "seconds": 99.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:14:31Z"
+}

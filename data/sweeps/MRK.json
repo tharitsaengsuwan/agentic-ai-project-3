@@ -1,0 +1,92 @@
+{
+ "ticker": "MRK",
+ "company": {
+  "ticker": "MRK",
+  "cik": "310158",
+  "name": "Merck & Co., Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm",
+   "filed": "2026-04-08",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MRK",
+   "transaction": "transactions with Emerson Electric Co.",
+   "related_person": "Lal Karsanbhai, director of Merck and employee of Emerson Electric Co.",
+   "source": "S8",
+   "amount_note": "less than 2% of the consolidated gross revenues of the other organization and the Company",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm#:~:text=Dr.%20Seidman%20and%20Dr.%20Lavizzo%2DMourey%20are%20employed",
+   "recipient_revenue_source": "EMERSON ELECTRIC CO (EMR, FY ending 2026-09-30)",
+   "recipient_revenue_usd": 18982000000.0,
+   "recipient_label": "EMERSON ELECTRIC CO (EMR)",
+   "revenue_is_floor": false,
+   "source_label": "MRK DEF 14A 2026 \u00b6188"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationship, the nature of the transaction, the amount, and the fiscal year.",
+   "text": "* Based on information for fiscal year 2025, Merck & Co., Inc.\u2019s Governance Committee determined that no related person transactions required disclosure under Item 404(a) of SEC Regulation S-K [S1]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy statement (DEF 14A). Identify any relationships the board considered (such as payments to or from directors' other companies, charities, law firms) and the specific amounts or percentages mentioned.",
+   "text": "* The Board considered ordinary course purchase and/or sale transactions between the Company and the medical or academic institutions where Dr. Seidman and Dr. Lavizzo-Mourey are employed or affiliated, determining that the aggregate amounts in each case were less than 2% of the consolidated gross revenues of the other organization and the Company, and that the directors had no role in the purchase or sales decisions [S8].\n* The Board considered routine business transactions between the Company and Emerson Electric Co., where Mr. Karsanbhai is employed, determining that the aggregate amounts were less than 2% of the consolidated gross revenues of the other organization and the Company, and that he had no role in the decisions [S8].\n* The Board considered routine business transactions between the Company and Google LLC (parent of YouTube Inc., where Ms. Coe is employed), determining that the aggregate amounts were less than 2% of the consolidated gross revenues of the other organization and the Company, and that she had no role in the decisions [S8].\n* The Board determined that, with the exception of Robert M. Davis (Chairman and CEO), all directors have only immaterial relationships with the Company and are independent under NYSE standards and Board policies [S17].\n* The Governance Committee determined that based on information for 2025, no related person transactions required disclosure under Item 404(a) of SEC Regulation S-K [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list every related party transaction or relationship disclosed in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Merck & Co., Inc.\u2019s 2025 Form 10-K (Item 13) incorporates by reference the required information on transactions with related persons from the \u201cRelated Person Transactions\u201d discussion in the Company\u2019s 2026 Proxy Statement [S11].\n- The Proxy Statement's Governance Committee determined, based on information reviewed for fiscal year 2025, that no transactions require disclosure under Item 404(a) of SEC Regulation S-K [S1]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 19,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 22803,
+   "output_tokens": 2325
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 14,
+   "input_tokens": 57344,
+   "output_tokens": 1391
+  }
+ },
+ "seconds": 21.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:05:35Z"
+}

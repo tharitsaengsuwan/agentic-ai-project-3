@@ -1,0 +1,92 @@
+{
+ "ticker": "VRTX",
+ "company": {
+  "ticker": "VRTX",
+  "cik": "875320",
+  "name": "VERTEX PHARMACEUTICALS INC / MA",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000153/vrtx-20260402.htm",
+   "filed": "2026-04-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 155000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$155,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "VRTX",
+   "transaction": "Employment of Chief Operating and Financial Officer's daughter",
+   "related_person": "daughter of Chief Operating and Financial Officer (Charles F. Wagner)",
+   "source": "S14",
+   "amount_note": "received approximately $155,000 in total compensation in 2025",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000153/vrtx-20260402.htm#:~:text=Our%20audit%20committee%20reviews%20and%20approves%20all",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "VRTX DEF 14A 2026 \u00b6155"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, transaction details, amount, and year. Please read the entire related person transactions section.",
+   "text": "* The daughter of Vertex Pharmaceuticals' Chief Operating and Financial Officer was employed by the company in a non-executive position in fiscal year 2025, receiving approximately $155,000 in total compensation and participating in the company's employee benefit plans on the same basis as other similarly situated employees [S14]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest 10-K for the related party transactions note in the financial statements and Item 13. List any transactions disclosed, with parties, relationship, direction, and amount.",
+   "text": "- Vertex Pharmaceuticals Inc.'s 2026 Proxy Statement (incorporated by reference into Part III, Item 13 of the 2025 Form 10-K) disclosed one related person transaction for fiscal year 2025: the daughter of the Chief Operating and Financial Officer (Charles F. Wagner) is employed by the Company in a non-executive position and received approximately $155,000 in total compensation in 2025, plus participation in employee benefit plans on the same basis as other similarly situated employees [S14]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence discussion in the latest proxy statement (DEF 14A). List all relationships the board considered, such as payments to or from directors' other companies, charities, law firms, etc., including any amounts or percentages mentioned.",
+   "text": "- The board determined that nine of the eleven director nominees (Dr. Bhatia, Mr. Carney, Dr. Garber, Mr. Lagarde, Ms. McKenzie, Mr. Sachs, Dr. Schneider, Ms. Thornberry, and Mr. Upadhyay) qualify as independent under the definition adopted by The Nasdaq Stock Market LLC [S9].\n- Not found: The proxy statement's director independence discussion does not list any specific commercial, charitable, law firm, or other relationships or transactions considered by the board in assessing director independence [S9]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 23,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4626,
+   "output_tokens": 1169
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 22,
+   "input_tokens": 104125,
+   "output_tokens": 1900
+  }
+ },
+ "seconds": 45.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:14:46Z"
+}

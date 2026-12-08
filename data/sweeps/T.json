@@ -1,0 +1,158 @@
+{
+ "ticker": "T",
+ "company": {
+  "ticker": "T",
+  "cik": "732717",
+  "name": "AT&T INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm",
+   "filed": "2026-02-09",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "Purchase of communications services by Oil States International, Inc.",
+   "related_person": "Cynthia B. Taylor, Executive Officer",
+   "source": "S31",
+   "amount_note": "less than 1% of the consolidated gross revenues of each of AT&T and the other company",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm#:~:text=The%20relevant%20products%20and%20services%20were%20provided",
+   "recipient_revenue_source": "AT&T INC. (T, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 125648000000.0,
+   "recipient_label": "AT&T INC.",
+   "revenue_is_floor": false,
+   "source_label": "T DEF 14A 2026 \u00b6230"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "Commercial transactions between AT&T and an investee company associated with Mr. Kennard",
+   "related_person": "Franklin A. Kennard (less than 5% equity interest in private equity investment management company)",
+   "source": "S38",
+   "amount_note": "not material to AT&T",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm#:~:text=In%20addition%2C%20Mr.%20Kennard%2C%20through%20a%20private",
+   "recipient_revenue_source": "AT&T INC. (T, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 125648000000.0,
+   "recipient_label": "AT&T INC.",
+   "revenue_is_floor": false,
+   "source_label": "T DEF 14A 2026 \u00b6231"
+  },
+  {
+   "amount_usd": 174671.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$174,671 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "T",
+   "transaction": "Employment of CEO John Stankey's daughter by an AT&T subsidiary",
+   "related_person": "daughter of John Stankey, Chairman, Chief Executive Officer and President",
+   "source": "S5",
+   "amount_note": "approximate annual gross compensation, including incentive awards, of $174,671",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526119888/d919223ddef14a.htm#:~:text=During%202025%2C%20the%20daughter%20of%20John%20Stankey%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "daughter of John Stankey",
+   "revenue_is_floor": false,
+   "source_label": "T DEF 14A 2026 \u00b6251"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A), including the name of the related person, their relationship to the company, the transaction description, the annual amount in USD, and the year. Read the entire related party transactions section.",
+   "text": "* During 2025, the daughter of John Stankey (Chairman, Chief Executive Officer and President) was employed by an AT&T subsidiary with approximate annual gross compensation, including incentive awards, of $174,671 [S5]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and relationships disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Identify any amounts or transactions.",
+   "text": "- During 2025, the daughter of John Stankey (Chairman, Chief Executive Officer and President) was employed by an AT&T subsidiary with approximate annual gross compensation, including incentive awards, of $174,671 [S5].\n- Prior to its sale on July 2, 2025, AT&T accounted for its investment in DIRECTV under the equity method and considered DIRECTV a related party [S12]. AT&T recorded its share of DIRECTV's earnings in Equity in net income of affiliates as $1,926 million for 2025, $2,027 million for 2024, and $1,666 million for 2023 [S12, S24]. Total cash distributions received from DIRECTV were $1,926 million in 2025, $2,955 million in 2024, and $3,715 million in 2023 [S24].\n- For the years ended December 31, 2025, 2024, and 2023, AT&T billed DIRECTV approximately $240 million, $536 million, and $730 million, respectively, under commercial arrangements and transition service agreements, recorded as a reduction to operations and support expenses [S24]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all transactions, relationships, or payments considered by the board during its director independence discussion in the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, or law firms, with the amounts or percentages given.",
+   "text": "- The board considered commercial relationships involving director Cynthia B. Taylor, who serves as an executive officer of an entity that purchased communications services from AT&T subsidiaries during 2025 on arm's length, ordinary course terms where total payments to AT&T were less than 1% of the consolidated gross revenues of each company [S31, S35].\n- The board considered commercial transactions involving director Franklin A. Kennard, who holds a less than 5% equity interest in a private equity investment management company that invests in a company engaging in commercial transactions with AT&T, noting his limited ownership, that he is not an employee or executive officer of the management company or investee, and that AT&T's revenues from and spending with the investee are not material to AT&T [S38].\n- The board's Governance and Policy Committee approved the employment of the daughter of John Stankey (Chairman, CEO, and President) by an AT&T subsidiary during 2025, with approximate annual gross compensation including incentive awards of $174,671 [S4, S5]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 25,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5138,
+   "output_tokens": 2161
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 24,
+   "input_tokens": 100619,
+   "output_tokens": 2550
+  }
+ },
+ "seconds": 44.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:47:37Z"
+}

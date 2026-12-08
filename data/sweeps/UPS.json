@@ -1,0 +1,58 @@
+{
+ "ticker": "UPS",
+ "company": {
+  "ticker": "UPS",
+  "cik": "1090727",
+  "name": "UNITED PARCEL SERVICE INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm",
+   "filed": "2026-03-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026008432/ups-20251231.htm",
+   "filed": "2026-02-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "- The latest proxy statement (DEF 14A) filed on March 19, 2026 discloses that there were no related person transactions from January 1, 2025 through the date of the Proxy Statement required to be disclosed pursuant to Item 404(a) of Regulation S-K [S4].\n- The proxy notes that UPS has immaterial ordinary course of business transactions and relationships with companies associated with its directors, entered into on reasonable and competitive terms [S6].\n- Under director independence evaluations, the board reviewed ordinary course business transactions and relationships between UPS and organizations that employed or were associated with directors Eva Boratto, Michael Burns, Kevin Clark, Wayne Hewett, Kate Johnson, Russell Stokes, Kevin Warsh, Rodney Adkins, Angela Hwang, or Christiana Smith Shi (or their immediate family members), and determined that none of these transactions exceeded UPS\u2019s Corporate Governance Guidelines thresholds or were material [S1]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy statement (DEF 14A) and describe any relationships the board considered, including payments to or from directors' other companies, charities, or law firms, along with the amounts or percentages given.",
+   "text": "- The board evaluated ordinary course business transactions and relationships between UPS and organizations that currently or in the prior year employed directors Eva Boratto, Michael Burns, Kevin Clark, Wayne Hewett, Kate Johnson, Russell Stokes, or Kevin Warsh, or their immediate family members, as an executive officer [S1].\n- The board evaluated ordinary course business transactions and relationships between UPS and organizations where directors Rodney Adkins, Wayne Hewett, Angela Hwang, Christiana Smith Shi, or Kevin Warsh, or their immediate family members, were a partner or principal shareowner [S1].\n- The board determined that none of these evaluated transactions or relationships exceeded the thresholds set forth in UPS's Corporate Governance Guidelines [S1].\n- The board determined that none of these ordinary course transactions or relationships were material to UPS, the individuals, or the associated organizations [S1].\n- The proxy statement discloses no specific dollar amounts, percentages, charities, or law firms associated with these ordinary course director relationships or transactions [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest annual report (Form 10-K), and list every related party transaction disclosed in the notes to the financial statements or in Item 13.",
+   "text": "- The 2025 Form 10-K notes to the consolidated financial statements and Item 13 state that information about transactions with related persons is presented under the caption \"Corporate Governance - Conflicts of Interest and Related Person Transactions\" in the Proxy Statement (incorporated by reference) [S10].\n- The Proxy Statement discloses that UPS has immaterial ordinary course of business transactions and relationships with companies with which directors are associated, which were entered into on reasonable and competitive terms [S6].\n- No specific material related party transactions or individual related party transactions exceeding $120,000 are separately disclosed in the notes to the financial statements or in Item 13 of the Form 10-K."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 20,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4975,
+   "output_tokens": 610
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 19,
+   "input_tokens": 90260,
+   "output_tokens": 1845
+  }
+ },
+ "seconds": 26.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:22:09Z"
+}

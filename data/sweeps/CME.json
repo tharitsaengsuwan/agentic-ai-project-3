@@ -1,0 +1,234 @@
+{
+ "ticker": "CME",
+ "company": {
+  "ticker": "CME",
+  "cik": "1156375",
+  "name": "CME GROUP INC.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1156375/000115637526000009/cme-20251231.htm",
+   "filed": "2026-02-26",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 662000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$662,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 326030000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $326,030,000 (recipient: CME GROUP INC., revenue $6,520,600,000). $662,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CME",
+   "transaction": "Mr. Hobert member firm liquidity incentive consideration",
+   "related_person": "Mr. Hobert (Director)",
+   "source": "S46",
+   "amount_note": "approximately $662,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm#:~:text=Mr.%20Hobert%20owns%20a%20majority%20interest%20in",
+   "recipient_revenue_source": "CME GROUP INC. (CME, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 6520600000.0,
+   "recipient_label": "CME GROUP INC.",
+   "revenue_is_floor": false,
+   "source_label": "CME DEF 14A 2026 \u00b6619"
+  },
+  {
+   "amount_usd": 550000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$550,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$550,000 is above the $200,000 floor, so the test turns on the annual revenue of BlackRock Financial Management, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CME",
+   "transaction": "BlackRock Financial liquidity and default management support services",
+   "related_person": "BlackRock, Inc. (5% beneficial owner)",
+   "source": "S16",
+   "amount_note": "aggregate of $550,000 in fees",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm#:~:text=Based%20on%20a%20report%20on%20Schedule%2013G",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "BlackRock Financial Management, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "CME DEF 14A 2026 \u00b6624"
+  },
+  {
+   "amount_usd": 188000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$188,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CME",
+   "transaction": "Employment of Ms. Cook's family member",
+   "related_person": "Immediate family member of Ms. Cook (Director)",
+   "source": "S35",
+   "amount_note": "approximately $188,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm#:~:text=An%20immediate%20family%20member%20of%20Ms.%20Cook%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Immediate family member of Ms. Cook",
+   "revenue_is_floor": false,
+   "source_label": "CME DEF 14A 2026 \u00b6622"
+  },
+  {
+   "amount_usd": 132000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$132,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CME",
+   "transaction": "Employment of Mr. Duffy's two family members",
+   "related_person": "Two immediate family members of Mr. Duffy (Chairman and CEO)",
+   "source": "S35",
+   "amount_note": "approximately $132,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm#:~:text=An%20immediate%20family%20member%20of%20Ms.%20Cook%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Two immediate family members of Mr. Duffy",
+   "revenue_is_floor": false,
+   "source_label": "CME DEF 14A 2026 \u00b6622"
+  },
+  {
+   "amount_usd": 120001.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 326030000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $326,030,000 (recipient: CME GROUP INC., revenue $6,520,600,000). $120,001 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CME",
+   "transaction": "Tierney member firm payments",
+   "related_person": "Michael A. Tierney, director",
+   "source": "S47",
+   "amount_note": "in excess of $120,000 during 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm#:~:text=Mr.%20Shepard%20is%20the%20owner%20of%20a",
+   "recipient_revenue_source": "CME GROUP INC. (CME, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 6520600000.0,
+   "recipient_label": "CME GROUP INC.",
+   "revenue_is_floor": false,
+   "source_label": "CME DEF 14A 2026 \u00b6620"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships considered by the board in determining director independence as disclosed in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, or law firms, with any amounts or percentages mentioned.",
+   "text": "- The board evaluated director independence based on categorical independence standards (Appendix B), annual questionnaires, trading activity payments, and additional information gathered by the Corporate Secretary's Office [S7, S29, S41].\n- The board determined that all current directors are independent, except for Mr. Duffy due to his employment relationship with CME Group [S29].\n- Some directors are members of the company's exchanges, which gives them access to markets, lower trading fees, voting rights on open outcry market operations, and the ability to elect six directors [S41].\n- Exchange-member directors make payments directly or indirectly through clearing firms for trading activity on an exchange, and some are cash markets business customers [S41].\n- The nominating and governance committee and board reviewed these trading activities, affiliated clearing firms, exchange relationships, and payment activities to ensure they did not exceed Nasdaq monetary thresholds [S41].\n- All trading fee payments were made in the ordinary course of business on terms consistent with those prevailing for similarly situated unrelated third parties [S41].\n- Trading activity fees are based on published fee schedules without special benefits or discounts for board members, and are considered pre-approved under the audit committee's related party transaction approval policy [S12].\n- The board's categorical independence standards specify that neither a director nor an immediate family member may serve as an executive officer of a civic or charitable organization receiving CME/CBOT/NYMEX/Foundation financial contributions (excluding matching gifts) exceeding $200,000 or 5% of that entity's annual charitable receipts and other revenues, whichever is greater [S8].\n- Charitable donations to organizations where a director or immediate family member serves as a director, trustee, or employed fundraiser are evaluated by the board, and donations under $200,000 per year are presumed insignificant [S8].\n- Board members and executive officers may be affiliated with organizations receiving donations from CME Group Foundation or CME Group Inc., but none of the donations were deemed to impact independence or required disclosure as related party transactions [S625]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions and relationships disclosed in the latest Form 10-K, including the related party note in the financial statements and under Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A): the names of the related persons, their relationship to the company, the transaction details, the amount, and the year or period. Read the entire related person transaction section.",
+   "text": "- **Mr. Hobert (Director)**: Mr. Hobert owns a majority interest in a member firm that participated in company incentive programs to support liquidity in markets during 2025, receiving approximately $662,000 in consideration [S46].\n- **Immediate family member of Ms. Cook (Director)**: An immediate family member of Ms. Cook was employed by the company in a non-officer position during 2025 and received aggregate compensation of approximately $188,000 and other employee benefits [S35].\n- **Two immediate family members of Mr. Duffy (Chairman and CEO)**: Two immediate family members of Mr. Duffy were employed by the company in non-officer positions during 2025, receiving combined aggregate compensation of approximately $132,000 and other employee benefits [S35].\n- **BlackRock, Inc. (greater than 5% beneficial owner)**: BlackRock Financial Management, Inc., a subsidiary of 5% beneficial owner BlackRock, Inc., was engaged to provide support to the Clearing House's liquidity risk management and default management programs during 2025, for which the company paid aggregate fees of $550,000 [S16].\n- **Mr. Shepard (Director)**: Mr. Shepard is the owner of a trading firm and a minority investor in another trading firm, each of which made payments to the company indirectly through a clearing firm in excess of $120,000 during 2025 [S47].\n- **Mr. Tierney (Director)**: Mr. Tierney is the owner of a member firm that made payments to the company indirectly through its clearing firm in excess of $120,000 during 2025 [S47]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the latest Form 10-K (including Note on Related Party Transactions in financial statements and Item 13) and list all related party transactions, agreements or balances disclosed.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Look up Item 13 in the latest Form 10-K. If it incorporates the proxy by reference, please confirm that. Also search for any related party transactions footnote in the financial statements.",
+   "text": "* Item 13 (\"Certain Relationships and Related Transactions and Director Independence\") in the latest Form 10-K (filed February 26, 2026) incorporates by reference the information required by that item from CME Group Inc.\u2019s 2026 Proxy Statement [S1].\n* The financial statements in the latest Form 10-K do not contain a standalone \"Related Party\" footnote. Instead, disclosures regarding transactions and relationships with related persons are incorporated by reference from the proxy statement into Item 13 of the Form 10-K [S1]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 59,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 9,
+   "input_tokens": 37547,
+   "output_tokens": 3588
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 51,
+   "input_tokens": 318596,
+   "output_tokens": 5028
+  }
+ },
+ "seconds": 51.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:08Z"
+}

@@ -1,0 +1,158 @@
+{
+ "ticker": "CSX",
+ "company": {
+  "ticker": "CSX",
+  "cik": "277948",
+  "name": "CSX CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/277948/000162828026021944/csx-20260326.htm",
+   "filed": "2026-03-30",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+   "filed": "2026-02-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 134000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$134,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$134,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Conrail (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CSX",
+   "transaction": "Conrail rents, fees, and services",
+   "related_person": "Conrail (equity method investee)",
+   "source": "S21",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm#:~:text=Rents%2C%20Fees%20and%20Services%20%24%20134%20%24",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Conrail",
+   "revenue_is_floor": false,
+   "source_label": "CSX 10-K 2026 \u00b6572"
+  },
+  {
+   "amount_usd": 6000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$6,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Conrail subsidiary (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CSX",
+   "transaction": "Conrail promissory notes interest expense",
+   "related_person": "Conrail subsidiary (equity method investee subsidiary)",
+   "source": "S21",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm#:~:text=Rents%2C%20Fees%20and%20Services%20%24%20134%20%24",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Conrail subsidiary",
+   "revenue_is_floor": false,
+   "source_label": "CSX 10-K 2026 \u00b6572"
+  },
+  {
+   "amount_usd": 277000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$277,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$277,000,000 is above the $200,000 floor, so the test turns on the annual revenue of TTX Company (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CSX",
+   "transaction": "TTX car hire rents",
+   "related_person": "TTX Company (equity method investee)",
+   "source": "S25",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm#:~:text=Income%20Statement%20Information%3A%20Car%20Hire%20Rents%20%24",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "TTX Company",
+   "revenue_is_floor": false,
+   "source_label": "CSX 10-K 2026 \u00b6577"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, and year, plus the citation IDs.",
+   "text": "- The company disclosed that during fiscal year 2025, there were no Related Person Transactions, as defined in Item 404 of Regulation S-K [S8]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list any related party transactions or relationships disclosed in the latest 10-K (financial statements note on related parties and Item 13), with amounts and citation IDs.",
+   "text": "- CSX jointly owns Conrail (a related party / equity method investee with a 42% economic and 50% voting interest) which charges fees for right-of-way usage, equipment rentals, transportation, switching, and terminal services in the shared asset area; future payments under these shared asset agreements total $133 million ($39 million per year for 2026\u20132028, and $16 million for 2029) [S15, S16, S17, S20].\n- Conrail related expenses in 2025 included $134 million in rents, fees, and services, $4 million in purchase price amortization and other, offset by $57 million in equity earnings of Conrail, totaling $81 million [S21].\n- As of December 31, 2025, CSX had accounts payable to Conrail of $214 million and long-term promissory notes due to a Conrail subsidiary totaling $441 million ($368 million for CSXT and $73 million for CSX) due in December 2050 bearing 1.31% interest, with interest expense of $6 million in 2025 [S21, S23].\n- CSX owns approximately 20% of TTX Company, a privately held corporation providing standardized fleets of intermodal, automotive, and general use railcars, which constitutes a related-party investment [S24].\n- TTX related transactions for 2025 included $277 million in car hire rents, offset by $43 million in equity earnings of TTX, resulting in total TTX expense of $234 million [S25].\n- As of December 31, 2025, CSX had payables to TTX of $47 million representing car rental liabilities [S25, S28].\n- For Item 13 (Certain Relationships and Related Transactions, and Director Independence), the 10-K incorporates information by reference to the Proxy Statement [S9]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy (DEF 14A) and list any relationships the board considered, including payments to or from directors' other companies, charities, or law firms, with any amounts or percentages given, and citation IDs.",
+   "text": "- In evaluating director independence, the Board considered transactions or relationships, if any, between each director, director nominee, or immediate family members and the Company or its subsidiaries under the NASDAQ Global Select Market listing standards [S1].\n- In February 2026, the Board determined that director nominees Thomas P. Bostick, Anne H. Chow, Steven T. Halverson, Paul C. Hilal, David M. Moffett, Linda H. Riefler, Suzanne M. Vautrinot, James L. Wainscott, J. Steven Whisler, and John J. Zillmer are independent [S5].\n- The Audit Committee is responsible for the oversight, review, and approval or ratification of all transactions with related persons under the company's Code of Ethics [S3].\n- During fiscal year 2025, there were no Related Person Transactions under Item 404 of Regulation S-K requiring disclosure [S8]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 24,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 11756,
+   "output_tokens": 4100
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 20,
+   "input_tokens": 88270,
+   "output_tokens": 2059
+  }
+ },
+ "seconds": 24.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:22:17Z"
+}

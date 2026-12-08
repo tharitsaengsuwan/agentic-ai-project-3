@@ -1,0 +1,262 @@
+{
+ "ticker": "LOW",
+ "company": {
+  "ticker": "LOW",
+  "cik": "60667",
+  "name": "LOWES COMPANIES INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm",
+   "filed": "2026-04-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
+   "filed": "2026-03-23",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "LOW",
+   "transaction": "ordinary course purchase or sale of products and services with companies/organizations associated with directors or family members",
+   "related_person": "directors or their immediate family members serving as officers, employees, or directors",
+   "source": "S5",
+   "amount_note": "well below 2% of total revenue of such companies or organizations",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm#:~:text=The%20Board%2C%20with%20the%20assistance%20of%20the",
+   "recipient_revenue_source": "LOWES COMPANIES INC (LOW, FY ending 2026-01-30)",
+   "recipient_revenue_usd": 86286000000.0,
+   "recipient_label": "LOWES COMPANIES INC",
+   "revenue_is_floor": false,
+   "source_label": "LOW DEF 14A 2026 \u00b6173"
+  },
+  {
+   "amount_usd": 125000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$125,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$125,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LOW",
+   "transaction": "discretionary charitable contributions to American Heart Association where Mr. Scott is a director",
+   "related_person": "Mr. Scott (director)",
+   "source": "S9",
+   "amount_note": "not exceeding $120,000, except for $125,000 donations in each of fiscal 2024 and 2023",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm#:~:text=In%20addition%2C%20the%20Board%20considered%20the%20amount",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "American Heart Association",
+   "revenue_is_floor": false,
+   "source_label": "LOW DEF 14A 2026 \u00b6174"
+  },
+  {
+   "amount_usd": 237000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$237,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$237,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of vendor (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LOW",
+   "transaction": "Transportation and business services purchased from a vendor where CEO serves as a director",
+   "related_person": "President and Chief Executive Officer who also serves on the Board of Directors of a vendor",
+   "source": "S30",
+   "amount_note": "$237 million in 2025, $240 million in 2024, and $217 million in 2023",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm#:~:text=The%20Company%E2%80%99s%20President%20and%20Chief%20Executive%20Officer",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "vendor",
+   "revenue_is_floor": false,
+   "source_label": "LOW 10-K 2026 \u00b6443"
+  },
+  {
+   "amount_usd": 120000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$120,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LOW",
+   "transaction": "employment of director Mr. Scott's son in a non-officer, non-strategic position",
+   "related_person": "son of Mr. Scott (director)",
+   "source": "S5",
+   "amount_note": "does not receive greater than $120,000 in annual compensation",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm#:~:text=The%20Board%2C%20with%20the%20assistance%20of%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "LOW DEF 14A 2026 \u00b6173"
+  },
+  {
+   "amount_usd": 261000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$261,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LOW",
+   "transaction": "Employment of Sylvia Ellison as field merchant",
+   "related_person": "Sylvia Ellison, sister of Marvin R. Ellison, Chairman, President and CEO",
+   "source": "S2",
+   "amount_note": "approximately $261,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm#:~:text=Sylvia%20Ellison%2C%20who%20is%20the%20sister%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Sylvia Ellison",
+   "revenue_is_floor": false,
+   "source_label": "LOW DEF 14A 2026 \u00b6563"
+  },
+  {
+   "amount_usd": 198000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$198,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LOW",
+   "transaction": "Employment of Timothy Lollis as field merchant",
+   "related_person": "brother-in-law of Chairman, President and CEO Marvin R. Ellison",
+   "source": "S3",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000056/low-20260415.htm#:~:text=Timothy%20Lollis%2C%20who%20is%20the%20brother%2Din%2Dlaw%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Timothy Lollis",
+   "revenue_is_floor": false,
+   "source_label": "LOW DEF 14A 2026 \u00b6564"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "* **Sylvia Ellison** (sister of Marvin R. Ellison, Chairman, President and Chief Executive Officer) was employed by the Company as a field merchant in fiscal 2025; her cash compensation (base salary and bonus) was approximately $261,000, and she was granted an equity award of 107 RSAs vesting over three years [S2].\n* **Timothy Lollis** (brother-in-law of Marvin R. Ellison, Chairman, President and Chief Executive Officer) was employed by the Company as a field merchant in fiscal 2025; his cash compensation (base salary and bonus) was approximately $198,000, and he was granted an equity award of 107 RSAs vesting over three years [S3].\n* **Jonathan McFarland** (brother of Joseph M. McFarland III, Executive Vice President, Stores) was employed by the Company as a store manager in fiscal 2025; his cash compensation (base salary and bonus) was approximately $198,000, and he was granted an equity award of 86 RSAs vesting over three years [S4]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list relationships and transactions the board considered in its director independence discussion in the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, or law firms, with amounts or percentages.",
+   "text": "- In its director independence evaluation, the Board considered ordinary-course purchases or sales of products and services between Lowe's and companies/organizations where directors or their immediate family members served as officers, employees, or directors in the most recent three completed fiscal years, deeming all amounts well below 2% of total revenue of such companies or organizations [S5].\n- The Board considered the employment of director Mr. Scott's son, who commenced employment with the Company in February 2024 in a non-officer, non-strategic position with annual compensation not exceeding $120,000 on comparable terms to similarly situated employees [S5].\n- The Board considered discretionary charitable contributions made by the Company in the most recent three completed fiscal years to charitable organizations where a director, director nominee, or immediate family member served as a director or trustee, noting that payments to any such organization did not exceed $120,000, except for $125,000 donations in each of fiscal 2024 and 2023 to the American Heart Association where Mr. Scott serves as a director [S9]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K for the related party note in the financial statements and Item 13. List all disclosed related party transactions, including who, relationship, what, and amounts.",
+   "text": "* The company's President and Chief Executive Officer serves on the board of directors of a vendor providing transportation and business services; the company purchased services from this vendor in the amount of $237 million in fiscal 2025, $240 million in fiscal 2024, and $217 million in fiscal 2023, with insignificant amounts payable as of January 30, 2026 and January 31, 2025 [S30].\n* Sylvia Ellison, sister of Marvin R. Ellison (Chairman, President and Chief Executive Officer), has been employed by the company as a field merchant since August 2020, receiving cash compensation in fiscal 2025 of approximately $261,000 (base salary and bonus) plus an equity award of 107 restricted stock awards (RSAs) vesting over three years [S2].\n* Timothy Lollis, brother-in-law of Marvin R. Ellison (Chairman, President and Chief Executive Officer), has been employed by the company as a field merchant since November 2022 (with the company since February 2020), receiving cash compensation in fiscal 2025 of approximately $198,000 (base salary and bonus) plus an equity award of 107 restricted stock awards (RSAs) vesting over three years [S3].\n* Jonathan McFarland, brother of Joseph M. McFarland III (Executive Vice President, Stores), has been employed by the company as a store manager since March 2022 (with the company since June 2020), receiving cash compensation in fiscal 2025 of approximately $198,000 (base salary and bonus) plus an equity award of 86 restricted stock awards (RSAs) vesting over three years [S4]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "What is the name of the vendor providing transportation and business services where the President and CEO (Marvin R. Ellison) serves on the board of directors? If the proxy or 10-K names the company (such as FedEx or another corporation), state it.",
+   "text": "- President and Chief Executive Officer Marvin R. Ellison serves on the board of directors of FedEx Corporation as Chairman of the Board [S40]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 34,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 15195,
+   "output_tokens": 2403
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 32,
+   "input_tokens": 159887,
+   "output_tokens": 3534
+  }
+ },
+ "seconds": 31.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:53Z"
+}

@@ -1,0 +1,224 @@
+{
+ "ticker": "TJX",
+ "company": {
+  "ticker": "TJX",
+  "cik": "109198",
+  "name": "TJX COMPANIES INC /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000015/tjx-20260430.htm",
+   "filed": "2026-04-30",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
+   "filed": "2026-03-31",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 228282.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$228,282 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TJX",
+   "transaction": "Employment of Peter Benjamin's adult child",
+   "related_person": "adult child of Peter Benjamin, executive Peter Benjamin",
+   "source": "S1",
+   "amount_note": "approximately $228,282",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000015/tjx-20260430.htm#:~:text=Under%20its%20charter%2C%20the%20Corporate%20Governance%20Committee",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "adult child of Peter Benjamin",
+   "revenue_is_floor": false,
+   "source_label": "TJX DEF 14A 2026 \u00b6170"
+  },
+  {
+   "amount_usd": 148979.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$148,979 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TJX",
+   "transaction": "Employment of Peter Benjamin's second adult child",
+   "related_person": "second adult child of Peter Benjamin, executive Peter Benjamin",
+   "source": "S1",
+   "amount_note": "approximately $148,979",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000015/tjx-20260430.htm#:~:text=Under%20its%20charter%2C%20the%20Corporate%20Governance%20Committee",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "second adult child of Peter Benjamin",
+   "revenue_is_floor": false,
+   "source_label": "TJX DEF 14A 2026 \u00b6170"
+  },
+  {
+   "amount_usd": 238763.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$238,763 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TJX",
+   "transaction": "Employment of Kenneth Canestrari's adult child",
+   "related_person": "adult child of executive Kenneth Canestrari",
+   "source": "S1",
+   "amount_note": "approximately $238,763",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000015/tjx-20260430.htm#:~:text=Under%20its%20charter%2C%20the%20Corporate%20Governance%20Committee",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "adult child of Kenneth Canestrari",
+   "revenue_is_floor": false,
+   "source_label": "TJX DEF 14A 2026 \u00b6170"
+  },
+  {
+   "amount_usd": 305821.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$305,821 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TJX",
+   "transaction": "Employment of Kenneth Canestrari's adult child's spouse",
+   "related_person": "spouse of an adult child of executive Kenneth Canestrari",
+   "source": "S1",
+   "amount_note": "approximately $305,821",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000015/tjx-20260430.htm#:~:text=Under%20its%20charter%2C%20the%20Corporate%20Governance%20Committee",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "spouse of an adult child of Kenneth Canestrari",
+   "revenue_is_floor": false,
+   "source_label": "TJX DEF 14A 2026 \u00b6170"
+  },
+  {
+   "amount_usd": 424320.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$424,320 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TJX",
+   "transaction": "Employment of Ms. Meyrowitz's adult child",
+   "related_person": "adult child of executive Ms. Meyrowitz",
+   "source": "S1",
+   "amount_note": "approximately $424,320",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000015/tjx-20260430.htm#:~:text=Under%20its%20charter%2C%20the%20Corporate%20Governance%20Committee",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "adult child of Ms. Meyrowitz",
+   "revenue_is_floor": false,
+   "source_label": "TJX DEF 14A 2026 \u00b6170"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Extract the director independence discussion from the latest proxy statement (DEF 14A), focusing on relationships the board considered, including any payments to or from directors' other companies, charities, law firms, and the amounts or percentages given. Please provide citations.",
+   "text": "- Under TJX's Corporate Governance Principles, at least two-thirds of the board members should be independent, defined as having no material relationship with TJX either directly or as a partner, shareholder, or officer of an organization having a relationship with the Company [S2].\n- To aid independence determinations, the board adopted categorical independence standards based on NYSE listed company requirements, and the Corporate Governance Committee reviews any transactions or relationships between any director or immediate family member and TJX [S2].\n- The Board unanimously determined that the following director nominees are independent: Mr. Alvarez, Mr. Bennett, Ms. Berkery, Mr. Ching, Ms. Goodwin, Ms. Lane, Ms. Nemerov, and Mr. Wagner [S10].\n- None of the independent directors had any relationship with TJX that implicated the categorical standards of independence [S10].\n- Ms. Meyrowitz (Executive Chairman) and Mr. Herrman (CEO and President) are executive officers of TJX and are therefore not independent [S10].\n- All members of the Audit and Finance, Compensation, and Corporate Governance Committees are non-employee directors meeting the independence standards adopted by the board in compliance with NYSE listing standards [S12]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names, relationships, transaction details, amounts, and years. Please provide citations for each transaction.",
+   "text": "- Employment of an adult child of Peter Benjamin (an executive officer), who received compensation of $228,282 for FY26 and the beginning of FY27 [S1].\n- Employment of a second adult child of Peter Benjamin, who received compensation of $148,979 for FY26 and the beginning of FY27 [S1].\n- Employment of an adult child of Kenneth Canestrari (an executive officer), who received compensation of $238,763 for FY26 and the beginning of FY27 [S1].\n- Employment of the spouse of an adult child of Kenneth Canestrari, who received compensation of $305,821 for FY26 and the beginning of FY27 [S1].\n- Employment of an adult child of Ms. Meyrowitz (an executive officer/director), who received compensation of $424,320 for FY26 and the beginning of FY27 [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Extract the related party transactions note from the financial statements in the latest 10-K (and any disclosures under Item 13 of the 10-K), and list any transactions mentioned with amounts and citations.",
+   "text": "* Two adult children of Peter Benjamin were employed by TJX during FY26, receiving compensation of approximately $228,282 and $148,979, respectively [S1].\n* An adult child of Kenneth Canestrari was employed by TJX during FY26, receiving compensation of approximately $238,763 [S1].\n* The spouse of an adult child of Kenneth Canestrari was employed by TJX during FY26, receiving compensation of approximately $305,821 [S1].\n* An adult child of Ms. Meyrowitz was employed by TJX during FY26, receiving compensation of approximately $424,320 [S1].\n* The 10-K incorporates information regarding related transactions by reference to the proxy statement under Item 13 [S14]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 27,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5324,
+   "output_tokens": 2021
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 26,
+   "input_tokens": 137931,
+   "output_tokens": 2927
+  }
+ },
+ "seconds": 30.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:13:18Z"
+}

@@ -1,0 +1,158 @@
+{
+ "ticker": "GD",
+ "company": {
+  "ticker": "GD",
+  "cik": "40533",
+  "name": "GENERAL DYNAMICS CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
+   "filed": "2026-01-30",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 8000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$8,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $8,000,000 is 0.03% of the recipient's revenue."
+    }
+   ],
+   "ticker": "GD",
+   "transaction": "BlackRock investment management services for benefit plans",
+   "related_person": "BlackRock, Inc., 5% beneficial owner",
+   "source": "S4",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm#:~:text=The%20following%20transactions%20with%20a%20related%20person",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "GD DEF 14A 2026 \u00b6223"
+  },
+  {
+   "amount_usd": 22800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$22,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1051000000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,051,000,000 (recipient: GENERAL DYNAMICS CORP, revenue $52,550,000,000). $22,800,000 is 0.04% of the recipient's revenue."
+    }
+   ],
+   "ticker": "GD",
+   "transaction": "Jet Aviation aircraft management and related services purchased by BlackRock",
+   "related_person": "BlackRock, Inc., 5% beneficial owner",
+   "source": "S4",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm#:~:text=The%20following%20transactions%20with%20a%20related%20person",
+   "recipient_revenue_source": "GENERAL DYNAMICS CORP (GD, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 52550000000.0,
+   "recipient_label": "GENERAL DYNAMICS CORP",
+   "revenue_is_floor": false,
+   "source_label": "GD DEF 14A 2026 \u00b6223"
+  },
+  {
+   "amount_usd": 120000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$120,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "GD",
+   "transaction": "Employment of immediate family member of Mr. Burns",
+   "related_person": "Immediate family member of Mr. Burns, named executive officer",
+   "source": "S5",
+   "amount_note": "approximately $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40533/000130817926000168/gd014595-def14a.htm#:~:text=An%20immediate%20family%20member%20of%20Mr.%20Burns%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "GD DEF 14A 2026 \u00b6224"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy (DEF 14A). List all relationships the board considered (such as payments to or from directors' other companies, charities, law firms) and any amounts or percentages given.",
+   "text": "* The Board reviewed all relationships between General Dynamics and its directors and affirmatively determined that none of the independent directors has a material business, financial, or other type of relationship with the company, other than as a director or shareholder. [S7]\n* For each relationship considered for 2025, 2024, and 2023, payments made or received by General Dynamics and charitable contributions fell below the threshold of the greater of $1 million or 2% of the consolidated gross revenue of the other company. [S7]\n* Regarding charitable organizations, directors Ms. Reynolds, Ms. Schumacher, and Messrs. Clarke, Haney, Hooper, Nye, and Wall serve or served as board members, trustees, or executive officers of charitable and non-profit organizations to which General Dynamics made payments for memberships, sponsorships, trade show exhibit space, or tuition, made and received payments for products and services, or made contributions through its annual giving program. [S8]\n* Regarding ordinary-course business relationships with companies where directors serve as directors, employees, or executive officers, Ms. Schumacher and Messrs. Clarke, Haney, Hooper, Nye, Steel, and Stratton serve or served as directors of companies, and Messrs. Hooper, Mattis, Nye, and Stratton are or were employees or executive officers of companies to which General Dynamics sold or from which it purchased products and services in the ordinary course of business. [S11]\n* The Board noted that none of the directors had any material interest in, or received any direct compensation in connection with, these ordinary-course business relationships. [S11]\n* The Board considered related person transactions including transactions with BlackRock, Inc., a 5% beneficial owner, where an affiliate provided investment management services for certain benefit plans and received fees totaling approximately $8.0 million in 2025. [S4]\n* The Board considered transactions where subsidiary Jet Aviation received payments from BlackRock totaling approximately $22.8 million in 2025 for the purchase of aircraft management and related services. [S4]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K, specifically the related party transactions note in the financial statements and Item 13. List any related party transactions mentioned, including people, relationships, amounts, and years.",
+   "text": "- BlackRock, Inc., a beneficial owner of more than 5% of General Dynamics' outstanding Common Stock, provided investment management services to certain company benefit plans through an affiliate, receiving fees totaling approximately $8.0 million in fiscal year 2025 [S4].\n- General Dynamics' subsidiary, Jet Aviation, received payments totaling approximately $22.8 million from BlackRock, Inc. in fiscal year 2025 for the purchase of aircraft management and related services in the ordinary course of business [S4].\n- An immediate family member of Mr. Burns, a named executive officer, is employed by a General Dynamics subsidiary and received compensation of approximately $120,000 in fiscal year 2025 [S5]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Please read the entire section.",
+   "text": "- BlackRock, Inc., a beneficial owner of more than 5% of General Dynamics' outstanding common stock, provided investment management services related to certain company benefit plans in fiscal year 2025, for which it received fees totaling approximately $8.0 million [S4].\n- BlackRock, Inc. purchased aircraft management and related services from General Dynamics' subsidiary, Jet Aviation, totaling approximately $22.8 million in fiscal year 2025 [S4].\n- An immediate family member of Mr. Burns, a named executive officer, was employed by a General Dynamics subsidiary and received compensation of approximately $120,000 in fiscal year 2025 [S5]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 26,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5200,
+   "output_tokens": 3106
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 25,
+   "input_tokens": 122510,
+   "output_tokens": 2448
+  }
+ },
+ "seconds": 20.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:24Z"
+}

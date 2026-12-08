@@ -1,0 +1,191 @@
+{
+ "ticker": "APH",
+ "company": {
+  "ticker": "APH",
+  "cik": "820313",
+  "name": "AMPHENOL CORP /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm",
+   "filed": "2026-04-08",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926013549/aph-20251231x10k.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 42019.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$42,019 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$42,019 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "APH",
+   "transaction": "Fidelity plan sponsor direct fees",
+   "related_person": "FMR LLC (5% stockholder)",
+   "source": "S11",
+   "amount_note": "the Company paid $42,019 in plan sponsor direct fees",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm#:~:text=provide%20investment%20management%20services%20or%20other%20services",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "FMR LLC",
+   "revenue_is_floor": false,
+   "source_label": "APH DEF 14A 2026 \u00b6364"
+  },
+  {
+   "amount_usd": 325717.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$325,717 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$325,717 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "APH",
+   "transaction": "Fidelity asset management fees for pension plan and SERP",
+   "related_person": "FMR LLC (5% stockholder)",
+   "source": "S11",
+   "amount_note": "the Company incurred $325,717 in asset management fees to Fidelity",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm#:~:text=provide%20investment%20management%20services%20or%20other%20services",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "FMR LLC",
+   "revenue_is_floor": false,
+   "source_label": "APH DEF 14A 2026 \u00b6364"
+  },
+  {
+   "amount_usd": 2659295.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,659,295 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 461894000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $461,894,000 (recipient: AMPHENOL CORP /DE/, revenue $23,094,700,000). $2,659,295 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "APH",
+   "transaction": "Fidelity 401(k) and DC SERP mutual fund manager and participant direct fees",
+   "related_person": "FMR LLC (Fidelity), a greater than five percent stockholder",
+   "source": "S11",
+   "amount_note": "participants paid $2,659,295 (net) in mutual fund manager\u2019s fees, and $949,545 in participant direct fees",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm#:~:text=provide%20investment%20management%20services%20or%20other%20services",
+   "recipient_revenue_source": "AMPHENOL CORP /DE/ (APH, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 23094700000.0,
+   "recipient_label": "AMPHENOL CORP /DE/",
+   "revenue_is_floor": false,
+   "source_label": "APH DEF 14A 2026 \u00b6364"
+  },
+  {
+   "amount_usd": 949545.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$949,545 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$949,545 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "APH",
+   "transaction": "Fidelity participant direct fees",
+   "related_person": "FMR LLC (Fidelity)",
+   "source": "S11",
+   "amount_note": "$949,545 in participant direct fees",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm#:~:text=provide%20investment%20management%20services%20or%20other%20services",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "FMR LLC",
+   "revenue_is_floor": false,
+   "source_label": "APH DEF 14A 2026 \u00b6364"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy statement (DEF 14A). Identify any relationships, transactions, or arrangements considered by the Board (e.g., payments to or from directors' other companies, charities, law firms, etc.) and note any amounts or percentages mentioned.",
+   "text": "- The Board adopted the definition of \"independent director\" set forth in the NYSE Listing Standards and considers all relevant facts and circumstances in making independence determinations [S1].\n- The Board determined that all directors are independent of the Company and its management, except for Mr. Norwitt, who is not considered independent due to his current employment with the Company [S2].\n- Mr. Edward G. Jepsen was determined to have been independent during his service on the Board in 2025 [S2].\n- Affiliates of FMR LLC (\"Fidelity\") provide investment management and other services in connection with the Company's 401(k) plans and DC SERP, under arm's-length agreements [S11].\n- In 2025, with respect to the 401(k) plans and DC SERP managed by Fidelity, participants paid $2,659,295 (net) in mutual fund manager's fees and $949,545 in participant direct fees, while the Company paid $42,019 in plan sponsor direct fees [S11].\n- In 2025, with respect to the pension plan and related SERP, the Company incurred $325,717 in asset management fees to Fidelity [S11].\n- No other related-party transactions exceeding $120,000 were identified during or subsequent to 2025 [S9]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the people, relationship, transaction details, amount, and year. Please read the entire related party transactions section.",
+   "text": "- Affiliates of FMR LLC (\u201cFidelity\u201d), a greater than 5% stockholder, provided investment management and other services in connection with the Company\u2019s 401(k) plans and the DC SERP during fiscal year 2025, with participants paying $2,659,295 (net) in mutual fund manager\u2019s fees and $949,545 in participant direct fees [S11].\n- In connection with the Company's 401(k) plans and DC SERP managed by Fidelity during fiscal year 2025, the Company paid $42,019 in plan sponsor direct fees [S11].\n- In fiscal year 2025, with respect to the pension plan and related SERP managed by Fidelity (affiliate of 5% stockholder FMR LLC), the Company incurred $325,717 in asset management fees [S11].\n- The proxy statement notes that the related investment management agreements with Fidelity were entered into on an arm\u2019s-length basis, and no other related party transactions exceeding $120,000 were identified during or subsequent to fiscal year 2025 [S9, S11]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence) of the latest Form 10-K. Describe any disclosed transactions, balances, or agreements, including amounts and years.",
+   "text": "- Item 13 of Form 10-K incorporates information by reference to the company's proxy statement [S3].\n- Amphenol Corporation has adopted a written policy for the review and approval of transactions and arrangements between the company and its current directors, director nominees, executive officers, greater than 5% stockholders, and immediate family members, requiring reporting to the General Counsel [S10].\n- Affiliates of FMR LLC (\"Fidelity\"), a 5% stockholder, provided investment management and other services for the company's 401(k) plans and DC SERP in fiscal year 2025 [S11].\n- In fiscal year 2025, with respect to the 401(k) plans and DC SERP managed by Fidelity, participants paid $2,659,295 (net) in mutual fund manager\u2019s fees and $949,545 in participant direct fees [S11].\n- In fiscal year 2025, with respect to the 401(k) plans and DC SERP managed by Fidelity, the company paid $42,019 in plan sponsor direct fees [S11].\n- In fiscal year 2025, with respect to the company's pension plan and related SERP, the company incurred $325,717 in asset management fees to Fidelity [S11].\n- The investment management agreements with Fidelity were entered into on an arm\u2019s-length basis [S11].\n- No other related party transactions were identified during or subsequent to fiscal year 2025 where the amount involved exceeded $120,000 [S9]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 25,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 11017,
+   "output_tokens": 3462
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 115925,
+   "output_tokens": 2642
+  }
+ },
+ "seconds": 25.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:11Z"
+}

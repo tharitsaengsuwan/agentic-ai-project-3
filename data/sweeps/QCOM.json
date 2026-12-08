@@ -1,0 +1,92 @@
+{
+ "ticker": "QCOM",
+ "company": {
+  "ticker": "QCOM",
+  "cik": "804328",
+  "name": "QUALCOMM INC/DE",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005781/tm2528704-1_def14a.htm",
+   "filed": "2026-01-22",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm",
+   "filed": "2026-11-04",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1170851.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,170,851 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "QCOM",
+   "transaction": "Rogerio Amon employment",
+   "related_person": "Rogerio Amon, brother of President and CEO Cristiano R. Amon",
+   "source": "S9",
+   "amount_note": "earned $329,708 in base salary and $176,718 in cash incentives, and received RSU awards with an aggregate grant date fair value of $664,425",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/804328/000110465926005781/tm2528704-1_def14a.htm#:~:text=Cristiano%20R.%20Amon%2C%20President%20and%20Chief%20Executive",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Rogerio Amon",
+   "revenue_is_floor": false,
+   "source_label": "QCOM DEF 14A 2026 \u00b6352"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationship, the nature of the transaction, the amount, and the fiscal year.",
+   "text": "* During fiscal 2025, Qualcomm employed Rogerio Amon, who serves as Vice President, Program Management, Qualcomm Technologies, Inc. and is the brother of Cristiano R. Amon, President and Chief Executive Officer [S9].\n* Rogerio Amon earned $329,708 in base salary and $176,718 in cash incentives during fiscal 2025, and received restricted stock unit awards representing an aggregate of 4,029 shares with an aggregate grant date fair value of $664,425 [S9]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and relationships disclosed in the latest Form 10-K, including the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- During fiscal 2025, Qualcomm employed Rogerio Amon as Vice President, Program Management at Qualcomm Technologies, Inc.; he is the brother of President and Chief Executive Officer Cristiano R. Amon [S9].\n- Rogerio Amon earned $329,708 in base salary and $176,718 in cash incentives during fiscal 2025 [S9].\n- Rogerio Amon received restricted stock unit awards representing 4,029 shares with an aggregate grant date fair value of $664,425, bringing his total disclosed compensation to $1,170,851 [S9].\n- The Audit Committee and HR and Compensation Committee are responsible for reviewing and approving related-person transactions and employment of relatives pursuant to their charters and corporate policies [S7], [S8]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships considered by the Board of Directors for director independence in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned.",
+   "text": "- The Board of Directors determined that, except for Mr. Amon, all members of the Board are independent directors within the meaning of NASDAQ Rule 5605 [S24].\n- Not found: The proxy statement does not disclose any specific relationships, payments to or from directors' other companies, charities, law firms, or related commercial transactions considered by the Board of Directors for director independence."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 19,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8064,
+   "output_tokens": 1830
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 17,
+   "input_tokens": 76774,
+   "output_tokens": 1710
+  }
+ },
+ "seconds": 18.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:29Z"
+}

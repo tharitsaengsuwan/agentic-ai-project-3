@@ -1,0 +1,300 @@
+{
+ "ticker": "MPC",
+ "company": {
+  "ticker": "MPC",
+  "cik": "1510295",
+  "name": "Marathon Petroleum Corp",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm",
+   "filed": "2026-03-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
+   "filed": "2026-02-26",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Aircraft time sharing agreements",
+   "related_person": "Maryann T. Mannen and Shawn M. Hennigan",
+   "source": "S15",
+   "amount_note": "no specific dollar amount stated",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm#:~:text=Additionally%2C%20we%20entered%20into%20aircraft%20time%20sharing",
+   "recipient_revenue_source": "Marathon Petroleum Corp (MPC, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 132699000000.0,
+   "recipient_label": "Marathon Petroleum Corp",
+   "revenue_is_floor": false,
+   "source_label": "MPC DEF 14A 2026 \u00b6411"
+  },
+  {
+   "amount_usd": 1572000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,572,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 2653980000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $2,653,980,000 (recipient: Marathon Petroleum Corp, revenue $132,699,000,000). $1,572,000,000 is 1.18% of the recipient's revenue."
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Sales to related party equity affiliates",
+   "related_person": "certain equity affiliates",
+   "source": "S32",
+   "amount_note": "$1,572 million in 2025, $1,053 million in 2024, and $915 million in 2013 [2023]",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm#:~:text=Sales%20to%20related%20parties%20%24%201%2C572%20%24",
+   "recipient_revenue_source": "Marathon Petroleum Corp (MPC, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 132699000000.0,
+   "recipient_label": "Marathon Petroleum Corp",
+   "revenue_is_floor": false,
+   "source_label": "MPC 10-K 2026 \u00b6737"
+  },
+  {
+   "amount_usd": 2891000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,891,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$2,891,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of equity affiliates (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Purchases from related party equity affiliates",
+   "related_person": "certain equity affiliates",
+   "source": "S32",
+   "amount_note": "$2,891 million in 2025, $2,437 million in 2024, and $1,818 million in 2023",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm#:~:text=Sales%20to%20related%20parties%20%24%201%2C572%20%24",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "equity affiliates",
+   "revenue_is_floor": false,
+   "source_label": "MPC 10-K 2026 \u00b6737"
+  },
+  {
+   "amount_usd": 680000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$680,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Raymond L. Aydt consulting agreement",
+   "related_person": "Raymond L. Aydt, former EVP Refining",
+   "source": "S30",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm#:~:text=Mr.%20Aydt%2C%20our%20former%20Executive%20Vice%20President",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Raymond L. Aydt",
+   "revenue_is_floor": false,
+   "source_label": "MPC DEF 14A 2026 \u00b6626"
+  },
+  {
+   "amount_usd": 194441.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$194,441 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Nate Aydt employment",
+   "related_person": "Nate Aydt, son of Raymond L. Aydt (former EVP Refining)",
+   "source": "S28",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm#:~:text=Two%20sons%20of%20Mr.%20Aydt%20are%20employed",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Nate Aydt",
+   "revenue_is_floor": false,
+   "source_label": "MPC DEF 14A 2026 \u00b6627"
+  },
+  {
+   "amount_usd": 163096.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$163,096 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Justin Aydt employment",
+   "related_person": "Justin Aydt, son of Raymond L. Aydt (former EVP Refining)",
+   "source": "S28",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm#:~:text=Two%20sons%20of%20Mr.%20Aydt%20are%20employed",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Justin Aydt",
+   "revenue_is_floor": false,
+   "source_label": "MPC DEF 14A 2026 \u00b6627"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "MPC",
+   "transaction": "Hennigan aircraft agreement",
+   "related_person": "Brian M. Hennigan (former Executive Chairman Michael J. Hennigan)",
+   "source": "S16",
+   "amount_note": "no specific dollar amount stated",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm#:~:text=We%20entered%20into%20aircraft%20time%20sharing%20agreements",
+   "recipient_revenue_source": "Marathon Petroleum Corp (MPC, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 132699000000.0,
+   "recipient_label": "Marathon Petroleum Corp",
+   "revenue_is_floor": false,
+   "source_label": "MPC DEF 14A 2026 \u00b6625"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the director independence discussion in the latest proxy (DEF 14A), including any relationships considered (such as payments to or from directors' other companies, charities, law firms) and the specific amounts or percentages disclosed. Please provide citations.",
+   "text": "- The Board considers a director independent if he or she meets the independence standards in Marathon Petroleum Corp.'s Corporate Governance Principles, has no material relationship with the company other than as a director, and satisfies the independence requirements of the NYSE and applicable SEC rules [S1].\n- In determining independence, the Board considers all relevant facts and circumstances, including transactions between MPC and the director, immediate family members, or affiliated organizations, board service at companies with which MPC conducts business, the frequency and dollar amounts of such transactions, and whether transactions are at arm\u2019s length in the ordinary course of business [S2, S3].\n- The Board specifically considered ordinary course business transactions with Clean Harbors, Inc. (with respect to Edward G. Galante), Constellation Energy Corporation (with respect to Ms. Paterson), and GE Vernova and HP Inc. (each with respect to Ms. Rucker), concluding that these transactions did not affect any director's independence [S4].\n- Specific dollar amounts or percentages for these ordinary course business transactions were not disclosed in the discussion [S4].\n- Based on these criteria and considerations, the Board determined that directors Mr. Alkhayyal, Mr. Bayh, Mr. Campbell, Mr. Cohen, Ms. Ellison-Taylor, Ms. Paterson, Ms. Rucker, Mr. Semple, Dr. Stice, Mr. Surma, and retired directors Charles E. Bunch, Edward G. Galante, and Susan Tomasky are independent [S5, S6].\n- Ms. Mannen (Chairman, President and CEO) and former Executive Chairman Michael J. Hennigan were determined not to be independent [S6]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and describe any related party transactions disclosed in the related party note in the financial statements or in Item 13 of the latest 10-K. Please provide citations.",
+   "text": "- Note 7 (Related Party Transactions) in the 2025 Form 10-K discloses transactions with related parties consisting primarily of equity affiliates [S10, S32].\n- Sales to related parties (including refined product sales and renewable feedstock sales to certain equity affiliates) were $1,572 million in 2025, $1,053 million in 2024, and $915 million in 2023 [S32].\n- Purchases from related parties (including utilities, transportation services, renewable diesel from certain equity affiliates, and ethanol purchased from TAMH prior to the sale of MPC's interest on July 31, 2025) were $2,891 million in 2025, $2,437 million in 2024, and $1,818 million in 2023 [S9, S32].\n- Item 13 incorporates by reference the related party transactions information from the Proxy Statement [S7]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the parties, relationships, descriptions, amounts, and years. Please provide citations.",
+   "text": "- **Consulting Agreement with former EVP Refining Mr. Aydt**: Marathon Petroleum Corp entered into a Consulting Agreement with Mr. Aydt following his retirement effective September 2, 2025, under which he provided transition support as an independent contractor through December 31, 2025, for monthly consulting fees of $170,000 plus reasonable expense reimbursement, with total payments for fiscal year 2025 equaling $680,000. [S30]\n- **Employment of Nate Aydt**: Nate Aydt, son of former Executive Vice President Refining Mr. Aydt, has been employed by a subsidiary of the company as a Trader in the Commercial organization for 12 years (predating Mr. Aydt's appointment as an executive officer), and received aggregate compensation of $194,441 for fiscal year 2025. [S28, S29]\n- **Employment of Justin Aydt**: Justin Aydt, son of former Executive Vice President Refining Mr. Aydt, has been employed by a subsidiary of the company as a Lead Materials Management Advisor in the Supply Chain organization for 16 years (predating Mr. Aydt's appointment as an executive officer), and received aggregate compensation of $163,096 for fiscal year 2025. [S28, S29]\n- **Aircraft Time Sharing Agreement with Maryann T. Mannen**: Effective August 14, 2024, the company entered into an aircraft time sharing agreement with Ms. Mannen pursuant to which she may elect to use company aircraft for transportation and personal use on a time sharing basis and may elect to pay the company for such personal use. [S16]\n- **Aircraft Time Sharing Agreement with Brian M. Hennigan**: Effective August 14, 2024, the company entered into an aircraft time sharing agreement with Mr. Hennigan pursuant to which he could elect to use company aircraft for transportation and personal use on a time sharing basis; this agreement is no longer in effect due to his retirement effective January 1, 2026. [S16]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Get the full text of the Related Person Transactions section of the latest proxy (DEF 14A), specifically verifying the aircraft agreements (including the exact names of the parties and any amounts paid), any other transactions, and names of any equity affiliates in Note 7 of the 10-K with transaction amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Provide the exact text or detailed breakdown of Note 7 (Related Party Transactions) in the 2025 Form 10-K, including any names of specific related parties (such as equity affiliates) and the respective transaction amounts.",
+   "text": "- Note 7 (Related Party Transactions) in the 2025 Form 10-K discloses transactions with related parties (consisting of certain equity affiliates) as follows [S10], [S32].\n- Sales to related parties were $1,572 million in 2025, $1,053 million in 2024, and $915 million in 2013 (referred to as 2023 in context) [S37]. *Note: the filing tables report these for three successive years.* Specifically, sales to related parties, included in sales and other operating revenues, consist primarily of refined product sales and renewable feedstock sales to certain equity affiliates [S32].\n- Purchases from related parties were $2,891 million in 2025, $2,437 million in 2024, and $1,818 million in 2023 [S32]. Purchases from related parties are included in cost of revenues and relate to obtaining utilities, transportation services, and purchasing renewable diesel from certain equity affiliates [S9].\n- MPC also purchased ethanol from TAMH, an equity affiliate, until July 31, 2025, when MPC sold its interest in TAMH, after which TAMH ceased to be a related party [S9]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 48,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 35859,
+   "output_tokens": 8274
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 40,
+   "input_tokens": 201602,
+   "output_tokens": 4540
+  }
+ },
+ "seconds": 56.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:37Z"
+}

@@ -1,0 +1,58 @@
+{
+ "ticker": "STX",
+ "company": {
+  "ticker": "STX",
+  "cik": "1137789",
+  "name": "Seagate Technology Holdings plc",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000207/stx-20260908.htm",
+   "filed": "2026-09-08",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000159/stx-20260703.htm",
+   "filed": "2026-08-04",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), with the people, relationship, what, amount, and year. Read the entire related person transactions section.",
+   "text": "- Not found: The proxy statement's \"Certain Relationships and Related Transactions\" section describes the company's written policy for the review and approval of related person transactions, but discloses no specific related person transactions for the covered fiscal year [S7]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K (Item 13 and the related party note in the financial statements). List all related party transactions disclosed, including amounts and relationships.",
+   "text": "- The Company's Item 13 disclosures in the 10-K incorporate by reference the information from the Proxy Statement under the heading \"Certain Relationships and Related Party and Other Transactions\" [S1].\n- The Proxy Statement sets forth the Company's written policy for the review and approval of transactions with related persons, requiring review by the Nominating and Corporate Governance Committee for any transaction exceeding $120,000 involving directors, executive officers, 5% shareholders, and their immediate family members [S7].\n- The Notes to the Parent Company Financial Statements in the Proxy Statement state that the Company availed itself of the exemption provided in FRS 102, Related Party Disclosures, which exempts disclosure of transactions entered into between two or more members of a group provided any subsidiary undertaking party to the transaction is wholly owned by a member of that group [S8].\n- Not found: The 10-K and Proxy Statement disclose no specific material related party transactions or individual related party disclosures beyond the general policy, governance frameworks, and group exemptions [S1, S7, S8]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy statement (DEF 14A). List all relationships the board considered, including payments to or from directors' other companies, charities, law firms, etc., along with any amounts or percentages mentioned.",
+   "text": "- The Board determined that all directors and Director Nominees, except William D. Mosley (CEO), are independent under Nasdaq listing rules and the Company\u2019s Corporate Governance Guidelines [S13].\n- When assessing director independence, the Board considers commercial, charitable, and employment transactions, affiliations, and relationships known to the Board (including those identified through annual director questionnaires) between the Company and entities with which directors or their immediate family members are or have been affiliated [S13].\n- In considering such transactions, the Board determines whether they are in the ordinary course of business, fair to the Company, and on terms no less favorable than terms generally available to an unaffiliated third party under similar circumstances [S13].\n- Under the Company\u2019s written related person transactions policy, transactions involving a related person where the amount involved exceeds $120,000 must be reported and reviewed by the Nominating and Corporate Governance Committee [S7].\n- The Board has delegated authority to the Chairperson of the Nominating and Corporate Governance Committee to review and approve or ratify related person transactions where the expected aggregate amount is less than $1 million [S10].\n- Not found: The proxy statement does not list any specific individual relationships, commercial transactions, charitable contributions, or payments to or from directors' other companies, law firms, or other entities considered by the board during its independence review."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 24,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4773,
+   "output_tokens": 452
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 122120,
+   "output_tokens": 2339
+  }
+ },
+ "seconds": 15.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:23Z"
+}

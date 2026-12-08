@@ -1,0 +1,92 @@
+{
+ "ticker": "PGR",
+ "company": {
+  "ticker": "PGR",
+  "cik": "80661",
+  "name": "PROGRESSIVE CORP/OH/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm",
+   "filed": "2026-03-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000086/pgr-20251231.htm",
+   "filed": "2026-03-02",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 138000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$138,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PGR",
+   "transaction": "Timothy J. Barrett employment",
+   "related_person": "Timothy J. Barrett, brother-in-law of Steven A. Broz, Chief Information Officer",
+   "source": "S9",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm#:~:text=Timothy%20J.%20Barrett%2C%20the%20brother%2Din%2Dlaw%20of%20Steven",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Timothy J. Barrett",
+   "revenue_is_floor": false,
+   "source_label": "PGR DEF 14A 2026 \u00b6182"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names of the related persons, their relationships to the company, the description of the transaction or relationship, the amounts involved, and the year/period. Read the entire related person transaction section.",
+   "text": "* Timothy J. Barrett, the brother-in-law of Steven A. Broz, our Chief Information Officer, worked in our Claims organization. Mr. Barrett's total compensation for 2025 was approximately $138,000, and he participated in the company's health and welfare benefit plans. [S9]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy statement (DEF 14A), including any relationships, payments, or transactions the board considered (such as payments to or from directors' other companies, charities, law firms, etc.) and any specific amounts or percentages mentioned.",
+   "text": "- The Board considered the independence of each Board member under New York Stock Exchange (NYSE) listing standards and reviewed each individual's current employment situation and other relationships, including certain transactions that took place in 2025 or were expected in 2026 between Progressive and affiliated companies [S1].\n- In determining director independence, the Board specifically considered ordinary course transactions involving reinsurance; director\u2019s and officer\u2019s insurance; cybersecurity and privacy liability insurance; claims resolution and administration; agency commissions and administration; employee benefits and administration; data and software services; and background checks for potential employees, among others [S1].\n- Based on its review, the Board determined that each director is independent under NYSE listing standards, with the exception of Mrs. Griffith, who serves as an executive officer of the company [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 in the latest 10-K. Describe any related party transactions, agreements, or balances disclosed, including the parties involved, the nature of the transactions, and the amounts.",
+   "text": "- During 2025, Timothy J. Barrett, the brother-in-law of Steven A. Broz (Chief Information Officer), was employed by the company in its Claims organization, with total compensation for 2025 of approximately $138,000 plus participation in health and welfare benefit plans [S9].\n- Mr. Broz had no role in Mr. Barrett\u2019s hiring, supervision, or compensation, which was established in accordance with the company's standard practices for employees with comparable qualifications, responsibilities, and similar positions [S9].\n- Item 13 of the latest 10-K incorporates by reference the information on related transactions and director independence from the company's proxy statement [S12].\n- Not found: The 10-K financial statements do not disclose any separate related party notes or reportable related party transactions."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 20,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8154,
+   "output_tokens": 1528
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 18,
+   "input_tokens": 81134,
+   "output_tokens": 1692
+  }
+ },
+ "seconds": 17.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:14:48Z"
+}

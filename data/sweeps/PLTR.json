@@ -1,0 +1,267 @@
+{
+ "ticker": "PLTR",
+ "company": {
+  "ticker": "PLTR",
+  "cik": "1321655",
+  "name": "Palantir Technologies Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm",
+   "filed": "2026-04-24",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+   "filed": "2026-02-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 17660000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$17,660,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 223772300.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $223,772,300 (recipient: Palantir Technologies Inc., revenue $4,475,446,000). $17,660,000 is 0.39% of the recipient's revenue."
+    }
+   ],
+   "ticker": "PLTR",
+   "transaction": "Commercial products and services payments from Anduril Industries, Inc.",
+   "related_person": "Peter Thiel, director",
+   "source": "S32",
+   "amount_note": "$17.66 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm#:~:text=We%20have%20a%20commercial%20relationship%20with%20each",
+   "recipient_revenue_source": "Palantir Technologies Inc. (PLTR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 4475446000.0,
+   "recipient_label": "Palantir Technologies Inc.",
+   "revenue_is_floor": false,
+   "source_label": "PLTR DEF 14A 2026 \u00b6378"
+  },
+  {
+   "amount_usd": 167782.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$167,782 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 223772300.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $223,772,300 (recipient: Palantir Technologies Inc., revenue $4,475,446,000). $167,782 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "PLTR",
+   "transaction": "Commercial products and services payments from Memoir, Inc. (Chapter)",
+   "related_person": "Peter Thiel, director",
+   "source": "S32",
+   "amount_note": "$167,782",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm#:~:text=We%20have%20a%20commercial%20relationship%20with%20each",
+   "recipient_revenue_source": "Palantir Technologies Inc. (PLTR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 4475446000.0,
+   "recipient_label": "Palantir Technologies Inc.",
+   "revenue_is_floor": false,
+   "source_label": "PLTR DEF 14A 2026 \u00b6378"
+  },
+  {
+   "amount_usd": 40000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$40,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$40,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Anduril Industries, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "PLTR",
+   "transaction": "Investment in Anduril's Series G preferred stock financing",
+   "related_person": "Peter Thiel, director",
+   "source": "S32",
+   "amount_note": "$40 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm#:~:text=We%20have%20a%20commercial%20relationship%20with%20each",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Anduril Industries, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "PLTR DEF 14A 2026 \u00b6378"
+  },
+  {
+   "amount_usd": 358275.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$358,275 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 223772300.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $223,772,300 (recipient: Palantir Technologies Inc., revenue $4,475,446,000). $358,275 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "PLTR",
+   "transaction": "Sale of personal property to CEO Alexander Karp",
+   "related_person": "Alexander Karp, Chief Executive Officer",
+   "source": "S10",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm#:~:text=Since%20January%201%2C%202025%2C%20we%20sold%20items",
+   "recipient_revenue_source": "Palantir Technologies Inc. (PLTR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 4475446000.0,
+   "recipient_label": "Palantir Technologies Inc.",
+   "revenue_is_floor": false,
+   "source_label": "PLTR DEF 14A 2026 \u00b6380"
+  },
+  {
+   "amount_usd": 17200000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$17,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$17,200,000 is above the $200,000 floor, so the test turns on the annual revenue of Alexander Karp (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "PLTR",
+   "transaction": "Expenses related to the use of Executive Aircraft beneficially owned by CEO Alexander Karp",
+   "related_person": "Alexander Karp, Chief Executive Officer",
+   "source": "S1",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm#:~:text=Property%20and%20equipment%2C%20net%20is%20attributed%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Alexander Karp",
+   "revenue_is_floor": false,
+   "source_label": "PLTR 10-K 2026 \u00b6770"
+  },
+  {
+   "amount_usd": 7700000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$7,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$7,700,000 is above the $200,000 floor, so the test turns on the annual revenue of Alexander Karp (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "PLTR",
+   "transaction": "2024 Aircraft arrangement for CEO Alex Karp",
+   "related_person": "Alexander Karp, CEO and Director",
+   "source": "S1",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm#:~:text=Property%20and%20equipment%2C%20net%20is%20attributed%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Alexander Karp",
+   "revenue_is_floor": false,
+   "source_label": "PLTR 10-K 2026 \u00b6770"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the proxy's director independence discussion: describe any relationships the board considered (such as payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board of Directors reviewed the independence of non-employee directors and determined that Messrs. Moore and Woersching and Mses. Schiff and Stat are independent under Nasdaq listing rules [S25].\n- In determining independence, the Board considered current and prior relationships, beneficial ownership, and transactions described in the Certain Relationships and Related Party Transactions section, noting there are no family relationships among directors or executive officers [S13].\n- The Board considered commercial transactions with companies in which director Peter Thiel may be deemed to have a beneficial ownership of more than 10% through related entities, but concluded he does not have a material interest in such transactions [S31].\n- During the year ended December 31, 2025, Palantir received payments of $17.66 million from Anduril Industries, Inc. (where Mr. Thiel may be deemed to share voting, investment, and dispositive power over more than 10% of the stock) for products and services [S32].\n- Palantir invested $40 million in Anduril\u2019s Series G preferred stock financing in 2025, representing less than 1% ownership of Anduril's outstanding preferred and aggregate stock [S32].\n- During the year ended December 31, 2025, Palantir received payments of $167,782 from Memoir, Inc. (d.b.a. Chapter) (where Mr. Thiel may also be deemed to share voting, investment, and dispositive power over more than 10% of the stock) for products and services [S32]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K. Describe any transactions mentioned, with amounts.",
+   "text": "- In Note 14 (Related Party Transactions) of the consolidated financial statements in the 10-K, and in the proxy statement, Palantir disclosed that during the year ended December 31, 2025, the company incurred expenses of $17.2 million (and $7.7 million during the year ended December 31, 2024) related to the use of an executive aircraft beneficially owned by Chief Executive Officer Alexander Karp for business and personal travel [S1, S33].\n- During the year ended December 31, 2025, the company received payments of $17.66 million for products and services from Anduril Industries, Inc., an entity where director Peter Thiel may be deemed to have beneficial ownership of more than 10% of the outstanding shares [S32].\n- During the year ended December 31, 2025, the company invested $40 million in Anduril\u2019s Series G preferred stock financing [S32].\n- During the year ended December 31, 2025, the company received payments of $167,782 for products and services from Memoir, Inc. (d.b.a. Chapter), an entity where director Peter Thiel may be deemed to have beneficial ownership of more than 10% of the outstanding shares [S32].\n- Since January 1, 2025, the company sold items of personal property to CEO Alexander Karp for an aggregate purchase price of $358,275, based on independent fair market value appraisals approved by the Audit Committee [S10].\n- Item 13 of the 10-K incorporates the information required by that item by reference to the proxy statement [S2]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List every transaction in the Certain Relationships and Related Party Transactions section of the latest proxy (DEF 14A), with details and amounts.",
+   "text": "* Commercial arrangements with Anduril Industries, Inc., an entity where director Peter Thiel may be deemed to have beneficial ownership of more than 10% of the outstanding shares: during the year ended December 31, 2025, Palantir received payments of $17.66 million for products and services. [S32]\n* Investment in Anduril Industries, Inc.: during 2025, Palantir invested $40 million in Anduril's Series G preferred stock financing (representing less than 1% ownership of Anduril's preferred and aggregate stock). [S32]\n* Commercial arrangements with Memoir, Inc. (d.b.a. Chapter), an entity where director Peter Thiel may be deemed to have beneficial ownership of more than 10% of the outstanding shares: during the year ended December 31, 2025, Palantir received payments of $167,782 for products and services. [S32]\n* Aircraft arrangement for Chief Executive Officer and director Alex Karp: from January 1, 2025 through December 31, 2025, Palantir incurred expenses of approximately $17.2 million for the use of Mr. Karp's executive aircraft for business travel and security-related personal travel via direct reimbursement or charter agreements with a third-party aviation company. [S33]\n* Sale of personal property to Chief Executive Officer and director Alex Karp: since January 1, 2025, Palantir sold items of personal property to Mr. Karp for an aggregate purchase price of $358,275, based on independent fair market value appraisals and approved by the Audit Committee. [S10]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Does the latest proxy or 10-K mention any family employment or executive/director compensation that was classified as a related-party transaction? Or any other transactions not yet listed?",
+   "text": "- Since January 1, 2025, the company sold items of personal property to Chief Executive Officer Alexander Karp for an aggregate purchase price of $358,275, which was approved by the Audit Committee following independent fair market value appraisals [S10].\n- During the years ended December 31, 2025 and 2024, the company incurred expenses of $17.2 million and $7.7 million, respectively, related to the use of non-commercial aircraft beneficially owned by Chief Executive Officer Alexander Karp for business and personal travel [S1].\n- The latest proxy statement and 10-K do not mention any family employment classified as a related-party transaction, nor any executive or director compensation classified as a related-party transaction outside of standard executive compensation and the related-party transactions noted above."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 47,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 28016,
+   "output_tokens": 3661
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 43,
+   "input_tokens": 231594,
+   "output_tokens": 4876
+  }
+ },
+ "seconds": 50.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:05:28Z"
+}

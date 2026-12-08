@@ -1,0 +1,387 @@
+{
+ "ticker": "SCHW",
+ "company": {
+  "ticker": "SCHW",
+  "cik": "316709",
+  "name": "SCHWAB CHARLES CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm",
+   "filed": "2026-04-06",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/schw-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 2000000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "License Agreement with Mr. Schwab",
+   "related_person": "Mr. Schwab",
+   "source": "S36",
+   "amount_note": "may not exceed $2.0 million per year, adjusted for cost of living",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=No%20cash%20consideration%20is%20to%20be%20paid",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mr. Schwab",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6406"
+  },
+  {
+   "amount_usd": 977000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$977,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 478420000.0,
+     "status": "crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $478,420,000 (recipient: SCHWAB CHARLES CORP, revenue $23,921,000,000). $977,000,000 is 4.08% of the recipient's revenue. Under the Nasdaq test (greater of $200,000 or 5%) the line would be $1,196,050,000, and this deal would not cross it."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Insured Deposit Account Agreement sweep deposits and recordkeeping fees",
+   "related_person": "The Toronto-Dominion Bank, a 5% holder",
+   "source": "S32",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=The%20company%20and%20subsidiaries%20of%20TD%20Bank",
+   "recipient_revenue_source": "SCHWAB CHARLES CORP (SCHW, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 23921000000.0,
+   "recipient_label": "SCHWAB CHARLES CORP",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6401"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Charles Schwab name and likeness license agreement",
+   "related_person": "Charles Schwab, Founder, Co-Chairman, and 5% stockholder",
+   "source": "S36",
+   "amount_note": "No cash consideration is paid while he is employed; Mr. Schwab or his estate will receive 0.3% of consolidated net revenues capped at $2.0 million per year (inflation-adjusted) for 15 years after employment compensation ceases.",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=No%20cash%20consideration%20is%20to%20be%20paid",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Charles Schwab",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6406"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Ordinary course recordkeeping, technology licensing, and fund management arrangements",
+   "related_person": "BlackRock, Inc. and The Vanguard Group, 5% holders",
+   "source": "S25",
+   "amount_note": "No dollar amount disclosed. Ordinary course transactions and arrangements for recordkeeping, administrative, stockholder, educational, data support services, technology licensing, and fund investments.",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=TRANSACTIONS%20WITH%20RELATED%20PERSONS%20affiliates%20and%20Vanguard",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "BlackRock, Inc. and The Vanguard Group",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6409"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Securities lending agreements",
+   "related_person": "The Toronto-Dominion Bank, a 5% holder",
+   "source": "S9",
+   "amount_note": "No dollar amount disclosed. Ordinary-course securities lending agreements.",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=TRANSACTIONS%20WITH%20RELATED%20PERSONS%20In%20addition%2C%20certain",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "TORONTO DOMINION BANK (TD)",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6403"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Transitionary trademark license agreement",
+   "related_person": "The Toronto-Dominion Bank, a 5% holder",
+   "source": "S33",
+   "amount_note": "No dollar amount disclosed. Transitionary trademark license agreement following the Ameritrade acquisition.",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=As%20a%20result%20of%20the%20Ameritrade%20Acquisition%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "TORONTO DOMINION BANK (TD)",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6402"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Registration Rights Agreement with TD Bank",
+   "related_person": "The Toronto-Dominion Bank, a 5% holder",
+   "source": "S31",
+   "amount_note": "No dollar amount disclosed. Registration Rights Agreement.",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=Effective%20as%20of%20the%20closing%20of%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "TORONTO DOMINION BANK (TD)",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6400"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Payments for products and services to technology companies where Marianne C. Brown serves as director",
+   "related_person": "Marianne C. Brown, director",
+   "source": "S2",
+   "amount_note": "No dollar amount disclosed. Payments for products and services to technology companies where director serves as director.",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=In%20addition%20to%20the%20relationships%20outlined%20above",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Technology companies (unspecified)",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b659"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "cannot_determine",
+     "why": "ISS's line for professional services is only $10,000 a year, but the filing does not say how much was paid, so the test needs the actual fees, which only the company and the firm know."
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Payments for consulting services to consulting firm where Arun Sarin serves as director",
+   "related_person": "Arun Sarin, director",
+   "source": "S38",
+   "amount_note": "No dollar amount disclosed. Payments for consulting services to consulting firm where director serves as director.",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=Arun%20Sarin%20serves%20as%20a%20director%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Consulting firm (unspecified)",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b660"
+  },
+  {
+   "amount_usd": 120001.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$120,001 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SCHW",
+   "transaction": "Ordinary course credit transactions",
+   "related_person": "Certain directors, executive officers, and affiliated entities",
+   "source": "S42",
+   "amount_note": "In excess of $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000119312526142826/d930509ddef14a.htm#:~:text=Some%20of%20the%20company%E2%80%99s%20directors%2C%20executive%20officers%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Certain directors, executive officers, and affiliated entities",
+   "revenue_is_floor": false,
+   "source_label": "SCHW DEF 14A 2026 \u00b6410"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- **TD Depository Institutions / TD Bank**: The company and subsidiaries of TD Bank entered into an Insured Deposit Account Agreement under which the company provides recordkeeping and support services and generates approximately $977 million in revenue during fiscal year 2025 [S32].\n- **Mr. Schwab (Charles Schwab)**: Under a license agreement, Mr. Schwab assigned service mark, trademark, and trade name rights to his name and likeness; once all employment compensation ceases, he or his estate will receive 0.3% of aggregate net revenues of the company and unconsolidated licensees (capped at $2.0 million per year adjusted for Bay Area cost of living) for 15 years [S36].\n- **BlackRock and Vanguard**: Disclosed as beneficial owners of more than 5% of common stock; the company engages in ordinary course transactions with them and their affiliates for recordkeeping, administrative, stockholder, educational, and data support services, a wealth management technology license, and mutual fund management fees [S24, S25].\n- **Directors, executive officers, and affiliates**: Certain directors, executive officers, and affiliated entities have or have had transactions with the company's banking and brokerage subsidiaries (such as brokerage services, mortgage loans, revolving lines of credit, or other extensions of credit) involving amounts in excess of $120,000 since the beginning of fiscal year 2025, made in the ordinary course on substantially prevailing market terms [S42]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the proxy's director independence discussion: describe all relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The board considered ordinary course credit transactions (such as mortgage loans, revolving lines of credit, or other extensions of credit) between directors and their affiliates and the company\u2019s banking and brokerage subsidiaries, noting they were made on substantially the same terms as those for comparable transactions with non-related persons and involved no more than normal risk of collectability [S5].\n- The board considered that Marianne C. Brown serves as a director of technology companies to which, or to the parent company of which, the company has made payments for products and services [S2].\n- The board considered that Arun Sarin serves as a director of a consulting firm to which the company has made payments for consulting services [S38].\n- The company's written Policy Regarding Related Party Transactions specifies that notice to and approval by the Audit Committee is not required for charitable contributions to any tax-exempt organization (other than family foundations created by a related person) that do not exceed the greater of $1 million or 2% of the organization's revenues [S8].\n- Not found: Specific monetary amounts or exact percentage figures for the technology company payments, consulting firm payments, or charitable contributions considered by the board in its director independence and related relationships evaluation."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K: find the related party note in the financial statements and Item 13. Summarize all transactions, amounts, and relationships disclosed.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the latest 10-K: find the related party note in the financial statements (Note 23 or similar) and Item 13 (incorporating the proxy or listing related party transactions). Summarize all transactions, amounts, and relationships disclosed.",
+   "text": "- **Item 13 and Proxy Disclosures:** Item 13 of the 10-K incorporates by reference the information on related party transactions from the proxy statement (DEF 14A), which states that the information required is furnished under captions such as \"Transactions With Related Persons\" and \"Director Independence\" [S18].\n- **Credit Transactions with Directors:** Certain directors and entities affiliated with them have ordinary-course credit transactions (such as mortgage loans, revolving lines of credit, or other extensions of credit) with Schwab's banking and brokerage subsidiaries, made on substantially the same terms as prevailing comparable transactions [S5].\n- **TD Bank Insured Deposit Account (IDA) Agreement:** Under a Second Amended and Restated Insured Deposit Account Agreement, Schwab provides recordkeeping and support services to TD Depository Institutions for off-balance-sheet client cash sweep deposit accounts, generating approximately $977 million in revenue during fiscal year 2025 [S32].\n- **TD Bank Securities Lending Agreements:** Certain brokerage subsidiaries of Schwab have ordinary-course securities lending agreements with subsidiaries of TD Bank on substantially normal terms [S9].\n- **TD Bank Registration Rights & Trademark License:** Schwab, Mr. Schwab, certain other stockholders, and TD Bank are party to a Registration Rights Agreement [S31], and Schwab utilizes a transitionary trademark license agreement following the Ameritrade acquisition [S33].\n- **Charles Schwab Name and Likeness License Agreement:** Under an assignment and license agreement with Mr. Schwab, no cash consideration is paid while he is employed or receiving compensation under an employment agreement [S36]. Upon cessation of such compensation, Mr. Schwab or his estate will receive 0.3% of consolidated net revenues (capped at $2.0 million per year, inflation-adjusted from 1987) for 15 years [S36].\n- **BlackRock and Vanguard 5% Beneficial Ownership Arrangements:** BlackRock and Vanguard each beneficially owned more than 5% of Schwab's common stock [S24]. Schwab engages in ordinary-course transactions with them and their affiliates for recordkeeping, administrative, stockholder, educational, data support services, and portfolio management technology licensing, and invests in their funds while paying management fees on an arm's-length basis [S25].\n- **Financial Statement Notes:** The 10-K notes do not include a separate standalone \"Related Party\" footnote, but discuss variable interest entities (VIEs) under consolidation principles noting no required consolidations of VIEs [S13]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "List every transaction in the 'Transactions With Related Persons and Certain Control Persons' section of the latest proxy. Specify the name, relationship, transaction details, and amounts for each.",
+   "text": "- **TD Bank (5% stockholder / former parent of Ameritrade) / TD Depository Institutions**: Under the Second Amended and Restated Insured Deposit Account Agreement dated May 4, 2023, cash held in eligible brokerage client accounts is swept to deposit accounts at TD Depository Institutions, and Schwab provides recordkeeping and support services for an aggregate monthly fee; during 2025, Schwab generated approximately **$977 million** in revenue under this agreement [S32].\n- **Mr. Schwab (Founder, Co-Chairman, and 5% stockholder)**: Under a registration rights agreement dated October 6, 2020 (entered into with Schwab, certain other stockholders, and TD Bank in connection with the Ameritrade acquisition), Mr. Schwab was granted up to three \"demand\" registration rights in any 12-month period, customary \"piggyback\" registration rights, and indemnification against certain liabilities under the Securities Act of 1933 [S31].\n- **Mr. Schwab (Founder, Co-Chairman, and 5% stockholder)**: Under an assignment and license agreement originally approved in July 1987, Mr. Schwab assigned all service mark, trademark, and trade name rights to his name and likeness to the company, retaining perpetual, exclusive rights for non-financial services activities and certain post-employment uses; no cash consideration is paid while he is employed or receiving compensation under an employment agreement, but beginning when all such compensation ceases and continuing for 15 years, Mr. Schwab or his estate will receive **0.3% of the aggregate net revenues** of the company and unconsolidated assignees/licensees using the name/likeness, up to a maximum of **$2.0 million per year** (adjusted for San Francisco Bay Area cost of living from May 1987) [S36].\n- **BlackRock and Vanguard (5% stockholders)**: Schwab and its affiliates engaged in ordinary course transactions and arrangements with BlackRock and Vanguard and their affiliates, including recordkeeping, administrative, stockholder, educational, and data support services, a license to use BlackRock's portfolio management and wealth management technology platform, and ordinary course investments in BlackRock and Vanguard funds with related management fees, negotiated on an arm\u2019s-length basis [S24, S25]."
+  }
+ ],
+ "verdict": "material",
+ "researchers": 5,
+ "tool_calls": 54,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 16,
+   "input_tokens": 114210,
+   "output_tokens": 7130
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 41,
+   "input_tokens": 227577,
+   "output_tokens": 4622
+  }
+ },
+ "seconds": 73.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:13:45Z"
+}

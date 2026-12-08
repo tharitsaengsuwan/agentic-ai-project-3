@@ -1,0 +1,63 @@
+{
+ "ticker": "CEG",
+ "company": {
+  "ticker": "CEG",
+  "cik": "1868275",
+  "name": "Constellation Energy Corp",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000155278126000140/e26004_ceg-def14a.htm",
+   "filed": "2026-03-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names of the related persons, their relationship to the company, the nature of the transaction, the amount involved, and the year. Read the entire related person transactions section.",
+   "text": "- According to Constellation Energy Corporation's latest proxy statement (DEF 14A), there were no related person transactions identified in fiscal year 2025. [S1]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K (including financial statement notes on related parties and Item 13) and list all related party transactions, including the parties involved, relationship, nature, and amounts. Skip transactions that only involve equity-method investees or joint ventures unless a related person (insider) has an interest.",
+   "text": "- According to Constellation Energy Corp's latest DEF 14A proxy statement (incorporated by reference into Item 13 of the 2025 Form 10-K), there were no related person transactions identified in fiscal year 2025 [S1], [S2].\n- The Corporate Governance Committee reviews any proposed, existing, or completed transactions in which the amount involved exceeds $120,000 and in which any related person (directors, executive officers, immediate family members, and 5% or greater shareholders) has a direct or indirect material interest [S1]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy statement (DEF 14A). List all relationships, transactions, or arrangements considered by the board in determining director independence, including any payments to or from directors' other companies, charities, or law firms, and the specific amounts or percentages of revenue/payments given.",
+   "text": "- The Board incorporated Nasdaq and SEC independence standards into the company's independence standards contained in its Corporate Governance Principles [S20].\n- The Board affirmatively determined that none of the non-employee directors who served on the Board in 2025, nor any of the nominees for election, has a material relationship with the company [S20].\n- The Board affirmatively determined that each non-employee director is independent according to the independence standards in the Corporate Governance Principles [S20].\n- The Board determined that all members of the Audit & Risk Committee are independent within the definitions of both Nasdaq listing standards and SEC standards for audit committee members [S22].\n- Each member of the Audit & Risk Committee did not accept directly or indirectly any consulting, advisory, or other compensatory fee from the company or any of its subsidiaries, and was not an affiliated person of the company or any of its subsidiaries [S22].\n- The Board determined that all members of the Compensation Committee are independent within the definitions of both Nasdaq listing standards and SEC standards for compensation committee members [S24].\n- Each member of the Compensation Committee has no material relationship to the company which would impair such director's ability to be independent from management, and was not an affiliated person of the company or any of its subsidiaries [S24].\n- No director has a familial relationship to any other director, nominee for director, or executive officer [S43].\n- There were no related person transactions identified in 2025 under the company's Related Person Transactions Policy (which reviews transactions exceeding $120,000 involving related persons) [S1]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Check the latest proxy (DEF 14A) and 10-K of Constellation Energy (CEG) for any mention of charitable contributions, transactions with other companies where directors are employees/officers, or other transactions even if below the threshold or not deemed material.",
+   "text": "* The proxy statement discloses that there were no related person transactions identified in fiscal year 2025. [S1]\n* The board of directors determined that none of the non-employee directors who served in 2025 or nominees for election have a material relationship with the company, and that each non-employee director is independent under the Corporate Governance Principles and Nasdaq/SEC standards. [S20]\n* The company noted in its disclosures that personal benefits provided to named executive officers include matching charitable contributions. [S47]\n* In 2025, the company donated approximately $24.5 million to charitable causes, which included $5.6 million from employee contributions. [S48]\n* Item 13 of the 10-K refers to the proxy statement for information regarding related transactions and director independence. [S2]"
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 25,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8358,
+   "output_tokens": 1207
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 24,
+   "input_tokens": 104674,
+   "output_tokens": 2329
+  }
+ },
+ "seconds": 23.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:35:24Z"
+}

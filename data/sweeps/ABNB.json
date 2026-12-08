@@ -1,0 +1,156 @@
+{
+ "ticker": "ABNB",
+ "company": {
+  "ticker": "ABNB",
+  "cik": "1559720",
+  "name": "Airbnb, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm",
+   "filed": "2026-04-24",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm",
+   "filed": "2026-02-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "ABNB",
+   "transaction": "Employment of Alison Jordan",
+   "related_person": "Alison Jordan, daughter of director Jeffrey Jordan",
+   "source": "S18",
+   "amount_note": "Not disclosed",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm#:~:text=Alison%20Jordan%2C%20the%20daughter%20of%20Jeffrey%20Jordan%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Alison Jordan",
+   "revenue_is_floor": false,
+   "source_label": "ABNB DEF 14A 2026 \u00b6434"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "ABNB",
+   "transaction": "Amended and Restated Investors\u2019 Rights Agreement",
+   "related_person": "Certain holders of capital stock, including founders and 5% holders",
+   "source": "S16",
+   "amount_note": "Not disclosed",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm#:~:text=We%20are%20party%20to%20an%20Amended%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Certain holders of capital stock",
+   "revenue_is_floor": false,
+   "source_label": "ABNB DEF 14A 2026 \u00b6432"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "ABNB",
+   "transaction": "Director and officer indemnification agreements",
+   "related_person": "Current directors and officers",
+   "source": "S17",
+   "amount_note": "Not disclosed",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm#:~:text=We%20have%20entered%20into%20indemnification%20agreements%20with",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Current directors and officers",
+   "revenue_is_floor": false,
+   "source_label": "ABNB DEF 14A 2026 \u00b6433"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and disclosures in the latest 10-K, specifically looking at the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- The DEF 14A proxy statement discloses that since January 1, 2025, there have been no transactions to which Airbnb, Inc. was or is to be a participant in which the amount involved exceeded or will exceed $120,000, and in which any director, executive officer, greater-than-5% stockholder, or immediate family member of the foregoing persons had or will have a direct or indirect material interest (other than compensation and other arrangements described under executive compensation sections) [S2].\n- The latest 10-K financial statements do not report any separate related party note or material related party transactions.\n- Not found: Specific related party transactions meeting the Item 404 disclosure threshold in either the 10-K financial statement notes or Item 13 / proxy statement disclosures."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy statement (DEF 14A). List any relationships, payments, or transactions considered by the board (such as payments to/from directors' other employers, companies, charities, or law firms) along with any disclosed amounts or percentages.",
+   "text": "- The board of directors reviewed each director's background, employment, and affiliations, determining that Messrs. Chenault, Jordan, Lin, and Manyika, and Mses. Ahrendts and Ahuja qualify as independent directors under Nasdaq Listing Rules [S1].\n- Messrs. Blecharczyk, Chesky, and Gebbia are not considered independent directors [S1].\n- Alison Jordan, the daughter of director Jeffrey Jordan, has been employed by the company since July 2017 and has served as a Senior Partnerships Manager since February 2025; her compensation and equity awards were based on external market practice and internal pay equity for similar positions, and no dollar amount or range of compensation was disclosed [S18]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationship, the nature of the transaction, the amount, and the year or period.",
+   "text": "- Alison Jordan, the daughter of Airbnb board director Jeffrey Jordan, has been employed by Airbnb since July 2017. She served as a Strategic Partnerships Coordinator from July 2017 to May 2020, as a Policy Program and Partnerships Manager from May 2020 to February 2025, and as a Senior Partnerships Manager starting in February 2025. Her compensation and equity awards were based on external market practice and internal pay equity relative to non-related employees in similar positions. [S18]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy statement for the 'Related Person Transactions' or 'Certain Relationships and Related Transactions' section. Provide the exact text about Alison Jordan's compensation, and list any other related person transactions (such as hosting, aircraft use, or other agreements) described in that section. Check the time period covered (e.g., since January 1, 2023 or January 1, 2024).",
+   "text": "* The proxy statement's \"Certain Relationships and Related Party Transactions\" section covers transactions since January 1, 2025 and any currently proposed transactions involving amounts exceeding $120,000 [S2].\n* Alison Jordan, the daughter of director Jeffrey Jordan, has served as a Strategic Partnerships Coordinator (July 2017 to May 2020), Policy Program and Partnerships Manager (May 2020 to February 2025), and Senior Partnerships Manager (since February 2025) [S18].\n* The proxy states regarding Alison Jordan's compensation: \"Ms. Jordan\u2019s compensation was based on reference to external market practice of similar positions or internal pay equity when compared to the compensation paid to employees in similar positions who were not related to our director, Mr. Jordan. Ms. Jordan\u2019s equity awards were granted on the same general terms and conditions as applicable to employees in similar positions who were not related to our director, Mr. Jordan. Mr. Jordan plays no personal role in determining his daughter\u2019s compensation or reviewing his daughter\u2019s performance. Mr. Jordan does not receive a direct or indirect benefit from his daughter\u2019s position with us.\" [S18].\n* The section also describes the Amended and Restated Investors\u2019 Rights Agreement dated April 17, 2020, granting certain registration rights to certain holders of capital stock [S16].\n* The section describes standard indemnification agreements entered into with each of the company's current directors and officers [S17]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "What is the filing date of the latest proxy statement (DEF 14A) for Airbnb? What is the period of related person transactions discussed (e.g., 'since January 1, 2023' or 'since January 1, 2024')? Are there any transactions with founders (Brian Chesky, Nathan Blecharczyk, Joe Gebbia) like travel, housing, aircraft, or other transactions mentioned in the related party section or director independence section?",
+   "text": "- The latest proxy statement (DEF 14A) for Airbnb was filed on April 24, 2026. [S2]\n- The period of related person transactions discussed in the proxy statement is since January 1, 2025. [S2]\n- There are no transactions with founders (Brian Chesky, Nathan Blecharczyk, Joe Gebbia) like travel, housing, aircraft, or other transactions mentioned in the related party section or director independence section. [S1], [S2]"
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 9,
+   "input_tokens": 32722,
+   "output_tokens": 3562
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 147640,
+   "output_tokens": 3099
+  }
+ },
+ "seconds": 39.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:18:55Z"
+}

@@ -1,0 +1,229 @@
+{
+ "ticker": "BKNG",
+ "company": {
+  "ticker": "BKNG",
+  "cik": "1075531",
+  "name": "Booking Holdings Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm",
+   "filed": "2026-04-21",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm",
+   "filed": "2026-02-18",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BKNG",
+   "transaction": "Purchased computer equipment from CDW Corporation",
+   "related_person": "director Ms. Grier",
+   "source": "S15",
+   "amount_note": "amount not specified",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm#:~:text=In%20particular%3A%20l%20Ms.%20Grier%20serves%20as",
+   "recipient_revenue_source": "CDW Corp (CDW, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 22424100000.0,
+   "recipient_label": "CDW Corp (CDW)",
+   "revenue_is_floor": false,
+   "source_label": "BKNG DEF 14A 2026 \u00b6193"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BKNG",
+   "transaction": "Received accommodation distribution payments from Nuitee Travel Ltd.",
+   "related_person": "director Mr. Mylod",
+   "source": "S24",
+   "amount_note": "amount not specified",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm#:~:text=l%20Mr.%20Mylod%20serves%20as%20a%20director",
+   "recipient_revenue_source": "Booking Holdings Inc. (BKNG, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26917000000.0,
+   "recipient_label": "Booking Holdings Inc.",
+   "revenue_is_floor": false,
+   "source_label": "BKNG DEF 14A 2026 \u00b6194"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BKNG",
+   "transaction": "Purchased software licenses and design tools from Figma",
+   "related_person": "director Ms. Radakovich",
+   "source": "S16",
+   "amount_note": "amount not specified",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm#:~:text=l%20Mr.%20Read%20serves%20as%20chair%20of",
+   "recipient_revenue_source": "Figma, Inc. (FIG, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 1055788000.0,
+   "recipient_label": "Figma, Inc. (FIG)",
+   "revenue_is_floor": false,
+   "source_label": "BKNG DEF 14A 2026 \u00b6196"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BKNG",
+   "transaction": "Purchased corporate insurance policies from American International Group, Inc.",
+   "related_person": "director Ms. Wittman",
+   "source": "S14",
+   "amount_note": "amount not specified",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm#:~:text=l%20Ms.%20Wittman%20serves%20as%20director%20of",
+   "recipient_revenue_source": "AMERICAN INTERNATIONAL GROUP, INC. (AIG, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 26775000000.0,
+   "recipient_label": "AMERICAN INTERNATIONAL GROUP, INC. (AIG)",
+   "revenue_is_floor": false,
+   "source_label": "BKNG DEF 14A 2026 \u00b6197"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BKNG",
+   "transaction": "Purchased a license subscription from ServiceNow",
+   "related_person": "director Mr. Quinlan",
+   "source": "S17",
+   "amount_note": "amount not specified",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1075531/000130817926000310/bkng-20260420.htm#:~:text=l%20Mr.%20Quinlan%20serves%20as%20director%20at",
+   "recipient_revenue_source": "ServiceNow, Inc. (NOW, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13278000000.0,
+   "recipient_label": "ServiceNow, Inc. (NOW)",
+   "revenue_is_floor": false,
+   "source_label": "BKNG DEF 14A 2026 \u00b6195"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including who, relationship, transaction details, amount, and year. Please read the entire 'Related Person Transactions' section.",
+   "text": "- The latest proxy statement (DEF 14A) of Booking Holdings Inc. describes the written policy and procedures under which the Audit Committee reviews and approves or ratifies related person transactions involving payments of $120,000 or more, but does not disclose any specific related person transactions for the fiscal year [S8]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy statement (DEF 14A). Identify any relationships the board considered (payments to or from directors' other companies, charities, law firms, etc.) and get the specific amounts or percentages mentioned.",
+   "text": "- For each of 2025 and 2026, the CG Committee and Board determined that each director nominee other than Mr. Fogel is an independent director, having considered ordinary course transactions or relationships between Booking Holdings and certain entities affiliated with directors and concluding they are not material [S13].\n- Ms. Grier serves as a director at AT&T Corporation (from which the company purchased telecommunication services), CDW Corporation (purchased computer equipment), and Zendesk (purchased subscription services) [S15].\n- Mr. Mylod serves as a director at Evolve Vacation Rentals Network and has invested in Nuitee Travel Ltd., each of which paid Booking Holdings for accommodation distribution [S24].\n- Mr. Noski serves as a director at Hewlett Packard Enterprise, from which the company purchased computer products and data center services and which paid Booking Holdings for fixed asset recycling [S24].\n- Mr. Quinlan serves as a director at ServiceNow (purchased a license subscription), Jones Lang LaSalle (paid fees for real estate-related projects), Sonatype (purchased software licenses), and Delinea (purchased software licenses and related services) [S17].\n- Mr. Read serves as chair of the board at EXA Infrastructure, from which the company purchased telecommunication services [S16].\n- Ms. Radakovich serves as a director at Dell Technologies (purchased computer hardware) and Figma (purchased software licenses and design tools) [S16].\n- Ms. Wittman serves as a director of American International Group, Inc. (AIG), from which the company purchases corporate insurance policies through a broker [S14].\n- The Board and CG Committee concluded that all such transactions were conducted on an ordinary course, arm\u2019s-length basis and do not interfere with the exercise of independent judgment by the relevant directors [S14]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party note in the financial statements and Item 13 of the latest Form 10-K. Describe any related party transactions and disclosures made there.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest Form 10-K, and check if any related party transactions are disclosed there. Also verify if the director independence section of the latest proxy (DEF 14A) lists any specific dollar amounts or percentages for any of the directors' relationships (e.g. AT&T, CDW, Zendesk, Evolve, Nuitee, HPE, ServiceNow, JLL, Sonatype, Delinea, EXA, Dell, Figma, AIG).",
+   "text": "- The latest Form 10-K (Item 13) incorporates the required information by reference to the subsequent proxy statement and does not disclose any related-party transactions in the financial statement notes or Part III. [S18]\n- The director independence section of the latest proxy (DEF 14A) lists commercial relationships and ordinary course transactions with entities affiliated with directors (including AT&T Corporation, CDW Corporation, Zendesk, Evolve Vacation Rentals Network, Nuitee Travel Ltd., Hewlett Packard Enterprise, ServiceNow, Jones Lang LaSalle, Sonatype, Delinea, EXA Infrastructure, Dell Technologies, Figma, and American International Group, Inc.), but does not specify any dollar amounts or percentages for these relationships. [S13, S15, S16, S17, S24]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 53,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 19477,
+   "output_tokens": 6363
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 33,
+   "input_tokens": 182208,
+   "output_tokens": 3538
+  }
+ },
+ "seconds": 112.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:05Z"
+}

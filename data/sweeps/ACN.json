@@ -1,0 +1,262 @@
+{
+ "ticker": "ACN",
+ "company": {
+  "ticker": "ACN",
+  "cik": "1467373",
+  "name": "Accenture plc",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm",
+   "filed": "2025-12-12",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
+   "filed": "2026-10-16",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 126000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$126,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ACN",
+   "transaction": "Bill Clifford employment",
+   "related_person": "Bill Clifford, husband of Kate Clifford (chief leadership and human resources officer)",
+   "source": "S42",
+   "amount_note": "approximately $126,000 in total compensation",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm#:~:text=Bill%20Clifford%2C%20the%20husband%20of%20Kate%20Clifford%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ACN DEF 14A 2025 \u00b6222"
+  },
+  {
+   "amount_usd": 231000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$231,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "ACN",
+   "transaction": "Timothy McClure employment",
+   "related_person": "Timothy McClure, brother of KC McClure (former chief financial officer)",
+   "source": "S24",
+   "amount_note": "approximately $231,000 in total compensation",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm#:~:text=Timothy%20McClure%2C%20the%20brother%20of%20KC%20McClure%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ACN DEF 14A 2025 \u00b6223"
+  },
+  {
+   "amount_usd": 167000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$167,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ACN",
+   "transaction": "Vikram Renduchintala employment",
+   "related_person": "Vikram Renduchintala, son of Venkata (Murthy) Renduchintala (member of the Board)",
+   "source": "S22",
+   "amount_note": "approximately $167,000 in total compensation",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm#:~:text=Renduchintala%2C%20a%20member%20of%20our%20Board%2C%20is",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ACN DEF 14A 2025 \u00b6224"
+  },
+  {
+   "amount_usd": 432000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$432,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ACN",
+   "transaction": "Avnish Sharma employment",
+   "related_person": "Avnish Sharma, brother of Manish Sharma (chief strategy and services officer)",
+   "source": "S23",
+   "amount_note": "approximately $432,000 in total compensation",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm#:~:text=Avnish%20Sharma%2C%20the%20brother%20of%20Manish%20Sharma%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ACN DEF 14A 2025 \u00b6225"
+  },
+  {
+   "amount_usd": 127000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$127,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ACN",
+   "transaction": "Casey Walsh employment",
+   "related_person": "Casey Walsh, daughter of John Walsh (chief executive officer\u2014the Americas)",
+   "source": "S21",
+   "amount_note": "approximately $127,000 in total compensation",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm#:~:text=Casey%20Walsh%2C%20the%20daughter%20of%20John%20Walsh%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ACN DEF 14A 2025 \u00b6226"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "ACN",
+   "transaction": "Nason JPMorgan Chase transactions",
+   "related_person": "director Jennifer Nason",
+   "source": "S15",
+   "amount_note": "did not exceed the greater of $1 million or 1% of either Accenture's or JPMorgan Chase's consolidated gross revenues",
+   "relationship_note": "Not advisory work under ISS footnote 7, so tested as a transactional relationship.",
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817925000651/acn-20251210.htm#:~:text=Based%20on%20its%20analysis%2C%20the%20Nominating%2C%20Governance",
+   "recipient_revenue_source": "JPMORGAN CHASE & CO (JPM, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 182447000000.0,
+   "recipient_label": "JPMORGAN CHASE & CO (JPM)",
+   "revenue_is_floor": false,
+   "source_label": "ACN DEF 14A 2025 \u00b6119"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- In Accenture plc\u2019s latest Form 10-K for the fiscal year ended August 31, 2026, Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") states that the information called for by Item 13 will be included in the Corporate Governance section of the definitive proxy statement relating to the 2027 Annual General Meeting of Shareholders [S7].\n- The Form 10-K financial statements do not include a separate related party transactions note because there were no disclosable related party transactions during the covered period [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- In evaluating director independence, the Nominating, Governance & Sustainability Committee and the Board considered commercial, charitable, and employment transactions and relationships between Accenture and directors or entities affiliated with directors or their immediate family members [S13].\n- The Board determined that all current directors and nominees (Jaime Ardila, Martin Bruderm\u00fcller, Alan Jope, Nancy McKinstry, Jennifer Nason, Paula A. Price, Venkata (Murthy) Renduchintala, Arun Sarin, Tracey T. Travis, and Masahiko Uotani) as well as former directors Gilles C. P\u00e9lisson and Beth E. Mooney were independent [S15].\n- For Nancy McKinstry, Jennifer Nason, and Tracey T. Travis, the Board considered that they were employed by organizations that do business with Accenture during fiscal 2025 [S15].\n- The amounts received by Accenture or such organizations in each of the last three fiscal years did not exceed the greater of $1 million or 1% of either Accenture's or the respective organization's consolidated gross revenues [S15].\n- The Board also considered that Masahiko Uotani stepped down as chief executive officer of Shiseido Co. Ltd. in December 2024, prior to his appointment to Accenture's Board at the 2025 Annual Meeting [S15]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "* Bill Clifford, husband of Kate Clifford (Chief Leadership and Human Resources Officer), is employed by Accenture as a sales capture associate manager and earned approximately $126,000 in total compensation during fiscal 2025 [S42].\n* Timothy McClure, brother of KC McClure (Former Chief Financial Officer), is employed by Accenture as a cloud advisory senior manager and earned approximately $231,000 in total compensation during fiscal 2025 [S24].\n* Vikram Renduchintala, son of Venkata (Murthy) Renduchintala (Member of the Board), is employed by Accenture as a technology development specialist and earned approximately $167,000 in total compensation during fiscal 2025 [S22].\n* Avnish Sharma, brother of Manish Sharma (Chief Strategy and Services Officer), is employed by Accenture as a managing director and earned approximately $432,000 in total compensation during fiscal 2025 [S23].\n* Casey Walsh, daughter of John Walsh (Chief Executive Officer\u2014the Americas), is employed by Accenture as a consultant and earned approximately $127,000 in total compensation during fiscal 2025 [S21]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "What are the names of the organizations that Nancy McKinstry, Jennifer Nason, and Tracey T. Travis were employed by during fiscal 2025, as disclosed in the latest proxy, and what is the nature of the board's evaluation of relationships with these organizations?",
+   "text": "- Nancy McKinstry was employed by Wolters Kluwer during fiscal 2025, where she served as chief executive officer and chair of the executive board [S15, S65].\n- Jennifer Nason was employed by JPMorgan Chase & Co. during fiscal 2025, where she served as Global Chair, Investment Banking [S15, S71].\n- Tracey T. Travis was employed by The Est\u00e9e Lauder Companies Inc. (referred to as a former CFO) during fiscal 2025 [S15, S72].\n- In evaluating independence and these relationships during fiscal 2025, the Nominating, Governance & Sustainability Committee and the Board considered that Nancy McKinstry, Jennifer Nason, and Tracey T. Travis were employed by organizations that do business with Accenture [S15].\n- The Board evaluated that the amounts received by Accenture or such other organization in each of the last three fiscal years did not exceed the greater of $1 million or 1% of either Accenture\u2019s or such organization\u2019s consolidated gross revenues [S15]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 41,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 18356,
+   "output_tokens": 5045
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 37,
+   "input_tokens": 200870,
+   "output_tokens": 3667
+  }
+ },
+ "seconds": 83.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:14:01Z"
+}

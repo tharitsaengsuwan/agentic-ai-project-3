@@ -1,0 +1,58 @@
+{
+ "ticker": "V",
+ "company": {
+  "ticker": "V",
+  "cik": "1403161",
+  "name": "VISA INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000130817925000635/v-20251208.htm",
+   "filed": "2025-12-08",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+   "filed": "2026-11-05",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list every related party transaction and relationship disclosed in the latest 10-K, including the financial statement note on related party transactions and Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- The latest 10-K (filed on November 5, 2026) states under Item 13 (Certain Relationships and Related Transactions, and Director Independence) that the information required by this item will be included in the Company's Proxy Statement and incorporates it by reference [S1].\n- The latest DEF 14A proxy statement (filed on December 8, 2025) discloses no specific related person transactions or relationships involving directors, executive officers, or 5% holders under its Certain Relationships and Related Person Transactions section, and only describes the Audit and Risk Committee's written Statement of Policy with respect to Related Person Transactions [S20].\n- Not found: No specific related party transactions or material related party relationships were disclosed in either the financial statement notes of the latest 10-K or Item 13/the proxy statement."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, relationship, description of transaction, amount, and fiscal year. Read the whole related person transactions section.",
+   "text": "- The latest proxy statement (DEF 14A filed on December 8, 2025) outlines the Audit and Risk Committee's written Statement of Policy with respect to Related Person Transactions governing transactions, arrangements, or relationships between Visa Inc. and any related person [S20].\n- The proxy statement's \"Certain Relationships and Related Person Transactions\" section does not disclose any specific related person transactions or relationships exceeding $120,000 involving directors, executive officers, 5% shareholders, or their immediate family members for the covered fiscal year [S20]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list relationships and transactions considered by the board during its director independence discussion in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned.",
+   "text": "- The Board conducted its annual review of director independence in October 2025, taking into account NYSE listing standards and the company's independence guidelines set forth in its Corporate Governance Guidelines [S26].\n- The Board affirmatively determined that each non-employee director (Lloyd A. Carney, Kermit R. Crawford, Francisco Javier Fern\u00e1ndez-Carbajal, Ramon Laguarta, Teri L. List, John F. Lundgren, Denise M. Morrison, Pamela Murphy, William Ready, Linda J. Rendle, and Maynard G. Webb, Jr.) is \"independent\" [S27].\n- The Board utilized categorical standards of director independence describing certain relationships deemed not material when assessing director independence [S15].\n- Not found: The proxy statement does not disclose any specific individual transactions, commercial relationships, law firm payments, or charitable contributions considered by the board during its director independence discussion beyond the application of the general independence guidelines and categorical standards."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 27,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4774,
+   "output_tokens": 957
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 26,
+   "input_tokens": 153929,
+   "output_tokens": 2480
+  }
+ },
+ "seconds": 26.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:03:47Z"
+}

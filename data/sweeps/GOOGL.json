@@ -1,0 +1,201 @@
+{
+ "ticker": "GOOGL",
+ "company": {
+  "ticker": "GOOGL",
+  "cik": "1652044",
+  "name": "Alphabet Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm",
+   "filed": "2026-04-24",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+   "filed": "2026-02-05",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 8430140.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$8,430,140 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 20141800000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $20,141,800,000 (recipient: Alphabet Inc., revenue $402,836,000,000). $8,430,140 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "GOOGL",
+   "transaction": "LTA Research Moffett Airfield hangar license",
+   "related_person": "Sergey Brin, co-founder and significant shareholder",
+   "source": "S62",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm#:~:text=In%20December%202015%2C%20we%20entered%20into%20an",
+   "recipient_revenue_source": "Alphabet Inc. (GOOGL, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 402836000000.0,
+   "recipient_label": "Alphabet Inc.",
+   "revenue_is_floor": false,
+   "source_label": "GOOGL DEF 14A 2026 \u00b6220"
+  },
+  {
+   "amount_usd": 1582762.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,582,762 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,582,762 is above the $200,000 floor, so the test turns on the annual revenue of BCH San Jose LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GOOGL",
+   "transaction": "BCH San Jose hangar license",
+   "related_person": "Larry Page, Sergey Brin, and Eric E. Schmidt, each owning one-third interests",
+   "source": "S42",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm#:~:text=In%20November%202015%2C%20we%20entered%20into%20an",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "BCH San Jose LLC",
+   "revenue_is_floor": false,
+   "source_label": "GOOGL DEF 14A 2026 \u00b6221"
+  },
+  {
+   "amount_usd": 42430000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$42,430,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$42,430,000 is above the $200,000 floor, so the test turns on the annual revenue of certain private companies (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GOOGL",
+   "transaction": "GV and CapitalG investments in private companies co-invested by KPCB funds",
+   "related_person": "L. John Doerr, Chair of KPCB and managing member of certain KPCB funds",
+   "source": "S22",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm#:~:text=and%20CapitalG%20directly%20invested%2C%20or%20committed%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "certain private companies",
+   "revenue_is_floor": false,
+   "source_label": "GOOGL DEF 14A 2026 \u00b6222"
+  },
+  {
+   "amount_usd": 120000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 20141800000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $20,141,800,000 (recipient: Alphabet Inc., revenue $402,836,000,000). $120,000,000 is 0.03% of the recipient's revenue."
+    }
+   ],
+   "ticker": "GOOGL",
+   "transaction": "Waymo LLC funding round",
+   "related_person": "L. John Doerr, Chair of KPCB and managing member of certain KPCB funds",
+   "source": "S28",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm#:~:text=GV%20and%20CapitalG%20also%20participated%20in%20the",
+   "recipient_revenue_source": "Alphabet Inc. (GOOGL, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 402836000000.0,
+   "recipient_label": "Alphabet Inc.",
+   "revenue_is_floor": false,
+   "source_label": "GOOGL DEF 14A 2026 \u00b6223"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, description, and year. Read the whole section.",
+   "text": "- Not found: The company's latest DEF 14A proxy statement and 10-K report disclose no specific, individual related person transactions for the fiscal year, stating generally that any transactions with companies affiliated with directors, executive officers, significant shareholders, or their immediate family members were entered into in the ordinary course of business, conducted on an arm\u2019s-length basis, and do not represent a material interest to such parties [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Extract the proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms, etc.) and the specific amounts or percentages given.",
+   "text": "- The Board determined that each director nominee standing for election is independent, except for Larry Page, Sergey Brin, and Sundar Pichai [S8].\n- In determining director independence, the Board considered all transactions in which Alphabet and any director had any interest, including those discussed under \"Certain Relationships and Related Transactions\" [S8].\n- The company engages from time to time in transactions with other companies affiliated with directors, executive officers, significant shareholders, or immediate family members, which the company believes are in the ordinary course of business, on arm\u2019s-length terms, and do not represent a material interest [S7].\n- From the beginning of 2025 through March 31, 2026, Alphabet paid approximately $1,582,762 to BCH San Jose LLC (BCH) to license a portion of BCH's hangar space at Mineta San Jose International Airport for Google\u2019s corporate aircraft; Larry Page, Sergey Brin, and Eric E. Schmidt each own one-third interests in BCH through affiliated entities [S42].\n- From the beginning of 2025 through March 31, 2026, Google Ventures (GV) and CapitalG directly invested or committed to invest approximately $42,430,000 in certain private companies in which funds affiliated with Kleiner Perkins Caufield & Byers, LLC (KPCB) were co-investors or existing investors; L. John Doerr is the Chair of KPCB and a managing member of certain KPCB funds [S22, S23, S28].\n- GV and CapitalG also participated in a funding round for Waymo LLC in which KPCB funds invested approximately $120,000,000 (with KPCB funds holding less than 0.10% of Waymo LLC shares) [S28]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Extract the related party transactions note in the financial statements and Item 13 of the latest Form 10-K. Identify any transactions, amounts, and relationships mentioned.",
+   "text": "- Item 13 of Form 10-K incorporates by reference the information required by Item 404 of Regulation S-K from Alphabet Inc.'s 2026 Proxy Statement [S1].\n- The 2026 Proxy Statement states that from time to time the company engages in transactions with other companies affiliated with directors, executive officers, significant shareholders, or immediate family members, all of which are believed to be in the ordinary course of business, on an arm\u2019s-length basis, and not representing a material interest [S7].\n- The company discloses no specific individual related party transactions, amounts, or specific counterparties under its Certain Relationships section for the covered period [S7].\n- The consolidated financial statements in Form 10-K do not contain a separate discrete footnote specifically captioned \"Related Party Transactions\" or identifying material related party transactions.\n- Not found: Specific named related party transactions, specific counterparties, and specific dollar amounts for related party transactions in either Item 13 of Form 10-K, the proxy statement's Certain Relationships section, or the notes to the consolidated financial statements."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List all transactions disclosed in the 'Certain Relationships and Related Transactions' section of the latest DEF 14A proxy statement (including use of aircraft, hangar space, investments, family employment, or other transactions). State the names of parties, relationships, amounts, and descriptions.",
+   "text": "* **Parties:** Alphabet Inc. and LTA Research & Exploration LLC (owned by an entity affiliated with Sergey Brin). **Relationship:** Sergey Brin is a significant shareholder and co-founder. **Amount:** Approximately $8,430,140 charged from the beginning of 2025 through March 31, 2026. **Description:** License of a portion of Alphabet's hangar space at Moffett Airfield [S62].\n* **Parties:** Alphabet Inc. and BCH San Jose LLC. **Relationship:** Larry Page, Sergey Brin, and Eric E. Schmidt each own one-third interests in BCH San Jose LLC through their respective affiliated entities. **Amount:** Approximately $1,582,762 paid from the beginning of 2025 through March 31, 2026. **Description:** License of a portion of BCH San Jose LLC's hangar space at the Mineta San Jose International Airport to hold Google's corporate aircraft [S42].\n* **Parties:** Google Ventures (GV) / CapitalG and certain private companies. **Relationship:** L. John Doerr is the Chair of Kleiner Perkins Caufield & Byers, LLC (KPCB) and a managing member of certain KPCB funds that hold more than 10% of the outstanding shares of these private companies and co-invested or were existing investors. **Amount:** An aggregate of approximately $42,430,000 invested or committed from the beginning of 2025 through March 31, 2026. **Description:** GV and CapitalG direct investments in certain private companies where KPCB funds were co-investors or existing investors, alongside ordinary course sales and purchases of products and services [S22].\n* **Parties:** GV, CapitalG, Waymo LLC, and KPCB funds. **Relationship:** L. John Doerr is the Chair of KPCB and a managing member of certain KPCB funds (which hold less than 0.10% of the outstanding shares of Waymo LLC). **Amount:** Approximately $120,000,000 invested by KPCB funds in the recent funding round for Waymo LLC. **Description:** Participation by GV, CapitalG, and KPCB funds in the recent funding round for Waymo LLC [S28]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify any transactions related to family employment, compensation of family members, or other transactions involving immediate family members of directors or executive officers in the latest DEF 14A proxy statement.",
+   "text": "- Alphabet Inc.'s latest DEF 14A proxy statement discloses that from time to time the company engages in certain transactions with other companies affiliated with directors, executive officers, significant shareholders, or their immediate family members, but expresses the belief that all such arrangements were entered into in the ordinary course of business, conducted on an arm\u2019s-length basis, and do not represent a material interest to such parties [S7].\n- Not found: The proxy statement does not identify any specific individual transactions related to family employment, compensation of family members, or other specific transactions involving immediate family members of directors or executive officers."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 47,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 9,
+   "input_tokens": 43607,
+   "output_tokens": 4480
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 41,
+   "input_tokens": 210437,
+   "output_tokens": 4532
+  }
+ },
+ "seconds": 62.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:03:22Z"
+}

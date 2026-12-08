@@ -1,0 +1,135 @@
+{
+ "ticker": "DIS",
+ "company": {
+  "ticker": "DIS",
+  "cik": "1744489",
+  "name": "Walt Disney Co",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm",
+   "filed": "2026-01-22",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+   "filed": "2026-11-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,500,000 is above the $1,000,000 floor, so the test turns on the annual revenue of The Vanguard Group (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DIS",
+   "transaction": "Vanguard mutual funds defined contribution plan fees",
+   "related_person": "The Vanguard Group",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm#:~:text=Each%20of%20the%20investment%20management%20firms%2C%20The",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Vanguard Group",
+   "revenue_is_floor": false,
+   "source_label": "DIS DEF 14A 2026 \u00b6563"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $4,000,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "DIS",
+   "transaction": "BlackRock mutual funds defined contribution plan fees",
+   "related_person": "BlackRock, Inc.",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm#:~:text=Each%20of%20the%20investment%20management%20firms%2C%20The",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "DIS DEF 14A 2026 \u00b6563"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, description of the transaction, annual amount(s), and fiscal year(s).",
+   "text": "* **The Vanguard Group / 5% Shareholder:** Funds managed by affiliates of The Vanguard Group were included as investment options in defined contribution plans offered to Company employees, and Vanguard received fees of approximately $1.5 million in fiscal 2025 based on amounts invested in those funds [S15].\n* **BlackRock, Inc. / 5% Shareholder:** Funds managed by affiliates of BlackRock, Inc. were included as investment options in defined contribution plans offered to Company employees, and BlackRock received fees of approximately $4.0 million in fiscal 2025 based on amounts invested in those funds [S15]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "List all director independence disclosures in the latest proxy statement (DEF 14A), specifically identifying relationships the board considered (such as payments to/from directors' other employers, companies where they serve as directors/officers, charities, law firms, etc.) and any associated amounts or percentages.",
+   "text": "- In making its director independence determinations, the Board considered ordinary course transactions involving the sale of products and services and commercial arrangements between the Company and companies or organizations where a director or an immediate family member is an executive officer, general partner, or significant equity holder [S7].\n- The Board undertook its annual review of Director independence in December 2025 and affirmatively determined that all Directors serving in fiscal 2025 or nominated for election are independent under the Corporate Governance Guidelines, except for Mr. Iger, who is not considered independent due to his employment as a senior executive of the Company [S12].\n- Funds managed by affiliates of 5% shareholders The Vanguard Group and BlackRock were included as investment options in defined contribution plans offered to Company employees, and Vanguard and BlackRock received fees of approximately $1.5 million and $4.0 million, respectively, in fiscal 2025 based on amounts invested [S15]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and describe all related party transactions and disclosures in the latest 10-K, including the related party footnote to the financial statements and Item 13. Identify any amounts or agreements.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search for Item 13 in the latest 10-K of The Walt Disney Company (DIS) and summarize any related party transactions disclosed there or in the related party footnote of the financial statements.",
+   "text": "- Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") in The Walt Disney Company's latest 10-K incorporates information regarding certain related transactions by reference from its forthcoming Proxy Statement [S3].\n- No related party transactions or related party footnotes requiring disclosure under Item 13 are presented directly within the body of the 10-K itself [S3]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement (DEF 14A) of The Walt Disney Company (DIS) for any other related person transactions, including employment of relatives, transactions with directors or officers, or any other disclosures under 'Certain Relationships and Related Transactions'.",
+   "text": "- The Walt Disney Company disclosed that The Vanguard Group and BlackRock, Inc. each held more than 5% of the Company's shares during fiscal 2025, and funds managed by their affiliates are included as investment options in employee defined contribution plans [S15].\n- The Vanguard Group received approximately $1.5 million in fees in fiscal 2025 based on the amounts invested in funds managed by its affiliates, which ongoing relationship was reviewed and approved under the Related Person Transaction Approval Policy [S15].\n- BlackRock, Inc. received approximately $4.0 million in fees in fiscal 2025 based on the amounts invested in funds managed by its affiliates, which ongoing relationship was reviewed and approved under the Related Person Transaction Approval Policy [S15].\n- Under the Company\u2019s Related Person Transaction Approval Policy, transactions involving any Director, Director nominee, executive officer, holder of more than 5% of outstanding shares, or immediate family members with a direct or indirect material interest are reviewed and approved or ratified by the Governance and Nominating Committee [S8].\n- No employment of relatives, transactions with directors or officers, or other related person transactions under Item 404 were disclosed in the proxy statement [S15]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 48,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 12464,
+   "output_tokens": 2293
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 44,
+   "input_tokens": 232923,
+   "output_tokens": 3480
+  }
+ },
+ "seconds": 38.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:19Z"
+}

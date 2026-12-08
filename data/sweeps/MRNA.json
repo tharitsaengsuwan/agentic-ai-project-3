@@ -1,0 +1,68 @@
+{
+ "ticker": "MRNA",
+ "company": {
+  "ticker": "MRNA",
+  "cik": "1682852",
+  "name": "Moderna, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000130817926000081/mrna-20260316.htm",
+   "filed": "2026-03-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm",
+   "filed": "2026-02-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K. Describe any disclosed transactions, including amounts, and provide citation IDs.",
+   "text": "- Item 13 of the Company's latest 10-K incorporates by reference the information required by that Item from the proxy statement to be filed within 120 days of the fiscal year end [S7].\n- The Company's 2026 proxy statement (incorporated by reference) states that other than ordinary course compensation agreements for directors and executive officers and indemnification agreements, since January 1, 2025, there have been no transactions, or series of similar transactions, to which Moderna was or will be a party in which the amount involved exceeded or will exceed $120,000 and in which any director, executive officer, 5% shareholder, or immediate family member had or will have a direct or indirect material interest [S3].\n- No separate \"Related Party Transactions\" note was reported in the financial statements of the latest 10-K (2025 Form 10-K)."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the relationships the board considered for director independence in the latest proxy (DEF 14A), including payments to/from directors' other companies, charities, law firms, and the amounts or percentages given. Provide citation IDs.",
+   "text": "- The Board determined that all current directors except Mr. Bancel (Chief Executive Officer) are independent as defined by SEC and Nasdaq rules [S13].\n- In making its director independence determinations, the Board considered the relationships that each non-employee director has with Moderna and other relevant facts and circumstances [S14].\n- The proxy states there are no family relationships among any of the directors or executive officers [S14].\n- Other than ordinary course director and executive compensation agreements and indemnification agreements, the company reported no related person transactions since January 1, 2025, where the amount involved exceeded $120,000 involving any director, executive officer, 5% stockholder, or immediate family member/affiliate [S3]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and transaction details. Please provide citation IDs.",
+   "text": "- Other than ordinary course compensation agreements described under \u201cDirector Compensation\u201d and \u201cCompensation Discussion and Analysis\u201d and standard indemnification agreements entered into with directors and executive officers, Moderna, Inc. disclosed that since January 1, 2025, there has not been any transaction or series of similar transactions to which the company was or will be a party in which the amount involved exceeded $120,000 and in which any director, executive officer, 5% or greater shareholder, or immediate family member had a direct or indirect material interest [S3]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search for 'Flagship Pioneering', 'Flagship', or 'Afeyan' in the latest proxy statement and 10-K to see if any agreements, payments, collaborations, or other transactions are mentioned.",
+   "text": "- Moderna was incorporated in 2009 as Newco LS18, Inc. by Flagship Pioneering. [S62]\n- Noubar B. Afeyan, Ph.D., Chairman and Director of Moderna, is the founder and CEO of Flagship Pioneering. [S61, S63]\n- As of December 31, 2025, Flagship Pioneering held 9,263 vested stock options of Moderna that were granted prior to 2018 for Dr. Afeyan's service on the Board of Directors, and affiliated entities (Flagship Ventures Fund IV, L.P. and Flagship Ventures Fund IV-Rx, L.P.) and Dr. Afeyan held additional shares and options. [S57, S58]\n- St\u00e9phane Bancel, Moderna's Chief Executive Officer, is a Venture Partner at Flagship Pioneering. [S59]\n- Apart from ordinary course compensation and indemnification agreements, Moderna reported no transactions since January 1, 2025, exceeding $120,000 involving directors, executive officers, 5% stockholders, or their affiliates (including Flagship Pioneering and Dr. Afeyan). [S3]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify any transactions, relationships or arrangements not disclosed as related person transactions but considered by the Board in determining director independence, specifying any names, entities and amounts mentioned.",
+   "text": "- In determining director independence, the Board considered the relationships that each non-employee director has with Moderna and other relevant facts and circumstances. [S14]\n- The Board determined that all current directors except Mr. Bancel, the Chief Executive Officer, are independent, as defined by SEC and Nasdaq rules. [S13]\n- There are no family relationships among any of the directors or executive officers. [S14]\n- The proxy statement discloses no transactions, relationships, or arrangements considered by the Board in determining director independence other than standard director compensation, indemnification agreements, and the relationships evaluated under general independence standards. [S3], [S23], [S14]"
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 38,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 11275,
+   "output_tokens": 1331
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 37,
+   "input_tokens": 186942,
+   "output_tokens": 3536
+  }
+ },
+ "seconds": 36.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:00Z"
+}

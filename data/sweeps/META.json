@@ -1,0 +1,294 @@
+{
+ "ticker": "META",
+ "company": {
+  "ticker": "META",
+  "cik": "1326801",
+  "name": "Meta Platforms, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+   "filed": "2026-04-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+   "filed": "2026-01-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 187000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$187,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$187,000 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "META",
+   "transaction": "Javier Olivan private aircraft business travel",
+   "related_person": "Javier Olivan",
+   "source": "S23",
+   "amount_note": "approximately $187,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=We%20pay%20for%20business%20travel%20by%20Javier",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Javier Olivan",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6203"
+  },
+  {
+   "amount_usd": 2214000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,214,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$2,214,000 is above the $200,000 floor, so the test turns on the annual revenue of Mark Zuckerberg (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "META",
+   "transaction": "Mark Zuckerberg private aircraft business travel (Charter and Time Sharing)",
+   "related_person": "Mark Zuckerberg",
+   "source": "S39",
+   "amount_note": "approximately $2.2 million under the Charter Arrangement and approximately $14,000 under the Time Sharing Agreement",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=Mark%20Zuckerberg%20uses%20private%20aircraft%20for%20travel",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mark Zuckerberg",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6205"
+  },
+  {
+   "amount_usd": 17500000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$17,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "META",
+   "transaction": "John Hegeman employment compensation",
+   "related_person": "John Hegeman, immediate family member of one of our executive officers",
+   "source": "S38",
+   "amount_note": "approximately $17.5 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=John%20Hegeman%2C%20an%20immediate%20family%20member%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "John Hegeman",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6201"
+  },
+  {
+   "amount_usd": 2300000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,300,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3194350000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $3,194,350,000 (recipient: Broadcom Inc. (AVGO), revenue $63,887,000,000). $2,300,000,000 is 3.60% of the recipient's revenue. Under the NYSE test (greater of $1,000,000 or 2%) the line would be $1,277,740,000, and this deal would cross it."
+    }
+   ],
+   "ticker": "META",
+   "transaction": "Broadcom component products and services purchases",
+   "related_person": "Hock E. Tan, President and Chief Executive Officer of Broadcom Inc.",
+   "source": "S12",
+   "amount_note": "approximately $2.3 billion",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=Hock%20E.%20Tan%20is%20the%20President%20and",
+   "recipient_revenue_source": "Broadcom Inc. (AVGO, FY ending 2025-11-02)",
+   "recipient_revenue_usd": 63887000000.0,
+   "recipient_label": "Broadcom Inc. (AVGO)",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6202"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "professional_services",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "cannot_determine",
+     "why": "ISS's line for professional services is only $10,000 a year, but the filing does not say how much was paid, so the test needs the actual fees, which only the company and the firm know."
+    }
+   ],
+   "ticker": "META",
+   "transaction": "WilmerHale legal services",
+   "related_person": "Robert M. Kimmitt, Senior International Counsel",
+   "source": "S4",
+   "amount_note": "less than 4% of WilmerHale's total revenue",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=In%20addition%2C%20our%20board%20of%20directors%20considered",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Wilmer Cutler Pickering Hale and Dorr LLP",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6170"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "META",
+   "transaction": "Zuckerberg indemnification arrangement",
+   "related_person": "Mark Zuckerberg, CEO and 5% holder",
+   "source": "S22",
+   "amount_note": "indemnification arrangement to protect him from personal liability solely as a result of being deemed the ultimate controlling shareholder for regulatory approvals of certain non-U.S. subsidiaries",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=We%20have%20entered%20into%20an%20arrangement%20with",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mark Zuckerberg",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6204"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "META",
+   "transaction": "eBay advertising purchases",
+   "related_person": "Susan J. Alford (Chief Financial Officer of eBay, Inc.)",
+   "source": "S3",
+   "amount_note": "eBay purchased and in some cases received credits to purchase advertising from Meta in the ordinary course of business",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm#:~:text=Our%20board%20of%20directors%20has%20also%20determined",
+   "recipient_revenue_source": "Meta Platforms, Inc. (META, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 200966000000.0,
+   "recipient_label": "Meta Platforms, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "META DEF 14A 2026 \u00b6169"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- Not found: this researcher stopped early (ModelBehaviorError)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- In its latest Form 10-K (filed January 29, 2026), Meta Platforms, Inc. discloses under Item 13 (Certain Relationships and Related Transactions, and Director Independence) that the required information is incorporated by reference to its Proxy Statement for the 2026 Annual Meeting of Stockholders to be filed with the SEC within 120 days of the fiscal year ended December 31, 2025 [S44].\n- The financial statements and notes in the latest Form 10-K do not contain a separate related-party transactions footnote; Note 15 covers segment and geographical information, and the notes disclose no material related-party transactions or balances requiring separate presentation."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- John Hegeman, an immediate family member of one of the executive officers, was employed as Chief Revenue Officer in 2025 and received total compensation of approximately $17.5 million, which included base salary and the grant date fair value of an RSU award (all outstanding RSUs were canceled unvested upon his last day of employment) [S38].\n- Hock E. Tan serves as President and CEO of Broadcom Inc., with which Meta directly and indirectly purchased component products and paid for design, development, and engineering services totaling approximately $2.3 billion in fiscal year 2025 [S12].\n- Javier Olivan, an executive, had private aircraft business travel flights indirectly and wholly owned by Mr. Olivan (operated by an independent charter company) for which Meta paid approximately $187,000 in fiscal year 2025 [S23].\n- Mark Zuckerberg, CEO and 5% holder, had private aircraft travel for business in connection with his security program, under which Meta paid approximately $2.2 million under a Charter Arrangement and approximately $14,000 under a Time Sharing Arrangement in fiscal year 2025 [S39].\n- Mark Zuckerberg also entered into an indemnification arrangement with Meta to protect him from personal liability solely as a result of being deemed the ultimate controlling shareholder for regulatory approvals of certain non-U.S. subsidiaries [S22]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "The proxy's director independence discussion: what relationships with directors or their companies did the board consider? Find all names, companies, and transaction amounts or percentages.",
+   "text": "- Susan J. Alford (Chief Financial Officer of eBay, Inc.): The board considered that eBay purchased and in some cases received credits to purchase advertising from Meta in the ordinary course of business pursuant to standard terms and conditions, including through a competitive bid auction [S3].\n- Marc Andreessen (affiliated with venture capital firm Andreessen Horowitz): The board considered that in 2025, Meta acquired WaveForms AI, a company in which Andreessen Horowitz had an equity interest [S3].\n- Patrick Collison (Chief Executive Officer and board member of Stripe, Inc.): The board considered that Stripe purchased and in some cases received credits to purchase advertising from Meta, Meta made payments to Stripe for services relating to payment processing, and Meta made a minority investment in a limited partnership managed by NFDG, an entity in which Mr. Collison had an equity interest, all in the ordinary course of business [S3].\n- John Elkann (Executive Chairman and board member of Stellantis N.V.): The board considered that Stellantis N.V. purchased and in some cases received credits to purchase advertising from Meta in the ordinary course of business pursuant to standard terms and conditions [S3].\n- Drew Houston (Chief Executive Officer and Chairman of Dropbox, Inc.): The board considered that Dropbox purchased and in some cases received credits to purchase advertising from Meta, and Meta made payments to Dropbox for services relating to data storage, in the ordinary course of business pursuant to standard terms and conditions [S3].\n- Robert M. Kimmitt (Senior International Counsel at Wilmer Cutler Pickering Hale and Dorr LLP): The board considered that WilmerHale provides legal services to Meta in the ordinary course of business, which in 2025 amounted to \"less than 4% of WilmerHale's total revenue\" [S4].\n- Dana White (President and Chief Executive Officer of Ultimate Fighting Championship): The board considered that Ultimate Fighting Championship purchased and in some cases received credits to purchase advertising from Meta, and Meta made payments for collaboration under a sponsorship agreement, in the ordinary course of business pursuant to standard terms and conditions [S3].\n- Kent Walker Xu (Chief Executive Officer and Chairman of DoorDash, Inc.): The board considered that DoorDash, Inc. purchased and in some cases received credits to purchase advertising from Meta in the ordinary course of business pursuant to standard terms and conditions [S3].\n- Hock E. Tan (President and Chief Executive Officer and board member of Broadcom Inc.): The board considered Meta's transactions with Broadcom, under which Meta directly and indirectly purchased component products and paid Broadcom directly for services such as design, development, and engineering, totaling \"approximately $2.3 billion\" in 2025 [S5, S12]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Retrieve all text or details of every transaction disclosed in the Related Person Transactions section of the latest proxy (DEF 14A). Ensure no transaction is missed (e.g. security program expenses, other family members, etc.).",
+   "text": "- Not found: this researcher stopped early (ModelBehaviorError)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 42,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 10,
+   "input_tokens": 47296,
+   "output_tokens": 6008
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 35,
+   "input_tokens": 164321,
+   "output_tokens": 3369
+  }
+ },
+ "seconds": 58.1,
+ "error": "MaxTurnsExceeded: Max turns (10) exceeded",
+ "swept_at": "2026-12-08T22:01:30Z"
+}

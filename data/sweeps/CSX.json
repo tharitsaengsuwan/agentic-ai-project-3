@@ -1,0 +1,58 @@
+{
+ "ticker": "CSX",
+ "company": {
+  "ticker": "CSX",
+  "cik": "277948",
+  "name": "CSX CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/277948/000162828026021944/csx-20260326.htm",
+   "filed": "2026-03-30",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/277948/000027794826000006/csx-20251231.htm",
+   "filed": "2026-02-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Find and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names of the people, their relationships, what the transaction was, the amount, and the year/period. Read the entire related person transaction section.",
+   "text": "- During fiscal year 2025, there were no Related Person Transactions to report [S21]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list all related party transactions disclosed in the latest 10-K, specifically in the related party note in the financial statements and Item 13. Compare this with the proxy disclosures.",
+   "text": "- In Note 15 (Investment in Affiliates and Related-Party Transactions) of the 2025 Form 10-K, CSX discloses transactions with Conrail, a joint venture owned 42% by CSX and 58% by Norfolk Southern Corporation, where Conrail charged fees for right-of-way usage, equipment rentals, transportation, switching, and terminal services totaling $134 million in 2025, $142 million in 2024, and $132 million in 2025/2023 [S25, S27, S6].\n- Note 15 also discloses two 1.31% promissory notes payable to a Conrail subsidiary totaling $441 million due in December 2050 (consisting of a $73 million note and a $368 million note), with interest expense of $6 million in each of 2025, 2024, and 2023, and accounts payable to Conrail of $214 million as of December 31, 2025 (compared to $172 million at the end of 2024) [S27, S29, S28].\n- Note 15 discloses transactions with TTX Company, a privately held corporation in which CSX owns about a 20% common stock interest, under which CSX incurred car hire rents of $277 million in 2025, $256 million in 2024, and $249 million in 2023, alongside equity earnings from TTX of $(43) million, $(50) million, and $(49) million respectively [S30, S31].\n- Note 15 reports accounts payable to TTX (representing car rental liabilities) of $47 million as of December 31, 2025, and $44 million as of December 31, 2024 [S33].\n- Item 13 of the 10-K incorporates information regarding certain relationships and related transactions by reference to the proxy statement [S16].\n- The DEF 14A proxy statement (Item \"Transactions with Related Persons and Other Matters\") explicitly discloses that during 2025, there were no Related Person Transactions under Item 404 of Regulation S-K [S21]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find and list all relationships or transactions discussed in the director independence section of the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, law firms, and any associated amounts or percentages.",
+   "text": "- The Board of Directors evaluates the independence of each member annually by considering the NASDAQ Global Select Market listing standards and reviewing transactions or relationships, if any, between each director, director nominee, or immediate family members and CSX Corporation or its subsidiaries [S9].\n- In February 2026, the Board determined that the following director nominees are independent under the NASDAQ listing standards: Thomas P. Bostick, Anne H. Chow, Steven T. Halverson, Paul C. Hilal, David M. Moffett, Linda H. Riefler, Suzanne M. Vautrinot, James L. Wainscott, J. Steven Whisler, and John J. Zillmer [S8].\n- The proxy statement's Director Independence section does not discuss or disclose any specific payments to/from directors' other companies, charities, law firms, or any associated amounts or percentages [S8], [S9]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 17,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5152,
+   "output_tokens": 797
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 16,
+   "input_tokens": 61304,
+   "output_tokens": 1815
+  }
+ },
+ "seconds": 53.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:40:07Z"
+}

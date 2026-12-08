@@ -1,0 +1,102 @@
+{
+ "ticker": "GE",
+ "company": {
+  "ticker": "GE",
+  "cik": "40545",
+  "name": "GENERAL ELECTRIC CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm",
+   "filed": "2026-03-12",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+   "filed": "2026-01-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 5100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$5,100,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Fidelity (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GE",
+   "transaction": "Fidelity retirement plan recordkeeping and trustee services",
+   "related_person": "Fidelity (5% holder)",
+   "source": "S7",
+   "amount_note": "approximately $5.1 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm#:~:text=HOW%20WE%20REVIEW%20AND%20APPROVE%20TRANSACTIONS.%20We",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Fidelity",
+   "revenue_is_floor": false,
+   "source_label": "GE DEF 14A 2026 \u00b6147"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the person, relationship, transaction description, amount, and year. Do not miss any.",
+   "text": "* Since January 1, 2025, GE Aerospace disclosed no related person transactions that met the requirements for disclosure in the proxy statement, except that Fidelity (a 5% or greater shareholder) or its affiliates served as the recordkeeper or directed trustee for certain retirement plans sponsored by the company or its affiliates [S7].\n* Fidelity received approximately $5.1 million for these recordkeeping and directed trustee services in fiscal year 2025 [S7]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list all related party transactions and discussions from the latest 10-K (Item 13 and the related party transactions note in the financial statements). Detail the people, transactions, amounts, and directions.",
+   "text": "- General Electric Company (GE Aerospace) entered into related-party transactions with CFM International, a non-consolidated company jointly owned with Safran Aircraft Engines (a subsidiary of Safran Group of France), involving substantial sales of parts and services by GE to CFM International [S13].\n- Fidelity (a 5% or greater shareholder) or its affiliates served as the recordkeeper or directed trustee for certain retirement plans sponsored by GE or its affiliates, receiving approximately $5.1 million for these services in 2025 [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the director independence discussion in the latest proxy (DEF 14A), including any relationships considered by the board (such as payments to/from directors' other companies, charities, law firms) and the specific amounts or percentages mentioned.",
+   "text": "- The Board's Governance Principles require all non-management directors to be independent, conforming to NYSE listing standards, and the Board considers relevant facts, circumstances, transactions, relationships, and arrangements in making independence determinations [S4, S2, S44].\n- All director nominees other than Mr. Culp were determined to be independent, and former directors Stephen Angel and Edward Garden were independent through their respective periods of service in 2025 [S44].\n- All members of the Audit, Compensation, and Governance Committees are independent and satisfy applicable committee-specific independence requirements, including heightened SEC standards for Audit Committee members and NYSE rules for Compensation Committee members [S3, S5, S42, S50].\n- In assessing director independence, the Board considered executive positions and affiliations of directors with entities such as BlackRock and Global Infrastructure Partners [S24, S25].\n- The Board considered various charitable organizations associated with directors, noting that charitable contributions from GE Aerospace to these organizations represented less than 1% of each organization's revenues [S24, S25].\n- Fidelity or its affiliates (a 5% or greater shareholder) served as recordkeeper or directed trustee for certain company retirement plans, receiving approximately $5.1 million for these services in 2025 [S7]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "From the latest 10-K, find the related party note in the financial statements and detail the specific amounts, directions, and names of companies involved in transactions (such as CFM International or others). If there are dollar amounts or balances, list them.",
+   "text": "- General Electric enters into related party transactions with certain equity method investments, most notably CFM International, a 50-50 non-consolidated joint venture jointly owned with Safran Aircraft Engines, a subsidiary of Safran Group of France [S13, S19].\n- The company makes substantial sales of parts and services to CFM International [S13].\n- Related party transactions with other equity method investees primarily consist of purchases of engine parts or maintenance services, which are not significant with any single related party [S13].\n- Specific monetary amounts or account balances for these related party transactions are not explicitly disclosed in the related party note (Note 1) [S13]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Describe the specific director independence relationships considered in 2025 proxy. List the directors, the organizations, and if there are any specific amounts.",
+   "text": "- In assessing director independence for 2025, the Board considered a relationship involving director Thomas Horton, who is a Partner at Global Infrastructure Partners (an infrastructure investment fund), noting that the relationship was not applicable (N/A) for specific disqualifying amounts or thresholds [S24].\n- The Board considered relationships involving BlackRock (where certain directors serve as executive officers or similar positions) and various charitable organizations, noting that charitable contributions from GE Aerospace to these organizations were less than 1% of the organization's revenues [S24], [S25].\n- The proxy notes that in October 2024, BlackRock acquired Global Infrastructure Partners [S25].\n- The Board's determinations of director independence also considered relevant transactions, relationships, and arrangements among Board members, their family members, and the company [S2].\n- The Board determined that all director nominees other than Mr. Culp are independent, and that former directors Stephen Angel and Edward Garden were independent through the periods they served in 2025 [S44].\n- All members of the Audit, Compensation, and Governance Committees were determined to be independent and to satisfy applicable committee-specific independence requirements [S3]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 46,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 17208,
+   "output_tokens": 3103
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 44,
+   "input_tokens": 244385,
+   "output_tokens": 4115
+  }
+ },
+ "seconds": 52.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:06:51Z"
+}

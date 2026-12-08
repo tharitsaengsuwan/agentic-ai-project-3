@@ -1,0 +1,63 @@
+{
+ "ticker": "ELV",
+ "company": {
+  "ticker": "ELV",
+  "cik": "1156039",
+  "name": "Elevance Health, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000031/elv-20260326.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K: list all related party transactions and disclosures in the related party note in the financial statements and under Item 13.",
+   "text": "- In the 10-K for the year ended December 31, 2025, Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") states that the required information is incorporated by reference from the definitive Proxy Statement to be filed within 120 days after the end of the fiscal year [S11].\n- In Note 5 (\"Other Invested Assets\") of the Consolidated Financial Statements, the company discloses related party transactions with its equity method investment Liberty Dental (Project Freedom Holdings, LLC), a 40%-owned joint venture with Welsh, Carson, Anderson & Stowe [S21, S27].\n- Related party transactions with Liberty Dental for the years ended December 31, 2025 and 2024 included administrative services provided to Medicare Advantage members under a capitated arrangement amounting to $583 million and $519 million, respectively, which were included in benefit expense [S21].\n- In connection with the equity method investment in Liberty Dental, the company committed to providing funding of up to $250 million in mandatorily redeemable preferred equity shares, of which $165 million and $87 million was disbursed as of December 31, 2025 and 2024, respectively [S21].\n- In Note 5 (\"Other Invested Assets\"), the company discloses related party transactions with its equity method investment Mosaic Health (Augusta Topco Holdings, L.P.), a minority-owned joint venture (~40% interest) [S22, S27].\n- Related party transactions with Mosaic Health for the year ended December 31, 2025 included care delivery and enablement services provided to Elevance Health subsidiaries amounting to $732 million, reported in benefit expense, while services in 2024 were not material [S22].\n- In connection with Mosaic Health, the company entered into a financing agreement to provide a term loan of $200 million and a line of credit of up to $500 million (on which $100 million was borrowed in December 2025); net amounts receivable under these arrangements were $282 million and $188 million as of December 31, 2025 and 2024, respectively, and the company recognized $18 million and $7 million in interest income from these arrangements during 2025 and 2024, respectively [S22].\n- The company also committed to providing up to $70 million of funding for no additional equity interest in Mosaic Health to meet operating cash flow and regulatory capital requirements of CMSI Assets through December 31, 2026, with no additional funding provided as of December 31, 2025 or 2024 [S22]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the latest proxy (DEF 14A) director independence discussion: list all relationships the board considered (payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages given.",
+   "text": "- The Board determined that all directors and director nominees, other than Ms. Boudreaux, meet independence standards and have no material relationship with the Company. [S1]\n- The Company engages in ordinary course transactions with other companies whose officers or directors are also directors or immediate family members of directors of the Company; in 2025, all such transactions were conducted on an arm's length basis and came within the Governance Committee's pre-approval procedures, or the Committee determined the directors did not have a material direct or indirect interest. [S6]\n- The Governance Committee's standing pre-approved transaction categories include ordinary course transactions under $750,000 and certain transactions involving amounts not in excess of the greater of $1 million or 2% of the other company's total annual gross revenues. [S2]\n- Under the Foundation matching gift program, directors are eligible to have charitable donations to qualified entities matched 100% up to a maximum of $10,000 per year per director. [S17]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "- In the latest proxy statement (DEF 14A), Elevance Health, Inc. disclosed that in the ordinary course of business, it may from time to time engage in transactions with other companies whose officers or directors are also directors or immediate family members of directors of Elevance Health, Inc.; in fiscal year 2025, all such transactions were conducted on an arm\u2019s length basis and came within the pre-approval procedures of the Governance Committee, or the Governance Committee determined that the director did not have a material direct or indirect interest in the transaction [S6].\n- Not found: The proxy statement did not disclose any specific, individually reportable related person transactions under Item 404 of Regulation S-K for fiscal year 2025."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List the 5% beneficial owners disclosed in the latest proxy statement, and check if any transactions are disclosed with them, or if any director or officer is affiliated with Liberty Dental (Project Freedom Holdings, LLC), Mosaic Health (Augusta Topco Holdings, L.P.), or Welsh, Carson, Anderson & Stowe.",
+   "text": "- The 5% beneficial owners disclosed in the latest proxy statement are The Vanguard Group (beneficially owning 21,785,156 shares or 9.6% based on a Schedule 13G/A filed May 7, 2025) and BlackRock, Inc. (beneficially owning 17,694,658 shares or 7.8% based on a Schedule 13G/A filed April 17, 2025). [S50], [S51]\n- The proxy statement discloses no transactions with 5% beneficial owners The Vanguard Group or BlackRock, Inc., nor does it disclose any director or officer affiliation with Liberty Dental (Project Freedom Holdings, LLC), Mosaic Health (Augusta Topco Holdings, L.P.), or Welsh, Carson, Anderson & Stowe. [S6], [S44], [S50], [S51]"
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8982,
+   "output_tokens": 1338
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 28,
+   "input_tokens": 139829,
+   "output_tokens": 3182
+  }
+ },
+ "seconds": 25.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:40:59Z"
+}

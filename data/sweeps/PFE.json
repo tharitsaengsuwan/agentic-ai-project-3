@@ -1,0 +1,163 @@
+{
+ "ticker": "PFE",
+ "company": {
+  "ticker": "PFE",
+  "cik": "78003",
+  "name": "PFIZER INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm",
+   "filed": "2026-03-12",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/pfe-20251231.htm",
+   "filed": "2026-02-26",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "PFE",
+   "transaction": "Employment of Mr. Douglas Lankler's daughter as AIDA Portfolio & Operations Senior Manager, Pfizer Digital",
+   "related_person": "daughter of Mr. Douglas Lankler (Executive Officer)",
+   "source": "S24",
+   "amount_note": "did not, individually, exceed $250,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm#:~:text=Certain%20of%20our%20NEOs%20and%20other%20executive",
+   "recipient_revenue_source": "PFIZER INC (PFE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 62579000000.0,
+   "recipient_label": "PFIZER INC (PFE)",
+   "revenue_is_floor": false,
+   "source_label": "PFE DEF 14A 2026 \u00b6261"
+  },
+  {
+   "amount_usd": 250000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$250,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PFE",
+   "transaction": "employment of Mr. Douglas Lankler's daughter",
+   "related_person": "daughter of Mr. Douglas Lankler",
+   "source": "S24",
+   "amount_note": "did not, individually, exceed $250,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm#:~:text=Certain%20of%20our%20NEOs%20and%20other%20executive",
+   "recipient_revenue_source": "PFIZER INC (PFE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 62579000000.0,
+   "recipient_label": "PFIZER INC (PFE)",
+   "revenue_is_floor": false,
+   "source_label": "PFE DEF 14A 2026 \u00b6261"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "PFE",
+   "transaction": "ordinary-course transactions with Adobe",
+   "related_person": "Shantanu Narayen (director) is CEO of Adobe Inc.",
+   "source": "S19",
+   "amount_note": "below the levels set forth in Pfizer\u2019s Standards (less than 1% of Adobe\u2019s annual revenues)",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000033/pfe-20260312.htm#:~:text=and%20Littman%2C%20Mr.%20Echevarria%20and%20former%20Director",
+   "recipient_revenue_source": "ADOBE INC. (ADBE, FY ending 2025-11-28)",
+   "recipient_revenue_usd": 23769000000.0,
+   "recipient_label": "ADOBE INC. (ADBE)",
+   "revenue_is_floor": false,
+   "source_label": "PFE DEF 14A 2026 \u00b693"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy statement (DEF 14A), listing any relationships or transactions considered by the board (such as payments to/from directors' employer companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- The Pfizer Board of Directors evaluates and determines director independence using Director Qualification Standards that meet or exceed NYSE requirements, requiring a non-employee director to have no material relationship with Pfizer other than as a director [S8].\n- Under Pfizer's Director Qualification Standards, a business relationship is not considered material if the director is an employee (or an immediate family member is an executive officer) of another company doing business with Pfizer, and annual sales/purchases in each of the last three fiscal years amounted to less than 1% of the other company's annual revenues [S10].\n- Under Pfizer's Standards, indebtedness between Pfizer and another company where a director or immediate family member is an executive officer amounting to less than 1% of the other company's total consolidated assets is not considered a material relationship impairing independence [S12].\n- Under Pfizer's Standards, contributions to not-for-profit entities where a director or director's spouse serves as an executive officer amounting to less than 2% of the organization's latest publicly available total revenues (or $1 million, whichever is greater) are not considered material [S12].\n- Drs. Susan Hockfield and Dan R. Littman, Mr. Joseph J. Echevarria, and former director Dr. Helen H. Hobbs are employed at medical, scientific, or academic institutions with which Pfizer engages in ordinary-course business transactions [S19].\n- Mr. Shantanu Narayen is the chief executive officer of Adobe Inc., a company with which Pfizer engages in ordinary-course business transactions [S19].\n- Dr. Scott Gottlieb is a Senior Fellow of the American Enterprise Institute (AEI), and Pfizer made a payment to AEI related to a corporate sponsorship in 2025 [S19].\n- The board reviewed transactions with and payments to each of the above entities and found that they were made in the ordinary course of business and were below the levels set forth in Pfizer's Standards [S19].\n- The Board determined that all current directors except Dr. Albert Bourla are independent of the company and its management, including Drs. Susan Desmond-Hellmann, Scott Gottlieb, Susan Hockfield, and Dan R. Littman; Ms. Suzanne Nora Johnson; and Messrs. Ronald E. Blaylock, Mortimer J. Buckley, Joseph J. Echevarria, Shantanu Narayen, James Quincey, James C. Smith, and Cyrus Taraporevala (along with former director Dr. Helen H. Hobbs) [S11]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the related person, relationship, transaction details, amount, and year.",
+   "text": "- Dr. Bourla\u2019s (Chairman and CEO) sister-in-law is employed by Pfizer in a non-executive position as Colleague Experience Designer, People Experience, with total annual compensation for fiscal 2025 not exceeding $250,000 [S24].\n- Mr. Douglas Lankler\u2019s (executive officer) daughter is employed by Pfizer in a non-executive position as AIDA Portfolio & Operations Senior Manager, Pfizer Digital, with total annual compensation for fiscal 2025 not exceeding $250,000 [S24]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and relationships disclosed in the latest 10-K, specifically checking the related party transactions note in the financial statements and Item 13.",
+   "text": "- Dr. Bourla's sister-in-law is employed by Pfizer as a Colleague Experience Designer, People Experience, with total annual compensation for fiscal 2025 not exceeding $250,000 [S24].\n- Mr. Douglas Lankler's daughter is employed by Pfizer as an AIDA Portfolio & Operations Senior Manager, Pfizer Digital, with total annual compensation for fiscal 2025 not exceeding $250,000 [S24].\n- Both family members are employed on an \"at will\" basis and compensated on the same basis as other employees of similar function, seniority, and responsibility [S24].\n- The Governance Committee reviewed and approved or ratified both related party transactions in accordance with Pfizer's Related Person Transaction Approval Policy [S21].\n- Not found: No related-party transactions or similar notes were found in the financial statements of the latest 10-K (Item 8) or Item 13."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Please retrieve the full text of the 'Related Person Transactions' section of the latest Pfizer proxy statement (DEF 14A), showing the exact wording of all transactions and their amounts.",
+   "text": "- Dr. Bourla\u2019s sister-in-law is employed by Pfizer as a Colleague Experience Designer, People Experience, with total annual compensation for fiscal 2025 (including incentive compensation) that did not individually exceed $250,000 [S24].\n- Mr. Douglas Lankler\u2019s daughter is employed by Pfizer as an AIDA Portfolio & Operations Senior Manager, Pfizer Digital, with total annual compensation for fiscal 2025 (including incentive compensation) that did not individually exceed $250,000 [S24].\n- Both family members are employed on an \u201cat will\u201d basis and compensated on the same basis as Pfizer\u2019s other employees of similar function, seniority, and responsibility [S24].\n- The Governance Committee reviewed and approved or ratified both related party transactions in accordance with Pfizer's Related Person Transaction Approval Policy and provided a summary of the transactions and its approval decision to the Audit Committee [S21]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 33,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 31185,
+   "output_tokens": 4858
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 29,
+   "input_tokens": 132936,
+   "output_tokens": 3180
+  }
+ },
+ "seconds": 35.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:20Z"
+}

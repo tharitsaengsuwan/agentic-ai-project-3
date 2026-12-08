@@ -1,0 +1,300 @@
+{
+ "ticker": "LMT",
+ "company": {
+  "ticker": "LMT",
+  "cik": "936468",
+  "name": "LOCKHEED MARTIN CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm",
+   "filed": "2026-03-26",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
+   "filed": "2026-01-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 161720.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$161,720 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "Scott A. Cahill employment",
+   "related_person": "son of Timothy S. Cahill, President, Missiles and Fire Control",
+   "source": "S22",
+   "amount_note": "2025 salary of $161,720 and annual cash incentive award of $7,000; 2026 base salary of $166,630",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Employment%20Relationships%20%3A%20As%20of%20December%2031%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Scott A. Cahill",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b663"
+  },
+  {
+   "amount_usd": 187011.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$187,011 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "Dr. Scott Carlson employment",
+   "related_person": "son of Gen. Carlson, a former member of the Board",
+   "source": "S22",
+   "amount_note": "2025 salary of $187,011 and annual cash incentive award of $12,000; 2026 base salary of $187,182",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Employment%20Relationships%20%3A%20As%20of%20December%2031%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dr. Scott Carlson",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b663"
+  },
+  {
+   "amount_usd": 127137.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$127,137 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "Cole-Stephen Hill employment",
+   "related_person": "son of Stephanie C. Hill, President, Rotary and Mission Systems",
+   "source": "S22",
+   "amount_note": "2025 salary of $127,137 and annual cash incentive award of $3,432; 2026 base salary of $130,913",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Employment%20Relationships%20%3A%20As%20of%20December%2031%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Cole-Stephen Hill",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b663"
+  },
+  {
+   "amount_usd": 111239.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$111,239 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "Cameron-Davis Hill employment",
+   "related_person": "son of Stephanie C. Hill, President, Rotary and Mission Systems",
+   "source": "S22",
+   "amount_note": "2025 salary of $111,239 and annual cash incentive of $4,623; 2026 base salary of $135,960",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Employment%20Relationships%20%3A%20As%20of%20December%2031%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Cameron-Davis Hill",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b663"
+  },
+  {
+   "amount_usd": 98629.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$98,629 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "Grace St. John employment",
+   "related_person": "daughter of Frank A. St. John, Chief Operating Officer",
+   "source": "S22",
+   "amount_note": "2025 salary of $98,629 and annual cash incentive of $4,622; 2026 base salary of $103,472",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Employment%20Relationships%20%3A%20As%20of%20December%2031%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Grace St. John",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b663"
+  },
+  {
+   "amount_usd": 3800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$3,800,000 is above the $1,000,000 floor, so the test turns on the annual revenue of State Street Company and its affiliates (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "State Street investment management, custodial and benefit plan administration fees",
+   "related_person": "5% beneficial owner State Street Company and its affiliates",
+   "source": "S23",
+   "amount_note": "approximately $3.8 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Financial%20Services%20Arrangements%20%3A%20From%20time%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "State Street Company and its affiliates",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b664"
+  },
+  {
+   "amount_usd": 2200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$2,200,000 is above the $1,000,000 floor, so the test turns on the annual revenue of BlackRock, Inc. and its affiliates (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LMT",
+   "transaction": "BlackRock investment management fees",
+   "related_person": "5% beneficial owner BlackRock, Inc. and its affiliates",
+   "source": "S23",
+   "amount_note": "approximately $2.2 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm#:~:text=Financial%20Services%20Arrangements%20%3A%20From%20time%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "BlackRock, Inc. and its affiliates",
+   "revenue_is_floor": false,
+   "source_label": "LMT DEF 14A 2026 \u00b664"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy statement (DEF 14A), including any relationships, transactions, or contributions considered by the board (such as payments to or from directors' other employers, companies, charities, or law firms) and any amounts or percentages mentioned. Provide citations.",
+   "text": "- The Governance Committee annually reviews the independence of all directors under NYSE listing standards and Governance Guidelines, and the Board determined all directors are independent except Chairman, President, and CEO Mr. Taiclet [S9, S12].\n- In assessing director independence, the Governance Committee and Board considered ordinary-course purchases and sales of products and services with entities where directors or their immediate family members are or were directors, officers, employees, or otherwise related, concluding that none of the directors had a direct or indirect material interest or received special compensation [S11].\n- The Governance Committee and Board relied on Governance Guidelines to conclude that contributions by the Company to tax-exempt organizations did not create any direct or indirect material interest when assessing director independence [S11].\n- Family employment: Scott A. Cahill (son of Timothy S. Cahill, President, Missiles and Fire Control) is employed as a senior software engineer with a 2025 salary of $161,720, a 2025 cash incentive award of $7,000, and a 2026 base salary of $166,630 [S22].\n- Family employment: Dr. Scott Carlson (son of Gen. Carlson, a former Board member) is employed as a senior staff aeronautical engineer with a 2025 salary of $187,011, a 2025 cash incentive award of $12,000, and a 2026 base salary of $187,182 [S22].\n- Family employment: Cole-Stephen Hill (son of Stephanie C. Hill, President, Rotary and Mission Systems) is employed as a cyber systems security engineer with a 2025 salary of $127,137, a 2025 cash incentive award of $3,432, and a 2026 base salary of $130,913 [S22].\n- Family employment: Cameron-Davis Hill (son of Stephanie C. Hill) is employed as a cyber software engineer with a 2025 salary of $111,239, a 2025 cash incentive award of $4,623, and a 2026 base salary of $135,960 [S22].\n- Family employment: Grace St. John (daughter of Frank A. St. John, Chief Operating Officer) is employed as a systems engineer with a 2025 salary of $98,629, a 2025 cash incentive award of $4,622, and a 2026 base salary of $103,472 [S22].\n- Financial services arrangements: In 2025, the Company paid approximately $3.8 million to 5% holder State Street Company and its affiliates for investment management, custodial, and benefit plan administration fees [S23].\n- Financial services arrangements: In 2025, the Company paid approximately $2.2 million to 5% holder BlackRock, Inc. and its affiliates for investment management fees [S23]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years. Please provide citations.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List any related party transactions or relationships disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Provide citations.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List all transactions disclosed under 'Related Person Transactions' or 'Transactions with Related Persons' in the latest proxy statement (DEF 14A). Check if there are other family members, 5% holders (like Vanguard), or other deals.",
+   "text": "- Scott A. Cahill, son of Timothy S. Cahill (President, Missiles and Fire Control), is employed as a senior software engineer with a 2025 salary of $161,720 and an annual cash incentive award of $7,000, and a 2026 base salary of $166,630 [S22].\n- Dr. Scott Carlson, son of Gen. Carlson (former member of the Board), is employed as a senior staff aeronautical engineer with a 2025 salary of $187,011 and an annual cash incentive award of $12,000, and a 2026 base salary of $187,182 [S22].\n- Cole-Stephen Hill, son of Stephanie C. Hill (President, Rotary and Mission Systems), is employed as a cyber systems security engineer with a 2025 salary of $127,137 and an annual cash incentive award of $3,432, and a 2026 base salary of $130,913 [S22].\n- Cameron-Davis Hill, son of Stephanie C. Hill (President, Rotary and Mission Systems), is employed as a cyber software engineer with a 2025 salary of $111,239 and an annual cash incentive of $4,623, and a 2026 base salary of $135,960 [S22].\n- Grace St. John, daughter of Frank A. St. John (Chief Operating Officer), is employed as a systems engineer with a 2025 salary of $98,629 and an annual cash incentive of $4,622, and a 2026 base salary of $103,472 [S22].\n- State Street Company and its affiliates (5% beneficial owner), received approximately $3.8 million in 2025 for investment management, custodial, and benefit plan administration fees [S23].\n- BlackRock, Inc. and its affiliates (5% beneficial owner), received approximately $2.2 million in 2025 for investment management fees [S23]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Check LMT's latest 10-K Item 13 and Note 21 (or the Note for Related Parties/Commitments and Contingencies) in the financial statements to see if any related party transactions are disclosed there. Identify if there are any joint venture or other transactions listed there.",
+   "text": "- Lockheed Martin's Form 10-K for the fiscal year ended December 31, 2025, Item 13 incorporates by reference the information required by Item 404 and 407(a) of Regulation S-K from its proxy statement [S1].\n- No separate related party transactions note is presented under that heading in the financial statements; however, the company discusses equity method investments and joint ventures such as United Launch Alliance (ULA), in which Lockheed Martin holds a 50% ownership interest [S48, S50].\n- Equity method investments totaled $653 million as of December 31, 2025 (primarily composed of the ULA investment), with the specific investment in ULA totaling $551 million at December 31, 2025 and 2024 [S48, S50].\n- Equity earnings attributable to ULA were not significant in 2025 compared to $45 million (or 4% of Space's operating profit) in 2024 [S58], and Space's operating results in 2025 included a $40 million decrease in equity earnings from ULA [S59].\n- The company reports third-party guarantees totaling $150 million as of December 31, 2025, of which approximately 87.9% relate to guarantees of contractual performance of joint ventures to which LMT currently is or previously was a party [S46].\n- Not found: Item 13 and the financial statements do not disclose any other related party transactions involving directors, executive officers, or major shareholders."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 52,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 17523,
+   "output_tokens": 3723
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 49,
+   "input_tokens": 275499,
+   "output_tokens": 5962
+  }
+ },
+ "seconds": 108.2,
+ "error": "2 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:43:18Z"
+}

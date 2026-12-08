@@ -1,0 +1,168 @@
+{
+ "ticker": "HD",
+ "company": {
+  "ticker": "HD",
+  "cik": "354950",
+  "name": "HOME DEPOT, INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm",
+   "filed": "2026-04-07",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/hd-20260201.htm",
+   "filed": "2026-03-18",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "HD",
+   "transaction": "BGIS purchases of building materials and MRO products from Home Depot",
+   "related_person": "director Greg C. Brenneman",
+   "source": "S19",
+   "amount_note": "immaterial percentage of the company's and the other entity's revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm#:~:text=Mr.%20Brenneman%20serves%20as%20Executive%20Chairman%20of",
+   "recipient_revenue_source": "HOME DEPOT, INC. (HD, FY ending 2026-02-01)",
+   "recipient_revenue_usd": 164683000000.0,
+   "recipient_label": "HOME DEPOT, INC.",
+   "revenue_is_floor": false,
+   "source_label": "HD DEF 14A 2026 \u00b6129"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "HD",
+   "transaction": "Microsoft purchases of building materials and MRO products from Home Depot",
+   "related_person": "director Apratim (Tim) Sharma",
+   "source": "S11",
+   "amount_note": "immaterial percentage of the company's and the other entity's revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm#:~:text=Ms.%20Sharma%20serves%20as%20Executive%20Vice%20President",
+   "recipient_revenue_source": "HOME DEPOT, INC. (HD, FY ending 2026-02-01)",
+   "recipient_revenue_usd": 164683000000.0,
+   "recipient_label": "HOME DEPOT, INC.",
+   "revenue_is_floor": false,
+   "source_label": "HD DEF 14A 2026 \u00b6131"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "HD",
+   "transaction": "Home Depot purchases of identity verification and travel-related services from CLEAR",
+   "related_person": "director Caryn Seidman-Becker",
+   "source": "S20",
+   "amount_note": "immaterial percentage of the company's and the other entity's revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm#:~:text=In%20Fiscal%202025%2C%20Ms.%20Santilli%20served%20as",
+   "recipient_revenue_source": "Clear Secure, Inc. (YOU, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 900779000.0,
+   "recipient_label": "Clear Secure, Inc. (YOU)",
+   "revenue_is_floor": false,
+   "source_label": "HD DEF 14A 2026 \u00b6130"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Find and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the name of the related person, their relationship, the transaction details, the amount, and the year.",
+   "text": "* There were no related person transactions since the beginning of fiscal 2025 requiring disclosure in the proxy statement, nor were there any such transactions proposed [S4]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find and list the director independence discussion in the latest proxy statement (DEF 14A), including any relationships, payments, or transactions the board considered for director independence (such as payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board and NCG Committee reviewed director independence in early 2026 under Corporate Governance Guidelines that exceed NYSE standards [S8].\n- The Board determined all current directors are independent except Mr. Decker (Chair, President and CEO) [S10].\n- Greg C. Brenneman: Executive Chairman of CCMP Capital Advisors, LP, managing funds with an equity interest in BGIS (of which Mr. Brenneman was a board member in Fiscal 2025); Home Depot purchased facilities management services from BGIS and BGIS purchased building materials and MRO products from Home Depot [S19].\n- Helena Foulkes: Not mentioned in the director independence transaction list (all current directors except Mr. Decker were determined independent) [S10].\n- Manuel Kadre: Not mentioned in the director independence transaction list (all current directors except Mr. Decker were determined independent) [S10].\n- Linda A. Goodspeed: Not mentioned in the director independence transaction list (all current directors except Mr. Decker were determined independent) [S10].\n- Stephanie A. Linnartz: Not mentioned in the director independence transaction list (all current directors except Mr. Decker were determined independent) [S10].\n- Paula Santilli: Served as CEO, Latin America Foods of PepsiCo, Inc. in Fiscal 2025; Home Depot purchased food and beverage products from PepsiCo, and PepsiCo purchased building materials and MRO products from Home Depot [S20].\n- Caryn Seidman-Becker: Serves as Chair and CEO of CLEAR Secure, Inc. (\"CLEAR\"), from which Home Depot purchased identity verification and travel-related services [S20].\n- Arsene M. J. Simo: Not mentioned in the director independence transaction list (all current directors except Mr. Decker were determined independent) [S10].\n- Apratim (Tim) Sharma: Serves as Executive Vice President and CEO, Microsoft Gaming with Microsoft Corporation (\"Microsoft\"); Home Depot purchased software and technology products and services from Microsoft, and Microsoft purchased building materials and MRO products from Home Depot [S11].\n- For all listed transactions, the amounts of payments made and received represented an immaterial percentage of the Company's and the other entity's revenues, well below NYSE and company independence thresholds [S9]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list any related party transactions or relationships disclosed in the latest 10-K, specifically in the related party note in the financial statements and Item 13.",
+   "text": "- Home Depot's latest 10-K (filed March 18, 2026) states under Item 13 that the information required regarding certain relationships and related transactions is incorporated by reference to the proxy statement [S14].\n- In the Proxy Statement, Home Depot discloses that there were no Related Person Transactions since the beginning of Fiscal 2025 requiring disclosure, nor are there any such transactions proposed [S4].\n- The company's policy requires review and approval by the Nominating and Corporate Governance (NCG) Committee of all related person transactions in which the company is a participant, the amount involved exceeds $120,000, and a director, executive officer, or 5% holder has a direct or indirect material interest [S3]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "For the director independence transactions involving Greg C. Brenneman (BGIS), Paula Santilli (PepsiCo), Caryn Seidman-Becker (CLEAR), and Apratim (Tim) Sharma (Microsoft), please check if there are any specific dollar amounts or percentage thresholds (e.g. less than 1% or less than 2%) mentioned in the proxy statement's discussion of these relationships.",
+   "text": "- For Greg C. Brenneman (BGIS), Paula Santilli (PepsiCo), Caryn Seidman-Becker (CLEAR), and Apratim (Tim) Sharma / Asha Sharma (Microsoft), the proxy statement does not disclose any specific dollar amounts or percentage thresholds for their respective director independence transactions [S9], [S11], [S19], [S20].\n- The proxy statement states that for each of these relationships, the amount of payments made and received represented an immaterial percentage of the Company\u2019s and the other entity\u2019s revenues, well below the thresholds established by NYSE listing standards and the Company\u2019s Director Independence Standards [S9]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "What is the full name of the director named Sharma at Home Depot, and what is her/his role/affiliation outside Home Depot as mentioned in the director independence or biography section?",
+   "text": "- The full name of the director is Asha Sharma [S30].\n- Her outside role/affiliation is Executive Vice President and CEO, Microsoft Gaming, with Microsoft Corporation [S11], having previously served as President, CoreAI Product for Microsoft and Corporate Vice President and Head of Product, AI Platform at Microsoft, as well as holding prior roles at Instacart, Meta Platforms, and Porch Group [S58]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 33,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 23527,
+   "output_tokens": 5046
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 25,
+   "input_tokens": 107158,
+   "output_tokens": 2536
+  }
+ },
+ "seconds": 40.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:06:21Z"
+}

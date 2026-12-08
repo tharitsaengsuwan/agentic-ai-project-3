@@ -1,0 +1,63 @@
+{
+ "ticker": "ETN",
+ "company": {
+  "ticker": "ETN",
+  "cik": "1551182",
+  "name": "Eaton Corp plc",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000119312526105117/etn-20260312.htm",
+   "filed": "2026-03-13",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+   "filed": "2026-02-26",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, and amounts.",
+   "text": "- According to Eaton Corp plc's latest proxy statement (DEF 14A) filed on March 13, 2026, since the beginning of 2025 through the date of the filing, there were no related person transactions required to be reported [S13]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy statement (DEF 14A) and list any relationships, transactions, or payments considered by the Board (including to charities, employers, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- During the Board's annual review of director independence in 2026, the Board and the Governance Committee considered commercial transactions, relationships, and arrangements between directors or their immediate family members and Eaton [S7].\n- Directors Silvio Napoli, Robert Pragada, and Andre Schulten currently serve, or served during 2025, as executive officers of companies that had purchases from and/or sales to Eaton of property or services during 2025 [S8].\n- The Governance Committee reviewed these commercial relationships and determined that none of Messrs. Napoli, Pragada, or Schulten had a conflict of interest or a direct or indirect material interest in the commercial relationships between Eaton and its subsidiaries and their respective companies [S8].\n- Based on these reviews, the Board and the Governance Committee determined that none of these commercial transactions or relationships impacted the independence of Messrs. Napoli, Pragada, or Schulten [S8].\n- The Board also considered the use of Company aircraft and other Company-paid transportation by non-employee directors, noting it is consistent with Board policy [S25].\n- Following their review of all relevant circumstances, the Board affirmatively determined that 11 of the 12 current directors (Mses. Pianalto, Ryerkerk, Terrell, and Thompson, and Messrs. Johnson, Napoli, Page, Pragada, Schulten, Smith, and Wilson) are independent under the Company's Independence Criteria and NYSE listing standards [S25].\n- Mr. Ruiz was determined not to be independent due to his current employment with Eaton [S25].\n- Not found: Specific monetary amounts, percentages, names of counterparty companies, or charity/employer/law firm payments considered during the director independence review were not disclosed in the proxy statement."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K for Eaton Corp plc (ETN). Identify the related-party transactions note in the financial statements, and Item 13 (Certain Relationships and Related Transactions, and Director Independence). List any transactions or relationships mentioned and any amounts.",
+   "text": "- Eaton Corp plc\u2019s Item 13 in its 10-K incorporates information regarding related person transactions by reference to its Proxy Statement [S1].\n- Eaton's Proxy Statement states that since the beginning of 2025 through the date of the filing, there were no related person transactions required to be reported [S13].\n- Directors Silvio Napoli, Robert Pragada, and Andre Schulten currently serve or served during 2025 as executive officers of companies that had purchases from and/or sales to Eaton of property or services during 2025, but the Governance Committee and Board determined none of them had a direct or indirect material interest or conflict of interest in these commercial relationships [S8]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Retrieve the exact text of the director independence discussion in the latest proxy statement, specifically concerning Silvio Napoli, Robert Pragada, and Andre Schulten, and check if there are any details, percentages, or amounts mentioned elsewhere in the proxy or 10-K.",
+   "text": "- Directors Silvio Napoli, Robert Pragada, and Andre Schulten currently serve, or served during 2025, as executive officers of companies that had purchases from and/or sales to Eaton of property or services during 2025 [S8].\n- The Governance Committee reviewed these relationships as part of its review of potential related person transactions and determined that none of Messrs. Napoli, Pragada, or Schulten had a conflict of interest related to or a direct or indirect material interest in the commercial relationship between Eaton and its subsidiaries and the applicable company and its subsidiaries [S8].\n- Based on these conclusions, the Board and the Governance Committee determined that none of these transactions or relationships impacted the independence of Messrs. Napoli, Pragada, or Schulten [S8].\n- No specific dollar amounts, percentages, or transaction details are disclosed in the proxy statement or 10-K regarding the purchases or sales involving the companies where Messrs. Napoli, Pragada, and Schulten serve as executive officers [S8, S13].\n- The proxy statement notes under Related Person Transactions that since the beginning of 2025 through the date of the filing of the Proxy Statement, there were no related person transactions required to be reported [S13].\n- Eaton's 10-K (Item 13) incorporates the information required with respect to certain relationships and related transactions by reference to the \"Related Person Transactions\" section in the Proxy Statement [S1]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 27,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8080,
+   "output_tokens": 1259
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 26,
+   "input_tokens": 142074,
+   "output_tokens": 2647
+  }
+ },
+ "seconds": 24.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:15:10Z"
+}

@@ -1,0 +1,102 @@
+{
+ "ticker": "ABT",
+ "company": {
+  "ticker": "ABT",
+  "cik": "1800",
+  "name": "ABBOTT LABORATORIES",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000064/abt-20260311.htm",
+   "filed": "2026-03-13",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1800/000162828026010185/abt-20251231.htm",
+   "filed": "2026-02-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ABT",
+   "transaction": "Employment of Sally E. Blount's son-in-law",
+   "related_person": "son-in-law of director Sally E. Blount",
+   "source": "S38",
+   "amount_note": "exceeded the $120,000 threshold",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1800/000130817926000064/abt-20260311.htm#:~:text=This%20process%20is%20included%20in%20the%20Nominations",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ABT DEF 14A 2026 \u00b6564"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "- During fiscal year 2025, the son-in-law of Abbott director Sally E. Blount, Ph.D., was employed by Abbott, and his total compensation exceeded the $120,000 threshold [S38]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the proxy's director independence discussion: what relationships were considered by the board (payments to or from directors' other companies, charities, law firms, etc.) and the amounts or percentages given.",
+   "text": "- To determine director independence, the Board applied NYSE listing standards and considered whether any director or nominee had any other material relationships with Abbott or its subsidiaries, concluding that none had a relationship that impaired independence [S7].\n- The Board considered the fact that some directors, nominees, or their family members are officers or serve on boards of companies or entities to which Abbott sold products, made contributions, or from which Abbott purchased products and services during the year [S7].\n- The Board determined that the following director nominees are independent: Nita Ahuja, M.D., Claire Babineaux-Fontenot, Sally E. Blount, Ph.D., Paola Gonzalez, Michelle A. Kumbier, Darren W. McDew, Nancy McKinstry, Michael G. O\u2019Grady, Michael F. Roman, Daniel J. Starks, and John G. Stratton, along with Robert J. Alpern, M.D. (who serves until the 2026 Annual Meeting) [S24].\n- During 2025, the son-in-law of director Sally E. Blount, Ph.D., was employed by Abbott, and his total compensation exceeded the $120,000 threshold [S38]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related party transaction or relationship mentioned in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest 10-K for 'Item 13' and the Related Party Note in the financial statements. Summarize any related party transactions disclosed there.",
+   "text": "- Abbott's 2026 Proxy Statement discloses that during fiscal year 2025, the son-in-law of Abbott director Sally E. Blount, Ph.D., was employed by Abbott, and his total compensation exceeded the $120,000 related person transaction reporting threshold. [S38]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Does the latest 10-K financial statements have a 'Related Party' or 'Related Parties' note? If yes, what is disclosed there? If no, state that there is no related party footnote.",
+   "text": "- There is no 'Related Party' or 'Related Parties' footnote or note in the financial statements of Abbott Laboratories' latest 10-K (filed February 20, 2026)."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 49,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 16475,
+   "output_tokens": 1862
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 45,
+   "input_tokens": 258654,
+   "output_tokens": 3669
+  }
+ },
+ "seconds": 38.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:59Z"
+}

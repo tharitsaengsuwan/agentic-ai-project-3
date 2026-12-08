@@ -1,0 +1,222 @@
+{
+ "ticker": "HCA",
+ "company": {
+  "ticker": "HCA",
+  "cik": "860730",
+  "name": "HCA Healthcare, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm",
+   "filed": "2026-03-13",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+   "filed": "2026-02-10",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "HCA",
+   "transaction": "Stockholders' Agreement and ownership of approximately 32% of common stock",
+   "related_person": "Frist Group (including Dr. Thomas F. Frist, Jr., Thomas F. Frist III, William R. Frist, Patricia F. Elcan)",
+   "source": "S17",
+   "amount_note": "approximately 32% of our common stock through Hercules Holding, Frisco and other holdings",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm#:~:text=Upon%20the%20consummation%20of%20our%202006%20Merger%2C",
+   "recipient_revenue_source": "HCA Healthcare, Inc. (HCA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 75600000000.0,
+   "recipient_label": "HCA Healthcare, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "HCA DEF 14A 2026 \u00b6516"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "HCA",
+   "transaction": "Exchange Agreement and tax-free reorganization of Frisco",
+   "related_person": "Frist Group",
+   "source": "S38",
+   "amount_note": "decrease of 72,047 shares of our outstanding common stock",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm#:~:text=On%20February%206%2C%202026%2C%20we%20entered%20into",
+   "recipient_revenue_source": "HCA Healthcare, Inc. (HCA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 75600000000.0,
+   "recipient_label": "HCA Healthcare, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "HCA DEF 14A 2026 \u00b6519"
+  },
+  {
+   "amount_usd": 157000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$157,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "HCA",
+   "transaction": "Elisabeth Chuplis employment as Director of Public Affairs",
+   "related_person": "Elisabeth Chuplis, daughter of Kathryn Torres (Senior Vice President - Payer Contracting and Alignment and former executive officer)",
+   "source": "S46",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm#:~:text=Elisabeth%20Chuplis%20serves%20as%20Director%20of%20Public",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Elisabeth Chuplis",
+   "revenue_is_floor": false,
+   "source_label": "HCA DEF 14A 2026 \u00b6522"
+  },
+  {
+   "amount_usd": 187000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$187,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "HCA",
+   "transaction": "Charles Leindecker employment as Director of Finance of HealthTrust Purchasing Group",
+   "related_person": "Charles Leindecker, brother-in-law of Dr. Michael S. Cuffe (Executive Vice President and Chief Clinical Officer)",
+   "source": "S47",
+   "amount_note": "approximately $187,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm#:~:text=Charles%20Leindecker%20serves%20as%20a%20Director%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Charles Leindecker",
+   "revenue_is_floor": false,
+   "source_label": "HCA DEF 14A 2026 \u00b6523"
+  },
+  {
+   "amount_usd": 276000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$276,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "HCA",
+   "transaction": "Stephanie H. Skaff employment as Assistant Vice President of Communications Account Management",
+   "related_person": "Stephanie H. Skaff, sister of Samuel N. Hazen (Chief Executive Officer and Director)",
+   "source": "S48",
+   "amount_note": "approximately $276,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm#:~:text=Stephanie%20H.%20Skaff%20serves%20as%20an%20Assistant",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Stephanie H. Skaff",
+   "revenue_is_floor": false,
+   "source_label": "HCA DEF 14A 2026 \u00b6524"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transaction note in the financial statements and Item 13 from the latest 10-K.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Retrieve every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence section of the latest proxy statement (DEF 14A), specifically identifying any relationships, transactions, or payments considered by the board (e.g., payments to directors' other employers, charities, or law firms), along with any amounts or percentages.",
+   "text": "* The Board affirmatively determined that John W. Chidsey, III, Robert J. Dennis, Nancy-Ann DeParle, Hugh F. Johnston, Michael W. Michelson, Wayne J. Riley, M.D., and Andrea B. Smith are independent under NYSE listing standards and the Board's additional standards [S10].\n* The Board stated that any relationships between an independent director and HCA or its management fell within Board-adopted categorical standards and, accordingly, were not specifically reviewed by the Board [S10].\n* Elisabeth Chuplis serves as Director of Public Affairs for the Company and received total compensation of $157,000 for her services in 2025; she is the daughter of Kathryn Torres, Senior Vice President \u2013 Payer Contracting and Alignment and a former executive officer [S46].\n* Charles Leindecker serves as a Director of Finance of HealthTrust Purchasing Group for the Company and received total compensation of approximately $187,000 for his services in 2025; he is the brother-in-law of Dr. Michael S. Cuffe, Executive Vice President and Chief Clinical Officer [S47].\n* Stephanie H. Skaff serves as an Assistant Vice President of Communications Account Management for the Company and earned total compensation of approximately $276,000 plus equity awards for her services in 2025; she is the sister of Samuel N. Hazen, Chief Executive Officer and Director [S48].\n* Not found: Any specific payments to directors' other employers, charities, or law firms considered by the board under the director independence section."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Identify the text or details of every related party transaction in the 'Certain Relationships and Related Party Transactions' or similar section of the latest proxy (DEF 14A), with the specific people involved, relationships, transaction details, and dollar amounts. Do not stop early.",
+   "text": "* Elisabeth Chuplis serves as Director of Public Affairs for the Company and received total compensation in respect of base salary and bonus of $157,000 for her services in 2025, plus customary benefits; she is the daughter of Kathryn Torres, Senior Vice President \u2013 Payer Contracting and Alignment and an executive officer for a portion of 2025 [S46].\n* Charles Leindecker serves as Director of Finance of HealthTrust Purchasing Group for the Company and received total compensation in respect of base salary and bonus of approximately $187,000 for his services in 2025, plus customary benefits; he is the brother-in-law of Dr. Michael S. Cuffe, Executive Vice President and Chief Clinical Officer of the Company [S47].\n* Stephanie H. Skaff serves as an Assistant Vice President of Communications Account Management for the Company and earned total compensation in respect of base salary and bonus of approximately $276,000 for her services in 2025, plus customary benefits and equity awards; she is the sister of Samuel N. Hazen, Chief Executive Officer and Director of the Company [S48].\n* On February 6, 2026, the Company entered into an Exchange Agreement with Frisco, Inc. (predecessor to Frisco Holding II), exchanging 36,629,188 shares of common stock delivered by Frisco for 36,557,141 new shares issued by the Company, constituting a tax-free reorganization to facilitate estate and charitable planning objectives of the Frist Group (whose affiliates and members include certain Investor Directors holding interests in Frisco) [S38, S34]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Retrieve Note 14 (or the specific Related Party note) in the financial statements of the latest HCA 10-K, summarizing all transactions and balances.",
+   "text": "- Note 14 of HCA Healthcare, Inc.\u2019s latest 10-K is titled \u201cOTHER COMPREHENSIVE (LOSS) INCOME\u201d and summarizes the components of accumulated other comprehensive loss [S76].\n- Not found: The latest HCA 10-K does not contain a specific \u201cRelated Party\u201d note or related-party transactions footnote in its financial statements; Note 14 is dedicated entirely to other comprehensive income and loss [S76]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 61,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 15342,
+   "output_tokens": 2499
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 57,
+   "input_tokens": 411491,
+   "output_tokens": 5948
+  }
+ },
+ "seconds": 47.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:23Z"
+}

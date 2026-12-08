@@ -1,0 +1,58 @@
+{
+ "ticker": "PSX",
+ "company": {
+  "ticker": "PSX",
+  "cik": "1534701",
+  "name": "Phillips 66",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000010/psx-20260401.htm",
+   "filed": "2026-04-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000006/psx-20251231.htm",
+   "filed": "2026-02-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the name of the related person, relationship, transaction details, amount, and year. Please read the entire related person transactions section.",
+   "text": "- Phillips 66 disclosed that since January 1, 2025, there have been no related person transactions (as defined under Item 404 of Regulation S-K) in which the Company or a subsidiary was a participant and in which any director, director nominee, executive officer, a greater than 5% beneficial owner of the Company at the time of the applicable transaction, or any of their immediate family members had a direct or indirect material interest [S2].\n- The Nominating and Governance Committee (N&GC) also determined that there were no other transactions in 2025 between the Company and any organization with which a director is affiliated, either directly or as a partner, shareholder, or officer, that required disclosure [S3]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list any relationships or transactions discussed in the director independence section of the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, or law firms, and any amounts or percentages mentioned.",
+   "text": "- The Board specifically considered that many of its directors are directors of companies with which Phillips 66 may conduct business, and that some directors may purchase products from the Company (such as gasoline from retail sites) [S14].\n- The Board determined in all cases that there are no relationships or transactions that are material to the Company or any director, and that no such relationships affect the independence of any director, other than Mr. Lashier (who is an employee) [S14], [S16].\n- The Board determined that each of Ms. Bushman, Mr. Cornelius, Ms. Davis, Mr. Hayes, Mr. Hearne, Mr. Heim, Mr. Holley, Dr. Meyers, Mr. Pease, Ms. Puma, Ms. Singleton, Mr. Terreson, Mr. Tilton, Dr. Whittington, and Mr. Ungerleider meets the Company's independence standards [S16].\n- The Nominating and Governance Committee (N&GC) conducts an annual review of related person transactions and determined that since January 1, 2025, there have been no related person transactions under Item 404 of Regulation S-K involving any director, director nominee, executive officer, greater than 5% beneficial owner, or immediate family member [S2].\n- The N&GC also considers relationships involving transactions between the Company and organizations with which directors are affiliated as partners, shareholders, or officers, and determined that there were no such transactions with related persons in 2025 [S3]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list every related party transaction disclosed in the latest 10-K, including the financial statements related party note and Item 13. Please provide details such as the related parties, nature of transaction, and amounts.",
+   "text": "- Phillips 66 disclosed in Note 29 (Related Party Transactions) of its 2025 Form 10-K significant transactions with equity affiliates and related parties, including operating revenues and other income of $4,093 million (for 2025), $4,443 million (for 2024), and $4,623 million (for 2023) [S6].\n- Phillips 66 sold NGLs, other petrochemical feedstocks, and solvents to Chevron Phillips Chemical Company LLC (CPChem), gas oil and hydrogen feedstocks to Excel Paralubes LLC (Excel Paralubes), and refined petroleum products to several M&S segment equity affiliates (including OnCue, CF United LLC, and JET Management Holding), as well as feedstocks and intermediate products to WRB, and acted as an agent for WRB for a fee [S6].\n- Phillips 66 charged several equity affiliates, including CPChem, for the use of common facilities such as steam generators, waste and water treaters, and warehouse facilities [S6].\n- Phillips 66 recorded purchases from related parties of $12,851 million (for 2025), $20,620 million (for 2024), and $17,208 million (for 2023) [S6].\n- Phillips 66 purchased crude oil, refined petroleum products, NGLs, and solvents from WRB; natural gas and NGLs from DCP Midstream and CPChem; other feedstocks from various equity affiliates; and base oils and fuel products from Excel Paralubes, while also paying NGL fractionation fees to CPChem and transportation fees to various pipeline equity affiliates [S22].\n- Phillips 66 recorded operating expenses and selling, general, and administrative expenses with related parties of $312 million (for 2025), $299 million (for 2024), and $295 million (for 2023), consisting of consignment fees paid to CF United and utility and processing fees paid to various equity affiliates [S6, S21].\n- Due to the WRB acquisition, Phillips 66 began consolidating WRB\u2019s financial results starting October 1, 2025, meaning transactions after that date are not included in the Note 29 table [S21].\n- On December 31, 2024, WRB distributed its Advance Term Loan with a principal balance of $290 million to Phillips 66 Company, reducing related-party debt and the investment in WRB by $290 million as a non-cash investing and financing transaction [S10].\n- In Item 13 / the definitive proxy statement, Phillips 66 stated that since January 1, 2025, there have been no related person transactions under Item 404 of Regulation S-K involving directors, nominees, executive officers, 5% beneficial owners, or their immediate family members [S2]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 17,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5438,
+   "output_tokens": 3895
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 16,
+   "input_tokens": 64788,
+   "output_tokens": 2205
+  }
+ },
+ "seconds": 22.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:43Z"
+}

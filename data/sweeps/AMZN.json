@@ -1,0 +1,328 @@
+{
+ "ticker": "AMZN",
+ "company": {
+  "ticker": "AMZN",
+  "cik": "1018724",
+  "name": "AMAZON COM INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+   "filed": "2026-04-09",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 12500000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$12,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 35846200000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $35,846,200,000 (recipient: AMAZON COM INC, revenue $716,924,000,000). $12,500,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Consumer goods sold to Blue Origin",
+   "related_person": "Jeff Bezos, founder and Executive Chair and 5% holder",
+   "source": "S2",
+   "amount_note": "approximately $12.5 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=Jeff%20Bezos%2C%20our%20founder%20and%20Executive%20Chair%2C",
+   "recipient_revenue_source": "AMAZON COM INC (AMZN, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 716924000000.0,
+   "recipient_label": "AMAZON COM INC",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6458"
+  },
+  {
+   "amount_usd": 840000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$840,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$840,000 is above the $200,000 floor, so the test turns on the annual revenue of The Washington Post entities (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Advertising purchased from The Washington Post",
+   "related_person": "Jeff Bezos, founder and Executive Chair and 5% holder",
+   "source": "S2",
+   "amount_note": "approximately $840,000",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=Jeff%20Bezos%2C%20our%20founder%20and%20Executive%20Chair%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Washington Post entities",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6458"
+  },
+  {
+   "amount_usd": 1900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,900,000 is above the $200,000 floor, so the test turns on the annual revenue of The Washington Post entities (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Digital content payments to The Washington Post",
+   "related_person": "Jeff Bezos, founder and Executive Chair and 5% holder",
+   "source": "S2",
+   "amount_note": "approximately $1.9 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=Jeff%20Bezos%2C%20our%20founder%20and%20Executive%20Chair%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Washington Post entities",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6458"
+  },
+  {
+   "amount_usd": 800000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$800,000 is above the $200,000 floor, so the test turns on the annual revenue of The Washington Post entities (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Data licensing payments to The Washington Post",
+   "related_person": "Jeff Bezos, founder and Executive Chair and 5% holder",
+   "source": "S2",
+   "amount_note": "approximately $800,000",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=Jeff%20Bezos%2C%20our%20founder%20and%20Executive%20Chair%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Washington Post entities",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6458"
+  },
+  {
+   "amount_usd": 1800000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,800,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,800,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Blue Origin (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Satellite launch and related services payments to Blue Origin",
+   "related_person": "Jeff Bezos, founder and Executive Chair and 5% holder",
+   "source": "S3",
+   "amount_note": "approximately $1.8 billion estimated paid since beginning of last fiscal year under 2022 agreements ($2.7 billion total expected through 2028)",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=As%20previously%20disclosed%2C%20in%202022%2C%20Amazon%20announced",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Blue Origin",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6459"
+  },
+  {
+   "amount_usd": 49807.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$49,807 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Employment of Katherine Olsavsky Clinton",
+   "related_person": "Katherine Olsavsky Clinton, daughter of Brian Olsavsky (Senior VP and CFO)",
+   "source": "S4",
+   "amount_note": "$30,769 salary, $19,038 bonus, and 1,275 restricted stock units vesting over 3.9 years",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=Katherine%20Olsavsky%20Clinton%2C%20an%20employee%20of%20Amazon%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Katherine Olsavsky Clinton",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6460"
+  },
+  {
+   "amount_usd": 163196.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$163,196 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Employment of Connor Clinton",
+   "related_person": "Connor Clinton, son-in-law of Brian Olsavsky (Senior VP and CFO)",
+   "source": "S5",
+   "amount_note": "$161,946 salary, $1,250 bonus, and 554 restricted stock units vesting over 2.9 years",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=Connor%20Clinton%2C%20an%20employee%20of%20Amazon%2C%20is",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Connor Clinton",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6461"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "AMZN",
+   "transaction": "Ordinary course payments to Corning Incorporated",
+   "related_person": "director Wendell P. Weeks",
+   "source": "S1",
+   "amount_note": "Not disclosed (determined not to be significant)",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm#:~:text=The%20Board%20has%20determined%20that%20the%20following",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Corning Incorporated",
+   "revenue_is_floor": false,
+   "source_label": "AMZN DEF 14A 2026 \u00b6146"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships and transactions discussed in the director independence section of the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, and any associated amounts or percentages.",
+   "text": "- For director Mr. Weeks, the Board considered ordinary course payments from the Company to Corning Incorporated or its affiliates in the past three years, which were determined not to be significant [S1].\n- For director Dr. Ng, the Board considered ordinary course payments from the Company to DeepLearning.AI LLC or its affiliates in the past year, which were determined not to be significant [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions disclosed in the latest 10-K, including the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- In 2025, Amazon sold approximately $12.5 million of consumer goods to Blue Origin (owned by founder and Executive Chair Jeff Bezos) under a line of credit [S2].\n- In 2025, Amazon purchased approximately $840,000 of advertising from, paid approximately $1.9 million related to digital content to, and paid approximately $800,000 for data licensing to entities that publish The Washington Post (owned by Jeff Bezos) [S2].\n- Since the beginning of the last fiscal year, Amazon paid approximately $2.2 billion under satellite launch and related services agreements entered into in 2022, of which approximately $1.8 billion is estimated to have been paid to Blue Origin [S3].\n- Katherine Olsavsky Clinton, an employee of Amazon and daughter of Brian Olsavsky (Senior Vice President and CFO), earned $30,769 in salary and $19,038 in bonus in 2025, and was granted a restricted stock unit award of 1,275 shares vesting over 3.9 years [S4].\n- Connor Clinton, an employee of Amazon and son-in-law of Brian Olsavsky, earned $161,946 in salary and $1,250 in bonus in 2025, and was granted a restricted stock unit award of 554 shares vesting over 2.9 years [S5].\n- The company's 2025 10-K incorporates the information required by Item 13 by reference to the Proxy Statement [S18]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the person, relationship, transaction details, amount, and year. Read the entire related person transaction section.",
+   "text": "- Not found: this researcher stopped early (ModelBehaviorError)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read and extract the full text of the 'Certain Relationships and Related Transactions' (or similar) section of the latest proxy statement (DEF 14A), listing every transaction described there.",
+   "text": "* In fiscal year 2025, Amazon sold approximately $12.5 million of consumer goods under a line of credit to Blue Origin, an aerospace manufacturer and spaceflight services company owned by Jeff Bezos, Amazon's founder, Executive Chair, and 5% holder [S2].\n* In fiscal year 2025, Amazon purchased approximately $840,000 of advertising from, paid approximately $1.9 million related to digital content to, and paid approximately $800,000 for data licensing to entities that publish The Washington Post, which are owned by Jeff Bezos [S2].\n* Under 2022 agreements for satellite launch and related services through 2028, Amazon paid approximately $2.2 billion since the beginning of the last fiscal year, of which approximately $1.8 billion is estimated to have been paid to Blue Origin [S3].\n* In fiscal year 2025, Katherine Olsavsky Clinton, an Amazon employee and daughter of Brian Olsavsky (Senior Vice President and Chief Financial Officer), earned $30,769 in salary and $19,038 in bonus, and was granted a restricted stock unit award of 1,275 shares vesting over 3.9 years [S4].\n* In fiscal year 2025, Connor Clinton, an Amazon employee and son-in-law of Brian Olsavsky, earned $161,946 in salary and $1,250 in bonus, and was granted a restricted stock unit award of 554 shares vesting over 2.9 years [S5]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 35,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 13555,
+   "output_tokens": 3355
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 33,
+   "input_tokens": 161099,
+   "output_tokens": 3905
+  }
+ },
+ "seconds": 75.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:03:35Z"
+}

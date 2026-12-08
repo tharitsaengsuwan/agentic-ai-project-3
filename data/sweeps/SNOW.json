@@ -1,0 +1,521 @@
+{
+ "ticker": "SNOW",
+ "company": {
+  "ticker": "SNOW",
+  "cik": "1640147",
+  "name": "Snowflake Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm",
+   "filed": "2026-05-18",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm",
+   "filed": "2026-03-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 45000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$45,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 93678920.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $93,678,920 (recipient: Snowflake Inc., revenue $4,683,946,000). $45,000,000 is 0.96% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "BlackRock customer agreement (January 2024)",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S18",
+   "amount_note": "total contract value of $45 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=RELATIONSHIPS%20WITH%20BLACKROCK%2C%20INC.%20Based%20on%20its",
+   "recipient_revenue_source": "Snowflake Inc. (SNOW, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 4683946000.0,
+   "recipient_label": "Snowflake Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6460"
+  },
+  {
+   "amount_usd": 536000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$536,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 93678920.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $93,678,920 (recipient: Snowflake Inc., revenue $4,683,946,000). $536,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "BlackRock technical services agreements (January 2025 and November 2025)",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S18",
+   "amount_note": "total contract value of $536,000 for two technical services agreements",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=RELATIONSHIPS%20WITH%20BLACKROCK%2C%20INC.%20Based%20on%20its",
+   "recipient_revenue_source": "Snowflake Inc. (SNOW, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 4683946000.0,
+   "recipient_label": "Snowflake Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6460"
+  },
+  {
+   "amount_usd": 50000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$50,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 93678920.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $93,678,920 (recipient: Snowflake Inc., revenue $4,683,946,000). $50,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "BlackRock customer agreement with subsidiary (January 2025)",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S18",
+   "amount_note": "total contract value of $50,000",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=RELATIONSHIPS%20WITH%20BLACKROCK%2C%20INC.%20Based%20on%20its",
+   "recipient_revenue_source": "Snowflake Inc. (SNOW, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 4683946000.0,
+   "recipient_label": "Snowflake Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6460"
+  },
+  {
+   "amount_usd": 10700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 93678920.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $93,678,920 (recipient: Snowflake Inc., revenue $4,683,946,000). $10,700,000 is 0.23% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "BlackRock customer agreement payments for Fiscal Year 2026",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S18",
+   "amount_note": "approximately $10.7 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=RELATIONSHIPS%20WITH%20BLACKROCK%2C%20INC.%20Based%20on%20its",
+   "recipient_revenue_source": "Snowflake Inc. (SNOW, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 4683946000.0,
+   "recipient_label": "Snowflake Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6460"
+  },
+  {
+   "amount_usd": 50000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$50,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$50,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "BlackRock investment management agreements (July 2025 and September 2025)",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S16",
+   "amount_note": "approximately $50,000 per year based on an investment portfolio of approximately $100 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=In%20addition%2C%20we%20and%20Snowflake%20Investment%20Holdings",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "an affiliate of BlackRock (BlackRock Investment Manager)",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6461"
+  },
+  {
+   "amount_usd": 650000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$650,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$650,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Observe, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe, Inc. Acquisition",
+   "related_person": "Michael Speiser (director), Jeremy Burton (former director), Frank Slootman (Chairman), and Sutter Hill Ventures",
+   "source": "S35",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=RELATIONSHIPS%20WITH%20OBSERVE%2C%20INC.%20Immediately%20prior%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Observe, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6455"
+  },
+  {
+   "amount_usd": 208200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$208,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$208,200,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Sutter Hill Ventures (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe Acquisition - Sutter Hill Ventures consideration",
+   "related_person": "Sutter Hill Ventures (associated with director Michael Speiser)",
+   "source": "S37",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=The%20Observe%20Acquisition%20was%20approved%20by%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Sutter Hill Ventures",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6456"
+  },
+  {
+   "amount_usd": 21000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$21,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$21,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Michael Speiser (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe Acquisition - Michael Speiser consideration",
+   "related_person": "Michael Speiser (director)",
+   "source": "S37",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=The%20Observe%20Acquisition%20was%20approved%20by%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Michael Speiser",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6456"
+  },
+  {
+   "amount_usd": 18900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$18,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe Acquisition - Jeremy Burton consideration",
+   "related_person": "Jeremy Burton (former director) and spouse",
+   "source": "S37",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=The%20Observe%20Acquisition%20was%20approved%20by%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jeremy Burton",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6456"
+  },
+  {
+   "amount_usd": 1900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,900,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Frank Slootman (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe Acquisition - Frank Slootman consideration",
+   "related_person": "Frank Slootman (Chairman)",
+   "source": "S37",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=The%20Observe%20Acquisition%20was%20approved%20by%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Frank Slootman",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6456"
+  },
+  {
+   "amount_usd": 18492000.0,
+   "relationship": "executive_compensation",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Burton employment agreement",
+   "related_person": "Jeremy Burton (former director hired as employee)",
+   "source": "S37",
+   "amount_note": "annual base salary of $492,000, cash bonus target of 40%, and an RSU award of $18.0 million",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=The%20Observe%20Acquisition%20was%20approved%20by%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jeremy Burton",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6456"
+  },
+  {
+   "amount_usd": 19500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$19,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 93678920.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $93,678,920 (recipient: Snowflake Inc., revenue $4,683,946,000). $19,500,000 is 0.42% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe customer agreement revenue",
+   "related_person": "Michael Speiser (director) and Jeremy Burton (former director)",
+   "source": "S38",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=Mr.%20Burton%20resigned%20as%20a%20member%20of",
+   "recipient_revenue_source": "Snowflake Inc. (SNOW, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 4683946000.0,
+   "recipient_label": "Snowflake Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6119"
+  },
+  {
+   "amount_usd": 1100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,100,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Observe, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe vendor agreement payments",
+   "related_person": "Michael Speiser (director) and Jeremy Burton (former director)",
+   "source": "S38",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=Mr.%20Burton%20resigned%20as%20a%20member%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Observe, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6119"
+  },
+  {
+   "amount_usd": 20000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$20,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$20,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Observe, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SNOW",
+   "transaction": "Observe Series C cash investment",
+   "related_person": "Michael Speiser (director) and Jeremy Burton (former director)",
+   "source": "S29",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000019/snow-20260518.htm#:~:text=Our%20customer%20and%20vendor%20agreements%20with%20Observe",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Observe, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SNOW DEF 14A 2026 \u00b6459"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "List all relationships and transactions discussed in the director independence section of the latest proxy (DEF 14A), including payments to or from directors' other companies, charities, law firms, and any amounts or percentages mentioned.",
+   "text": "- The Board reviewed current and prior relationships of non-employee directors, beneficial ownership, and related person transactions to determine director independence under NYSE and SEC standards [S1], [S4], [S5].\n- The Board determined that all directors are independent, except for Mr. Dageville, Mr. Ramaswamy, and Mr. Slootman [S4].\n- Regarding Mr. Speiser's independence, the Board considered his previous interim, part-time service as Chief Executive Officer and Chief Financial Officer from August 2012 to June 2014 on behalf of Sutter Hill, noting he has not served in those capacities for over 10 years and that the service does not interfere with his independent judgment [S1].\n- The Board considered business transactions involving independent directors serving on the boards or holding equity interests in entities that do business with Snowflake, determining they were conducted at arm's length and did not impact independence [S1].\n- Not found: Any payments to or from directors' other companies (other than those disclosed in the related person transactions section regarding BlackRock and Observe), charities, or law firms discussed in the director independence section."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related party transaction, relationship, or balance disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Provide amounts, years, and counterparties.",
+   "text": "- Regarding Observe, Inc., a privately-held company associated with former director Jeremy Burton (who served as CEO and board member until February 2, 2026 and held, along with his spouse, approximately 2.7% equity), director Michael Speiser (board member and holder of approximately 3.4% indirectly, with Sutter Hill Ventures holding approximately 33.7% and Mr. Speiser serving as Managing Director), and Chairman Frank Slootman (holder of approximately 0.3% indirectly), Snowflake acquired Observe on February 2, 2026 for approximately $650 million in cash and common stock [S35], [S37].\n- In the Observe Acquisition, pro rata consideration was paid to the related parties: Jeremy Burton and his spouse received approximately $18.9 million; Michael Speiser received approximately $21.0 million; Sutter Hill Ventures received approximately $208.2 million; and Frank Slootman received approximately $1.9 million [S37].\n- Jeremy Burton was hired as an employee of Snowflake on February 2, 2026, with an annual base salary of $492,000, a cash bonus target of 40%, and an RSU award with an intended value of $18.0 million [S37].\n- Prior to the acquisition, Snowflake had customer and vendor agreements with Observe during fiscal year 2026: Snowflake recognized approximately $19.5 million in revenue from Observe, and made payments of approximately $1.1 million to Observe [S34], [S38]. Snowflake also made a strategic cash investment of approximately $20.0 million in Observe's Series C Preferred Stock financing in June 2025 [S29].\n- Regarding BlackRock, Inc., a holder of more than 5% of Snowflake's common stock for a portion of fiscal year 2026, Snowflake was party to customer agreements under which BlackRock made payments of approximately $10.7 million to Snowflake for fiscal year 2026 [S18].\n- Snowflake and its subsidiary entered into investment management agreements with an affiliate of BlackRock in July 2025 and September 2025, respectively, under which the BlackRock Investment Manager charges an annual management fee of approximately $50,000 per year based on an investment portfolio of approximately $100 million [S16]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the parties, relationships, transactions, amounts, and years/periods. Please read the entire related person transactions section.",
+   "text": "* **Parties:** Snowflake Inc. and BlackRock, Inc. (a holder of more than 5% of Snowflake's common stock for a portion of Fiscal Year 2026). **Relationship:** 5% stockholder and customer/service provider. **Transaction:** Customer agreement entered into in January 2024 for a term of five years. **Amount & Period:** Total contract value of $45 million [S18].\n* **Parties:** Snowflake Inc. and BlackRock, Inc. **Relationship:** 5% stockholder and customer/service provider. **Transaction:** Two technical services agreements entered into in January 2025 and November 2025, each for a one-year term. **Amount & Period:** Total contract value of $536,000 [S18].\n* **Parties:** Snowflake Inc. and a subsidiary of BlackRock, Inc. **Relationship:** 5% stockholder and customer/service provider. **Transaction:** Customer agreement entered into in January 2025 for a term of 12 months. **Amount & Period:** Total contract value of $50,000 [S18].\n* **Parties:** Snowflake Inc. and BlackRock, Inc. **Relationship:** 5% stockholder and customer/service provider. **Transaction:** Payments made by BlackRock to Snowflake pursuant to customer agreements. **Amount & Period:** Approximately $10.7 million for Fiscal Year 2026 [S18].\n* **Parties:** Snowflake Inc., Snowflake Investment Holdings LLC, and an affiliate of BlackRock. **Relationship:** 5% stockholder and investment manager. **Transaction:** Investment management agreements entered into in July 2025 and September 2025 under which the BlackRock affiliate provides investment management services for certain designated assets. **Amount & Period:** Annual management fee of approximately $50,000 per year based on an investment portfolio of approximately $100 million [S16]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 37,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 12,
+   "input_tokens": 119677,
+   "output_tokens": 10728
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 152288,
+   "output_tokens": 3188
+  }
+ },
+ "seconds": 58.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:31Z"
+}

@@ -1,0 +1,68 @@
+{
+ "ticker": "MO",
+ "company": {
+  "ticker": "MO",
+  "cik": "764180",
+  "name": "ALTRIA GROUP, INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000110465926038900/tmb-20260514xdef14a.htm",
+   "filed": "2026-04-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000077/mo-20251231.htm",
+   "filed": "2026-05-27",
+   "form": "10-K/A"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A) under 'Related Person Transactions' or 'Certain Relationships and Related Transactions'. Include details on who, relationship, what, amount, and year.",
+   "text": "- Altria Group, Inc. disclosed in its proxy statement under the \"Related Person Transaction Policy\" section that during fiscal year 2025, there were no Related Person Transactions [S4].\n- Under \"Business Relationships and Transactions Considered\", Altria and its subsidiaries conducted ordinary-course business with entities where Ms. Kelly-Ennis and Mr. Davis serve as non-executive directors, or where immediate family members of Mr. Clarke, Ms. Connelly, and Mr. Stoddart serve as non-executive employees; payments in each of the last three fiscal years were significantly less than the greater of $1 million or 2% of any such entity\u2019s consolidated gross revenues, and neither the directors nor the family members were involved in day-to-day dealings or materially benefited [S10].\n- Under \"Philanthropic Relationships and Transactions Considered\", Altria made grants and charitable contributions (including matching gifts) to entities where Ms. Connelly, Mr. Davis, Ms. Kelly-Ennis, or Mr. Mu\u00f1oz, or immediate family members of Ms. Connelly, Mr. Davis, or Mr. Stoddart, serve as non-executive directors or trustees; payments in each of the last three fiscal years were significantly less than the greater of $1 million or 2% of any such entity's consolidated gross revenues [S14]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions and relationships disclosed in the latest Form 10-K, including the related party footnote to the financial statements and Item 13.",
+   "text": "- During fiscal year 2025, Altria disclosed that there were no Related Person Transactions pursuant to its Policy on Related Person Transactions [S4].\n- Altria and its subsidiaries engaged in ordinary course business relationships with entities where Ms. Kelly-Ennis and Mr. Davis serve as non-executive directors, and entities where immediate family members of Mr. Clarke, Ms. Connelly, and Mr. Stoddart serve as non-executive employees [S10].\n- In each of these ordinary course business relationships, neither the director nor the immediate family member was responsible for or involved in the entity's day-to-day dealings with Altria, and payments made by Altria in each of the last three fiscal years were significantly less than the greater of $1 million or 2% of the entity's consolidated gross revenues [S10]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "List all relationships and transactions considered by the board in determining director independence as disclosed in the latest proxy statement (DEF 14A). Include the names of directors, entities, payments, and amounts or percentages.",
+   "text": "- The board considered ordinary-course business relationships between Altria and its subsidiaries and entities where directors Ms. Kelly-Ennis and Mr. Davis serve as non-executive directors, or where immediate family members of directors Mr. Clarke, Ms. Connelly, and Mr. Stoddart serve as non-executive employees; payments made by Altria in each of the last three fiscal years were \"significantly less than the greater of $1 million or 2% of any such entity's consolidated gross revenues.\" [S10]\n- The board considered philanthropic relationships and transactions involving grants and charitable contributions (including matching gifts under the Match Your Dollars Program) made by Altria to entities where directors Ms. Connelly, Mr. Davis, Ms. Kelly-Ennis, or Mr. Mu\u00f1oz, or immediate family members of directors Ms. Connelly, Mr. Davis, or Mr. Stoddart serve as non-executive directors or trustees; payments in each of the last three fiscal years were \"significantly less than the greater of $1 million or 2% of any such entity's consolidated gross revenues.\" [S14]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Are there any related party transactions or balances with equity method investees like Anheuser-Busch InBev (ABI), Cronos Group, or others disclosed in the latest Form 10-K (including footnotes)? If so, describe the transaction, amount, and year.",
+   "text": "- The latest Form 10-K/A (Amendment No. 1) filed by Altria Group, Inc. on May 27, 2026, amends Item 15 to incorporate the consolidated financial statements of its foreign equity method investee Anheuser-Busch InBev SA/NV (ABI) pursuant to Rule 3-09 of Regulation S-X [S6].\n- The Form 10-K/A states that except for including the ABI financial statements as Exhibit 99.3, the amendment does not otherwise modify or update the consolidated financial statements, results of operations, cash flows, or disclosures in the original Form 10-K [S7].\n- Not found: The provided Form 10-K/A filing contains only the explanatory note and Exhibit index for the Rule 3-09 financial statements of ABI, and does not provide narrative text or footnotes detailing specific related party transactions or balances with equity method investees like ABI or Cronos Group."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Check the original Form 10-K (financial statement footnotes) for any related party transactions, agreements, or balances with equity method investees (such as ABI, Cronos Group, or Helix) or other related parties.",
+   "text": "- Altria reports investments in Anheuser-Busch InBev SA/NV (\"ABI\") and Cronos Group Inc. (\"Cronos\") accounted for under the equity method of accounting using a one-quarter lag [S26].\n- At December 31, 2025, the carrying amount of Altria's investment was $8,303 million for ABI and $314 million for Cronos (compared to $7,880 million and $315 million, respectively, at December 31, 2024) [S38].\n- For the year ended December 31, 2025, Altria's share of losses from equity method investments was $498 million for ABI and $12 million for Cronos, and for the year ended December 31, 2024, losses were $673 million for ABI and income was $21 million for Cronos [S28].\n- In the first quarter of 2024, Altria converted 60 million Restricted Shares into ordinary shares of ABI and completed a partial sale of its investment in ABI (\"ABI Transaction\"), resulting in pre-tax cash proceeds of approximately $2.4 billion, transaction costs of approximately $62 million, and a total pre-tax gain on the ABI Transaction of $103 million [S42, S43, S45].\n- At December 31, 2025, Altria held an approximate 41.0% ownership interest in Cronos consisting of approximately 157 million shares [S49]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 34,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 15145,
+   "output_tokens": 3252
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 32,
+   "input_tokens": 147542,
+   "output_tokens": 3605
+  }
+ },
+ "seconds": 41.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:54Z"
+}

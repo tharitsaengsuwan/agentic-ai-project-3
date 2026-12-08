@@ -1,0 +1,130 @@
+{
+ "ticker": "AMD",
+ "company": {
+  "ticker": "AMD",
+  "cik": "2488",
+  "name": "ADVANCED MICRO DEVICES INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm",
+   "filed": "2026-03-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm",
+   "filed": "2026-02-04",
+   "form": "10-K/A"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 2000000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$2,000,000,000 is above the $200,000 floor, so the test turns on the annual revenue of ATMP joint ventures (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "AMD",
+   "transaction": "Purchases of assembly, test, mark, and packaging services",
+   "related_person": "ATMP joint ventures with affiliates of Tongfu Microelectronics Co., Ltd.",
+   "source": "S71",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=The%20ATMP%20JV%20provides%20assembly%2C%20test%2C%20mark",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "ATMP joint ventures",
+   "revenue_is_floor": false,
+   "source_label": "AMD 10-K 2026 \u00b6403"
+  },
+  {
+   "amount_usd": 100000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$100,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$100,000,000 is above the $200,000 floor, so the test turns on the annual revenue of ATMP JV (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "AMD",
+   "transaction": "Term loan to ATMP JV",
+   "related_person": "ATMP joint venture with affiliates of Tongfu Microelectronics Co., Ltd.",
+   "source": "S68",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "other",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=In%202024%2C%20the%20Company%20provided%20a%20%24",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "ATMP JV",
+   "revenue_is_floor": false,
+   "source_label": "AMD 10-K 2026 \u00b6404"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and description. Read the entire related person transactions section.",
+   "text": "- In fiscal 2025, the company did not conduct any transactions with related persons that would be considered related party transactions under applicable SEC rules [S4]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "List all transactions, relationships or arrangements considered by the board in determining director independence in the latest proxy statement, including the people, entities, amounts or percentages discussed.",
+   "text": "- In making independence determinations, the Board reviewed direct and indirect transactions and relationships between each director (or immediate family member) and AMD, its subsidiaries, or affiliates based on information provided by the director, company records, and publicly available information [S6].\n- All reviewed transactions and arrangements were entered into in the ordinary course of business and none involved an amount exceeding the greater of 5% of the recipient entity's revenues or $200,000 for transactions where a director, immediate family member, or spouse served in any capacity other than as a director of a publicly held corporation [S6].\n- None of the reviewed transactions or arrangements involved an amount exceeding $10,000 with respect to professional or consulting services provided by entities at which directors serve as professors or employees [S6].\n- The Board reviewed Ms. Denzel\u2019s appointment to the board of directors of Sony Group Corporation (\u201cSony\u201d) and determined that because the relationship arises solely from her position as an independent director with no other financial, personal, or other relationships, it does not impair her exercise of independent judgment, and she will be recused from all discussions involving Sony [S18].\n- The Board determined that all directors who served during fiscal 2025 and all director nominees, other than Dr. Su, are independent in accordance with SEC and Nasdaq rules [S15]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions disclosed in the latest 10-K, both in Item 13 and the notes to the financial statements, with amounts, descriptions, and details.",
+   "text": "- The latest 10-K (Form 10-K/A) for the fiscal year ended December 27, 2025 incorporates the information required by Item 13 (Certain Relationships and Related Transactions and Director Independence) by reference to the 2026 Proxy Statement [S34].\n- Note 2 (Basis of Presentation and Significant Accounting Policies) to the Consolidated Financial Statements notes certain reclassifications regarding related-party presentation, specifically \"Receivables from related parties within Prepaid expenses and other current assets, Operating lease right-of-use assets and Investment: equity method within Other non-current assets, and Payables to related parties within Accounts payable\" [S46].\n- The Consolidated Statements of Cash Flows report a \"Related party loan and equity method investment\" of $117 million for fiscal year 2024, and $0 for fiscal year 2025 [S38].\n- No specific individual or named related party transactions are disclosed in Item 13 or within the notes to the financial statements of the Form 10-K/A beyond the financial statement line-item references and the proxy statement incorporation by reference."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find details about any equity method investments, joint ventures, related party loans, or any other transactions with related parties (including equity method investees) discussed in the notes to the financial statements of the latest 10-K.",
+   "text": "- AMD holds a 15% equity interest in two joint ventures (collectively, the ATMP JV) with affiliates of Tongfu Microelectronics Co., Ltd., which are accounted for under the equity method, with a carrying value of $176 million and $149 million as of December 27, 2025 and December 28, 2024, respectively [S73].\n- During fiscal years 2025, 2024, and 2023, AMD recorded income related to the ATMP JV of $26 million, $33 million, and $16 million, respectively, in Equity income in investee [S67].\n- AMD\u2019s purchases of assembly, test, mark, and packaging (ATMP) services from the ATMP JV were $2.0 billion and $1.7 billion in fiscal years 2025 and 2024, respectively, with amounts payable of $408 million and $476 million as of December 27, 2025 and December 28, 2024, respectively [S71].\n- In 2024, AMD provided a $100 million term loan to one of the ATMP JVs for general corporate purposes, carrying interest at the three-month SOFR plus 50 basis points payable quarterly and maturing on October 16, 2026, with the loan and related interest receivable recorded within Prepaid expenses and other current assets [S68]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 33,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 19107,
+   "output_tokens": 3171
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 173018,
+   "output_tokens": 2878
+  }
+ },
+ "seconds": 45.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:04:20Z"
+}

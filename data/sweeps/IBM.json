@@ -1,0 +1,58 @@
+{
+ "ticker": "IBM",
+ "company": {
+  "ticker": "IBM",
+  "cik": "51143",
+  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm",
+   "filed": "2026-03-10",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Find every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section and list all details.",
+   "text": "- Not found: The company's latest DEF 14A proxy statement and 10-K report disclose no specific related person transactions required to be reported under SEC Item 404 for fiscal year 2025 or the preceding period, incorporating the proxy information by reference into Item 13 of the 10-K [S1, S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A): list all relationships the board considered, including payments to or from directors' other companies, charities, law firms, and any amounts or percentages given.",
+   "text": "- Under the IBM Board Corporate Governance Guidelines, the Directors and Corporate Governance Committee and the full Board annually review financial and other relationships between independent directors and IBM as part of the director independence assessment [S19].\n- The Board establishes independence criteria in accordance with NYSE requirements, which are used by the Directors and Corporate Governance Committee and the Board [S18].\n- In the annual evaluation, the Committee and the Board determined that 12 of the 13 director nominees\u2014M.C. Brown, T. Buberl, D.N. Farr, A. Gorsky, M.J. Howard, R. Laguarta, A.N. Liveris, M. Miebach, F.W. McNabb III, M.E. Pollack, P.R. Voser, F.H. Waddell, and A.W. Zollar\u2014met the independence standards [S20].\n- Under IBM's written related person transactions policy, transactions are assessed by independent directors for related persons including directors, executive officers, immediate family members, and 5% stockholders [S1].\n- IBM\u2019s policy considers certain transactions not significant to investors because they occur under standard policies and procedures, including sales or purchases of products or services in the ordinary course of business on an arm\u2019s-length basis [S1].\n- Standard policies also cover employment by IBM where compensation and terms are determined on a basis consistent with human resources policies [S1].\n- Standard policies cover grants or contributions made by IBM under one of its grant programs and in accordance with corporate contributions guidelines [S1].\n- No specific dollar amounts, percentages, or individual payments to or from directors' other companies, charities, or law firms were disclosed in the proxy statement in connection with the director independence discussion."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party note in the financial statements and Item 13 in the latest 10-K. Describe any related party transactions and list amounts or details.",
+   "text": "- In its Form 10-K for the fiscal year ended December 31, 2025, IBM incorporated by reference its Item 13 (Certain Relationships and Related Transactions, and Director Independence) information from the definitive proxy statement [S7].\n- In the definitive Proxy Statement filed on March 10, 2026, under the caption \"Certain transactions and relationships\", IBM described its written related person transactions policy, which covers directors, executive officers, immediate family members, and beneficial owners of more than 5% of IBM's common stock [S1].\n- IBM\u2019s proxy statement disclosed no specific individual related party transactions requiring disclosure under SEC rules [S1]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 22,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4822,
+   "output_tokens": 616
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 21,
+   "input_tokens": 107053,
+   "output_tokens": 2042
+  }
+ },
+ "seconds": 40.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:05Z"
+}

@@ -1,0 +1,92 @@
+{
+ "ticker": "CDNS",
+ "company": {
+  "ticker": "CDNS",
+  "cik": "813672",
+  "name": "CADENCE DESIGN SYSTEMS INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/813672/000119312526124264/d932644ddef14a.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "CDNS",
+   "transaction": "Penguin Solutions ordinary course transactions",
+   "related_person": "director James D. Adams",
+   "source": "S10",
+   "amount_note": "less than the greater of 5% of the recipient's consolidated gross revenues for that year or $200,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/813672/000119312526124264/d932644ddef14a.htm#:~:text=The%20aggregate%20annual%20amounts%20involved%20in%20each",
+   "recipient_revenue_source": "Penguin Solutions, Inc. (PENG, FY ending 2026-08-28)",
+   "recipient_revenue_usd": 1731468000.0,
+   "recipient_label": "Penguin Solutions, Inc. (PENG)",
+   "revenue_is_floor": false,
+   "source_label": "CDNS DEF 14A 2026 \u00b647"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Retrieve every related person transaction disclosed in the latest proxy statement (DEF 14A) of Cadence Design Systems (CDNS), including the related person, relationship, what the transaction is, the amount involved, and the fiscal year. Read the entire related person transaction section.",
+   "text": "- The latest proxy statement (DEF 14A) of Cadence Design Systems (filed March 25, 2026) sets forth policies and procedures for reviewing related party transactions [S2], but does not disclose any specific related person transactions under Item 404 in the related person transactions section or elsewhere in the proxy statement.\n- The proxy statement notes under director independence that Cadence engages in ordinary course business transactions with imec (associated with Dr. Van den hove), Penguin Solutions (associated with Mr. Adams), and companies in which Mr. Sohn and Walden Catalyst are involved, but states that the aggregate annual amounts involved in each of the last three fiscal years were less than the greater of 5% of the recipient\u2019s consolidated gross revenues for that year or $200,000, and the affiliated board members were determined not to have a direct or indirect material interest in these transactions [S10]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence discussion from the latest proxy statement (DEF 14A) of Cadence Design Systems (CDNS), specifically any relationships the board considered (such as payments to or from directors' other companies, employer companies, charities, law firms, etc.) and any amounts or percentages disclosed.",
+   "text": "- The Board determines director independence in accordance with Corporate Governance Guidelines requiring at least a majority of independent directors under Nasdaq listing standards [S7].\n- In determining each director's independence, the Board considers all relevant facts and circumstances, including Dr. Luc Van den hove's role as President, CEO and director of imec, Mr. James D. Adams' former role as President, CEO and director of Penguin Solutions, Inc. (\"Penguin\"), and Mr. Young K. Sohn's role as co-founder and co-manager of Walden Catalyst, along with Cadence's ordinary course business transactions with imec, Penguin, and companies in which Mr. Sohn and Walden Catalyst are involved [S11].\n- The Board also considers other board membership, employment, advisory, and academic relationships of its members with other companies and institutions with which Cadence does business, invests in, or makes charitable gifts to [S11].\n- The aggregate annual amounts involved in each transaction involving an entity where an independent director is or was a partner, controlling shareholder, or executive officer in each of the last three fiscal years were less than the greater of 5% of the recipient's consolidated gross revenues for that year or $200,000, and affiliated Board members were determined not to have a direct or indirect material interest [S10].\n- Among current members, the Board determined that Directors Adams, Brennan, Chew, Gavrielov, Krakauer, Liuson, Plummer, Sangiovanni-Vincentelli, Sohn, and Van den hove are independent under Nasdaq standards, while Dr. Anirudh Devgan (President and CEO) is not deemed independent [S29]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transaction disclosures from the latest 10-K of Cadence Design Systems (CDNS), including the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- Item 13 of Cadence's latest 10-K incorporates information regarding certain relationships and related transactions by reference from the \"Certain Transactions\" and \"Board of Directors - Director Independence\" sections in the definitive proxy statement for the 2026 Annual Meeting of Stockholders [S13].\n- Cadence\u2019s latest 10-K financial statements do not contain a separate related-party transaction note because all consolidated subsidiaries are wholly owned by Cadence and intercompany accounts and transactions are eliminated upon consolidation [S24].\n- The Board considered ordinary course business transactions with imec (where Dr. Van den hove serves as President, CEO, and director), Penguin Solutions, Inc. (where Mr. Adams formerly served as President, CEO, and director), and companies in which Mr. Sohn and Walden Catalyst are involved, as part of its overall analysis of director independence [S11].\n- The aggregate annual amounts involved in each of the foregoing transactions involving an entity in which an independent director is or was a partner, a controlling shareholder, or an executive officer in each of the last three fiscal years were less than the greater of 5% of the recipient\u2019s consolidated gross revenues for that year, or $200,000, and the affiliated Board members were determined not to have a direct or indirect material interest in such transactions [S10].\n- Not found: The proxy statement's \"Certain Transactions\" section was omitted or not separately titled in the provided proxy text, leaving no specific related-party transactions reported under Item 404."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 19487,
+   "output_tokens": 2363
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 32,
+   "input_tokens": 206898,
+   "output_tokens": 3233
+  }
+ },
+ "seconds": 35.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:36:21Z"
+}

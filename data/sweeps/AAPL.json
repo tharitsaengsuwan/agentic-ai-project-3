@@ -1,0 +1,102 @@
+{
+ "ticker": "AAPL",
+ "company": {
+  "ticker": "AAPL",
+  "cik": "320193",
+  "name": "Apple Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm",
+   "filed": "2026-01-08",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "filed": "2026-11-03",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "AAPL",
+   "transaction": "family member employment",
+   "related_person": "family member of our former Chief Operating Officer",
+   "source": "S15",
+   "amount_note": "in excess of $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm#:~:text=A%20family%20member%20of%20our%20former%20Chief",
+   "recipient_revenue_source": "Apple Inc. (AAPL, FY ending 2026-09-26)",
+   "recipient_revenue_usd": 478834000000.0,
+   "recipient_label": "Apple Inc. (AAPL)",
+   "revenue_is_floor": false,
+   "source_label": "AAPL DEF 14A 2026 \u00b6113"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A) (often under 'Transactions with Related Persons' or similar), including the person, relationship, transaction description, amount, and year. Please read the entire related person transactions section.",
+   "text": "- A family member of Apple's former Chief Operating Officer is employed by Apple and received total compensation in excess of $120,000 for the period from the beginning of fiscal year 2025 through the date of the filing of the Proxy Statement (January 8, 2026), established in accordance with Apple's standard compensation practices [S15]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy statement (DEF 14A) and identify relationships the board considered, such as payments to or from directors' other companies, charities, or law firms, including any amounts or percentages mentioned.",
+   "text": "- Apple disclosed that several of its Board members and executive officers serve as directors or executive officers of other organizations, including organizations with which Apple has commercial and charitable relationships [S7].\n- Apple reported that the Board did not believe any director had a direct or indirect material interest in any such commercial or charitable relationships during fiscal year 2025 and through the date of the proxy statement [S7].\n- The proxy statement did not disclose specific dollar amounts, percentages, or named counterparties for these commercial or charitable relationships [S7]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Examine the latest Form 10-K, specifically the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence) for any related party disclosures and amounts.",
+   "text": "* A family member of Apple's former Chief Operating Officer was employed by Apple and received total compensation in excess of $120,000 for the period from the beginning of fiscal year 2025 through the date of the proxy statement (January 8, 2026), established in accordance with compensation practices applicable to employees with comparable qualifications and responsibilities [S15].\n* Apple reported that several of its Board members and executive officers serve as directors or executive officers of other organizations with which Apple has commercial and charitable relationships, but does not believe any director had a direct or indirect material interest in any such relationships during fiscal year 2025 and through the date of the proxy statement [S7]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the full text of the 'Transactions with Related Persons' or 'Related Person Transactions' section of the latest proxy statement (DEF 14A), including the name or role of the former Chief Operating Officer and any other related party transactions.",
+   "text": "- The Board has adopted a written policy for the approval of transactions between Apple and its directors, director nominees, executive officers, greater than 5% beneficial owners, and immediate family members where the amount involved exceeds or is reasonably expected to exceed $120,000 in a single fiscal year [S10].\n- The Audit Committee or its Chair reviews and determines whether to approve or ratify transactions subject to the policy based on criteria such as the nature of the interest, approximate dollar value, ordinary course of business, and material terms [S10, S9, S13, S14, S8].\n- Several Board members and executive officers serve as directors or executive officers of other organizations with commercial and charitable relationships, but Apple does not believe any director had a direct or indirect material interest in such relationships during fiscal year 2025 and through the date of the proxy statement [S7].\n- A family member of Apple's former Chief Operating Officer is employed by Apple and received total compensation in excess of $120,000 for the period from the beginning of fiscal year 2025 through the date of the filing of the proxy statement [S15].\n- The family member's compensation was established by Apple in accordance with its compensation practices applicable to employees with comparable qualifications and responsibilities and holding similar positions [S15]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify if there were any other transactions with related persons disclosed in the latest proxy statement, for fiscal year 2024, fiscal year 2025, or otherwise, and list them. Provide the exact text from the 'Transactions with Related Persons' section of the proxy statement regarding any such transactions.",
+   "text": "- A family member of Apple's former Chief Operating Officer is employed by Apple and received total compensation in excess of $120,000 for the period from the beginning of fiscal year 2025 through the date of the filing of the Proxy Statement [S15].\n- Exact text from the 'Transactions with Related Persons' section regarding this transaction: \"A family member of our former Chief Operating Officer is employed by Apple and received total compensation in excess of $120,000 for the period from the beginning of fiscal year 2025 through the date of the filing of this Proxy Statement. The family member\u2019s compensation was established by Apple in accordance with our compensation practices applicable to employees with comparable qualifications and responsibilities and holding similar positions.\" [S15]\n- Several of Apple\u2019s Board members and executive officers serve as directors or executive officers of other organizations, including organizations with which Apple has commercial and charitable relationships, but Apple does not believe that any director had a direct or indirect material interest in any such relationships during 2025 and through the date of the Proxy Statement [S7]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 34,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 16673,
+   "output_tokens": 2304
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 32,
+   "input_tokens": 151199,
+   "output_tokens": 3136
+  }
+ },
+ "seconds": 39.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:02:59Z"
+}

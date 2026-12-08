@@ -1,0 +1,459 @@
+{
+ "ticker": "CVNA",
+ "company": {
+  "ticker": "CVNA",
+  "cik": "1690820",
+  "name": "CARVANA CO.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000009/cvna-20251231.htm",
+   "filed": "2026-02-18",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 195000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$195,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Devin LaCrosse employment",
+   "related_person": "brother-in-law of Tom Taira, President of Special Projects",
+   "source": "S28",
+   "amount_note": "salary of approximately $195,000 and equity awards totaling approximately $47,132",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=During%20the%20year%20ended%20December%2031%2C%202025%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Devin LaCrosse",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6139"
+  },
+  {
+   "amount_usd": 4600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$4,600,000 is above the $1,000,000 floor, so the test turns on the annual revenue of DriveTime (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "DriveTime servicing agreement for receivables on balance sheet",
+   "related_person": "Ernest C. Garcia, II (controlling stockholder) and Ernest C. Garcia, III (CEO)",
+   "source": "S41",
+   "amount_note": "approximately $4.6 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=In%20December%202015%2C%20we%20entered%20into%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6149"
+  },
+  {
+   "amount_usd": 900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$900,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Inspection and Reconditioning Center Sublease Agreement",
+   "related_person": "Ernest C. Garcia, II (controlling stockholder) and Ernest C. Garcia, III (CEO)",
+   "source": "S44",
+   "amount_note": "approximately $0.9 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=In%20connection%20with%20the%20Spinoff%2C%20we%20entered",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6143"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$1,000,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Blue Mound Lease assumption",
+   "related_person": "Ernest C. Garcia, II (controlling stockholder) and Ernest C. Garcia, III (CEO)",
+   "source": "S42",
+   "amount_note": "approximately $1.0 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=On%20March%203%2C%202025%2C%20we%20assumed%20DriveTime%27s",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6144"
+  },
+  {
+   "amount_usd": 1300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,300,000 is above the $1,000,000 floor, so the test turns on the annual revenue of DriveTime (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Winder Lease for IRC",
+   "related_person": "Ernest C. Garcia, II (controlling stockholder) and Ernest C. Garcia, III (CEO)",
+   "source": "S46",
+   "amount_note": "approximately $1.3 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=On%20February%2027%2C%202017%2C%20we%20entered%20into",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6146"
+  },
+  {
+   "amount_usd": 338000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$338,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 406440000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $406,440,000 (recipient: CARVANA CO., revenue $20,322,000,000). $338,000,000 is 1.66% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Master Dealer Agreement VSC commissions and excess reserves",
+   "related_person": "Ernest C. Garcia, II (controlling stockholder) and Ernest C. Garcia, III (CEO)",
+   "source": "S55",
+   "amount_note": "approximately $338 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=In%20December%202016%2C%20we%20entered%20into%20a",
+   "recipient_revenue_source": "CARVANA CO. (CVNA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 20322000000.0,
+   "recipient_label": "CARVANA CO.",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6157"
+  },
+  {
+   "amount_usd": 100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$100,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$100,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Delanco Lease Assumption",
+   "related_person": "DriveTime, which is controlled by Ernest Garcia II, a 5% holder and father of CEO Ernest Garcia III",
+   "source": "S45",
+   "amount_note": "approximately $0.1 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=On%20October%2029%2C%202025%2C%20we%20assumed%20DriveTime%27s",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6145"
+  },
+  {
+   "amount_usd": 300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$300,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Houston Vending Machine Lease Guarantee",
+   "related_person": "DriveTime, which is controlled by Ernest Garcia II, a 5% holder and father of CEO Ernest Garcia III",
+   "source": "S47",
+   "amount_note": "approximately $0.3 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=On%20July%2014%2C%202015%2C%20DriveTime%20guaranteed%20our",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6147"
+  },
+  {
+   "amount_usd": 800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$800,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Tempe Office Space Lease",
+   "related_person": "DriveTime, which is controlled by Ernest Garcia II, a 5% holder and father of CEO Ernest Garcia III",
+   "source": "S48",
+   "amount_note": "approximately $0.8 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=In%20December%202019%2C%20DriveTime%20purchased%20an%20office",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6148"
+  },
+  {
+   "amount_usd": 24000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$24,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$24,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of DriveTime (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Limited Warranty Administration",
+   "related_person": "DriveTime, which is controlled by Ernest Garcia II, a 5% holder and father of CEO Ernest Garcia III",
+   "source": "S56",
+   "amount_note": "approximately $24 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=Beginning%20in%202017%2C%20DriveTime%20also%20administers%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DriveTime",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6158"
+  },
+  {
+   "amount_usd": 9000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$9,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 406440000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $406,440,000 (recipient: CARVANA CO., revenue $20,322,000,000). $9,000,000 is 0.04% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Profit-Sharing Agreement",
+   "related_person": "DriveTime, which is controlled by Ernest Garcia II, a 5% holder and father of CEO Ernest Garcia III",
+   "source": "S57",
+   "amount_note": "approximately $9 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000024/cvna-20260325.htm#:~:text=In%20June%202018%2C%20we%20entered%20into%20an",
+   "recipient_revenue_source": "CARVANA CO. (CVNA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 20322000000.0,
+   "recipient_label": "CARVANA CO.",
+   "revenue_is_floor": false,
+   "source_label": "CVNA DEF 14A 2026 \u00b6159"
+  },
+  {
+   "amount_usd": 13000000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$13,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "CVNA",
+   "transaction": "Tax Receivable Agreement Payments",
+   "related_person": "Pre-IPO Owners including Ernest Garcia II (5% holder) and Ernest Garcia III (CEO)",
+   "source": "S39",
+   "amount_note": "$13 million paid to related parties",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1690820/000169082026000009/cvna-20251231.htm#:~:text=Income%20Taxes%2C%20as%20of%20December%2031%2C%202025",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Related parties",
+   "revenue_is_floor": false,
+   "source_label": "CVNA 10-K 2026 \u00b6467"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy (DEF 14A) and list all relationships, transactions, or payments considered by the board (such as payments to/from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- The Board affirmatively determined that each non-employee director, including director nominees Michael Maroone and Neha Parikh, meets the requirements to be an independent director under NYSE listing standards. [S3]\n- In determining director independence, the Board considered relationships each non-employee director has with Carvana and its affiliates, beneficial ownership of Common Stock, certain ordinary course of business transactions involving Carvana and entities affiliated with directors, family member employment or relationships, investments, and relationships with officers, directors, or majority stockholders. [S3]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy (DEF 14A) with details on who, relationship, what, amount, year, and transaction details. Read the entire related party transactions section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K (including the related party note in the financial statements and Item 13) and list all related party transactions, agreements, and balances disclosed, with details on parties, relationships, transactions, amounts, and dates/years.",
+   "text": "- As of December 31, 2025 and 2024, accounts payable due to related parties was $21 million and $17 million, respectively, included in accounts payable and accrued liabilities primarily related to related-party agreements [S32].\n- As of December 31, 2025 and 2024, the Company recorded a tax receivable agreement (TRA) liability of $2.3 billion and $82 million, respectively, of which $1.7 billion and $61 million is due to related parties [S39].\n- During the year ended December 31, 2025, the Company made tax receivable agreement payments of $17 million, of which $13 million was paid to related parties [S39].\n- Not found: The full text of Note 6 (Related Party Transactions) within the financial statements of the 10-K filing was omitted from text-searchable sections via cross-reference to the proxy statement or other disclosures, though specific balance sheet and TRA figures were disclosed in notes 6, 11, 14, and related sections."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy statement (DEF 14A) for 'Certain Relationships and Related Party Transactions' or 'Related Party Transactions' and list every single transaction, agreement, or relationship disclosed. This must include agreements with DriveTime, Ernie Garcia II, Verde, etc. Get the amounts, relationships, and descriptions.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find and list the transactions with DriveTime (and Ernie Garcia II) disclosed in CVNA's latest proxy statement (DEF 14A), including amounts paid/received and transaction types.",
+   "text": "- **Servicing Agreement for On-Balance Sheet Receivables:** Carvana paid DriveTime approximately $4.6 million in fiscal year 2025 for performing servicing and administrative functions with respect to automotive finance receivables on Carvana's balance sheet [S41].\n- **Inspection and Reconditioning Center Sublease Agreement:** Carvana paid DriveTime approximately $0.9 million in fiscal year 2025 under a sublease agreement for inspection and reconditioning centers in Blue Mound, Texas, and Delanco, New Jersey [S44].\n- **Blue Mound Lease Assumption:** Carvana incurred expenses of approximately $1.0 million in fiscal year 2025 after assuming DriveTime's lease at the Blue Mound, Texas location on March 3, 2025 [S42].\n- **Delanco Lease Assumption:** Carvana incurred expenses of approximately $0.1 million in fiscal year 2025 after assuming DriveTime's lease at the Delanco, New Jersey location (leased from an affiliate of DriveTime) on October 29, 2025 [S45].\n- **Winder Lease for IRC:** Carvana incurred expenses of approximately $1.3 million in fiscal year 2025 under its lease with DriveTime for an inspection and reconditioning center in Winder, Georgia [S46].\n- **Houston Vending Machine Lease Guarantee:** Carvana incurred expenses of approximately $0.3 million in fiscal year 2025 relating to its Houston, Texas vending machine lease guaranteed by DriveTime until DriveTime was released as a guarantor on May 19, 2025 [S47].\n- **Tempe Office Space Lease:** Carvana incurred expenses of approximately $0.8 million in fiscal year 2025 related to an office building lease in Tempe, Arizona that was purchased and assumed by DriveTime [S48].\n- **Master Dealer Agreement (VSC Commissions):** Carvana recognized approximately $338 million in fiscal year 2025 in commissions (net of cancellation reserves and excess reserve payments) on vehicle service contracts sold to customers and administered by DriveTime [S55].\n- **Limited Warranty Administration:** Carvana incurred costs of approximately $24 million in fiscal year 2025 for DriveTime's administration of vehicle limited warranties [S56].\n- **Profit-Sharing Agreement:** Carvana recognized approximately $9 million in fiscal year 2025 under its profit-sharing agreement with DriveTime concerning transferred Road Hazard and Pre-Paid Maintenance contracts [S57]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 63,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 12,
+   "input_tokens": 53006,
+   "output_tokens": 5256
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 53,
+   "input_tokens": 329794,
+   "output_tokens": 5212
+  }
+ },
+ "seconds": 63.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:23Z"
+}

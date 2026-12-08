@@ -1,0 +1,68 @@
+{
+ "ticker": "DUK",
+ "company": {
+  "ticker": "DUK",
+  "cik": "1326160",
+  "name": "Duke Energy CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000110465926032443/tm261356-4_def14a.htm",
+   "filed": "2026-03-20",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1326160/000132616026000014/duk-20251231.htm",
+   "filed": "2026-02-26",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all details of director independence in the latest proxy statement (DEF 14A). Specifically look for relationships the board considered, such as payments to/from directors' other companies, charities, law firms, etc., and any amounts or percentages mentioned.",
+   "text": "- The Board determined that all non-employee director nominees (with the sole exception of Mr. Sideris) do not have a material relationship with Duke Energy or its subsidiaries and are independent under NYSE listing standards and SEC rules. [S21]\n- In making independence determinations, the Board considered all transactions and the materiality of any relationship with Duke Energy and its subsidiaries in light of all facts and circumstances. [S31]\n- The Board considers its Standards for Assessing Director Independence, which sets forth certain relationships between Duke Energy and directors, immediate family members, or affiliated entities that the Board has deemed immaterial for independence purposes. [S23]\n- Under the Company\u2019s Related Person Transaction Policy, a related person transaction is defined as a transaction, arrangement, or relationship in which the company and any related person participate where the related person has a direct or indirect material interest. [S2]\n- The proxy states that since January 1, 2025, there have been no related person transactions required to be approved under the Company's related person transaction guidelines or reported under SEC rules. [S2]\n- The Corporate Governance Committee assists the Board in its annual determination of director independence and review of any related person transactions. [S3]\n- None of the Compensation and People Development Committee members during 2025 were officers/employees of Duke Energy, former officers, or had business relationships requiring review and disclosure under the Related Person Transactions Policy. [S4]\n- Not found: Specific amounts, percentages, or named payments to/from directors' other companies, charities, or law firms were not disclosed in the independence or related person transactions sections because the company reported no such reportable transactions or material relationships. [S2]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all transactions and balances disclosed in the related party note in the financial statements and Item 13 of the latest Form 10-K.",
+   "text": "- Note 14 (Related Party Transactions) discloses that the subsidiary registrants are charged their proportionate share of corporate governance and other shared services costs (primarily human resources, employee benefits, IT, legal, and accounting) by Duke Energy, recorded in Operation, maintenance and other [S45].\n- Subsidiary registrants incur expenses for indemnification coverages through Bison, Duke Energy\u2019s wholly owned captive insurance subsidiary, recorded in Operation, maintenance and other [S10].\n- Duke Energy Carolinas and Duke Energy Progress participate in a Joint Dispatch Agreement (JDA) for the collective dispatch of power plants, recording power sales in Operating Revenues and power purchases in Fuel used in electric generation and purchased power [S46].\n- Piedmont provides long-term natural gas delivery service to certain Duke Energy Carolinas and Duke Energy Progress natural gas-fired generation facilities, recorded as Operating Revenues by Piedmont and fuel purchases by the electric subsidiaries [S11].\n- Piedmont has related party transactions as a customer of its equity method investments in Pine Needle, Hardy Storage, and Cardinal natural gas storage and transportation facilities, with expenses included in Cost of natural gas [S9].\n- Other ordinary course affiliate transactions include rental of office space, participation in a money pool arrangement, and other operational transactions [S25].\n- Note 14 also notes that certain trade receivables were previously sold by Duke Energy Ohio and Duke Energy Indiana to CRC (an affiliate formed by a Duke Energy subsidiary), backed in part by a subordinated note, until Duke Energy repaid all outstanding CRC borrowings and terminated the related facility in March 2024 [S12].\n- Subsidiary registrants participate in a tax sharing agreement with Duke Energy for the allocation of consolidated federal and state income tax liabilities and benefits, resulting in intercompany tax payables and receivables [S47, S48].\n- Item 13 incorporates information regarding certain relationships and related transactions by reference to the definitive proxy statement [S13].\n- The definitive proxy statement (DEF 14A) discloses that since January 1, 2025, there have been no related person transactions required to be approved under the Company's Related Person Transaction Policy or reported under SEC rules [S2]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, descriptions of the transactions, amounts, and fiscal years.",
+   "text": "- Duke Energy Corporation\u2019s proxy statement discloses that since January 1, 2025, there have been no related person transactions that were required to be approved under the Company\u2019s related person transaction guidelines or reported under the SEC\u2019s related person transaction rules [S2].\n- In the ordinary course of business in 2025, some of the Company's directors, executive officers, their family members, and affiliated entities received electric and natural gas services on the same terms and conditions provided to other customers [S2].\n- Affiliated entities of some of the Company's directors and officers were involved in transactions that were immaterial to Duke Energy, and none of these transactions were directly or indirectly material to the associated director, officer, or affiliated entity [S2]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Does the latest proxy statement or Form 10-K disclose any related person transactions for fiscal year 2024 or 2023, or does it only state that there have been none since January 1, 2025? If there are any for 2024 or 2023, please list them with parties, relationship, amount, and description.",
+   "text": "- The latest DEF 14A proxy statement explicitly states: \"Since January 1, 2025, there have been no related person transactions that were required to be approved under the Company\u2019s related person transaction guidelines or reported under the SEC\u2019s related person transaction rules.\" [S2]\n- The proxy statement and Form 10-K do not disclose any separate related person transactions involving directors, executive officers, or 5% beneficial owners (or their immediate family members) for fiscal years 2024 or 2023 under SEC Item 404 rules. [S2, S13]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Who is Mr. Sideris? Why is he not independent? Is he an executive officer or does he have another relationship with Duke Energy? Provide details.",
+   "text": "- Mr. Harry K. Sideris is President and Chief Executive Officer (CEO) and a member of the Board of Directors of Duke Energy Corporation, having assumed the role of President and CEO effective April 1, 2025, after serving nearly three decades at the company in various leadership roles including President, Executive Vice President, and other senior positions. [S50, S61]\n- Mr. Sideris is not an independent director because he is an executive officer (the President and CEO) of Duke Energy. [S21, S50]\n- The Board determined that all non-employee directors, but none of the employee directors (specifically Mr. Sideris), have no material relationship with Duke Energy and are independent under NYSE and SEC standards. [S21]"
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 42,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 17284,
+   "output_tokens": 1965
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 39,
+   "input_tokens": 204813,
+   "output_tokens": 4051
+  }
+ },
+ "seconds": 35.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:23Z"
+}

@@ -1,0 +1,295 @@
+{
+ "ticker": "MS",
+ "company": {
+  "ticker": "MS",
+  "cik": "895421",
+  "name": "MORGAN STANLEY",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm",
+   "filed": "2026-04-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 219000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$219,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "Employment of executive officer's sister-in-law",
+   "related_person": "sister-in-law of Andrew Saperstein, an executive officer",
+   "source": "S3",
+   "amount_note": "approximately $219,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=A%20sister%2Din%2Dlaw%20of%20Andrew%20Saperstein%2C%20an%20executive",
+   "recipient_revenue_source": "MORGAN STANLEY (MS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 70645000000.0,
+   "recipient_label": "MORGAN STANLEY (MS)",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6332"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "Commercial relationships between Morgan Stanley and entities affiliated with director nominees",
+   "related_person": "Director nominees Ms. James, Mr. Peterson, and Ms. Schapiro (or their immediate family members)",
+   "source": "S28",
+   "amount_note": "did not exceed the greater of $1 million or 2% of such other entity\u2019s consolidated gross revenues in any of the last three years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=as%20financial%20services%20offered%20by%20the%20Firm",
+   "recipient_revenue_source": "MORGAN STANLEY (MS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 70645000000.0,
+   "recipient_label": "MORGAN STANLEY",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6233"
+  },
+  {
+   "amount_usd": 160000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$160,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "Employment of director Peterson's daughter-in-law",
+   "related_person": "daughter-in-law of Mr. Peterson",
+   "source": "S3",
+   "amount_note": "compensation in 2025 of approximately $160,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=A%20sister%2Din%2Dlaw%20of%20Andrew%20Saperstein%2C%20an%20executive",
+   "recipient_revenue_source": "MORGAN STANLEY (MS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 70645000000.0,
+   "recipient_label": "MORGAN STANLEY (MS)",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6332"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "Contributions to tax-exempt organizations where a director is an executive officer",
+   "related_person": "directors serving as executive officers of tax-exempt organizations",
+   "source": "S51",
+   "amount_note": "less than the greater of $1 million or 2% of the organization\u2019s consolidated gross revenues during the organization\u2019s preceding fiscal year",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=A%20relationship%20arising%20solely%20from%20a%20director%E2%80%99s",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "tax-exempt organizations",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6227"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "BlackRock ordinary course transactions",
+   "related_person": "BlackRock, Inc., a 5% shareholder",
+   "source": "S2",
+   "amount_note": "ordinary course transactions on substantially the same terms as comparable transactions with unrelated third parties",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=beneficially%20owns%20more%20than%205%25%20of%20the",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6331"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "Ordinary course credit extensions",
+   "related_person": "certain directors, officers, and members of their immediate families",
+   "source": "S1",
+   "amount_note": "on substantially the same terms as comparable loans with unrelated persons",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=Our%20subsidiaries%20may%20extend%20credit%20in%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "directors, officers, and immediate family members",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6330"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MS",
+   "transaction": "Director client utilization of products and services",
+   "related_person": "director nominees (Mr. Glocer, Ms. Good, Mr. Herz, Mss. James, Leibowitz and Miscik, Messrs. Nally and Peterson, Ms. Schapiro, and Messrs. Traquina and Wilkins)",
+   "source": "S29",
+   "amount_note": "ordinary course of business on substantially similar terms as unaffiliated third parties",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm#:~:text=Director%20nominees%E2%80%99%20utilization%20of%20Morgan%20Stanley%20products",
+   "recipient_revenue_source": "MORGAN STANLEY (MS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 70645000000.0,
+   "recipient_label": "MORGAN STANLEY",
+   "revenue_is_floor": false,
+   "source_label": "MS DEF 14A 2026 \u00b6234"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- A sister-in-law of Andrew Saperstein (an executive officer), who is a non-executive employee of the Firm, received compensation in 2025 of approximately $219,000 [S3].\n- A daughter-in-law of Mr. Peterson (a director), who was a non-executive employee of the Firm until March 26, 2026, received compensation in 2025 of approximately $160,000 [S3].\n- The Firm's subsidiaries extended credit (margin loans, mortgage loans, or other extensions of credit) in the ordinary course of business to certain directors, officers, and members of their immediate families on substantially the same terms as comparable loans with unrelated persons [S1].\n- During 2025, the Firm engaged in ordinary course transactions (including investment banking, financial advisory, sales and trading, derivatives, investment management, lending, securitization, and other financial services) with 5% shareholders (MUFG, State Street Corporation, BlackRock, Inc., and The Vanguard Group) and certain of their affiliates on substantially the same terms as comparable transactions with unrelated third parties [S2]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- Morgan Stanley\u2019s 2025 Form 10-K notes that information regarding certain relationships and related transactions is incorporated by reference from its proxy statement [S6].\n- Morgan Stanley\u2019s 2025 Form 10-K notes that information regarding director independence is incorporated by reference from its proxy statement [S6].\n- Not found: Specific related-party transactions or a standalone related party note detailing individual related-party transactions are not separately disclosed in the financial statements of Morgan Stanley's latest Form 10-K other than through incorporation by reference to the proxy statement."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "* The board reviewed commercial relationships (such as ordinary course financial services) in the last three years between Morgan Stanley and entities where director nominees or their immediate family members are executive officers (Ms. James, Mr. Peterson, and Ms. Schapiro); the fees did not exceed the greater of $1 million or 2% of such other entity\u2019s consolidated gross revenues in any of the last three years and were considered immaterial to director independence [S28].\n* The board considered director nominees' utilization of Morgan Stanley products and services as clients in the ordinary course of business on substantially similar terms as unaffiliated third parties (Mr. Glocer, Ms. Good, Mr. Herz, Mss. James, Leibowitz and Miscik, Messrs. Nally and Peterson, Ms. Schapiro, and Messrs. Traquina and Wilkins), which were considered immaterial to director independence [S29].\n* The board considered the non-executive employment by the Firm of an immediate family member of a director (Mr. Peterson), with compensation and benefits determined under standard practices for similarly situated employees [S30]. Specifically, a daughter-in-law of Mr. Peterson was a non-executive employee until March 26, 2026, and received compensation in 2025 of approximately $160,000 [S3].\n* The board adopted categorical independence standards providing that a relationship arising solely from a director's status as an executive officer of a tax-exempt organization is not material if Morgan Stanley's contributions to the organization are less than the greater of $1 million or 2% of the organization's consolidated gross revenues during the preceding fiscal year [S51]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy for any specific related person transactions or agreements with MUFG (Mitsubishi UFJ Financial Group) and any associated dollar amounts.",
+   "text": "- MUFG (Mitsubishi UFJ Financial Group, Inc.) beneficially owns more than 5% of the outstanding shares of Morgan Stanley common stock, as disclosed under Principal Shareholders. [S2]\n- During 2025, Morgan Stanley engaged in transactions in the ordinary course of business with MUFG and its affiliates on substantially the same terms as those prevailing for comparable transactions with unrelated third parties, including investment banking, financial advisory, sales and trading, derivatives, investment management, lending, securitization, and other financial services transactions. [S2]\n- Morgan Stanley and MUFG have a global strategic alliance that includes a joint venture in Japan for investment banking and securities businesses, conducted through Mitsubishi UFJ Morgan Stanley Securities Co., Ltd. (MUMSS) and Morgan Stanley MUFG Securities Co., Ltd. (MSMS), in which Morgan Stanley owns a 40% economic interest and MUFG owns a 60% economic interest. [S4]\n- The alliance with MUFG also includes collaboration in foreign exchange trading and Japanese research and equity businesses for institutional clients, a loan marketing joint venture in the Americas, business referral arrangements in Asia, Europe, the Middle East, and Africa, referral agreements for commodities transactions and for Shareworks products in Japan, and a personnel secondment arrangement between MUFG and Morgan Stanley. [S4]\n- Morgan Stanley previously entered into a sales plan on April 18, 2018, with MUFG and Morgan Stanley & Co. LLC (MS&Co.) for MUFG to sell shares of Morgan Stanley common stock to Morgan Stanley through its agent MS&Co. under the share repurchase program, which was suspended as of December 10, 2020. [S4]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 10,
+   "input_tokens": 56464,
+   "output_tokens": 6068
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 125681,
+   "output_tokens": 3559
+  }
+ },
+ "seconds": 44.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:06Z"
+}

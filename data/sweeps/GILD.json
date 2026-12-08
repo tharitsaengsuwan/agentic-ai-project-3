@@ -1,0 +1,191 @@
+{
+ "ticker": "GILD",
+ "company": {
+  "ticker": "GILD",
+  "cik": "882095",
+  "name": "GILEAD SCIENCES, INC.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm",
+   "filed": "2026-03-20",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 89000000.0,
+   "relationship": "charitable_grant",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$89,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$89,000,000 is above the $200,000 floor, so the test turns on the annual revenue of Gilead Foundation (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GILD",
+   "transaction": "Gilead Foundation donation",
+   "related_person": "officers who serve as directors of Gilead Foundation",
+   "source": "S5",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm#:~:text=In%202025%2C%20we%20donated%20certain%20equity%20securities",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Gilead Foundation",
+   "revenue_is_floor": false,
+   "source_label": "GILD 10-K 2026 \u00b6473"
+  },
+  {
+   "amount_usd": 15000.0,
+   "relationship": "charitable_grant",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$15,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$15,000 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GILD",
+   "transaction": "Rodriguez matching gift",
+   "related_person": "Mr. Rodriguez",
+   "source": "S34",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm#:~:text=Represents%20matching%20donations%20made%20by%20us%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "charitable organizations",
+   "revenue_is_floor": false,
+   "source_label": "GILD DEF 14A 2026 \u00b6247"
+  },
+  {
+   "amount_usd": 14860.0,
+   "relationship": "charitable_grant",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$14,860 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$14,860 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GILD",
+   "transaction": "Bluestone matching gift",
+   "related_person": "Dr. Bluestone",
+   "source": "S34",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm#:~:text=Represents%20matching%20donations%20made%20by%20us%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "charitable organizations",
+   "revenue_is_floor": false,
+   "source_label": "GILD DEF 14A 2026 \u00b6247"
+  },
+  {
+   "amount_usd": 1500.0,
+   "relationship": "charitable_grant",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$1,500 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "not_crossed",
+     "why": "$1,500 <= the $200,000 floor, so it is under the line whatever the recipient's revenue. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GILD",
+   "transaction": "Horning matching gift",
+   "related_person": "Dr. Horning",
+   "source": "S34",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm#:~:text=Represents%20matching%20donations%20made%20by%20us%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "charitable organizations",
+   "revenue_is_floor": false,
+   "source_label": "GILD DEF 14A 2026 \u00b6247"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A) under 'Certain Relationships and Related Transactions' or similar, including people, relationship, what, amount, year. Read the whole section.",
+   "text": "- There were no related person transactions or conflicts of interest involving directors or executive officers from January 1, 2025 through March 20, 2026, the filing date of the Proxy Statement [S10]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the proxy's director independence discussion: list every relationship the board considered (such as payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages given.",
+   "text": "- After reviewing relevant transactions and relationships between each director (and their family members) and Gilead, the Board determined that eight of the nine director nominees qualify as \"independent\" under SEC regulations, Nasdaq listing rules, and company Board Guidelines [S21].\n- Mr. Daniel O\u2019Day, Chairman of the Board, is not independent because he currently serves as an executive officer of Gilead [S21].\n- The Board determined that each director had no conflicts of interest from January 1, 2025 through March 20, 2026 [S13].\n- There were no related person transactions or conflicts of interest involving directors or executive officers from January 1, 2025 through March 20, 2026 [S10].\n- The proxy and 10-K report matching charitable donations made by Gilead to charitable organizations on behalf of directors, including $15,000 each on behalf of Dr. Barton, Dr. Love, and Mr. Rodriguez, $14,860 on behalf of Dr. Bluestone, and $1,500 on behalf of Dr. Horning [S34].\n- In 2025, Gilead donated certain equity securities at fair value to the Gilead Foundation (a nonprofit for which certain officers serve as directors), recording a related expense of $89 million [S5]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K: find the related party note in the financial statements and any disclosures under Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "- In 2025, Gilead donated certain equity securities at fair value to the Gilead Foundation, a California nonprofit public benefit corporation for which certain Gilead officers serve as directors, resulting in a related expense of $89 million recorded in Selling, general and administrative expenses on the Consolidated Statements of Operations [S5].\n- Item 13 of the 10-K incorporates information regarding related transactions and director independence by reference to the proxy statement sections \"The Gilead Board of Directors\" and \"Board Processes\" [S4].\n- The Proxy Statement discloses that there were no related person transactions or conflicts of interest involving directors or executive officers from January 1, 2025 through March 20, 2026 [S10].\n- The Board determined that eight of its nine director nominees are \"independent\" under SEC regulations, Nasdaq listing rules, and Board Guidelines, with Mr. O'Day being the only non-independent director due to his executive officer status [S21]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 27,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 9,
+   "input_tokens": 32680,
+   "output_tokens": 2106
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 20,
+   "input_tokens": 96241,
+   "output_tokens": 1940
+  }
+ },
+ "seconds": 57.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:03Z"
+}

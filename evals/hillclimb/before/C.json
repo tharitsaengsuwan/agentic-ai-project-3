@@ -1,0 +1,163 @@
+{
+ "ticker": "C",
+ "company": {
+  "ticker": "C",
+  "cik": "831001",
+  "name": "CITIGROUP INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm",
+   "filed": "2026-04-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+   "filed": "2026-02-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1704500000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,704,500,000 (recipient: CITIGROUP INC, revenue $85,225,000,000). $1,500,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "C",
+   "transaction": "BlackRock third-party asset management agreements and transition services",
+   "related_person": "BlackRock Financial Management, Inc. and its affiliates, a 5% stockholder",
+   "source": "S51",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm#:~:text=In%202025%2C%20Citi%20entered%20into%20agreements%20with",
+   "recipient_revenue_source": "CITIGROUP INC (C, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 85225000000.0,
+   "recipient_label": "CITIGROUP INC",
+   "revenue_is_floor": false,
+   "source_label": "C DEF 14A 2026 \u00b6255"
+  },
+  {
+   "amount_usd": 130000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$130,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $130,000,000 is 0.54% of the recipient's revenue."
+    }
+   ],
+   "ticker": "C",
+   "transaction": "Banamex and BlackRock distribution services framework agreement",
+   "related_person": "BlackRock, a 5% stockholder",
+   "source": "S52",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm#:~:text=In%202018%2C%20Acciones%20y%20Valores%20Banamex%2C%20S.A.",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "C DEF 14A 2026 \u00b6256"
+  },
+  {
+   "amount_usd": 3944362.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,944,362 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "C",
+   "transaction": "Employment of Sara Wechter's sibling by Citi Wealth",
+   "related_person": "sibling of Sara Wechter, Chief Human Resources Officer",
+   "source": "S54",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm#:~:text=A%20sibling%20of%20Sara%20Wechter%2C%20Citi%E2%80%99s%20Chief",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "sibling of Sara Wechter",
+   "revenue_is_floor": false,
+   "source_label": "C DEF 14A 2026 \u00b6259"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "List any relationships or transactions discussed in the latest proxy's director independence section, including payments to or from directors' other companies, charities, or law firms, with amounts or percentages given.",
+   "text": "- The proxy states that the Nomination, Governance and Public Affairs Committee reviewed relationships and transactions between Citi and the Directors, immediate family members, or their primary business/charitable affiliations, and determined they complied with Corporate Governance Guidelines and categorical standards [S12].\n- The Board determined that all director nominees standing for re-election (Ellen M. Costello, Grace E. Dailey, John C. Dugan, Duncan P. Hennes, Peter B. Henry, Ren\u00e9e J. James, Jonathan P. Moulds, Gary M. Reiner, Diana L. Taylor, James S. Turley, and Casper W. von Koskull) are independent [S6].\n- Jane Fraser (Chair and CEO) and Titi Cole (former Head of Legacy Franchises) were determined not to be independent [S6].\n- Under categorical standards for charitable contributions, annual contributions in any of the last three calendar years from Citi and/or the Citi Foundation to a charitable organization where a Director or household immediate family member serves as a director, trustee, or executive officer may not exceed the greater of $250,000 or 10% of the organization's annual consolidated gross revenue [S18].\n- Under categorical standards for business relationships, all business, lending, deposit, and banking relationships between Citi and a Director's primary business affiliation (or an immediate family member's) must be made in the ordinary course of business and on substantially the same terms as those prevailing for comparable transactions with non-affiliated persons [S23].\n- During 2025, certain transactions in excess of $120,000 involving loans, deposits, credit cards, sales of commercial paper, certificates of deposit, money market instruments, and other banking transactions occurred between Citibank, N.A. and other banking subsidiaries and certain Directors, executive officers, immediate family members, or affiliated entities/partners/10% holders in the ordinary course of business on substantially the same terms (including interest rates and collateral) as comparable transactions with unrelated persons, involving no more than normal risk of collectability [S24].\n- During 2025, Citi subsidiaries provided ordinary course lending, trading, and other financial services to 5% or greater beneficial owners BlackRock and Vanguard and their affiliates/clients on an arm\u2019s-length basis with customary terms and conditions comparable to unrelated third-party transactions [S25]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions discussed in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Citigroup discloses in its 10-K that it has related-party transactions with certain of its subsidiaries and affiliates, which are primarily short-term in nature and entered into in the ordinary course of business [S32].\n- These transactions include cash accounts, collateralized financing transactions, margin accounts, derivative transactions, charges for operational support, and the borrowing and lending of funds [S32].\n- Item 13 of the 10-K (\"Certain Relationships and Related Transactions, and Director Independence\") incorporates by reference the information on certain transactions and relationships, compensation committee interlocks and insider participation, and indebtedness from Citigroup's Proxy Statement [S37]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- In 2025, Citi entered into agreements appointing BlackRock (a 5% stockholder) as a third-party asset manager for approximately $80 billion in assets, under which Citi accrued fees of approximately $1,500,000 to be paid by BlackRock [S51].\n- Under a long-term distribution agreement (Services Framework Agreement) stemming from the 2018 sale of Banamex's asset management business to BlackRock (a 5% stockholder) and amended in January 2023, fees of approximately $130 million were paid to BlackRock in 2025 [S52].\n- A sibling of Sara Wechter, Citi\u2019s Chief Human Resources Officer, has been employed by Citi since 2008 and received 2025 compensation of $3,944,362 [S54].\n- During 2025, Citi and its banking subsidiaries performed ordinary course banking, lending, trading, and securities brokerage services, as well as routine loans, deposits, credit cards, and money market transactions, for certain organizations, directors, executive officers, 5% stockholders (including BlackRock and Vanguard), and members of their immediate families [S22, S24, S25]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Retrieve the exact text in the latest proxy regarding transactions with BlackRock, including the details about the $1,500,000 and $130,000,000 transactions.",
+   "text": "* In 2025, Citi entered into agreements with BlackRock Financial Management, Inc., and its affiliates appointing BlackRock as a third-party asset manager for approximately $80 billion in assets for Citi Wealth\u2019s clients, including the transfer of certain Citi personnel to BlackRock, and in 2025, Citi accrued fees of approximately $1,500,000 to be paid by BlackRock [S51].\n* Pursuant to a long-term distribution agreement (the Services Framework Agreement) entered into in connection with the 2018 sale of Citibanamex\u2019s asset management business in Mexico to BlackRock and amended in January 2023, fees of approximately $130 million were paid to BlackRock in 2025 [S52]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 4,
+ "tool_calls": 31,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 16038,
+   "output_tokens": 3771
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 136786,
+   "output_tokens": 3072
+  }
+ },
+ "seconds": 38.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:20Z"
+}

@@ -1,0 +1,184 @@
+{
+ "ticker": "APP",
+ "company": {
+  "ticker": "APP",
+  "cik": "1751008",
+  "name": "AppLovin Corp",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/app-20260420.htm",
+   "filed": "2026-04-21",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/app-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 400000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "APP",
+   "transaction": "Rafael Vivas employment",
+   "related_person": "Rafael Vivas, brother of director Eduardo Vivas",
+   "source": "S23",
+   "amount_note": "annual salary of $400,000 and an award of RSUs covering 4,856 shares of Class A common stock",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/app-20260420.htm#:~:text=Rafael%20Vivas%2C%20the%20brother%20of%20Eduardo%20Vivas%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Rafael Vivas",
+   "revenue_is_floor": false,
+   "source_label": "APP DEF 14A 2026 \u00b6362"
+  },
+  {
+   "amount_usd": 2300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 274035850.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $274,035,850 (recipient: AppLovin Corp, revenue $5,480,717,000). $2,300,000 is 0.04% of the recipient's revenue."
+    }
+   ],
+   "ticker": "APP",
+   "transaction": "Vivas promissory note",
+   "related_person": "Rafael Vivas, brother of director Eduardo Vivas",
+   "source": "S6",
+   "amount_note": "promissory note for $2.3 million at interest rate of 2.59% (later amended to 0.41%), repaid in full and extinguished in March 2024",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000010/app-20251231.htm#:~:text=In%20March%202019%2C%20the%20Company%20entered%20into",
+   "recipient_revenue_source": "AppLovin Corp (APP, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 5480717000.0,
+   "recipient_label": "AppLovin Corp",
+   "revenue_is_floor": false,
+   "source_label": "APP 10-K 2026 \u00b6599"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "APP",
+   "transaction": "Equity Exchange Right Agreement",
+   "related_person": "Herald Chen, Director and former executive officer",
+   "source": "S22",
+   "amount_note": "right to exchange Class A common stock received upon the exercise of pre-IPO options for Class B common stock (originally covering 2,280,201 shares, of which 330,201 remained unexercised as of March 31, 2026)",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/app-20260420.htm#:~:text=In%20connection%20with%20our%20initial%20public%20offering%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Herald Chen",
+   "revenue_is_floor": false,
+   "source_label": "APP DEF 14A 2026 \u00b6361"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "APP",
+   "transaction": "Investor Rights Agreement",
+   "related_person": "Adam Foroughi, Co-Founder, Chief Executive Officer, and Director",
+   "source": "S21",
+   "amount_note": "registration rights regarding shares of capital stock",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000028/app-20260420.htm#:~:text=We%20are%20party%20to%20an%20Investor%20Rights",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Adam Foroughi",
+   "revenue_is_floor": false,
+   "source_label": "APP DEF 14A 2026 \u00b6360"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the related person, relationship, transaction details, amount, and year.",
+   "text": "- Rafael Vivas, the brother of director Eduardo Vivas, is employed by AppLovin. In fiscal year 2025, Rafael Vivas received an annual salary of $400,000 and an award of RSUs covering 4,856 shares of Class A common stock, and his salary remained the same for 2026, alongside standard employee benefits [S23]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence discussion in the latest proxy (DEF 14A), including any relationships considered by the board (such as payments to or from directors' other companies, charities, or law firms) and the amounts or percentages mentioned.",
+   "text": "* The Board of Directors reviewed each director's background, employment history, and affiliations to determine independence under Nasdaq corporate governance rules [S7].\n* The Board determined that Messrs. Billings, Morgenfeld, Vivas, and Webb and Mses. Georgiadis, Harvey Dawson, and Messing are independent, and that Edward Oberwager was independent during his service as a director in 2025 [S7].\n* In making independence determinations, the Board considered all relevant factors, including current and prior relationships with the company such as those outlined in the related person transactions section [S7].\n* Rafael Vivas, the brother of director Eduardo Vivas, is employed by AppLovin as an employee, and received an annual salary of $400,000 and an award of RSUs covering 4,856 shares of Class A common stock in fiscal year 2025, with his salary remaining the same for 2026 [S23]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify the related party transactions note in the financial statements and Item 13 of the latest Form 10-K, listing all transactions, parties, relationships, and amounts.",
+   "text": "- **Promissory Note (Vivas Note):** In March 2019, the company entered into a promissory note with Rafael Vivas, the brother of Eduardo Vivas (a member of the company's board of directors), for $2.3 million at an interest rate of 2.59% (later amended to 0.41%) to allow him to early exercise stock options; the note plus accrued interest was repaid in full and extinguished in March 2024. [S6]\n- **Employment of Rafael Vivas:** Rafael Vivas, the brother of board member Eduardo Vivas, is employed by the company as an employee, receiving an annual salary of $400,000 and an award of RSUs covering 4,856 shares of Class A common stock in 2025 (with salary remaining the same for 2026) alongside standard employee benefits. [S23]\n- **Equity Exchange Right Agreement:** In connection with the initial public offering, the company entered into an Equity Exchange Right Agreement with Herald Chen, pursuant to which Mr. Chen has the right to require the company to exchange Class A common stock received upon the exercise of pre-IPO options for Class B common stock (originally covering 2,280,201 shares, of which 330,201 remained unexercised as of March 31, 2026). [S22]\n- **Investor Rights Agreement:** Adam Foroughi, CEO and Co-Founder, and an entity affiliated with him are party to an Investor Rights Agreement granting them registration rights regarding their shares of capital stock. [S21]\n- **Other Material Transactions Note:** The Form 10-K notes that the company had no other material related party transactions in 2025, 2024, or 2023. [S4]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Provide details of the Equity Exchange Right Agreement with Herald Chen and the Investor Rights Agreement with Adam Foroughi. What are their roles/relationships, and are there any amounts associated with these agreements?",
+   "text": "- **Herald Chen (Role/Relationship):** Herald Chen is a Director of AppLovin Corp. (serving since 2018) and a former executive officer [S22, S43, S44].\n- **Equity Exchange Right Agreement (Herald Chen):** Under the agreement entered into in connection with AppLovin's initial public offering, Mr. Chen has the right (but not the obligation) to require the company to exchange any shares of Class A common stock received upon the exercise of certain stock options for an equivalent number of shares of Class B common stock [S22]. \n- **Scope & Amounts (Herald Chen):** The agreement applies only to equity awards granted to Mr. Chen prior to the effectiveness of the filing of the amended and restated certificate of incorporation in connection with the IPO, originally covering options to purchase 2,280,201 shares of Class A common stock (of which 330,201 remained unexercised as of March 31, 2026); no specific cash or dollar amount is associated with this exchange right [S22].\n- **Adam Foroughi (Role/Relationship):** Adam Foroughi is the Co-Founder, Chief Executive Officer, and a Director of AppLovin Corp. [S21, S46]\n- **Investor Rights Agreement (Adam Foroughi):** AppLovin is party to an Investor Rights Agreement pursuant to which Mr. Foroughi and an entity affiliated with him have registration rights, specifically the right to demand that the company file a registration statement or request that their shares of capital stock be covered by a registration statement that the company is otherwise filing [S21].\n- **Amounts (Adam Foroughi):** The filing discloses no specific dollar amounts or financial transaction values associated with the Investor Rights Agreement [S21]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 4,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 35597,
+   "output_tokens": 3724
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 31,
+   "input_tokens": 156006,
+   "output_tokens": 3453
+  }
+ },
+ "seconds": 62.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:12Z"
+}

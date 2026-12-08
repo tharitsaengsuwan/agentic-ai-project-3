@@ -1,0 +1,68 @@
+{
+ "ticker": "WDC",
+ "company": {
+  "ticker": "WDC",
+  "cik": "106040",
+  "name": "WESTERN DIGITAL CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026064909/wdc-20261005.htm",
+   "filed": "2026-10-05",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm",
+   "filed": "2026-08-14",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence section in the latest proxy statement (DEF 14A). List all relationships, payments, or transactions considered by the board when determining director independence, including any amounts, percentages, or notes mentioned. Please provide citations.",
+   "text": "- The Board of Directors reviewed and discussed information provided by directors and the company regarding business and personal activities of directors and their immediate family members, as well as potential relations to the company or management, to determine independence under Nasdaq listing standards [S2].\n- The Board affirmatively determined that, except for serving as a member of the Board, none of the current non-employee directors (Messrs. Cole, Das, Doluca, Kiddoo, and Massengill, and Mses. Alexy, Oulman, and Streeter) has any relationship that would interfere with the exercise of independent judgment [S2].\n- Mr. Tan is a full-time, executive-level employee of the company and is therefore not considered \"independent\" under Nasdaq listing standards [S2].\n- The proxy statement reports that the company has not had any related person transaction since the beginning of fiscal 2026 [S15]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), with the people, relationship, what, amount, and year. Please provide citations.",
+   "text": "- Western Digital Corp. disclosed in its latest proxy statement (DEF 14A) that it has not had any related person transactions since the beginning of fiscal 2026 [S15]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest 10-K for the related party transactions note in the financial statements and Item 13. List all transactions, amounts, and relationships disclosed there. Please provide citations.",
+   "text": "- Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") of the 10-K incorporates the required information by reference to the company's Proxy Statement for the 2026 Annual Meeting of Stockholders [S19].\n- The Consolidated Statements of Cash Flows report accounts payable to related parties of $0 million for 2026, $(39) million for 2025, and $21 million for 2024 [S26].\n- Investing activities include notes receivable issuances to Flash Ventures of $0 million for 2026, $266 million for 2025, and $243 million for 2024, as well as notes receivable proceeds from Flash Ventures of $0 million for 2026, $239 million for 2025, and $482 million for 2024 [S26].\n- Investing activities also include distributions from Flash Ventures of $0 million for 2026, $175 million for 2025, and $0 million for 2024 [S26].\n- The business ventures with Kioxia Corporation (Flash Partners Ltd., Flash Alliance Ltd., and Flash Forward Ltd.) and the Unis Venture were distributed to Sandisk in connection with the Separation and are included in discontinued operations [S37]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the Related Party note in the financial statements of the latest 10-K. Describe the relationships and all transactions, amounts, and years listed.",
+   "text": "- Not found: The latest Form 10-K of Western Digital Corp. does not contain a dedicated \"Related Party\" or \"Related Parties\" note in the Notes to Consolidated Financial Statements [S37]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement (DEF 14A) and the latest 10-K for any related person transactions in fiscal year 2025 or fiscal year 2024. If there are none, confirm this explicitly.",
+   "text": "- Western Digital Corp. disclosed in its latest proxy statement (DEF 14A) under \"Certain Transactions with Related Persons\" that it has not had any related person transaction since the beginning of fiscal 2026 [S15]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 14591,
+   "output_tokens": 2556
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 120820,
+   "output_tokens": 2551
+  }
+ },
+ "seconds": 25.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:49Z"
+}

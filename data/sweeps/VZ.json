@@ -1,0 +1,135 @@
+{
+ "ticker": "VZ",
+ "company": {
+  "ticker": "VZ",
+  "cik": "732712",
+  "name": "VERIZON COMMUNICATIONS INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm",
+   "filed": "2026-04-06",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm",
+   "filed": "2026-02-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "VZ",
+   "transaction": "Shipping services payments to UPS",
+   "related_person": "director Carol B. Tom\u00e9",
+   "source": "S1",
+   "amount_note": "Not material and did not impair independence. No specific dollar amounts or percentage thresholds are stated.",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm#:~:text=The%20employers%20of%20Ms.%20Litchfield%2C%20Ms.%20Mann",
+   "recipient_revenue_source": "UNITED PARCEL SERVICE INC (UPS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88661000000.0,
+   "recipient_label": "UNITED PARCEL SERVICE INC (UPS)",
+   "revenue_is_floor": false,
+   "source_label": "VZ DEF 14A 2026 \u00b658"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "VZ",
+   "transaction": "Matching Gifts Program",
+   "related_person": "Non-employee directors",
+   "source": "S3",
+   "amount_note": "matches up to $5,000 per year of charitable contributions to accredited colleges/universities and $1,000 per year to 501(c)(3) non-profits",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm#:~:text=The%20non%2Demployee%20Directors%20are%20eligible%20to%20participate",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "VZ DEF 14A 2026 \u00b6173"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy (DEF 14A) and identify relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The employers of Ms. Litchfield, Ms. Mann, and Ms. Tom\u00e9 each made payments to Verizon for telecommunications services during 2025, which the board considered and determined not to be material or to impair independence [S1].\n- During 2025, Verizon made payments to Ms. Tom\u00e9\u2019s employer for shipping services, which the board considered and determined not to be material or to impair independence [S1].\n- Non-employee directors are eligible to participate in the Verizon Foundation Matching Gifts Program, under which the Foundation matches up to $5,000 per year of charitable contributions to accredited colleges/universities and $1,000 per year to 501(c)(3) non-profits [S3].\n- The board determined that all non-employee director candidates (Ms. Archambeau, Ms. Austin, Mr. Bertolini, Mr. Colao, Ms. Litchfield, Ms. Mann, Mr. Narasimhan, and Ms. Tom\u00e9), former director Mr. Rodney Slater, former Lead Director Mr. Daniel Schulman, and Mr. Gregory Otis met independence requirements [S22].\n- The proxy states that during 2025, there were no related person transactions required to be disclosed under SEC rules [S5]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, what, and year. Read the whole section.",
+   "text": "- Not found: The proxy statement explicitly discloses that during fiscal year 2025, there were no related person transactions required to be disclosed pursuant to SEC rules [S5]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K, specifically the related party note in the financial statements and Item 13, and identify all related party transactions disclosed.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the latest 10-K, specifically the related party note in the financial statements and Item 13 (or Note 19/20/etc on Related parties), and identify all related party transactions disclosed.",
+   "text": "- Verizon Communications Inc.\u2019s definitive proxy statement discloses that during 2025, there were no related person transactions required to be disclosed [S5]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "In the latest proxy, read the exact wording of the director independence section that discusses payments to/from the employers of Ms. Litchfield, Ms. Mann, and Ms. Tom\u00e9, and any other directors. What are the names of the employers, and are there any amounts or percentages?",
+   "text": "- The director independence section states that the employers of Ms. Litchfield, Ms. Mann, and Ms. Tom\u00e9 each made payments to Verizon for telecommunications services during 2025 [S1].\n- In addition, during 2025, Verizon made payments to Ms. Tom\u00e9\u2019s employer for shipping services [S1].\n- The filing does not name the specific employers of Ms. Litchfield, Ms. Mann, or Ms. Tom\u00e9 within the director independence section itself (though their biographical sections elsewhere in the proxy identify their employers as Merck & Co., Inc. for Ms. Litchfield and United Parcel Service, Inc. for Ms. Tom\u00e9, while Ms. Mann's employer is not explicitly named in her brief biography) [S1, S70, S71].\n- No specific dollar amounts or percentage thresholds are stated in the director independence section for these payments; the Board only considered them and determined that \"these general business transactions and relationships are not material and did not impair the ability of the Director to act independently\" [S1]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 46,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 23609,
+   "output_tokens": 3289
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 41,
+   "input_tokens": 270265,
+   "output_tokens": 3783
+  }
+ },
+ "seconds": 46.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:05Z"
+}

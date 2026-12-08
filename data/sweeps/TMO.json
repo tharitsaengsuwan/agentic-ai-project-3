@@ -1,0 +1,97 @@
+{
+ "ticker": "TMO",
+ "company": {
+  "ticker": "TMO",
+  "cik": "97745",
+  "name": "THERMO FISHER SCIENTIFIC INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm",
+   "filed": "2026-04-07",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm",
+   "filed": "2026-02-26",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "TMO",
+   "transaction": "Sales to Dragonfly Therapeutics, Inc.",
+   "related_person": "Dr. Tyler Jacks, director, who has greater than 10% equity ownership in Dragonfly Therapeutics, Inc.",
+   "source": "S47",
+   "amount_note": "exceeded 2% of Dragonfly's consolidated gross revenues during the last three fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm#:~:text=Mr.%20Casper%20is%20not%20an%20independent%20director",
+   "recipient_revenue_source": "THERMO FISHER SCIENTIFIC INC. (TMO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 44556000000.0,
+   "recipient_label": "THERMO FISHER SCIENTIFIC INC.",
+   "revenue_is_floor": false,
+   "source_label": "TMO DEF 14A 2026 \u00b691"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A) with the person, relationship, transaction, amount, and year. Read the whole section.",
+   "text": "- Not found: The proxy statement (DEF 14A) filed on April 7, 2026, describes the Audit Committee's review and approval policies and procedures for related person transactions, but does not disclose any specific related person transactions [S1]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Analyze the latest 10-K's related party transactions note in the financial statements and Item 13, identifying any transactions, their parties, relationships, and amounts.",
+   "text": "- Thermo Fisher Scientific Inc.\u2019s latest 10-K (Item 13) and proxy statement incorporate information regarding related person transactions under the Audit Committee review policy, which requires prior approval of any transaction exceeding $120,000 in which any director, executive officer, major shareholder, or immediate family member has a direct or indirect material interest [S1].\n- Neither the latest 10-K financial statement notes nor the DEF 14A proxy statement discloses any specific related-party transactions or relationships exceeding $120,000 involving directors, executive officers, or their immediate family members [S1, S11]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy (DEF 14A), focusing on relationships the board considered (payments to or from directors' other companies, charities, law firms, etc.) and the amounts or percentages given.",
+   "text": "- The Board\u2019s Corporate Governance Guidelines establish categorical independence standards, considering types and categories of transactions, relationships, and arrangements when making independence determinations [S7].\n- The Board considered direct and indirect transactions and relationships between each director or immediate family member and the Company (or its subsidiaries/affiliates) occurring in the ordinary course of business [S3].\n- Mr. Casper was determined not to be an independent director because he serves as the CEO of the Company [S47].\n- Dr. Jacks was determined not to be independent under the Company\u2019s Corporate Governance Guidelines due to his greater than 10% equity ownership in Dragonfly Therapeutics, Inc. (\u201cDragonfly\u201d), given that the Company\u2019s sales to Dragonfly exceeded 2% of Dragonfly\u2019s consolidated gross revenues during the last three fiscal years [S47].\n- The categorical independence standards specify that a director is not independent if they or an immediate family member are employed by or have greater than 10% ownership in a company that engaged in transactions with Thermo Fisher exceeding $1 million or 2% of the other company\u2019s consolidated gross revenues in any of the last three fiscal years [S48].\n- Under the independence standards, leadership roles at tax-exempt organizations that received discretionary Company contributions exceeding the greater of $1 million or 2% of the organization's consolidated gross revenues in any single fiscal year within the past three years are also considered [S50]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find all mentions of 'Dragonfly' or 'Jacks' in the latest proxy statement and 10-K, and find if there are any specific dollar amounts, transaction details, or other information about this relationship.",
+   "text": "* As a result of Dr. Tyler Jacks' greater than 10% equity ownership of Dragonfly Therapeutics, Inc. (Dragonfly), the Board determined he is not an independent director under the Company's Corporate Governance Guidelines because the Company's sales to Dragonfly exceeded 2% of Dragonfly's consolidated gross revenues during the last three fiscal years [S47].\n* Dr. Jacks was determined not to be independent due to his greater than 10% equity ownership in Dragonfly Therapeutics, Inc. [S47].\n* Specific dollar amounts and transaction details regarding the sales between the Company and Dragonfly Therapeutics, Inc. are not disclosed in the proxy statement or 10-K, other than the statement that the sales exceeded 2% of Dragonfly's consolidated gross revenues during the last three fiscal years [S47]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 37,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 11238,
+   "output_tokens": 1920
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 35,
+   "input_tokens": 182420,
+   "output_tokens": 3125
+  }
+ },
+ "seconds": 37.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:46Z"
+}

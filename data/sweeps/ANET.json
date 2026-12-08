@@ -1,0 +1,135 @@
+{
+ "ticker": "ANET",
+ "company": {
+  "ticker": "ANET",
+  "cik": "1596532",
+  "name": "Arista Networks, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm",
+   "filed": "2026-04-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+   "filed": "2026-02-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "ANET",
+   "transaction": "Ordinary course product sales to and purchases from Pure Storage, Inc.",
+   "related_person": "Charles Giancarlo, CEO and member of the board of directors of Pure Storage, Inc.",
+   "source": "S28",
+   "amount_note": "did not exceed the greater of $1 million or 2% of Pure Storage, Inc.\u2019s consolidated gross revenues in any of the last three fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm#:~:text=In%20making%20the%20determination%20that%20Mr.%20Giancarlo",
+   "recipient_revenue_source": "Arista Networks, Inc. (ANET, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 9005700000.0,
+   "recipient_label": "Arista Networks, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "ANET DEF 14A 2026 \u00b6130"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "ANET",
+   "transaction": "Investment in and payments to Confidential Core AI, Inc.",
+   "related_person": "Dr. Lavender, co-founder and Chief Technology Officer of Confidential Core AI, Inc.",
+   "source": "S29",
+   "amount_note": "did not exceed the greater of $1 million or 2% of Confidential Core AI, Inc.\u2019s consolidated gross revenues in any of the last three fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm#:~:text=In%20making%20the%20determination%20that%20Dr.%20Lavender",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "ANET DEF 14A 2026 \u00b6131"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships considered by the board in determining director independence as disclosed in the latest proxy statement (DEF 14A). Provide details of any payments to or from directors' other companies, charities, law firms, etc. and the amounts or percentages given, along with citations.",
+   "text": "- In determining director independence, the board considered that director Charles Giancarlo is chief executive officer and a member of the board of directors of Pure Storage, Inc., and that Arista sells products to and purchases products from Pure Storage, Inc. in the ordinary course of business, with payments not exceeding the greater of $1 million or 2% of Pure Storage, Inc.\u2019s consolidated gross revenues in any of the last three fiscal years [S28].\n- In determining director independence, the board considered Arista\u2019s investment in Confidential Core AI, Inc. and the fact that director Dr. Lavender is the co-founder of and currently serves as the Chief Technology Officer of Confidential Core AI, Inc., with payments made by Arista to Confidential Core AI, Inc. not exceeding the greater of $1 million or 2% of Confidential Core AI, Inc.\u2019s consolidated gross revenues in any of the last three fiscal years [S29]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A) under the 'Certain Relationships and Related Party Transactions' section or similar. For each transaction, provide the name of the related person, relationship, transaction details, amount, and year, along with citations.",
+   "text": "- Arista Networks, Inc. stated in its proxy statement that since January 1, 2025, there have been no related person transactions where the amount involved exceeded $120,000 and in which any related person had a direct or indirect material interest, other than standard executive compensation, employment agreements, indemnification agreements, and equity awards [S33, S35, S39].\n- Not found: No specific related person transactions meeting the disclosure threshold under Item 404 of Regulation S-K were disclosed in the proxy statement beyond standard compensation, indemnification, and ordinary course commercial relationships evaluated for director independence."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and relationships disclosed in the latest Form 10-K, specifically in the related party note in the financial statements and under Item 13, along with citations.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find and disclose any related party transactions or notes in the latest Form 10-K (including Item 13 and any Related Party note in the Notes to Consolidated Financial Statements). If there are none, or if it incorporates by reference to the proxy statement, please specify that. Provide citations.",
+   "text": "- In Arista Networks, Inc.'s latest Form 10-K for the fiscal year ended December 31, 2025 (filed February 17, 2026), Item 13 (\"Certain Relationships and Related Transactions and Director Independence\") incorporates the required information by reference to the company's definitive proxy statement to be filed within 120 days of the fiscal year end [S8].\n- No separate related party transactions note is presented within the Notes to Consolidated Financial Statements in the Form 10-K, as any such disclosures are incorporated by reference from the proxy statement [S8]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement (DEF 14A) for 'family member', 'immediate family', 'employed', 'employment', 'sister', 'brother', 'son', 'daughter', 'spouse', 'wife', 'husband', 'father', 'mother', 'parent' to find if any relatives of directors, executive officers, or 5% holders are employed by or do business with the company.",
+   "text": "- Arista Networks stated in its proxy statement that there are no family relationships among any of its directors or executive officers [S65].\n- The company disclosed that other than standard employment arrangements, equity awards, indemnification agreements, and standard executive/director compensation, since January 1, 2025, there have been no transactions, nor are there any currently proposed transactions, between the company and any related party where the amount involved exceeds $120,000 in which any director, executive officer, 5% stockholder, or immediate family member had a direct or indirect material interest [S33], [S35], [S39].\n- Not found: No relatives of directors, executive officers, or 5% holders were reported as being employed by or doing business with the company in any transactions exceeding $120,000."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 41,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 15995,
+   "output_tokens": 1972
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 38,
+   "input_tokens": 192076,
+   "output_tokens": 3629
+  }
+ },
+ "seconds": 39.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:41Z"
+}

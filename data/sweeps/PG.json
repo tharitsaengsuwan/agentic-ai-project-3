@@ -1,0 +1,125 @@
+{
+ "ticker": "PG",
+ "company": {
+  "ticker": "PG",
+  "cik": "80424",
+  "name": "PROCTER & GAMBLE Co",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm",
+   "filed": "2026-08-28",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+   "filed": "2026-08-04",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 925000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$925,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PG",
+   "transaction": "Christopher Keith employment compensation",
+   "related_person": "Christopher Keith, husband of R. Alexandra Keith (retired Chief Executive Officer - Beauty and Executive Sponsor for Corporate Sustainability)",
+   "source": "S25",
+   "amount_note": "approximately $925,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm#:~:text=R.%20Alexandra%20Keith%2C%20who%20retired%20as%20Chief",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Christopher Keith",
+   "revenue_is_floor": false,
+   "source_label": "PG DEF 14A 2026 \u00b6185"
+  },
+  {
+   "amount_usd": 521000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$521,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PG",
+   "transaction": "Anita Choksi employment compensation",
+   "related_person": "Anita Choksi, wife of Freddy Bharucha (Chief Executive Officer - Beauty)",
+   "source": "S26",
+   "amount_note": "approximately $521,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm#:~:text=Beauty%2C%20is%20married%20to%20Anita%20Choksi%2C%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Anita Choksi",
+   "revenue_is_floor": false,
+   "source_label": "PG DEF 14A 2026 \u00b6186"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "* Christopher Keith, husband of R. Alexandra Keith (former Chief Executive Officer \u2013 Beauty and Executive Sponsor for Corporate Sustainability), was employed by the Company as Senior Vice President \u2013 Brand Building Transformation (retiring December 31, 2025), with total compensation last year of approximately $925,000 consisting of salary, bonus, equity grants, and retirement and health benefits [S25].\n* Anita Choksi, wife of Freddy Bharucha (Chief Executive Officer \u2013 Beauty), was employed by the Company as Senior Director \u2013 Finance & Accounting, Europe Personal Health Care, with total compensation last year of approximately $521,000 consisting of salary, bonus, equity grants, and retirement and health benefits [S26]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board determined that all director nominees, except Mr. Jejurikar, are independent under the NYSE listing standards and the Board's Independence Guidelines [S21].\n- Under the Independence Guidelines, certain relationships were considered immaterial and were not considered by the Board in determining independence, but were reported to the Chair of the G&PR Committee [S19].\n- Applying the NYSE listing standards and Independence Guidelines, the Board determined there are no transactions, relationships, or arrangements that would impair the independence or judgment of any director nominee deemed independent [S19].\n- Mr. Jejurikar, Chairman of the Board, President and CEO, is an employee of the Company and therefore cannot be deemed independent [S20].\n- All members of the Audit, C&LD, G&PR, and I&T Committees were determined to be fully independent under NYSE listing standards and the Independence Guidelines [S28].\n- Not found: Specific amounts, percentages, or individual payments to or from directors' other companies, charities, or law firms were not disclosed or considered in the director independence discussion, as the Board applied categorical independence standards and reported immaterial relationships to the G&PR Committee without listing specific dollar figures."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- R. Alexandra Keith (retired Chief Executive Officer \u2013 Beauty and Executive Sponsor for Corporate Sustainability) is married to Christopher Keith, a long-tenured employee who retired as Senior Vice President \u2013 Brand Building Transformation on December 31, 2025, whose total compensation last year was approximately $925,000 (salary, bonus, equity grants, and retirement and health benefits). [S25]\n- Freddy Bharucha (Chief Executive Officer \u2013 Beauty) is married to Anita Choksi, Senior Director \u2013 Finance & Accounting, Europe Personal Health Care, whose total compensation last year was approximately $521,000 (salary, bonus, equity grants, and retirement and health benefits). [S26]\n- Item 13 of the latest 10-K incorporates the required information by reference to the Director Independence and Review and Approval of Transactions with Related Persons sections of the 2026 Proxy Statement. [S30]\n- The 10-K financial statements and notes do not disclose any separate related party transactions or material related party notes outside of those incorporated by reference to the Proxy Statement. [S43]"
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 25,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4973,
+   "output_tokens": 1470
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 22,
+   "input_tokens": 128532,
+   "output_tokens": 2482
+  }
+ },
+ "seconds": 22.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:05:11Z"
+}

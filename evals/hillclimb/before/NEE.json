@@ -1,0 +1,229 @@
+{
+ "ticker": "NEE",
+ "company": {
+  "ticker": "NEE",
+  "cik": "753308",
+  "name": "NEXTERA ENERGY INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm",
+   "filed": "2026-04-01",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $1,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Investment management, money market fund management, nuclear decommissioning trust investment services, and cash management fees",
+   "related_person": "BlackRock (5% beneficial owner)",
+   "source": "S8",
+   "amount_note": "approximately $1.0 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=BlackRock%20provided%20investment%20management%20services%20to%20the",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6222"
+  },
+  {
+   "amount_usd": 700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 278880000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $278,880,000 (recipient: STATE STREET CORP (STT), revenue $13,944,000,000). $700,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Investment management, administrative, and nuclear decommissioning trust investment services",
+   "related_person": "State Street (5% beneficial owner)",
+   "source": "S9",
+   "amount_note": "approximately $0.7 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=State%20Street%20provided%20investment%20management%20and%20administrative",
+   "recipient_revenue_source": "STATE STREET CORP (STT, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13944000000.0,
+   "recipient_label": "STATE STREET CORP (STT)",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6223"
+  },
+  {
+   "amount_usd": 230000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$230,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Employment as manager of strategic initiatives by a Company subsidiary",
+   "related_person": "Adult son-in-law of director James L. Camaren",
+   "source": "S10",
+   "amount_note": "approximately $230,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=During%202025%2C%20the%20adult%20son%2Din%2Dlaw%20of%20Mr.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Adult son-in-law of Mr. James L. Camaren",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6224"
+  },
+  {
+   "amount_usd": 1387000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,387,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,387,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of XPLR Infrastructure Partners, LP (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Related party service agreements and operations & maintenance for XPLR",
+   "related_person": "XPLR Infrastructure Partners, LP (equity method investee / noncontrolling interest)",
+   "source": "S28",
+   "amount_note": "approximately $1,387 million, $255 million and $141 million for the years ended December 31, 2025, 2024 and 2023, respectively",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm#:~:text=Through%20XPLR%20OpCo%2C%20XPLR%20owns%2C%20or%20has",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "XPLR Infrastructure Partners, LP",
+   "revenue_is_floor": false,
+   "source_label": "NEE 10-K 2026 \u00b6676"
+  },
+  {
+   "amount_usd": 1200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,200,000 is above the $1,000,000 floor, so the test turns on the annual revenue of The Vanguard Group, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "NEE",
+   "transaction": "Vanguard investment management and administrative services",
+   "related_person": "Vanguard",
+   "source": "S9",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926038551/tm261592-1_def14a.htm#:~:text=State%20Street%20provided%20investment%20management%20and%20administrative",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Vanguard Group, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "NEE DEF 14A 2026 \u00b6223"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence section in the latest proxy statement (DEF 14A) and list all relationships considered by the board (such as transactions, payments to or from companies, charities, law firms, etc. where directors serve as employees/directors/officers) and any amounts or percentages disclosed.",
+   "text": "- In determining that Mr. James L. Camaren is independent, the Board considered that a NextEra Energy subsidiary has employed Mr. Camaren's son-in-law since 2021 in a non-executive business role (as a manager of strategic initiatives), for total compensation in 2025 of approximately $230,000 [S18], [S20], [S24].\n- The Board determined that all 11 non-employee directors (Nicole S. Arnaboldi, James L. Camaren, Naren K. Gursahaney, Kirk S. Hachigian, Maria G. Henry, Amy B. Lane, Geoffrey S. Martha, David L. Porges, Dev Stahlkopf, John A. Stall, and Darryl L. Wilson) are independent under NYSE standards and Governance Guidelines [S20].\n- The Board considered that material relationships evaluated for independence may include commercial, industrial, banking, consulting, legal, accounting, charitable, and familial relationships, among others [S19].\n- BlackRock, a beneficial owner of more than 5% of NextEra Energy\u2019s outstanding common stock, provided investment management, money market fund management, nuclear decommissioning trust fund, and cash management services, and received fees of approximately $1.0 million for such services in 2025 [S8], [S22].\n- State Street, a beneficial owner of more than 5% of NextEra Energy\u2019s outstanding common stock, provided investment management and administrative services to employee benefit plans and nuclear decommissioning trust funds, and received fees of approximately $0.7 million for such services in 2025 [S9].\n- Vanguard, a beneficial owner of more than 5% of NextEra Energy\u2019s outstanding common stock, provided investment management and administrative services to the NextEra Energy, Inc. Employee Retirement Savings Plan, and received fees of approximately $1.2 million for such services in 2025 [S23]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years. Please look at the entire related person transactions section.",
+   "text": "- BlackRock provided investment management services to the NextEra Energy, Inc. Employee Pension Plan and the Employee Retirement Savings Plan, money market fund management services to NextEra Energy subsidiaries, investment services to the decommissioning trust funds for the Duane Arnold and Point Beach nuclear plants, and cash management; it received fees of approximately $1.0 million for such services in fiscal year 2025 [S8].\n- State Street provided investment management and administrative services to the NextEra Energy, Inc. Employee Pension Plan and Employee Retirement Savings Plan and investment services to the decommissioning trust funds for FPL, Duane Arnold, Point Beach, and Seabrook nuclear plants; it received fees of approximately $0.7 million for such services in fiscal year 2025 [S9].\n- Vanguard provided investment management and administrative services to the NextEra Energy, Inc. Employee Retirement Savings Plan and received fees of approximately $1.2 million for such services in fiscal year 2025 [S9].\n- The adult son-in-law of Mr. James L. Camaren (a related party) was employed as a manager of strategic initiatives by a Company subsidiary during fiscal year 2025, receiving total compensation of approximately $230,000 (which included promotional and annual performance increases and an earned annual incentive) and standard employee benefits [S10]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 in the latest 10-K, and list all disclosed transactions, parties, relationships, and amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest 10-K of NEE for Note 'Related Party Transactions' (or similar) in the financial statements and Item 13, and describe any transactions found with parties, relationships, and amounts.",
+   "text": "- NextEra Energy (NEE) holds an approximately 52.5% noncontrolling interest in XPLR Infrastructure Partners, LP (formerly NextEra Energy Partners, LP) through a limited partner interest in XPLR OpCo, accounted for as an equity method investment totaling approximately $1.0 billion and $1.8 billion as of December 31, 2025 and 2024, respectively [S28].\n- NextEra Energy Resources operates essentially all energy projects owned by XPLR and provides services under related party operations and maintenance, administrative, and management services agreements [S28].\n- Under these service agreements, NextEra Energy Resources incurred costs of approximately $1,387 million, $255 million, and $141 million for the years ended December 31, 2025, 2024, and 2023, respectively, primarily for wind repowering, which have been or will be reimbursed by XPLR [S28].\n- NextEra Energy Resources is also party to a cash sweep and credit support (CSCS) agreement with a subsidiary of XPLR, with amounts due from XPLR of approximately $498 million [S28].\n- Item 13 of the 10-K incorporates the information required regarding certain relationships and related transactions by reference to NEE's Proxy Statement under the heading \"Corporate Governance and Board Matters\" [S12]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 40,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 16091,
+   "output_tokens": 6182
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 32,
+   "input_tokens": 194523,
+   "output_tokens": 3482
+  }
+ },
+ "seconds": 40.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:10Z"
+}

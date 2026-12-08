@@ -1,0 +1,168 @@
+{
+ "ticker": "AXP",
+ "company": {
+  "ticker": "AXP",
+  "cik": "4962",
+  "name": "AMERICAN EXPRESS CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "AXP",
+   "transaction": "Employment of Director Leonsis's son-in-law",
+   "related_person": "Son-in-law of Mr. Leonsis, Director",
+   "source": "S4",
+   "amount_note": "between $145,000 and $175,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm#:~:text=In%20addition%2C%20the%20son%2Din%2Dlaw%20of%20Mr.%20Leonsis%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "AXP DEF 14A 2026 \u00b6320"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "AXP",
+   "transaction": "legal services provided by Sullivan & Cromwell LLP",
+   "related_person": "former director Walter J. Clayton III",
+   "source": "S32",
+   "amount_note": "less than 0.6 percent of the firm\u2019s consolidated gross revenues in each of the past three years, and less than 0.1 percent of the Company\u2019s revenue in each such year",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm#:~:text=Mr.%20Clayton%2C%20who%20stepped%20down%20from%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Sullivan & Cromwell LLP",
+   "revenue_is_floor": false,
+   "source_label": "AXP DEF 14A 2026 \u00b6270"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "AXP",
+   "transaction": "Squeri sister-in-law employment",
+   "related_person": "sister-in-law of Chairman and CEO Stephen J. Squeri",
+   "source": "S3",
+   "amount_note": "between $310,000 and $340,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm#:~:text=Additionally%2C%20the%20Company%20may%20from%20time%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "AXP DEF 14A 2026 \u00b6319"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and transaction description. Read the whole section.",
+   "text": "- The sister-in-law of Mr. Squeri, Chairman and CEO, is employed by the Company in a non-executive officer position and received compensation in 2025 of between $310,000 and $340,000 [S3].\n- The son-in-law of Mr. Le Caillec, Chief Financial Officer, is employed by the Company in a non-executive officer position and received compensation in 2025 of between $125,000 and $155,000 [S3].\n- The son-in-law of Mr. Leonsis, a director, is employed by the Company in a non-executive officer position and received compensation in 2025 between $145,000 and $175,000 [S4].\n- Executive officers and directors and members of their immediate families may take out loans, use charge or credit cards, deposit and checking products, or engage in ordinary course business, merchant acceptance, and joint marketing relationships with the Company and its subsidiaries (including ordinary course relationships and insurance purchases with Berkshire Hathaway Inc. and its subsidiaries) on terms and conditions available to customers generally [S1, S2].\n- Charitable contributions may be made from time to time to non-profit organizations where directors or executive officers are directors or trustees [S3]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party note in the financial statements and Item 13 from the latest 10-K.",
+   "text": "- In Item 13 (Part III, Item 13) of the 10-K, American Express incorporates by reference the information to be included under the captions \"Corporate Governance at American Express \u2014 Certain Relationships and Transactions\" and other sections in its definitive proxy statement to be filed with the SEC within 120 days of the close of the fiscal year [S12].\n- In Item 5 of the 10-K, American Express notes that information on securities authorized for issuance under equity compensation plans will be contained in its definitive 2026 proxy statement for the Annual Meeting of Shareholders scheduled for May 5, 2026 [S50].\n- The 10-K notes under Item 10 that the definitive proxy statement pursuant to Regulation 14A will be filed with the SEC in March 2026 [S7].\n- Not found: A separate standalone \"Related Party Transactions\" note in the financial statements of the 10-K, as related party disclosures (such as executive/director compensation or routine commercial/banking relationships with directors or executive officers) are incorporated by reference from the proxy statement or handled via standard banking/card operations."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence discussion in the latest proxy (DEF 14A), including relationships the board considered (such as payments to/from directors' other companies, charities, law firms, etc.) and the amounts or percentages given.",
+   "text": "- The Board determined in March 2026 that all members in 2025 (other than Mr. Squeri) and all director nominees (other than Mr. Squeri) are independent under Corporate Governance Principles and NYSE standards [S29].\n- The Board considered transactions between director nominees and their immediate family members, covering employment/compensatory relationships, auditor relationships, customer/business relationships, and non-profit contributions [S15].\n- Regarding former director Walter J. Clayton III, who stepped down on April 21, 2025, he was a Senior Policy Advisor and Of Counsel at Sullivan & Cromwell LLP, which provided legal services to the Company considered de minimis; Mr. Clayton did not provide legal services to AXP and received no compensation from the firm generated by or related to AXP's payments [S32].\n- Fees and expenses paid to Sullivan & Cromwell LLP represented less than 0.6 percent of the firm\u2019s consolidated gross revenues in each of the past three years, and less than 0.1 percent of AXP's revenue in each such year [S32].\n- The Nominating, Governance and Public Responsibility Committee determined that Sullivan & Cromwell LLP does not perform substantial legal services for AXP on a regular basis, and that the professional engagement did not impair Mr. Clayton\u2019s independence [S32].\n- Executive officers, directors, and immediate family members have ordinary course business relationships with the company, including merchant acceptance, card use, financial and other products/services, and extensions of credit on terms available to customers generally [S2].\n- The Company noted ordinary course relationships with Berkshire Hathaway Inc. and its subsidiaries, as well as insurance and other product purchases [S2].\n- The Company may make charitable contributions from time to time to non-profit organizations where directors or executive officers serve as directors or trustees [S3].\n- Non-management directors are eligible to participate in the Company\u2019s Matching Gift Program (via the American Express Foundation), which matches gifts to eligible charitable organizations up to $10,000 per calendar year [S41]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Does the latest proxy (DEF 14A) or 10-K disclose any specific amounts or detailed transactions with Berkshire Hathaway Inc. or its subsidiaries? If yes, please describe the transaction, the relationship, the amount, and the year.",
+   "text": "* The latest DEF 14A proxy statement discloses that American Express has a number of ordinary course business relationships with Berkshire Hathaway Inc. and its subsidiaries, including merchant acceptance relationships, use of credit/charge cards, financial products, and services on standard terms. [S2]\n* The proxy statement notes that American Express has purchased insurance and other products from subsidiaries of Berkshire Hathaway Inc. in the ordinary course of business and on arm\u2019s-length terms. [S2]\n* The filings (both the proxy statement and 10-K) mention agreements and historical arrangements regarding Berkshire Hathaway's passive investment and voting commitments in American Express (such as letter agreements and passivity commitments), but **no specific dollar amounts** or detailed transaction figures are disclosed for the ordinary course business relationships or insurance purchases with Berkshire Hathaway or its subsidiaries. [S2, S65, S66]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "What is the name of Mr. Squeri's sister-in-law who is employed by the Company, as disclosed in the latest proxy (DEF 14A)? If no name is mentioned, state that.",
+   "text": "- As disclosed in the latest proxy (DEF 14A), the sister-in-law of Mr. Squeri is employed by the Company in a non-executive officer position, but her name is not mentioned [S3]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 32,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 25645,
+   "output_tokens": 3204
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 122811,
+   "output_tokens": 3449
+  }
+ },
+ "seconds": 42.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:32Z"
+}

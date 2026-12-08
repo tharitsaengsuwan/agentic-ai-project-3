@@ -1,0 +1,83 @@
+{
+ "passed": 10,
+ "total": 11,
+ "checks": [
+  {
+   "id": "aapl_one_deal",
+   "expect": 1,
+   "got": 0,
+   "pass": false,
+   "why": "Apple discloses one related person transaction: a former COO's family member, 'in excess of $120,000'."
+  },
+  {
+   "id": "aapl_nothing_else",
+   "expect": 1,
+   "got": 1,
+   "pass": true,
+   "why": "No other Apple deal is disclosed."
+  },
+  {
+   "id": "meta_broadcom",
+   "expect": 1,
+   "got": 1,
+   "pass": true,
+   "why": "Meta paid Broadcom (director Hock Tan's company) about $2.3B: 3.6% of Broadcom's revenue, under Nasdaq's 5% line, over NYSE's 2%."
+  },
+  {
+   "id": "meta_hegeman",
+   "expect": 1,
+   "got": 1,
+   "pass": true,
+   "why": "John Hegeman, family of an executive officer, about $17.5M of compensation."
+  },
+  {
+   "id": "tsla_spacex_2b",
+   "expect": 1,
+   "got": 1,
+   "pass": true,
+   "why": "Tesla's $2B SpaceX investment needs SpaceX's full-year revenue (only year-to-date is public)."
+  },
+  {
+   "id": "tsla_hartung",
+   "expect": 1,
+   "got": 1,
+   "pass": true,
+   "why": "Director Jack Hartung's son-in-law is employed at about $150,000."
+  },
+  {
+   "id": "nvda_huang_children",
+   "expect": 2,
+   "got": 2,
+   "pass": true,
+   "why": "Nvidia employs CEO Jensen Huang's son and daughter."
+  },
+  {
+   "id": "amzn_blue_origin",
+   "expect": 1,
+   "got": 1,
+   "pass": true,
+   "why": "Amazon paid Blue Origin (Jeff Bezos) about $1.8B for launch services."
+  },
+  {
+   "id": "msft_no_openai",
+   "expect": 0,
+   "got": 0,
+   "pass": true,
+   "why": "OpenAI is an equity-method investee of Microsoft: an accounting related party, not an insider deal under Item 404."
+  },
+  {
+   "id": "lly_none",
+   "expect": "none",
+   "got": "none",
+   "pass": true,
+   "why": "Eli Lilly's proxy says there were no related person transactions in 2025."
+  },
+  {
+   "id": "no_incomplete_marked_none",
+   "expect": 0,
+   "got": 0,
+   "pass": true,
+   "why": "No company whose researchers all failed may be recorded as having no deals."
+  }
+ ]
+}

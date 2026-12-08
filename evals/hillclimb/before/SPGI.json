@@ -1,0 +1,234 @@
+{
+ "ticker": "SPGI",
+ "company": {
+  "ticker": "SPGI",
+  "cik": "64040",
+  "name": "S&P Global Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926037380/tm261443-1_def14a.htm",
+   "filed": "2026-03-31",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1270957.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,270,957 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "SPGI",
+   "transaction": "Michael Eager employment compensation and transition payments",
+   "related_person": "Michael Eager, brother of William Eager, President, S&P Global Mobility",
+   "source": "S8",
+   "amount_note": "cash compensation of $646,596 and equity compensation with an aggregate grant date fair value of $124,361, plus cash payments in 2026 totaling $500,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926037380/tm261443-1_def14a.htm#:~:text=Michael%20Eager%2C%20the%20brother%20of%20William%20Eager%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Michael Eager",
+   "revenue_is_floor": false,
+   "source_label": "SPGI DEF 14A 2026 \u00b6173"
+  },
+  {
+   "amount_usd": 193000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$193,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 306720000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $306,720,000 (recipient: S&P Global Inc., revenue $15,336,000,000). $193,000,000 is 1.26% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SPGI",
+   "transaction": "License agreement with CME Group for S&P Dow Jones Indices LLC profit share",
+   "related_person": "CME Group (holder of S&P Dow Jones Indices LLC noncontrolling interest)",
+   "source": "S26",
+   "amount_note": "$193 million of revenue earned under the terms of the License Agreement for the year ended December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm#:~:text=In%20June%20of%202012%2C%20we%20entered%20into",
+   "recipient_revenue_source": "S&P Global Inc. (SPGI, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 15336000000.0,
+   "recipient_label": "S&P Global Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SPGI 10-K 2026 \u00b6825"
+  },
+  {
+   "amount_usd": 219200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$219,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 306720000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $306,720,000 (recipient: S&P Global Inc., revenue $15,336,000,000). $219,200,000 is 1.43% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SPGI",
+   "transaction": "BlackRock products and services subscription and licensing fees",
+   "related_person": "BlackRock, Inc. (5% shareholder)",
+   "source": "S9",
+   "amount_note": "approximately $219.2 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926037380/tm261443-1_def14a.htm#:~:text=From%20time%20to%20time%2C%20shareholders%20that%20own",
+   "recipient_revenue_source": "S&P Global Inc. (SPGI, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 15336000000.0,
+   "recipient_label": "S&P Global Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SPGI DEF 14A 2026 \u00b6174"
+  },
+  {
+   "amount_usd": 101200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$101,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 306720000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $306,720,000 (recipient: S&P Global Inc., revenue $15,336,000,000). $101,200,000 is 0.66% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SPGI",
+   "transaction": "Vanguard products and services subscription and licensing fees",
+   "related_person": "The Vanguard Group, Inc. (5% shareholder)",
+   "source": "S9",
+   "amount_note": "approximately $101.2 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926037380/tm261443-1_def14a.htm#:~:text=From%20time%20to%20time%2C%20shareholders%20that%20own",
+   "recipient_revenue_source": "S&P Global Inc. (SPGI, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 15336000000.0,
+   "recipient_label": "S&P Global Inc.",
+   "revenue_is_floor": false,
+   "source_label": "SPGI DEF 14A 2026 \u00b6174"
+  },
+  {
+   "amount_usd": 4900000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,900,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$4,900,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of CME Group and CME Group Index Services LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SPGI",
+   "transaction": "CME Group JV redemption right",
+   "related_person": "CME Group (joint venture partner)",
+   "source": "S28",
+   "amount_note": "recorded as a redeemable noncontrolling interest of $4.9 billion as of December 31, 2025",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm#:~:text=As%20of%20December%2031%2C%202025%2C%20we%20have",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "CME Group and CME Group Index Services LLC",
+   "revenue_is_floor": false,
+   "source_label": "SPGI 10-K 2026 \u00b6505"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A) under \"Transactions with Related Persons\" or similar, including the people, relationship, transactions, amounts, and years.",
+   "text": "* Michael Eager, brother of William Eager (President, S&P Global Mobility), was employed as Chief Revenue Officer of automotiveMastermind in fiscal year 2025 and received cash compensation of $646,596 and equity compensation with a grant date fair value of $124,361; in addition, in 2026 he received $500,000 in cash payments related to and contingent on the successful transition of his duties [S8].\n* BlackRock, Inc. and/or its affiliates (a greater than 5% shareholder) subscribed to, licensed, or otherwise purchased products and services from the company in the normal course of business during fiscal 2025, generating approximately $219.2 million in revenues for the company [S9].\n* The Vanguard Group, Inc. and/or its affiliates (a greater than 5% shareholder) subscribed to, licensed, or otherwise purchased products and services from the company in the normal course of business during fiscal 2025, generating approximately $101.2 million in revenues for the company [S9]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify all transactions or relationships considered by the Board in making director independence determinations in the latest proxy statement (DEF 14A), including payments to/from directors' companies, charities, law firms, etc., and any amounts or percentages mentioned.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest Form 10-K. Describe any related party transactions mentioned, including parties, relationships, transactions, and amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the director independence discussion in the latest proxy statement (DEF 14A). List all relationships considered by the Board, including any transactions, business relationships, or charitable contributions involving directors or their affiliated entities, with names and amounts.",
+   "text": "- The Board determined that all current directors and directors who served during 2025 are independent, except Ms. Martina Cheung (President and CEO) and Mr. Douglas Peterson (Former President and CEO, Senior Advisor, and Director) [S4].\n- To determine independence, the Board considered ordinary course transactions between the Company and companies with which directors are affiliated, entered into on comparable terms with similarly situated parties [S1].\n- In fiscal 2025, 5% shareholder BlackRock, Inc. and/or its affiliates purchased products and services in the normal course of business, generating approximately $219.2 million in revenues for S&P Global [S9].\n- In fiscal 2025, 5% shareholder The Vanguard Group, Inc. and/or its affiliates purchased products and services in the normal course of business, generating approximately $101.2 million in revenues for S&P Global [S9]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find the Related Party Transactions note in the financial statements or Item 13 of the latest Form 10-K for S&P Global Inc. Describe any transactions, including CME Group, and provide amounts and relationships.",
+   "text": "- S&P Global Inc.'s Form 10-K (Item 13) incorporates by reference the \"Transactions with Related Persons\" section from its 2026 Proxy Statement [S21].\n- S&P Dow Jones Indices LLC (a joint venture with CME Group) has a license agreement with CME Group under which S&P Dow Jones Indices LLC earned $193 million, $192 million, and $174 million of revenue during the years ended December 31, 2025, 2024, and 2023, respectively [S26].\n- Under the S&P Dow Jones Indices LLC operating agreement, CME Group and CME Group Index Services LLC have the right at any time to sell, and S&P Global is obligated to buy, at least 20% of their share in S&P Dow Jones Indices LLC (recorded as a redeemable noncontrolling interest of $4.9 billion as of December 31, 2025) [S28, S31].\n- Michael Eager, brother of William Eager (President of S&P Global Mobility), was employed as Chief Revenue Officer of automotiveMastermind in fiscal year 2025, receiving cash compensation of $646,596 and equity compensation with a grant date fair value of $124,361, plus contingent transition cash payments totaling $500,000 in 2026 [S8].\n- BlackRock, Inc. and its affiliates, a 5% shareholder, purchased products and services in the normal course of business during fiscal 2025, generating approximately $219.2 million in revenues for S&P Global [S9].\n- The Vanguard Group, Inc. and its affiliates, a 5% shareholder, purchased products and services in the normal course of business during fiscal 2025, generating approximately $101.2 million in revenues for S&P Global [S9]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 49,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 23777,
+   "output_tokens": 3637
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 42,
+   "input_tokens": 228817,
+   "output_tokens": 4076
+  }
+ },
+ "seconds": 62.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:15:32Z"
+}

@@ -1,0 +1,102 @@
+{
+ "ticker": "NET",
+ "company": {
+  "ticker": "NET",
+  "cik": "1477333",
+  "name": "Cloudflare, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/d160227ddef14a.htm",
+   "filed": "2026-06-09",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000026/cloud-20251231.htm",
+   "filed": "2026-04-29",
+   "form": "10-K/A"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,300,000 is above the $1,000,000 floor, so the test turns on the annual revenue of affiliate of Matthew Prince (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "NET",
+   "transaction": "Prince aircraft lease",
+   "related_person": "Matthew Prince, CEO and Co-Chair of the Board",
+   "source": "S26",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/d160227ddef14a.htm#:~:text=Mr.%20Prince%2C%20our%20Chief%20Executive%20Officer%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "affiliate of Matthew Prince",
+   "revenue_is_floor": false,
+   "source_label": "NET DEF 14A 2026 \u00b6714"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and detail all relationships and transactions discussed in the Director Independence section of the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, law firms, etc., along with any amounts or percentages mentioned.",
+   "text": "- The Director Independence section states that the Board of Directors reviewed the independence of each director and affirmatively determined that each director other than Dr. Graham-Cumming, Mr. Prince, and Ms. Zatlyn does not have any material relationship with the company and is \u201cindependent\u201d under NYSE listing standards and SEC rules and regulations [S10].\n- The Board considered current and prior relationships of non-employee directors, beneficial ownership of capital stock, and the transactions described in the \"Certain Relationships and Related Party Transactions\" section [S10].\n- The proxy states that there are no family relationships among any of the company's directors or executive officers [S10].\n- No specific payments to or from directors' other companies, charities, law firms, or other entities are detailed directly within the Director Independence section itself, with independence determinations relying on board reviews and the disclosures referenced in the related party transactions section [S10]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, description of the transaction, amount, and year/period. Please read the entire Related Person Transactions section.",
+   "text": "- Not found: this researcher stopped early (ModelBehaviorError)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest Form 10-K. Detail any transactions or relationships disclosed there, including amounts and periods.",
+   "text": "- Cloudflare disclosed in Item 13 (Certain Relationships and Related Transactions, and Director Independence) of its latest Form 10-K/A that it leases an aircraft on a non-exclusive basis from an affiliate of Matthew Prince, Chief Executive Officer and Co-Chair of the Board, for business and personal travel required by the company's Air Travel Security Policy [S38].\n- For the use of the leased aircraft from January 1, 2025 to December 31, 2025, Cloudflare paid an aggregate of $1.3 million to Mr. Prince's affiliate [S38]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the 'Certain Relationships and Related Person Transactions' (or similar) section in the latest proxy statement (DEF 14A) or Form 10-K/A. Provide the complete text or list all disclosed transactions, including the people, relationships, amounts, and periods.",
+   "text": "- **Aircraft Lease:** Cloudflare leases an aircraft on a non-exclusive basis from an affiliate beneficially owned by Matthew Prince (Chief Executive Officer and Co-Chair of the Board) for business and personal travel required under the Air Travel Security Policy; for January 1, 2025 to December 31, 2025, Cloudflare paid an aggregate of $1.3 million to Mr. Prince\u2019s affiliate [S26]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Confirm the exact years, amounts, and counterparties mentioned in the 'Certain Relationships and Related Person Transactions' section of Cloudflare's latest proxy statement (DEF 14A) or Form 10-K/A. Is there any other transaction besides the aircraft lease? Check for employment of relatives, deals with 5% holders, or other agreements.",
+   "text": "- For the use of a leased aircraft from January 1, 2025, to December 31, 2025, Cloudflare paid an aggregate of $1.3 million to an affiliate beneficially owned by Matthew Prince, Chief Executive Officer and Co-Chair of the Board of Directors [S26].\n- The aircraft is leased on a non-exclusive basis, beginning in August 2024, for business and personal travel required pursuant to Cloudflare's Air Travel Security Policy [S26].\n- The lease has no minimum use requirements and may be terminated by Cloudflare upon 90 days\u2019 prior written notice [S26].\n- The lease terms were reviewed and approved by the compensation committee, based on competitive analyses of comparable chartered aircraft rates provided by an independent third-party aviation consultant, and the transaction was approved by the audit committee [S26].\n- The hourly costs under the lease from Mr. Prince\u2019s affiliate are less than the hourly costs Cloudflare pays to existing third-party leased aircraft providers for the travel of Michelle Zatlyn, President and Co-Chair of the Board [S26].\n- Not found: The section discloses no other related person transactions besides the aircraft lease agreement; no employment of relatives, deals with 5% holders, or other agreements are reported in the 'Certain Relationships and Related Person Transactions' section."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 42,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 17368,
+   "output_tokens": 1936
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 39,
+   "input_tokens": 234713,
+   "output_tokens": 3671
+  }
+ },
+ "seconds": 39.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:21Z"
+}

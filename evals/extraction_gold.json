@@ -1,0 +1,27 @@
+{
+  "about": "Hand-checked facts from the filings (Project 2 verified AAPL, META, TSLA against the proxy text; the rest were read by hand on 2026-12-08). Each check is a SQL query over the ledger and what it must return.",
+  "checks": [
+    {"id": "aapl_one_deal", "why": "Apple discloses one related person transaction: a former COO's family member, 'in excess of $120,000'.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='AAPL' AND relationship='family_employment' AND insider_role='former' AND amount_usd=120000 AND amount_is_lower_bound=1", "expect": 1},
+    {"id": "aapl_nothing_else", "why": "No other Apple deal is disclosed.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='AAPL' AND relationship!='executive_compensation'", "expect": 1},
+    {"id": "meta_broadcom", "why": "Meta paid Broadcom (director Hock Tan's company) about $2.3B: 3.6% of Broadcom's revenue, under Nasdaq's 5% line, over NYSE's 2%.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='META' AND amount_usd=2300000000 AND counterparty LIKE '%Broadcom%' AND independence_result='under_line' AND other_exchange_result='crosses'", "expect": 1},
+    {"id": "meta_hegeman", "why": "John Hegeman, family of an executive officer, about $17.5M of compensation.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='META' AND related_person LIKE '%Hegeman%' AND amount_usd BETWEEN 17000000 AND 18000000", "expect": 1},
+    {"id": "tsla_spacex_2b", "why": "Tesla's $2B SpaceX investment needs SpaceX's full-year revenue (only year-to-date is public).",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='TSLA' AND amount_usd=2000000000 AND independence_result='needs_private_data'", "expect": 1},
+    {"id": "tsla_hartung", "why": "Director Jack Hartung's son-in-law is employed at about $150,000.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='TSLA' AND related_person LIKE '%Hartung%' AND relationship='family_employment'", "expect": 1},
+    {"id": "nvda_huang_children", "why": "Nvidia employs CEO Jensen Huang's son and daughter.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='NVDA' AND related_person LIKE '%Huang%' AND relationship='family_employment'", "expect": 2},
+    {"id": "amzn_blue_origin", "why": "Amazon paid Blue Origin (Jeff Bezos) about $1.8B for launch services.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='AMZN' AND description LIKE '%Blue Origin%' AND amount_usd=1800000000", "expect": 1},
+    {"id": "msft_no_openai", "why": "OpenAI is an equity-method investee of Microsoft: an accounting related party, not an insider deal under Item 404.",
+     "sql": "SELECT COUNT(*) FROM deals WHERE ticker='MSFT' AND (related_person LIKE '%OpenAI%' OR description LIKE '%OpenAI%')", "expect": 0},
+    {"id": "lly_none", "why": "Eli Lilly's proxy says there were no related person transactions in 2025.",
+     "sql": "SELECT verdict FROM companies WHERE ticker='LLY'", "expect": "none"},
+    {"id": "no_incomplete_marked_none", "why": "No company whose researchers all failed may be recorded as having no deals.",
+     "sql": "SELECT COUNT(*) FROM companies WHERE verdict='incomplete'", "expect": 0}
+  ]
+}

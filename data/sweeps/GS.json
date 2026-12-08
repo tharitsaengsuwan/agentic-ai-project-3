@@ -1,0 +1,267 @@
+{
+ "ticker": "GS",
+ "company": {
+  "ticker": "GS",
+  "cik": "886982",
+  "name": "GOLDMAN SACHS GROUP INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm",
+   "filed": "2026-03-20",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 165000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$165,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$165,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of ArcelorMittal S.A. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GS",
+   "transaction": "ArcelorMittal credit facility commitment",
+   "related_person": "Lakshmi N. Mittal (Executive Chairman and 45% owner of ArcelorMittal S.A.)",
+   "source": "S52",
+   "amount_note": "up to approximately $165 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm#:~:text=Mr.%20Mittal%20is%20the%20Executive%20Chairman%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "ArcelorMittal S.A.",
+   "revenue_is_floor": false,
+   "source_label": "GS DEF 14A 2026 \u00b6718"
+  },
+  {
+   "amount_usd": 40000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$40,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$40,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of ArcelorMittal affiliate (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GS",
+   "transaction": "ArcelorMittal affiliate credit facility commitment",
+   "related_person": "Lakshmi N. Mittal (Executive Chairman and 45% owner of ArcelorMittal S.A.)",
+   "source": "S60",
+   "amount_note": "commitment up to approximately $40 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm#:~:text=Each%20of%20these%20transactions%20was%20conducted%2C%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "ArcelorMittal affiliate",
+   "revenue_is_floor": false,
+   "source_label": "GS DEF 14A 2026 \u00b6721"
+  },
+  {
+   "amount_usd": 265000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$265,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "GS",
+   "transaction": "Hess Corporation credit facility commitment",
+   "related_person": "John B. Hess (former CEO of Hess Corporation, former director of GS)",
+   "source": "S60",
+   "amount_note": "agreed to lend up to $265 million",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm#:~:text=Each%20of%20these%20transactions%20was%20conducted%2C%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Hess Corporation",
+   "revenue_is_floor": false,
+   "source_label": "GS DEF 14A 2026 \u00b6721"
+  },
+  {
+   "amount_usd": 89000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$89,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "GS",
+   "transaction": "Hess Midstream LP credit facility commitment",
+   "related_person": "John B. Hess (former CEO of Hess Midstream LP, former director of GS)",
+   "source": "S60",
+   "amount_note": "up to $89 million commitment",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm#:~:text=Each%20of%20these%20transactions%20was%20conducted%2C%20and",
+   "recipient_revenue_source": "Hess Midstream LP (HESM, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 1621300000.0,
+   "recipient_label": "Hess Midstream LP (HESM)",
+   "revenue_is_floor": false,
+   "source_label": "GS DEF 14A 2026 \u00b6721"
+  },
+  {
+   "amount_usd": 22000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$22,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "GS",
+   "transaction": "Hess Midstream LP loan outstanding",
+   "related_person": "John B. Hess (former CEO of Hess Midstream LP, former director of GS)",
+   "source": "S60",
+   "amount_note": "approximately $22 million",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm#:~:text=Each%20of%20these%20transactions%20was%20conducted%2C%20and",
+   "recipient_revenue_source": "Hess Midstream LP (HESM, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 1621300000.0,
+   "recipient_label": "Hess Midstream LP (HESM)",
+   "revenue_is_floor": false,
+   "source_label": "GS DEF 14A 2026 \u00b6721"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$4,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of M. Michele Burns (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "GS",
+   "transaction": "Circle Internet Group underwritten offerings",
+   "related_person": "M. Michele Burns (director of Circle Internet Group, Inc. and GS)",
+   "source": "S61",
+   "amount_note": "approximately $4 million in proceeds",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm#:~:text=In%20June%202025%2C%20Goldman%20Sachs%20acted%20as",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "M. Michele Burns",
+   "revenue_is_floor": false,
+   "source_label": "GS DEF 14A 2026 \u00b6722"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- Under Goldman Sachs' Director Independence Policy, revenues, payments, or donations by the firm must not exceed the greater of $1 million or 2% of the entity's consolidated gross revenues to be considered immaterial [S7, S11].\n- For ordinary course business transactions during 2025 between Goldman Sachs and for-profit entities where directors Mittal or Montag (or their family members) served as executive officers, aggregate 2025 revenues to the firm or payments by the firm did not exceed 0.01% of the other entity's 2025 consolidated gross revenues [S41].\n- For for-profit entities where director Harris or her family member served as an employee, aggregate 2025 revenues to the firm or payments by the firm did not exceed 0.01% of the other entity's 2025 consolidated gross revenues [S41].\n- For not-for-profit organizations where independent directors or certain family members served as trustees or board members, aggregate 2025 donations by the firm did not exceed $125,000 or 0.90% of the organization's 2025 consolidated gross revenues [S42].\n- For client relationships during 2025 involving directors Burns, Harris, Hess, Kullman, Mittal, Montag, Oppenheimer, Tighe, and Viniar (or their family members) as clients on substantially the same terms as similarly situated clients, aggregate 2025 revenues to the firm from each account did not exceed 0.01% of Goldman Sachs' 2025 consolidated gross revenues [S42].\n- Director Mittal is the Executive Chairman and 45% beneficial owner of ArcelorMittal S.A., where Goldman Sachs agreed to lend up to approximately $165 million under a $5.5 billion revolving credit facility extended in April 2025 (no loan outstanding) and participated in a credit facility with a commitment up to approximately $40 million for an entity in which ArcelorMittal is a 25% shareholder (now no longer outstanding) [S52, S58, S59, S60].\n- Former director Hess was CEO of Hess Corporation and Hess Midstream LP; Goldman Sachs agreed to lend up to $265 million under a $3.25 billion credit facility for Hess Corporation (no longer outstanding) and up to $89 million under senior secured credit facilities for Hess Midstream, resulting in a loan of approximately $22 million at a rate of SOFR + 1.725% [S60].\n- Director Burns serves on the board of Circle Internet Group, Inc. and received approximately $4 million in proceeds as a selling stockholder in both an approximately $1 billion IPO in June 2025 and an approximately $1.3 billion follow-on offering in August 2025 where Goldman Sachs acted as an underwriter [S61]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the latest 10-K related party note in the financial statements and Item 13.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Find every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Identify and list every related person transaction (with names, roles, descriptions, amounts, and years) from the Related Person Transactions section of Goldman Sachs' latest proxy statement (DEF 14A).",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify and list all transactions and balances disclosed in the Related Party Note in the financial statements or Item 13 of Goldman Sachs' latest Form 10-K.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 67,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 12,
+   "input_tokens": 54320,
+   "output_tokens": 4078
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 55,
+   "input_tokens": 339707,
+   "output_tokens": 4539
+  }
+ },
+ "seconds": 76.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:08:49Z"
+}

@@ -1,0 +1,432 @@
+{
+ "ticker": "UNH",
+ "company": {
+  "ticker": "UNH",
+  "cik": "731766",
+  "name": "UNITEDHEALTH GROUP INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm",
+   "filed": "2026-04-21",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm",
+   "filed": "2026-03-02",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 371500.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$371,500 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 8951340000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $8,951,340,000 (recipient: UNITEDHEALTH GROUP INC, revenue $447,567,000,000). $371,500 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "claims software, equipment, maintenance, licenses and subscriptions",
+   "related_person": "Dr. Valerie Montgomery Rice",
+   "source": "S61",
+   "amount_note": "substantially less than 1% of Morehouse School of Medicine\u2019s total revenues for 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Dr.%20Valerie%20Montgomery%20Rice%20is%20President%20and",
+   "recipient_revenue_source": "UNITEDHEALTH GROUP INC (UNH, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 447567000000.0,
+   "recipient_label": "UNITEDHEALTH GROUP INC",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6141"
+  },
+  {
+   "amount_usd": 300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 8951340000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $8,951,340,000 (recipient: UNITEDHEALTH GROUP INC, revenue $447,567,000,000). $300,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "Real estate lease agreement between the Company and Wayne DeVeydt",
+   "related_person": "Wayne DeVeydt (Chief Financial Officer)",
+   "source": "S1",
+   "amount_note": "$25,000 per month",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Beginning%20in%20March%202026%2C%20the%20Company%20is",
+   "recipient_revenue_source": "UNITEDHEALTH GROUP INC (UNH, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 447567000000.0,
+   "recipient_label": "UNITEDHEALTH GROUP INC",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6608"
+  },
+  {
+   "amount_usd": 1700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,700,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Morehouse School of Medicine (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "network care provider services",
+   "related_person": "Dr. Valerie Montgomery Rice",
+   "source": "S61",
+   "amount_note": "substantially less than 1% of Morehouse School of Medicine\u2019s total revenues for 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Dr.%20Valerie%20Montgomery%20Rice%20is%20President%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Morehouse School of Medicine",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6141"
+  },
+  {
+   "amount_usd": 250000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$250,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$250,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "charitable contributions",
+   "related_person": "Dr. Valerie Montgomery Rice",
+   "source": "S61",
+   "amount_note": "substantially less than 1% of Morehouse School of Medicine\u2019s total revenues for 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Dr.%20Valerie%20Montgomery%20Rice%20is%20President%20and",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Morehouse School of Medicine",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6141"
+  },
+  {
+   "amount_usd": 8100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$8,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$8,100,000 is above the $1,000,000 floor, so the test turns on the annual revenue of The Vanguard Group (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "Vanguard benefits program management fees",
+   "related_person": "The Vanguard Group, 5% holder",
+   "source": "S52",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=The%20Vanguard%20Group%20beneficially%20owned%20approximately%2010.11%25",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Vanguard Group",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6607"
+  },
+  {
+   "amount_usd": 7800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$7,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $7,800,000 is 0.03% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "BlackRock investment management fees",
+   "related_person": "BlackRock, 5% holder",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Transactions%20with%205%25%20Shareholders%20BlackRock%20beneficially%20owned",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6606"
+  },
+  {
+   "amount_usd": 454533.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$454,533 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $454,533 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "BlackRock medical/pharmacy rebates",
+   "related_person": "BlackRock, 5% holder",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Transactions%20with%205%25%20Shareholders%20BlackRock%20beneficially%20owned",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6606"
+  },
+  {
+   "amount_usd": 3100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 8951340000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $8,951,340,000 (recipient: UNITEDHEALTH GROUP INC, revenue $447,567,000,000). $3,100,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "BlackRock administrative services",
+   "related_person": "BlackRock, 5% holder",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Transactions%20with%205%25%20Shareholders%20BlackRock%20beneficially%20owned",
+   "recipient_revenue_source": "UNITEDHEALTH GROUP INC (UNH, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 447567000000.0,
+   "recipient_label": "UNITEDHEALTH GROUP INC",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6606"
+  },
+  {
+   "amount_usd": 216453.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$216,453 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 8951340000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $8,951,340,000 (recipient: UNITEDHEALTH GROUP INC, revenue $447,567,000,000). $216,453 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "BlackRock premium payments",
+   "related_person": "BlackRock, 5% holder",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Transactions%20with%205%25%20Shareholders%20BlackRock%20beneficially%20owned",
+   "recipient_revenue_source": "UNITEDHEALTH GROUP INC (UNH, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 447567000000.0,
+   "recipient_label": "UNITEDHEALTH GROUP INC",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6606"
+  },
+  {
+   "amount_usd": 135344.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$135,344 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 8951340000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $8,951,340,000 (recipient: UNITEDHEALTH GROUP INC, revenue $447,567,000,000). $135,344 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "BlackRock employee assistance program",
+   "related_person": "BlackRock, 5% holder",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=Transactions%20with%205%25%20Shareholders%20BlackRock%20beneficially%20owned",
+   "recipient_revenue_source": "UNITEDHEALTH GROUP INC (UNH, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 447567000000.0,
+   "recipient_label": "UNITEDHEALTH GROUP INC",
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6606"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "UNH",
+   "transaction": "Employment of family member of Christopher Zaetta",
+   "related_person": "family member of Christopher Zaetta, EVP and Chief Legal Officer",
+   "source": "S51",
+   "amount_note": "not disclosed",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm#:~:text=family%20members%20of%20Timothy%20Flynn%2C%20Erin%20McSweeney",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "UNH DEF 14A 2026 \u00b6603"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transactions note in the financial statements and Item 13 from the latest Form 10-K. Identify any transactions and amounts mentioned.",
+   "text": "- In the Form 10-K for the fiscal year ended December 31, 2025, UnitedHealth Group Inc. reported under Item 13 (Certain Relationships and Related Transactions, and Director Independence) that the information required by Items 404 and 407(a) of Regulation S-K is incorporated by reference from the company's definitive proxy statement for its 2026 Annual Meeting of Shareholders [S5].\n- The Consolidated Financial Statements in the Form 10-K do not include a separate standalone \"Related Party Transactions\" note, but report commitments, contingencies, and business combination activities in the notes to the financial statements [S44]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the person, relationship, transaction details, amount, and year. Please read the entire Related Person Transactions section.",
+   "text": "- Beginning in March 2026, the Company entered into an agreement to lease property owned by the Company to Wayne DeVeydt (Chief Financial Officer) on a month-to-month basis at a rate of $25,000 per month, which represents fair market value as determined by an independent broker [S1]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence section of the latest proxy statement (DEF 14A). Identify any relationships, transactions, or arrangements considered by the board (such as payments to/from directors' employer companies, charities, or law firms) and note any amounts or percentages mentioned.",
+   "text": "- The Board determined that director nominees Charles Baker, Timothy Flynn, Paul Garcia, Kristen Gil, Scott Gottlieb, M.D., F. William McNabb III, Valerie Montgomery Rice, M.D., and John Noseworthy, M.D. are each independent under NYSE rules and the Company\u2019s Standards for Director Independence [S34].\n- Dr. Valerie Montgomery Rice is President and CEO of Morehouse School of Medicine; in 2025, Morehouse School of Medicine paid the Company approximately $371,500 for claims software, equipment, maintenance, licenses, and subscriptions, while the Company paid Morehouse School of Medicine approximately $1,700,000 for network care provider services and made $250,000 in charitable contributions, which totals were substantially less than 1% of Morehouse School of Medicine's total revenues [S61].\n- Family members of Timothy Flynn, Erin McSweeney, and Christopher Zaetta were employed by the Company in non-executive roles in 2025, and a family member of Ms. McSweeney was employed by RVO Health (a 50% joint venture), with the Board determining that Mr. Flynn's independence was not impacted [S35, S51].\n- The Company and its employees paid The Vanguard Group (beneficial owner of approximately 10.11% of common stock) approximately $8.1 million for benefits program management fees in 2025 [S52].\n- The Company paid BlackRock (beneficial owner of approximately 7.99% of common stock) $7.8 million for investment management fees and $454,533 for medical/pharmacy rebates in 2025 [S53].\n- BlackRock paid the Company $3.1 million for administrative services, $216,453 in premium payments, and $135,344 for the employee assistance program in 2025 for maintaining a self-funded health insurance plan through the Company [S53]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List any family member employments disclosed in the proxy statement, including the name of the employee, their relationship to the insider (Timothy Flynn, Erin McSweeney, Christopher Zaetta, etc.), and their total compensation for 2025.",
+   "text": "- During 2025, family members of Timothy Flynn, Erin McSweeney, and Christopher Zaetta were each employed by the Company in non-executive roles [S51].\n- During 2025, a family member of Erin McSweeney was employed by RVO Health, a joint venture in which the Company owns a 50% interest [S51].\n- Specific names of the employed family members and their total compensation for 2025 were not disclosed in the proxy statement [S51]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify the roles of Erin McSweeney and Christopher Zaetta at UnitedHealth Group. Are they executive officers or directors?",
+   "text": "- Erin McSweeney serves as Executive Vice President and Chief People Officer of UnitedHealth Group, and is an executive officer (not a director). [S89]\n- Christopher Zaetta serves as Executive Vice President, Chief Legal Officer and Corporate Secretary of UnitedHealth Group, and is an executive officer (not a director). [S90]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 50,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 15,
+   "input_tokens": 113306,
+   "output_tokens": 7437
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 39,
+   "input_tokens": 183705,
+   "output_tokens": 3738
+  }
+ },
+ "seconds": 66.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:35:00Z"
+}

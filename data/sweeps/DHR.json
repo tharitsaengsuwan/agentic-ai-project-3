@@ -1,0 +1,350 @@
+{
+ "ticker": "DHR",
+ "company": {
+  "ticker": "DHR",
+  "cik": "313616",
+  "name": "DANAHER CORP /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "ordinary course sales and purchases with organizations employing independent directors",
+   "related_person": "independent directors (unnamed)",
+   "source": "S2",
+   "amount_note": "less than 1.5% of the annual revenues of such other organization and of Danaher's 2025 revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=In%20making%20its%20determination%20with%20respect%20to",
+   "recipient_revenue_source": "DANAHER CORP /DE/ (DHR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24568000000.0,
+   "recipient_label": "DANAHER CORP /DE/",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6230"
+  },
+  {
+   "amount_usd": 228000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$228,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Reimbursement for salaries and benefits of persons providing services to the Rales'",
+   "related_person": "Steven Rales and Mitchell Rales (executive officers and directors)",
+   "source": "S26",
+   "amount_note": "approximately $228,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=%24380%2C677%20Shared%20personal%20use%20of%20designated%20Danaher",
+   "recipient_revenue_source": "DANAHER CORP /DE/ (DHR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24568000000.0,
+   "recipient_label": "DANAHER CORP /DE/",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6236"
+  },
+  {
+   "amount_usd": 5500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 491360000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $491,360,000 (recipient: DANAHER CORP /DE/, revenue $24,568,000,000). $5,500,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Airplane management fee reimbursement by Joust entities controlled by Mitchell and Steven Rales",
+   "related_person": "Mitchell Rales (greater than 5% holder, director, and executive officer) and Steven Rales (greater than 5% holder, director, and executive officer)",
+   "source": "S27",
+   "amount_note": "approximately $5.5 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=an%20indirect%2C%20wholly%2Downed%20subsidiary%20of%20Danaher%2C%20is",
+   "recipient_revenue_source": "DANAHER CORP /DE/ (DHR, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24568000000.0,
+   "recipient_label": "DANAHER CORP /DE/",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6237"
+  },
+  {
+   "amount_usd": 230000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$230,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$230,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Net incremental value of aircraft usage under airplane interchange agreements with Joust entities",
+   "related_person": "Mitchell Rales and Steven Rales",
+   "source": "S28",
+   "amount_note": "approximately $230,000",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=In%20addition%2C%20Danaher%20is%20party%20to%20substantially",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Joust Capital II, LLC, Joust Capital III, LLC, and Stonehavens Global LLC",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6238"
+  },
+  {
+   "amount_usd": 558000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$558,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$558,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Licensing a suite from the Washington Commanders for the 2025-2026 NFL football season",
+   "related_person": "Mitchell Rales (greater-than-10% owner of the Washington Commanders and Danaher director/executive officer)",
+   "source": "S29",
+   "amount_note": "approximately $558,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=Danaher%20licensed%2C%20at%20fair%20market%20value%2C%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Washington Commanders",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6239"
+  },
+  {
+   "amount_usd": 2500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $2,500,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Pension investment management services",
+   "related_person": "BlackRock, Inc., 5% holder",
+   "source": "S31",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=filed%20a%20Schedule%2013G%20with%20the%20SEC",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6241"
+  },
+  {
+   "amount_usd": 173000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$173,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$173,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Danaher Corporation & Subsidiaries Pension Plan (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Share repurchase from pension plan",
+   "related_person": "Danaher Corporation & Subsidiaries Pension Plan",
+   "source": "S14",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm#:~:text=During%20the%20year%20ended%20December%2031%2C%202024%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Danaher Corporation & Subsidiaries Pension Plan",
+   "revenue_is_floor": false,
+   "source_label": "DHR 10-K 2026 \u00b6627"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Venture Capital Fund agreement amendment",
+   "related_person": "Steven Rales, Mitchell Rales, and Feroz Dewan, directors",
+   "source": "S30",
+   "amount_note": "Management fees adjusted in connection with new fund formation",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm#:~:text=of%20certain%20venture%20capital%20funds%20in%20which",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Venture Capital Fund General Partner",
+   "revenue_is_floor": false,
+   "source_label": "DHR DEF 14A 2026 \u00b6240"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "DHR",
+   "transaction": "Veralto commercial and transition services agreements",
+   "related_person": "Veralto entities",
+   "source": "S13",
+   "amount_note": "not material",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm#:~:text=In%20connection%20with%20the%20Veralto%20Separation%2C%20Danaher",
+   "recipient_revenue_source": "Veralto Corp (VLTO, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 5503000000.0,
+   "recipient_label": "Veralto Corp (VLTO)",
+   "revenue_is_floor": false,
+   "source_label": "DHR 10-K 2026 \u00b6464"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the proxy's (DEF 14A) director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- In determining the independence of its independent directors, the Board considered that in 2025, certain Danaher subsidiaries in the ordinary course of business sold products/services to or purchased products/services from organizations where independent directors are employed, with each such amount being less than 1.5% of Danaher's and the counterparty's annual revenues [S2]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K.",
+   "text": "- Note 3 (Discontinued Operations) to the financial statements discloses that Danaher is party to various commercial agreements and transition services agreements with Veralto entities following the Veralto Separation, and that amounts paid and received were not material to the company's results of operations for the years ended December 31, 2025, 2024, and 2023 [S13].\n- Note 11 (Stockholders' Equity) to the financial statements discloses that during the year ended December 31, 2024, the company repurchased $173 million of shares from the Danaher Corporation & Subsidiaries Pension Plan, a related party, at fair market value [S14].\n- Item 13 of the 10-K incorporates by reference the related person transactions from the proxy statement [S11].\n- Executive officers and directors Steven Rales and Mitchell Rales paid Danaher approximately $228,000 in 2025 for benefits and salary reimbursements for persons providing services to them [S26].\n- Joust entities controlled by Steven and Mitchell Rales paid Danaher subsidiary FJ900, Inc. approximately $5.5 million in 2025 for their share of fixed airplane management expenses [S27].\n- Under aircraft interchange agreements, the incremental net value of the use of Danaher aircraft by the Joust entities in 2025 was approximately $230,000 [S28].\n- Danaher licensed a suite from the Washington Commanders (greater-than-10% owned by Mitchell Rales) for the 2025\u20132026 NFL season for approximately $558,000 [S29].\n- In connection with a new fund formed by the general partner of certain venture capital funds in which Danaher is the sole limited partner, the governing agreements were amended in July 2024 to waive management fee step-down acceleration and reduce Danaher's management fees by the amount paid to the GP by new fund investors, including Steven and Mitchell Rales [S30].\n- BlackRock, Inc., a 5% beneficial owner, acted as an investment manager for certain assets within Danaher's global pension and employee savings plans during 2025 and received approximately $2.5 million for its services [S31]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including who, relationship, what, amount, and year. Read the whole section.",
+   "text": "* In fiscal year 2025, executive officers and directors Steven Rales and Mitchell Rales in aggregate paid Danaher approximately $228,000 for providing benefits for, and as reimbursement for paying a portion of the salaries of, persons who provide services to the Rales' [S26].\n* In fiscal year 2025, Joust Capital II, LLC, Joust Capital III, LLC, and Stonehavens Global LLC (entities controlled by Mitchell Rales and Steven Rales) paid Danaher's subsidiary FJ 900, Inc. approximately $5.5 million for their share of fixed airplane management expenses under aircraft management agreements [S27].\n* In fiscal year 2025, the net incremental value of the use of Danaher aircraft by the Joust entities under airplane interchange agreements, net of the use of the Joust entities' aircraft by Danaher, was approximately $230,000 [S28].\n* In fiscal year 2025, Danaher licensed at fair market value a suite from the Washington Commanders for the 2025\u20132026 NFL football season for approximately $558,000, where Mitchell Rales is a greater-than-10% owner of the Washington Commanders [S29].\n* In July 2024, Danaher amended the agreements governing certain venture capital funds in which Danaher is the sole limited partner to adjust management fees and restrictions in connection with the formation of a new fund by the general partner that raised capital from Steven Rales, Mitchell Rales, and Feroz Dewan [S30]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 35,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 52532,
+   "output_tokens": 7843
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 29,
+   "input_tokens": 163442,
+   "output_tokens": 3322
+  }
+ },
+ "seconds": 46.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:13:07Z"
+}

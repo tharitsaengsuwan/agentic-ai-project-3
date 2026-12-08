@@ -1,0 +1,257 @@
+{
+ "ticker": "LIN",
+ "company": {
+  "ticker": "LIN",
+  "cik": "1707925",
+  "name": "LINDE PLC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm",
+   "filed": "2026-04-29",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lin-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 200000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1699300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,699,300,000 (recipient: LINDE PLC, revenue $33,986,000,000). $200,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "LIN",
+   "transaction": "Sale of industrial gases to E.ON SE",
+   "related_person": "Dr. Victoria Ossadnik (executive officer of E.ON SE and director of Linde)",
+   "source": "S15",
+   "amount_note": "significantly less than 1% of the consolidated revenues of Linde or E.ON SE",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm#:~:text=In%20the%20ordinary%20course%20of%20its%20business%2C",
+   "recipient_revenue_source": "LINDE PLC (LIN, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 33986000000.0,
+   "recipient_label": "LINDE PLC",
+   "revenue_is_floor": false,
+   "source_label": "LIN DEF 14A 2026 \u00b6107"
+  },
+  {
+   "amount_usd": 1200000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,200,000 is above the $200,000 floor, so the test turns on the annual revenue of E.ON SE (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LIN",
+   "transaction": "Sales and purchases of industrial gases and goods/services with E.ON SE",
+   "related_person": "Dr. Victoria Ossadnik (executive officer of E.ON SE)",
+   "source": "S15",
+   "amount_note": "significantly less than 1% of the consolidated revenues of Linde or E.ON SE",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm#:~:text=In%20the%20ordinary%20course%20of%20its%20business%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "E.ON SE",
+   "revenue_is_floor": false,
+   "source_label": "LIN DEF 14A 2026 \u00b6107"
+  },
+  {
+   "amount_usd": 700000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1699300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,699,300,000 (recipient: LINDE PLC, revenue $33,986,000,000). $700,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "LIN",
+   "transaction": "Sales of industrial gases to E.ON SE (2023)",
+   "related_person": "Dr. Victoria Ossadnik, outside director of Linde plc and executive officer of E.ON SE",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm#:~:text=In%20the%20ordinary%20course%20of%20its%20business%2C",
+   "recipient_revenue_source": "LINDE PLC (LIN, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 33986000000.0,
+   "recipient_label": "LINDE PLC",
+   "revenue_is_floor": false,
+   "source_label": "LIN DEF 14A 2026 \u00b6107"
+  },
+  {
+   "amount_usd": 400000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1699300000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,699,300,000 (recipient: LINDE PLC, revenue $33,986,000,000). $400,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "LIN",
+   "transaction": "Sales of industrial gases to E.ON SE (2024)",
+   "related_person": "Dr. Victoria Ossadnik, outside director of Linde plc and executive officer of E.ON SE",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm#:~:text=In%20the%20ordinary%20course%20of%20its%20business%2C",
+   "recipient_revenue_source": "LINDE PLC (LIN, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 33986000000.0,
+   "recipient_label": "LINDE PLC",
+   "revenue_is_floor": false,
+   "source_label": "LIN DEF 14A 2026 \u00b6107"
+  },
+  {
+   "amount_usd": 1000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,000,000 is above the $200,000 floor, so the test turns on the annual revenue of E.ON SE (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LIN",
+   "transaction": "Purchases of goods or services from E.ON SE (2023)",
+   "related_person": "Dr. Victoria Ossadnik, outside director of Linde plc and executive officer of E.ON SE",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm#:~:text=In%20the%20ordinary%20course%20of%20its%20business%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "E.ON SE",
+   "revenue_is_floor": false,
+   "source_label": "LIN DEF 14A 2026 \u00b6107"
+  },
+  {
+   "amount_usd": 900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$900,000 is above the $200,000 floor, so the test turns on the annual revenue of E.ON SE (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "LIN",
+   "transaction": "Purchases of goods or services from E.ON SE (2024)",
+   "related_person": "Dr. Victoria Ossadnik, outside director of Linde plc and executive officer of E.ON SE",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526192209/lin-20260429.htm#:~:text=In%20the%20ordinary%20course%20of%20its%20business%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "E.ON SE",
+   "revenue_is_floor": false,
+   "source_label": "LIN DEF 14A 2026 \u00b6107"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Dr. Victoria Ossadnik, outside director of Linde plc and executive officer of E.ON SE: Linde sold industrial gases to E.ON SE in the ordinary course of business, with sales of $0.7 million in 2023, $0.4 million in 2024, and $0.2 million in 2025. [S15]\n- Dr. Victoria Ossadnik, outside director of Linde plc and executive officer of E.ON SE: Linde purchased goods or services from E.ON SE in the ordinary course of business, with purchases of $1.0 million in 2023, $0.9 million in 2024, and $1.2 million in 2025. [S15]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- In the 10-K financial statements, Linde stated that its related parties are primarily unconsolidated equity affiliates and that the company did not engage in any material transactions involving related parties that included terms or other aspects that differ from those negotiated with independent parties [S1].\n- In the proxy statement under Certain Relationships and Transactions, Linde disclosed ordinary course business transactions with E.ON SE, where Dr. Victoria Ossadnik (a Linde director) is an executive officer [S15].\n- For the fiscal years 2023, 2024, and 2025, Linde's sales of industrial gases to E.ON SE were $0.7 million, $0.4 million, and $0.2 million, respectively [S15].\n- For the fiscal years 2023, 2024, and 2025, Linde's purchases of goods or services from E.ON SE were $1.0 million, $0.9 million, and $1.2 million, respectively [S15].\n- Linde reported that the 2025 consolidated revenues for each of Linde and E.ON SE were $34.0 billion and \u20ac78.7 billion, respectively, and that these transactions were significantly less than 1% of the consolidated revenues of Linde or E.ON SE [S15]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- In February 2026, the Board considered ordinary-course transactions between Linde and E.ON SE, where director Dr. Victoria Ossadnik is an executive officer [S15].\n- For fiscal year 2023, Linde's sales of industrial gases to E.ON SE were $0.7 million, and Linde's purchases of goods or services from E.ON SE were $1.0 million [S15].\n- For fiscal year 2024, Linde's sales to E.ON SE were $0.4 million, and Linde's purchases from E.ON SE were $0.9 million [S15].\n- For fiscal year 2025, Linde's sales to E.ON SE were $0.2 million, and Linde's purchases from E.ON SE were $1.2 million [S15].\n- The 2025 consolidated revenues were $34.0 billion for Linde and \u20ac78.7 billion for E.ON SE [S15].\n- The Board determined that these ordinary-course business relationships were well below the independence standards limits and significantly less than 1% of the consolidated revenues of Linde or E.ON SE, and therefore were not material and did not impair Dr. Ossadnik's independence [S15]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 31,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 10872,
+   "output_tokens": 2495
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 26,
+   "input_tokens": 128722,
+   "output_tokens": 2829
+  }
+ },
+ "seconds": 52.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:02Z"
+}

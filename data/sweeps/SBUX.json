@@ -1,0 +1,168 @@
+{
+ "ticker": "SBUX",
+ "company": {
+  "ticker": "SBUX",
+  "cik": "829224",
+  "name": "STARBUCKS CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm",
+   "filed": "2026-01-26",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+   "filed": "2026-11-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 0.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$0 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1895530000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,895,530,000 (recipient: STARBUCKS CORP, revenue $37,910,600,000). $0 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SBUX",
+   "transaction": "Niccol aircraft time-sharing agreement",
+   "related_person": "Brian Niccol, Chairman and CEO",
+   "source": "S8",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm#:~:text=whether%20the%20transaction%20would%20be%20in%20the",
+   "recipient_revenue_source": "STARBUCKS CORP (SBUX, FY ending 2026-09-27)",
+   "recipient_revenue_usd": 37910600000.0,
+   "recipient_label": "STARBUCKS CORP",
+   "revenue_is_floor": false,
+   "source_label": "SBUX DEF 14A 2026 \u00b6208"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SBUX",
+   "transaction": "Grupo Bimbo ordinary course business payments",
+   "related_person": "Daniel Servitje (Executive Chair of the Board of Grupo Bimbo)",
+   "source": "S9",
+   "amount_note": "significantly less than 1% of Grupo Bimbo's annual revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm#:~:text=In%20determining%20that%20Mr.%20Servitje%20is%20independent%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Grupo Bimbo, S.A.B. de C.V.",
+   "revenue_is_floor": false,
+   "source_label": "SBUX DEF 14A 2026 \u00b6133"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "SBUX",
+   "transaction": "T-Mobile ordinary course business payments",
+   "related_person": "Mike Sievert (former executive officer and current vice chairman and board member of T-Mobile)",
+   "source": "S10",
+   "amount_note": "significantly less than 1% of T-Mobile's annual revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm#:~:text=In%20determining%20that%20Mr.%20Sievert%20is%20independent%2C",
+   "recipient_revenue_source": "T-Mobile US, Inc. (TMUS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88309000000.0,
+   "recipient_label": "T-Mobile US, Inc. (TMUS)",
+   "revenue_is_floor": false,
+   "source_label": "SBUX DEF 14A 2026 \u00b6134"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the person, relationship, what the transaction was, the annual amount (USD), and the fiscal year. Read the entire related transactions section.",
+   "text": "- Mr. Niccol (CEO) entered into an amended and restated time-sharing agreement with Starbucks for his personal use of Starbucks aircraft, under which he reimburses Starbucks for aggregate incremental costs (up to FAA limits) or is subject to quarterly review of personal flights, and in fiscal year 2025 Mr. Niccol paid Starbucks $0 pursuant to this agreement [S8]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Extract the director independence discussion from the latest proxy statement (DEF 14A), specifically focusing on transactions or relationships the board considered when determining independence (e.g. payments to/from directors' other companies, charities, law firms), including any amounts or percentages mentioned.",
+   "text": "- In determining the independence of director Daniel Servitje (Executive Chair of the Board of Grupo Bimbo), the board considered ordinary course business payments in fiscal year 2025 between Starbucks and Grupo Bimbo, noting that the amounts represented significantly less than 1% of Grupo Bimbo\u2019s annual revenues, Mr. Servitje had no direct involvement in the business relationship, and he lacked a material interest in the transactions [S9].\n- In determining the independence of director Mike Sievert (former executive officer and current vice chairman and board member of T-Mobile), the board considered ordinary course business payments in fiscal year 2025 between Starbucks and T-Mobile, noting that the amounts represented significantly less than 1% of T-Mobile\u2019s annual revenues, Mr. Sievert had no direct involvement in the business relationship, and he lacked a material interest in the transactions [S10].\n- The board determined that all director nominees and every member of the board who served in fiscal year 2025\u2014other than Brian Niccol (chairman and chief executive officer)\u2014are or were \"independent\" under Nasdaq rules [S13].\n- Independent directors who served in fiscal year 2025 include Ritch Allison, Andy Campion, Beth Ford, Mellody Hobson (who retired after the 2025 Annual Meeting), J\u00f8rgen Vig Knudstorp, Marissa Mayer, Neal Mohan, Dr. Dambisa Moyo, Daniel Servitje, Mike Sievert, and Wei Zhang [S13]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest Form 10-K (including the related party transactions footnote in the financial statements and Item 13) for any related party transactions or relationships, and list them with their details (who, what, amount).",
+   "text": "- In its Form 10-K for the fiscal year ended September 27, 2026, Starbucks Corporation incorporated by reference the information required by Item 13 (Certain Relationships and Related Transactions and Director Independence) to its Proxy Statement [S14].\n- Not found: The 10-K financial statement footnotes and Item 13 disclose no separate related-party transactions or relationships other than the incorporation by reference to the proxy statement [S14]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Read the entire 'Certain Relationships and Related Transactions' (or similar) section of the latest proxy statement (DEF 14A). List all transactions, including those with 5% holders, directors, executive officers, or their immediate family members, even if the amount is $0 or undisclosed. If there are none other than Brian Niccol, explicitly state that.",
+   "text": "* Brian Niccol (Chairman and CEO) entered into an amended and restated time-sharing agreement with Starbucks regarding his personal use of Starbucks aircraft in accordance with the Corporate Aircraft Use Policy, under which he paid Starbucks $0 in fiscal year 2025. [S8]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search for 'Grupo Bimbo', 'T-Mobile', or the names 'Servitje' or 'Sievert' in the latest proxy statement to find the exact wording of the transactions and whether any dollar amounts or more specific details are disclosed.",
+   "text": "- Daniel Javier Servitje Montull serves as Executive Chair of the Board for Grupo Bimbo SAB de CV, and the board considered ordinary course of business payments in fiscal year 2025 between Starbucks and Grupo Bimbo, for amounts representing significantly less than 1% of Grupo Bimbo's annual revenues, with no direct involvement by Mr. Servitje; the board determined these did not constitute a related party transaction under SEC rules [S9].\n- Michael Sievert serves as vice chairman and former Chief Executive Officer of T-Mobile US, Inc., and the board considered ordinary course of business payments in fiscal year 2025 between Starbucks and T-Mobile, for amounts representing significantly less than 1% of T-Mobile's annual revenues, with no direct involvement by Mr. Sievert; the board determined these did not constitute a related party transaction under SEC rules [S10].\n- No specific dollar amounts or transaction figures are disclosed for either Grupo Bimbo or T-Mobile in the proxy statement, only that the amounts represented significantly less than 1% of each entity's annual revenues [S9, S10]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 33,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 29334,
+   "output_tokens": 3364
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 29,
+   "input_tokens": 131777,
+   "output_tokens": 2683
+  }
+ },
+ "seconds": 39.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:18:05Z"
+}

@@ -1,0 +1,135 @@
+{
+ "ticker": "MRVL",
+ "company": {
+  "ticker": "MRVL",
+  "cik": "1835632",
+  "name": "Marvell Technology, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926060253/tm261486-1_def14a.htm",
+   "filed": "2026-05-13",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "filed": "2026-03-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MRVL",
+   "transaction": "Purchases from Adobe Inc.",
+   "related_person": "Mr. Durn, Chief Financial Officer and Executive Vice President, Finance, Technology Services and Operations of Adobe Inc. and member of the Board",
+   "source": "S9",
+   "amount_note": "represented less than 1% of the revenue of the Company and less than 1% of the revenue of Adobe Inc.",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926060253/tm261486-1_def14a.htm#:~:text=Mr.%20Durn%2C%20a%20member%20of%20our%20Board%2C",
+   "recipient_revenue_source": "ADOBE INC. (ADBE, FY ending 2025-11-28)",
+   "recipient_revenue_usd": 23769000000.0,
+   "recipient_label": "ADOBE INC. (ADBE)",
+   "revenue_is_floor": false,
+   "source_label": "MRVL DEF 14A 2026 \u00b6122"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "MRVL",
+   "transaction": "Purchases from KLA Corporation",
+   "related_person": "Mr. Wallace, Chief Executive Officer and President of KLA Corporation and member of the Board",
+   "source": "S10",
+   "amount_note": "represented less than 1% of the revenue of the Company and less than 1% of the revenue of KLA",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926060253/tm261486-1_def14a.htm#:~:text=Mr.%20Wallace%2C%20a%20member%20of%20our%20Board%2C",
+   "recipient_revenue_source": "KLA CORP (KLAC, FY ending 2026-06-30)",
+   "recipient_revenue_usd": 13579476000.0,
+   "recipient_label": "KLA CORP (KLAC)",
+   "revenue_is_floor": false,
+   "source_label": "MRVL DEF 14A 2026 \u00b6123"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "* The board determined that all current non-employee directors (and Messrs. Strachan and Switz, who resigned in June 2025) are independent under Nasdaq and SEC rules, having no direct or indirect material relationship with Marvell. [S7]\n* In evaluating independence, the Board considered transactions and arrangements between Marvell and third parties affiliated with independent directors, determining they were not material and did not interfere with independent judgment. [S8]\n* Marvell does not consider transactions with an individual director that in the aggregate do not exceed $120,000 during the fiscal year to be material or to interfere with the exercise of independent judgment. [S8]\n* Regarding director Mr. Durn (Chief Financial Officer and Executive Vice President of Adobe Inc.), purchases from Adobe Inc. were made in the ordinary course of business on commercially reasonable terms and represented less than 1% of the revenue of both Marvell and Adobe Inc.; the Board determined this relationship does not conflict with Nasdaq independence standards. [S9]\n* Regarding director Mr. Wallace (Chief Executive Officer and President of KLA Corporation), purchases from KLA were made in the ordinary course of business on commercially reasonable terms and represented less than 1% of the revenue of both Marvell and KLA; the Board determined this relationship does not conflict with Nasdaq independence standards. [S10]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find Item 13 'Certain Relationships and Related Transactions, and Director Independence' in the latest 10-K, and extract the text or any references to related party transactions.",
+   "text": "- Item 13 of Marvell Technology, Inc.'s latest 10-K incorporates by reference the information required by Item 404 of Regulation S-K to the section titled \u201cCertain Relationships and Related Party Transactions\u201d in the 2026 Proxy Statement [S12].\n- Item 13 also incorporates by reference the information required by Item 407(a) of Regulation S-K regarding director independence to the section titled \u201cBoard of Directors and Committees of the Board\u201d in the 2026 Proxy Statement [S55].\n- The proxy statement outlines the Audit Committee's written policies and procedures for the review, approval, or ratification of related-person transactions between Marvell or its subsidiaries and related persons [S1].\n- Standing pre-approval categories under the policy include employee compensation (except where an employee approves a relative's compensation), director compensation approved by the Board or a committee, certain transactions with other companies where a related person's only relationship is as a non-executive employee, director, or holder of less than 10% of shares (not exceeding the greater of $200,000 or 5% of annual revenues), and certain charitable contributions [S2, S3, S4].\n- Standing pre-approval also applies to transactions where all stockholders receive proportional benefits (such as pro-rata dividends) and certain transactions involving another public or private company with a common institutional stockholder [S5, S6].\n- In evaluating non-employee director independence, the Board considered certain transactions, relationships, and arrangements between Marvell and various third parties affiliated with independent directors, determining them not to be material or to interfere with independent judgment, noting that individual director transactions not exceeding $120,000 in the aggregate during the fiscal year are deemed not material [S8]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the related person transactions section in the latest proxy (DEF 14A), such as 'Certain Relationships and Related Transactions' or 'Related Party Transactions'. Extract all details of transactions including names, relationships, amounts, and descriptions.",
+   "text": "- Marvell Technology, Inc.'s proxy statement discloses that the Audit Committee is responsible for the review, approval, or ratification of \u201crelated-person transactions\u201d between the company or its subsidiaries and related persons under written policies and procedures [S1].\n- The policy includes standing pre-approvals for certain categories, such as employee compensation (excluding certain immediate family member approvals), director compensation, ordinary-course transactions with other companies where a related person's only relationship is as an employee (other than an executive officer), director, or beneficial owner of less than 10% of shares and the amount does not exceed the greater of $200,000 or 5% of annual revenues, certain charitable contributions, pro-rata stockholder benefits, and certain transactions involving public/private companies with a common institutional stockholder [S2, S3, S4, S5, S6].\n- In the Director Independence section, the Board evaluated ordinary-course purchases from Adobe Inc., where director Mr. Durn serves as Chief Financial Officer and Executive Vice President, Finance, Technology Services and Operations; the purchases were made on commercially reasonable terms and represented less than 1% of the revenue of Marvell and less than 1% of the revenue of Adobe Inc. [S9].\n- The Board also evaluated ordinary-course purchases of equipment and services from KLA Corporation, where director Mr. Wallace serves as Chief Executive Officer and President; the purchases were made on commercially reasonable terms and represented less than 1% of the revenue of Marvell and less than 1% of the revenue of KLA Corporation [S10].\n- Apart from the ordinary-course commercial relationships with Adobe Inc. and KLA Corporation disclosed in connection with director independence, the proxy statement discloses no specific related-person transactions exceeding $120,000 under Item 404."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 54,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8166,
+   "output_tokens": 2132
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 50,
+   "input_tokens": 294744,
+   "output_tokens": 4407
+  }
+ },
+ "seconds": 92.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:18:16Z"
+}

@@ -1,0 +1,125 @@
+{
+ "ticker": "COF",
+ "company": {
+  "ticker": "COF",
+  "cik": "927628",
+  "name": "CAPITAL ONE FINANCIAL CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000024/cof-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 6800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$6,800,000 is above the $1,000,000 floor, so the test turns on the annual revenue of McGuireWoods LLP (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "COF",
+   "transaction": "McGuireWoods legal services",
+   "related_person": "brother-in-law of Matthew W. Cooper (General Counsel and Corporate Secretary and President, Discover Integration)",
+   "source": "S6",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is an executive (already non-independent under ISS), so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm#:~:text=Matthew%20W.%20Cooper%20is%20Capital%20One%E2%80%99s%20General",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "McGuireWoods LLP",
+   "revenue_is_floor": false,
+   "source_label": "COF DEF 14A 2026 \u00b6260"
+  },
+  {
+   "amount_usd": 204000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$204,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COF",
+   "transaction": "Raghu spouse employment",
+   "related_person": "spouse of Ravi Raghu (President, Capital One Software)",
+   "source": "S4",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm#:~:text=Ravi%20Raghu%20is%20Capital%20One%E2%80%99s%20President%2C%20Capital",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Spouse of Ravi Raghu",
+   "revenue_is_floor": false,
+   "source_label": "COF DEF 14A 2026 \u00b6261"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and description. Read the entire related person transactions section.",
+   "text": "* In 2025, Capital One made aggregate payments of approximately $6.8 million to the international law firm McGuireWoods LLP for legal services; Matthew W. Cooper, Capital One's General Counsel and Corporate Secretary and President, Discover Integration, has a brother-in-law who was a partner at the firm (holding less than 1% ownership and not working on Capital One matters) [S6].\n* In 2025, the spouse of Ravi Raghu, Capital One's President, Capital One Software, received compensation of approximately $204,000 for her employment as a Senior Manager with the Company; she does not report directly or indirectly to Mr. Raghu [S4]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A). List all relationships the board considered, such as payments to or from directors' other companies, charities, or law firms, and any amounts or percentages mentioned.",
+   "text": "* The board and the Governance and Nominating Committee evaluate each director\u2019s and immediate family member's relationships, transactions, or arrangements with Capital One, including primary business or charitable affiliations and annual questionnaires, considering all relevant facts and circumstances in assessing materiality [S7].\n* The board determined that all nominees except the CEO are independent under Capital One\u2019s Director Independence Standards, which incorporate NYSE rules and describe certain categorical relationships deemed immaterial [S8].\n* Categorical relationships deemed immaterial include: (i) relationships where a director serves solely as a non-management director of an entity; (ii) ordinary-course, arm's-length transactions falling below NYSE numerical thresholds (including extensions of credit following usual underwriting procedures and normal collectability risk); and (iii) discretionary charitable contributions by Capital One to not-for-profit organizations, foundations, or universities where a director or immediate family member serves as an executive officer that do not exceed the greater of $1 million or 2% of the entity's consolidated gross revenues in any single fiscal year within the last three years [S9].\n* Regarding professional services and other relationships considered by the board or committee, Matthew W. Cooper (General Counsel and Corporate Secretary and President, Discover Integration) has a brother-in-law who was a partner at the law firm McGuireWoods LLP with an ownership interest of less than 1% and who did not work on Capital One matters; Capital One made aggregate payments of approximately $6.8 million to McGuireWoods for legal services in fiscal year 2025, which relationship and payments were ratified by the Governance and Nominating Committee [S6].\n* Ravi Raghu (President, Capital One Software) has a spouse employed by Capital One as a Senior Manager (not reporting directly or indirectly to Mr. Raghu), who received compensation of approximately $204,000 in fiscal year 2025, which relationship was ratified by the Governance and Nominating Committee [S4]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Look at the latest 10-K. Find the related party note in the financial statements and Item 13. List any related party transactions disclosed there with details.",
+   "text": "- Note 21 of the 10-K discloses that in the ordinary course of business, the company may have loans issued to executive officers, directors, and principal stockholders, which are issued on the same terms as those prevailing at the time for comparable loans to unrelated persons and do not involve more than the normal risk of collectability. [S13]\n- Item 13 of the 10-K incorporates the information required by Item 13 by reference to the Proxy Statement under the headings \"Related Person Transactions\" and \"Director Independence\". [S16]\n- Ravi Raghu (President, Capital One Software): Mr. Raghu's spouse is a Senior Manager with the Company. In 2025, she received compensation of approximately $204,000, including an annual salary and incentive award. She does not report directly or indirectly to Mr. Raghu, and the relationship was ratified by the Governance and Nominating Committee. [S4]\n- Matthew W. Cooper (General Counsel and Corporate Secretary and President, Discover Integration): Mr. Cooper's brother-in-law was a partner at the international law firm McGuireWoods LLP. Capital One engaged McGuireWoods in the ordinary course of business and on an arm's-length basis, with aggregate payments of approximately $6.8 million made by Capital One to McGuireWoods for legal services in 2025. Mr. Cooper's brother-in-law did not work on any Capital One matters, and his ownership interest in the firm was less than 1%. This relationship was ratified by the Governance and Nominating Committee. [S6]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 18,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 13338,
+   "output_tokens": 1620
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 15,
+   "input_tokens": 61568,
+   "output_tokens": 1885
+  }
+ },
+ "seconds": 17.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:17:26Z"
+}

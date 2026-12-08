@@ -1,0 +1,92 @@
+{
+ "ticker": "MRSH",
+ "company": {
+  "ticker": "MRSH",
+  "cik": "62709",
+  "name": "MARSH & MCLENNAN COMPANIES, INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000119312526133303/d94896ddef14a.htm",
+   "filed": "2026-03-31",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm",
+   "filed": "2026-02-09",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 210000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$210,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "MRSH",
+   "transaction": "Sophie McGivney employment at Oliver Wyman",
+   "related_person": "Sophie McGivney, daughter of Mark McGivney",
+   "source": "S7",
+   "amount_note": "approximately $210,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/62709/000119312526133303/d94896ddef14a.htm#:~:text=Sophie%20McGivney%2C%20Mark%20McGivney%E2%80%99s%20daughter%2C%20is%20an",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "MRSH DEF 14A 2026 \u00b6122"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the names of the related persons, their relationships, the nature of the transaction, the amount, and the year/period covered.",
+   "text": "* Sophie McGivney, daughter of Executive Officer Mark McGivney, is employed as an Associate at Oliver Wyman (a subsidiary of the company). In 2025, she received compensation totaling approximately $210,000 [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the relationships and transactions considered by the board in its director independence discussion in the latest proxy, including any payments to or from companies, charities, or law firms where directors serve as officers or partners, along with the amounts or percentages mentioned.",
+   "text": "- The Board determined that all directors other than Mr. Doyle are independent under New York Stock Exchange listed company rules and the standards set forth in the company's Governance Guidelines [S1].\n- The company's latest proxy statement and Form 10-K do not disclose any specific related-party transactions, commercial relationships, payments to or from companies, charities, or law firms where directors serve as officers or partners, or other relationships considered by the board in its director independence discussion, other than confirming that directors meet the general independence standards [S1, S13]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K for the related party transactions footnote in the financial statements and the disclosures under Item 13 (Certain Relationships and Related Transactions, and Director Independence). Describe all transactions, amounts, and relationships disclosed.",
+   "text": "- Sophie McGivney, daughter of Mark McGivney, is employed as an Associate at Oliver Wyman (a subsidiary of the Company); in fiscal year 2025, she received compensation totaling approximately $210,000 [S7].\n- No other related party transactions were disclosed in the Company's 10-K financial statement footnotes or in Item 13 (which incorporates by reference the Review of Related Person Transactions and Director Independence sections of the 2026 Proxy Statement) [S13]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 23,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4796,
+   "output_tokens": 1743
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 21,
+   "input_tokens": 100583,
+   "output_tokens": 1775
+  }
+ },
+ "seconds": 18.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:42Z"
+}

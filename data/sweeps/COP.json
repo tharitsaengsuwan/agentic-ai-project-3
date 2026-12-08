@@ -1,0 +1,163 @@
+{
+ "ticker": "COP",
+ "company": {
+  "ticker": "COP",
+  "cik": "1163165",
+  "name": "CONOCOPHILLIPS",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm",
+   "filed": "2026-03-30",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+   "filed": "2026-02-17",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 545209.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$545,209 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "COP",
+   "transaction": "Cameron J. Smith employment",
+   "related_person": "son-in-law of William L. Bullock, Jr., former Executive Vice President and Chief Financial Officer",
+   "source": "S4",
+   "amount_note": "approximately $545,209",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm#:~:text=The%20Audit%20and%20Finance%20Committee%20approved%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Cameron J. Smith",
+   "revenue_is_floor": false,
+   "source_label": "COP DEF 14A 2026 \u00b6195"
+  },
+  {
+   "amount_usd": 163309.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$163,309 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "COP",
+   "transaction": "Shane Sirdashney employment",
+   "related_person": "son of Heather G. Hrap, Senior Vice President, Human Resources and Real Estate and Facilities Services",
+   "source": "S5",
+   "amount_note": "approximately $163,309",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm#:~:text=Shane%20Sirdashney%2C%20son%20of%20Heather%20G.%20Hrap%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Shane Sirdashney",
+   "revenue_is_floor": false,
+   "source_label": "COP DEF 14A 2026 \u00b6196"
+  },
+  {
+   "amount_usd": 3939662.0,
+   "relationship": "executive_compensation",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "COP",
+   "transaction": "Timothy A. Leach employee compensation through August 31, 2025",
+   "related_person": "Timothy A. Leach, employee and director",
+   "source": "S50",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm#:~:text=Total%3A%20%243%2C939%2C662%20Includes%20any%20amounts%20that%20were",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "COP DEF 14A 2026 \u00b6296"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, their relationship, the transaction details, the amount, and the year or period. Read the entire related party transactions section.",
+   "text": "* Cameron J. Smith, son-in-law of William L. Bullock, Jr. (former Executive Vice President and Chief Financial Officer), was employed in a non-executive position during fiscal year 2025. The aggregate value of compensation paid or accrued was approximately $545,209 (consisting of salary, location premium, annual incentive, restricted stock units, employee awards, standard benefits, and severance upon termination at the end of 2025). [S4]\n* Shane Sirdashney, son of Heather G. Hrap (Senior Vice President, Human Resources and Real Estate and Facilities Services), was employed in a non-executive position during fiscal year 2025. The aggregate value of compensation paid or accrued was approximately $163,309 (consisting of salary, location premium, annual incentive, restricted stock units, employee awards, and standard benefits). [S5]\n* Timothy A. Leach served as an employee of the company (not as an executive officer) through August 31, 2025, and received employee compensation for that period, and subsequently served as a non-employee director compensated under the standard non-employee director program. [S6]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the director independence discussion in the latest proxy statement (DEF 14A). Identify all relationships considered by the Board (such as payments to or from directors' other companies, charities, law firms, etc.) and any associated amounts or percentages disclosed.",
+   "text": "- The Board considered ordinary course business transactions with Commercial Metals Company, S&P Global Inc., Johnson Controls International plc, Liberty Energy Services, PNC Financial Services, and Boston Consulting Group [S7].\n- The Board determined that all non-employee directors, except Timothy A. Leach, meet the independence standards set forth in the Corporate Governance Guidelines and the NYSE Listed Company Manual, and are free of any material relationship with ConocoPhillips [S9].\n- For all reviewed ordinary course business transactions involving companies with which directors are affiliated, the Board determined that the nature of the business conducted and the dollar amounts involved were immaterial both to ConocoPhillips and to the relevant counterparty [S8].\n- Specific dollar amounts or percentages for these ordinary course business transactions and relationships considered by the Board were not disclosed in the proxy statement [S7, S8]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest Form 10-K for the related party note in the consolidated financial statements, as well as Item 13 (Certain Relationships and Related Transactions, and Director Independence), and list any related party transactions or agreements disclosed.",
+   "text": "- Cameron J. Smith, son-in-law of William L. Bullock, Jr. (former Executive Vice President and Chief Financial Officer), was employed in a non-executive position with compensation of approximately $545,209 in fiscal year 2025, which included severance benefits following a termination of employment at the end of 2025 as part of a staffing reduction [S4].\n- Shane Sirdashney, son of Heather G. Hrap (Senior Vice President, Human Resources and Real Estate and Facilities Services), was employed in a non-executive position with compensation of approximately $163,309 in fiscal year 2025 [S5].\n- Timothy A. Leach served as an employee of the company until August 31, 2025 (and as a non-employee director starting in September 2025), receiving employee compensation for services provided from January 1, 2025 through August 31, 2025 [S6].\n- Note 19 (Related Party Transactions) in the consolidated financial statements discloses related party balances and activities primarily with equity affiliates, including accounts and notes receivable of $79 million and accounts payable of $64 million as of December 31, 2025 ($74 million and $57 million respectively at December 31, 2024) [S17, S29].\n- Note 19 reports operating revenues and other income from related parties of $73 million in fiscal year 2025 ($88 million in 2024 and $90 million in 2023), purchased commodities of $1 million in 2025, and operating expenses and SG&A expenses of $286 million in 2025 ($246 million in 2024 and $282 million in 2023) [S30]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "What was the exact amount of compensation or employee compensation received by Timothy A. Leach for his service as an employee of ConocoPhillips through August 31, 2025, as disclosed in the latest proxy statement or Form 10-K?",
+   "text": "- Timothy A. Leach served as an employee of ConocoPhillips until his retirement effective August 31, 2025, and received total employee compensation of $3,939,662 for 2025. [S40], [S50]\n- Mr. Leach's employee compensation for 2025 consisted of a salary of $522,812, stock awards of $2,440,640, and all other compensation of $325,309, with a bonus of $0. [S49], [S50], [S51]"
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 4,
+ "tool_calls": 30,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 9453,
+   "output_tokens": 2781
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 28,
+   "input_tokens": 148366,
+   "output_tokens": 3272
+  }
+ },
+ "seconds": 36.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:37Z"
+}

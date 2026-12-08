@@ -1,0 +1,102 @@
+{
+ "ticker": "TT",
+ "company": {
+  "ticker": "TT",
+  "cik": "1466258",
+  "name": "Trane Technologies plc",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026026679/tt-20260421.htm",
+   "filed": "2026-04-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026005731/tt-20251231.htm",
+   "filed": "2026-02-05",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 165550.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$165,550 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TT",
+   "transaction": "employment of Donald E. Simmons' son as Complex Solutions Account Executive",
+   "related_person": "son of Donald E. Simmons, Group President, Americas",
+   "source": "S3",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026026679/tt-20260421.htm#:~:text=The%20son%20of%20Donald%20E.%20Simmons%2C%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "TT DEF 14A 2026 \u00b6533"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A), and list all relationships the board considered (e.g. payments to or from directors' other companies, employers, charities, law firms) and the amounts or percentages mentioned.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K, and list all transactions and amounts disclosed there.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and transaction details. Read the entire related person transactions section.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and transaction details. Also find director independence relationships considered by the board, and any 10-K related party transactions.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find the related person transactions section in the latest proxy statement. Read the entire section and list all transactions.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 10,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 10686,
+   "output_tokens": 1416
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 3,
+   "input_tokens": 9074,
+   "output_tokens": 268
+  }
+ },
+ "seconds": 17.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:23:16Z"
+}

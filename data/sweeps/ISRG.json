@@ -1,0 +1,58 @@
+{
+ "ticker": "ISRG",
+ "company": {
+  "ticker": "ISRG",
+  "cik": "1035267",
+  "name": "INTUITIVE SURGICAL INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm",
+   "filed": "2026-03-13",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1035267/000103526726000010/isrg-20251231.htm",
+   "filed": "2026-02-03",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify any related party transactions or relationships disclosed in the latest Form 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Intuitive Surgical, Inc.\u2019s latest Form 10-K incorporates by reference the information required by Item 13 (Certain Relationships and Related Transactions and Director Independence) from the sections titled \u201cCertain Relationships and Related Transactions\u201d and \u201cDirectors and Corporate Governance\u201d in its Proxy Statement [S4].\n- The company discloses no specific related party transactions or material relationships requiring disclosure under Item 404 of Regulation S-K in its proxy statement or Form 10-K [S38]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify relationships the board considered for director independence in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, and the amounts or percentages given.",
+   "text": "* The board determined that current directors Craig H. Barratt, Ph.D., Joseph C. Beery, Lewis Chew, Amal M. Johnson, Sreelakshmi Kolli, Amy L. Ladd, M.D., Keith R. Leonard, Jr., Jami Dover Nachtsheim, and Monica P. Reed, M.D., are \"independent\" under current Nasdaq listing standards [S38].\n* The board determined that Mark J. Rubash, who served as a director until his retirement in May 2025, was independent during the time he served [S24].\n* The proxy statement discloses no specific related person transactions or reportable relationships considered by the board under its director independence review for the fiscal year ended December 31, 2025."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including details such as who, relationship, what, amount, and year.",
+   "text": "- Not found: The company's latest proxy statement (DEF 14A filed March 13, 2026) describes its written policy and procedures for reviewing and approving related person transactions [S29], but discloses no specific related person transactions for the fiscal year ended December 31, 2025."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4616,
+   "output_tokens": 477
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 28,
+   "input_tokens": 146427,
+   "output_tokens": 2263
+  }
+ },
+ "seconds": 22.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:52Z"
+}

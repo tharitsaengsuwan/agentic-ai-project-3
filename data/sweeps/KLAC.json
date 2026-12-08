@@ -1,0 +1,97 @@
+{
+ "ticker": "KLAC",
+ "company": {
+  "ticker": "KLAC",
+  "cik": "319201",
+  "name": "KLA CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526397898/d83268ddef14a.htm",
+   "filed": "2026-09-22",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000027/klac-20260630.htm",
+   "filed": "2026-08-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "KLAC",
+   "transaction": "Peng Microchip commercial transactions",
+   "related_person": "director Mr. Peng (who serves as a director of Microchip Technology)",
+   "source": "S6",
+   "amount_note": "Ordinary course purchases and/or sales of products and/or services; no dollar amounts disclosed.",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526397898/d83268ddef14a.htm#:~:text=During%20fiscal%20year%202026%2C%20we%20purchased%20products",
+   "recipient_revenue_source": "MICROCHIP TECHNOLOGY INC (MCHP, FY ending 2026-03-31)",
+   "recipient_revenue_usd": 4713100000.0,
+   "recipient_label": "MICROCHIP TECHNOLOGY INC (MCHP)",
+   "revenue_is_floor": false,
+   "source_label": "KLAC DEF 14A 2026 \u00b6479"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Find and list every related person transaction disclosed in the latest proxy (DEF 14A), including the related person, relationship, transaction details, amount, and year. Please read the entire related person transactions section.",
+   "text": "- KLA Corp. disclosed in its latest proxy statement that during fiscal year 2026, the company engaged in ordinary course, arm's-length commercial transactions involving the purchase and/or sale of products and/or services with entities where certain directors or former directors serve as board members or advisors: Hewlett Packard Enterprise Co. (where Mr. Calderoni serves as a director), Tenneco (where Ms. Hanley serves as a director), Rapidus Corporation (where former director Emiko Higashi serves as a director), Microchip Technology (where Mr. Peng serves as a director), Klarity AI (where Ms. Taylor serves as an informal advisor to the founders), and Marvell Technology (where Mr. Wallace serves as a director) [S6].\n- The proxy states that none of the related persons has a material interest in any of those transactions, and no specific dollar amounts or individual transaction details were disclosed [S6].\n- The proxy further notes that there are no family relationships among KLA's executive officers, directors, or nominees for director [S27]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A). List all relationships or transactions the board considered when determining director independence (such as payments to/from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- All directors serving during fiscal year 2026, other than Mr. Wallace, were determined by the Board to be independent within the meaning of the NASDAQ Stock Market director independence standards [S18].\n- The Board considered ordinary course, arms-length commercial transactions involving the purchase and/or sale of products and/or services with companies where certain directors or former directors serve on the board of directors or as an advisor: Mr. Calderoni serves on the Board of Directors of Hewlett Packard Enterprise Co. [S6].\n- Ms. Hanley serves on the Board of Directors of Tenneco [S6].\n- Former director Emiko Higashi serves on the Board of Directors of Rapidus Corporation [S6].\n- Mr. Peng serves on the Board of Directors of Microchip Technology [S6].\n- Ms. Taylor serves as an informal advisor to the founders of Klarity AI [S6].\n- Mr. Wallace serves on the Board of Directors of Marvell Technology [S6].\n- No specific dollar amounts or percentages were disclosed for these commercial relationships, and the proxy stated that none of the related persons has a material interest in any of the transactions referred to [S6]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions disclosure in the latest 10-K (including the related party note in the financial statements and Item 13). List all transactions, balances, or agreements, with details and amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Check the latest 10-K (Item 13 and the Related Party note in the financial statements) for KLAC to see if there are any related party transactions or balances disclosed. List details and amounts if any.",
+   "text": "- Item 13 of the KLAC 10-K (filed August 6, 2026) incorporates information required by Item 13 by reference to the Proxy Statement under \"Certain Relationships and Related Transactions\" and \"Information About the Board of Directors and Its Committees - The Board of Directors\" [S30].\n- No related party transactions or balances are disclosed in the notes to the financial statements in the 10-K for KLAC for the fiscal year ended June 30, 2026."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 35,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 13701,
+   "output_tokens": 2811
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 141070,
+   "output_tokens": 2404
+  }
+ },
+ "seconds": 33.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:44Z"
+}

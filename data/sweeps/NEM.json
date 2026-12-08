@@ -1,0 +1,191 @@
+{
+ "ticker": "NEM",
+ "company": {
+  "ticker": "NEM",
+  "cik": "1164727",
+  "name": "NEWMONT Corp /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm",
+   "filed": "2026-03-26",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Boyce Lowell Institute donation",
+   "related_person": "director Gregory H. Boyce",
+   "source": "S5",
+   "amount_note": "donated less than $1,000,000 to the Lowell Mineral Institute in the three most recent fiscal years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=In%20making%20its%20independence%20determinations%2C%20the%20Board",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Lowell Institute for Mineral Resources",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6165"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Layman Imdex Limited purchases",
+   "related_person": "director Sally-Ann Layman",
+   "source": "S7",
+   "amount_note": "annual sales to the Company are less than $1 million or 2% of the supplier's gross revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=Ms.%20Layman%20serves%20as%20a%20non%2Dexecutive%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Imdex Limited",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6166"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Brook Dyno Nobel Limited purchases",
+   "related_person": "director Bruce R. Brook",
+   "source": "S2",
+   "amount_note": "annual sales to the Company are less than $1 million or 2% of the supplier's gross revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=Mr.%20Brook%20serves%20as%20a%20non%2Dexecutive%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dyno Nobel Limited",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6167"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "NEM",
+   "transaction": "Nelson Worsley JV payments",
+   "related_person": "director Jane Nelson",
+   "source": "S6",
+   "amount_note": "payments to the Worsley JV related to the waiver of certain rights, South32 did not receive payments exceeding 2% of its gross revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1164727/000110465926035211/nem-20260512xdef14a.htm#:~:text=Ms.%20Nelson%20serves%20as%20a%20non%2Dexecutive%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "South32",
+   "revenue_is_floor": false,
+   "source_label": "NEM DEF 14A 2026 \u00b6168"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence section in the latest proxy statement (DEF 14A) and list all transactions, relationships, or payments considered by the board (such as payments to/from companies where directors serve as officers or directors, charities, or law firms), including the names, relationships, and specific dollar amounts or percentages disclosed. Please provide citations.",
+   "text": "- Director Mr. Boyce serves as Chair of the advisory board for the University of Arizona\u2019s Lowell Institute for Mineral Resources (an uncompensated role where he is not an employee), and the Company donated less than $1,000,000 to the Lowell Mineral Institute in the three most recent fiscal years [S5].\n- Director Ms. Layman serves as a non-executive director at Imdex Limited, which provides mining and drilling technology solutions to the Company; the Board considered this relationship and determined it meets NYSE categorical standards where annual sales to the Company are less than $1 million or 2% of the supplier's gross revenues [S7].\n- Director Mr. Brook serves as a non-executive director at Dyno Nobel Limited, which engages in commercial transactions with the Company for the supply of explosives; the Board considered this relationship and determined it meets NYSE categorical standards where annual sales to the Company are less than $1 million or 2% of the supplier's gross revenues [S2].\n- Director Ms. Nelson serves as a non-executive director at South32, which owns the Worsley Joint Venture that holds mining leases at Newmont\u2019s Boddington operations subleased to the Company; in fiscal year 2025, Newmont made payments to the Worsley JV related to the waiver of certain rights within a cross-operational agreement, and the Board determined that South32 has not received payments from the Company exceeding 2% of its gross revenues in any of the last three fiscal years [S6]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List all related person transactions disclosed in the latest proxy statement (DEF 14A), including the related persons, relationships, descriptions of transactions, amounts, and years. Please provide citations.",
+   "text": "* The Newmont proxy statement discloses that the Board has adopted written policies and procedures for approving related person transactions requiring review by the Audit Committee, the Leadership Development and Compensation Committee, or disinterested directors for transactions exceeding $120,000, but does not disclose any specific individual related person transactions for the fiscal year [S1].\n* Not found: The proxy statement and Form 10-K disclose no specific reportable related person transactions under Item 404 of Regulation S-K for the fiscal year [S1, S10]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K (financial statement notes and Item 13) and list all related party transactions disclosed, including the related parties, relationships, transactions, amounts, and citations. If there are none, please explicitly state so.",
+   "text": "- The latest Form 10-K (Item 13 and financial statement notes) incorporates by reference the information required by Item 404 of Regulation S-K from the company's 2026 Proxy Statement [S10].\n- The company discloses no separate reportable related-party transactions under Item 404 in the Related Person Transactions section of its proxy statement beyond stating its written policies and procedures for the review, approval, or ratification of transactions with related persons (applying to executive officers, directors, significant stockholders, immediate family members, and controlled entities for transactions exceeding $120,000) [S1].\n- The company discloses commercial transactions involving the supply of explosives between the company and Dyno Nobel Limited (formerly known as Incitec Pivot Limited), where director Bruce R. Brook serves as a non-executive director; the board determined this relationship did not impair his independence, as no employment or material financial relationship existed outside of his independent directorship [S2]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 21,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 24008,
+   "output_tokens": 2485
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 16,
+   "input_tokens": 68619,
+   "output_tokens": 1769
+  }
+ },
+ "seconds": 26.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:45:16Z"
+}

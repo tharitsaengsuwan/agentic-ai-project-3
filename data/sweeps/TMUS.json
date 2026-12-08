@@ -1,0 +1,498 @@
+{
+ "ticker": "TMUS",
+ "company": {
+  "ticker": "TMUS",
+  "cik": "1283699",
+  "name": "T-Mobile US, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm",
+   "filed": "2026-04-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/tmus-20251231.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 5000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4415450000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,415,450,000 (recipient: T-Mobile US, Inc., revenue $88,309,000,000). $5,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Commercial Side Letter Agreement (Discount Agreements on Inter-Operator Tariffs)",
+   "related_person": "Deutsche Telekom (significant stockholder)",
+   "source": "S53",
+   "amount_note": "$5 million one-time fee and $1.1 million one-time credit",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=T%2DMobile%20USA%20has%20entered%20into%20Discount%20Agreements",
+   "recipient_revenue_source": "T-Mobile US, Inc. (TMUS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88309000000.0,
+   "recipient_label": "T-Mobile US, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6554"
+  },
+  {
+   "amount_usd": 300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$300,000 is above the $200,000 floor, so the test turns on the annual revenue of Deutsche Telekom Business Solutions GmbH (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Management Agreement for MNC services",
+   "related_person": "Deutsche Telekom AG (significant stockholder)",
+   "source": "S54",
+   "amount_note": "approximately $0.3 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=The%20Management%20Agreement%20covers%20certain%20international%20multinational",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Deutsche Telekom Business Solutions GmbH",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6553"
+  },
+  {
+   "amount_usd": 18300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$18,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4415450000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,415,450,000 (recipient: T-Mobile US, Inc., revenue $88,309,000,000). $18,300,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Discount Agreements on Inter-Operator Tariffs",
+   "related_person": "Deutsche Telekom AG (significant stockholder)",
+   "source": "S53",
+   "amount_note": "approximately $18.3 million in net revenue and approximately $6.7 million in net expenses",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=T%2DMobile%20USA%20has%20entered%20into%20Discount%20Agreements",
+   "recipient_revenue_source": "T-Mobile US, Inc. (TMUS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88309000000.0,
+   "recipient_label": "T-Mobile US, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6554"
+  },
+  {
+   "amount_usd": 9600000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$9,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4415450000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,415,450,000 (recipient: T-Mobile US, Inc., revenue $88,309,000,000). $9,600,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Agreement on Commercial Roaming Broker Services",
+   "related_person": "Deutsche Telekom AG (significant stockholder)",
+   "source": "S56",
+   "amount_note": "approximately $9.6 million increase in roaming revenues and approximately $3.1 million increase in roaming expenses",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=Deutsche%20Telekom%20may%20realize%20volume%20discounts%20for",
+   "recipient_revenue_source": "T-Mobile US, Inc. (TMUS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88309000000.0,
+   "recipient_label": "T-Mobile US, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6556"
+  },
+  {
+   "amount_usd": 14900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$14,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$14,900,000 is above the $200,000 floor, so the test turns on the annual revenue of Deutsche Telekom North America (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Telecom Master Services Agreement",
+   "related_person": "Deutsche Telekom AG (significant stockholder)",
+   "source": "S57",
+   "amount_note": "approximately $14.9 million in expenses and approximately $1.8 million in revenues",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=Pursuant%20to%20the%20Master%20Services%20Agreement%2C%20Deutsche",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Deutsche Telekom North America",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6557"
+  },
+  {
+   "amount_usd": 10500000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$10,500,000 is above the $200,000 floor, so the test turns on the annual revenue of DeTeAssekuranz-Deutsche Telekom Assekuranz-Vermittlungsgesellschaft mbH (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Insurance Brokerage Services Agreement",
+   "related_person": "Deutsche Telekom AG (significant stockholder)",
+   "source": "S58",
+   "amount_note": "approximately $10.5 million in expenses",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=Insurance%20Brokerage%20Services%20Provided%20by%20DeTeAssekuranz%2DDeutsche%20Telekom",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DeTeAssekuranz-Deutsche Telekom Assekuranz-Vermittlungsgesellschaft mbH",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6558"
+  },
+  {
+   "amount_usd": 6700000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$6,700,000 is above the $200,000 floor, so the test turns on the annual revenue of Deutsche Telekom affiliates (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Discount Agreements on Inter-Operator Tariffs net expenses",
+   "related_person": "Deutsche Telekom (holder)",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=T%2DMobile%20USA%20has%20entered%20into%20Discount%20Agreements",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Deutsche Telekom affiliates",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6554"
+  },
+  {
+   "amount_usd": 1100000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$1,100,000 is above the $200,000 floor, so the test turns on the annual revenue of Deutsche Telekom (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Commercial Side Letter Agreement credit",
+   "related_person": "Deutsche Telekom (holder)",
+   "source": "S53",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=T%2DMobile%20USA%20has%20entered%20into%20Discount%20Agreements",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Deutsche Telekom",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6554"
+  },
+  {
+   "amount_usd": 3100000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,100,000 is above the $200,000 floor, so the test turns on the annual revenue of Deutsche Telekom (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Agreement on Commercial Roaming Broker Services roaming expenses",
+   "related_person": "Deutsche Telekom (holder)",
+   "source": "S56",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=Deutsche%20Telekom%20may%20realize%20volume%20discounts%20for",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Deutsche Telekom",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6556"
+  },
+  {
+   "amount_usd": 4000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4415450000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,415,450,000 (recipient: T-Mobile US, Inc., revenue $88,309,000,000). $4,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "International Roaming Agreement revenues",
+   "related_person": "SoftBank affiliate (holder)",
+   "source": "S64",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=Prior%20to%20the%20closing%20of%20the%20Sprint",
+   "recipient_revenue_source": "T-Mobile US, Inc. (TMUS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88309000000.0,
+   "recipient_label": "T-Mobile US, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6564"
+  },
+  {
+   "amount_usd": 3900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,900,000 is above the $200,000 floor, so the test turns on the annual revenue of SoftBank Group Corp. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "International Roaming Agreement expenses",
+   "related_person": "SoftBank affiliate (holder)",
+   "source": "S64",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=Prior%20to%20the%20closing%20of%20the%20Sprint",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "SoftBank Group Corp.",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6564"
+  },
+  {
+   "amount_usd": 200000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4415450000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,415,450,000 (recipient: T-Mobile US, Inc., revenue $88,309,000,000). $200,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Wireless Services Agreements revenues",
+   "related_person": "SoftBank affiliate (holder)",
+   "source": "S66",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=The%20Company%20entered%20into%20agreements%20with%20SoftBank",
+   "recipient_revenue_source": "T-Mobile US, Inc. (TMUS, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 88309000000.0,
+   "recipient_label": "T-Mobile US, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6566"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "TMUS",
+   "transaction": "Wireless Services Agreements expenses",
+   "related_person": "SoftBank affiliate (holder)",
+   "source": "S66",
+   "amount_note": "less than $0.1 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm#:~:text=The%20Company%20entered%20into%20agreements%20with%20SoftBank",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "SoftBank affiliate",
+   "revenue_is_floor": false,
+   "source_label": "TMUS DEF 14A 2026 \u00b6566"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transactions note in the financial statements and Item 13 from the latest Form 10-K.",
+   "text": "- Item 13 of Form 10-K incorporates the information required by that item by reference from the definitive Proxy Statement to be filed with the SEC pursuant to Regulation 14A or through an amendment to the Form 10-K [S1].\n- Form 10-K does not contain a distinct, standalone footnote titled \"Related Party Transactions\"; instead, related party disclosures and amounts due to related parties (such as balances with Deutsche Telekom) are integrated across the financial statements, notes (e.g., Note 9 regarding debt to affiliates), and Item 7 (Management's Discussion and Analysis of Financial Condition and Results of Operations) [S3, S28, S41]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence discussion in the latest proxy statement (DEF 14A), specifically identifying any transactions, relationships, or arrangements (including payments to/from other companies, charities, law firms, etc.) considered by the board, along with amounts or percentages.",
+   "text": "- The Board evaluates the independence of each director annually under NASDAQ rules and the company's Corporate Governance Guidelines, which require considering relationships with the company and any parent or subsidiary in a consolidated group, including Deutsche Telekom and its affiliates [S7].\n- The Board determined that Marcelo Claure, Thomas Dannenfeldt, Srikant M. Datar, James J. Kavanaugh, Letitia A. Long, Teresa A. Taylor, and Kelvin R. Westbrook (who ceased to be a director on June 6, 2025) are independent directors [S8, S9].\n- The Board determined that each member of the Audit Committee (Srikant M. Datar, James J. Kavanaugh, Teresa A. Taylor, and Kelvin R. Westbrook) meets the heightened independence criteria under NASDAQ and SEC rules [S8, S39].\n- The Related Person Transaction Policy requires the Audit Committee, when reviewing any related person transaction involving an outside director, to consider the potential impact of the transaction on the outside director's independence and the company's compliance with applicable rules, laws, and regulations [S51].\n- T-Mobile is a \"controlled company\" under NASDAQ rules due to Deutsche Telekom holding voting control over approximately 54.5% of the outstanding shares of common stock as of March 31, 2026, and is exempt from the requirement that a majority of the Board be independent [S43, S49].\n- The filing discloses no specific transactions, relationships, or arrangements involving individual independent directors considered by the Board under the independence rules other than the governance frameworks, controlled company status, and standard Board committee memberships [S7, S8, S49]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, transaction details, amount, and year.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find and list all related person transactions disclosed in the latest proxy statement (DEF 14A) under 'Transactions with Related Persons' or similar section, including the parties, relationship, transaction details, amount, direction of payment, and year.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Get the text of the 'Transactions with Related Persons' section in the latest proxy statement. Keep it brief by listing only the titles of agreements and the annual transaction amounts/parties.",
+   "text": "- **Discount Agreements on Inter-Operator Tariffs** (T-Mobile USA and Deutsche Telekom affiliates): In fiscal year 2025, T-Mobile USA received approximately $18.3 million in net revenue and incurred approximately $6.7 million in net expenses. Under a March 2026 Commercial Side Letter Agreement, Deutsche Telekom pays a one-time fee of $5 million and T-Mobile USA provides a one-time credit of $1.1 million [S53].\n- **Agreement on Commercial Roaming Broker Services** (T-Mobile USA and Deutsche Telekom): In fiscal year 2025, T-Mobile USA experienced an approximately $9.6 million increase in roaming revenues and an approximately $3.1 million increase in roaming expenses [S56].\n- **International Roaming Agreement** (Sprint/T-Mobile and SoftBank affiliate): Through September 30, 2025, prior to SoftBank ceasing to be a related person, T-Mobile received approximately $4.0 million in revenues and incurred approximately $3.9 million in expenses [S64].\n- **Wireless Services Agreements** (T-Mobile and SoftBank affiliates): Through September 30, 2025, prior to SoftBank ceasing to be a related person, T-Mobile received approximately $0.2 million in revenues and incurred less than $0.1 million in expenses [S66]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 57,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 13,
+   "input_tokens": 82918,
+   "output_tokens": 6856
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 46,
+   "input_tokens": 272356,
+   "output_tokens": 4869
+  }
+ },
+ "seconds": 75.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:48Z"
+}

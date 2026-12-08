@@ -1,0 +1,521 @@
+{
+ "ticker": "TSLA",
+ "company": {
+  "ticker": "TSLA",
+  "cik": "1318605",
+  "name": "Tesla, Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+   "filed": "2026-10-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926053166/tm2611837d1_10ka.htm",
+   "filed": "2026-04-30",
+   "form": "10-K/A"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 4000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$4,000,000 is above the $200,000 floor, so the test turns on the annual revenue of xAI (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Commercial, consulting and support agreements with xAI (expenses)",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of xAI)",
+   "source": "S5",
+   "amount_note": "approximately $4.0 million in 2025 and $0.2 million through February 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=As%20part%20of%20a%20multi%2Dplatform%20advertising%20campaign%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "xAI",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6365"
+  },
+  {
+   "amount_usd": 400000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1354150000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue. SPACE EXPLORATION TECHNOLOGIES CORP (SPCX) has no full fiscal year in SEC data yet, but its year-to-date revenue alone is $27,083,000,000, so the line is at least $1,354,150,000 and $400,000 is under it."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Aircraft use owned and operated by SpaceX",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of SpaceX)",
+   "source": "S4",
+   "amount_note": "approximately $0.4 million in 2025 and approximately $0.02 million through February 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=Since%20April%202016%2C%20SpaceX%20has%20invoiced%20Tesla",
+   "recipient_revenue_source": "SPACE EXPLORATION TECHNOLOGIES CORP (SPCX, 2026-01-01 to 2026-09-30)",
+   "recipient_revenue_usd": 27083000000.0,
+   "recipient_label": "SPACE EXPLORATION TECHNOLOGIES CORP (SPCX)",
+   "revenue_is_floor": true,
+   "source_label": "TSLA DEF 14A 2026 \u00b6364"
+  },
+  {
+   "amount_usd": 2000000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1354150000.0,
+     "status": "cannot_determine",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue. SPACE EXPLORATION TECHNOLOGIES CORP (SPCX) has no full fiscal year in SEC data yet (year-to-date revenue $27,083,000,000, line at least $1,354,150,000). $2,000,000,000 is above that floor, so the answer needs its full-year revenue, which its first 10-K will disclose."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Investment in SpaceX Series E Preferred Stock / Class A common stock",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of SpaceX)",
+   "source": "S2",
+   "amount_note": "approximately $2.00 billion",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=As%20previously%20disclosed%2C%20on%20January%2016%2C%202026%2C",
+   "recipient_revenue_source": "SPACE EXPLORATION TECHNOLOGIES CORP (SPCX, 2026-01-01 to 2026-09-30)",
+   "recipient_revenue_usd": 27083000000.0,
+   "recipient_label": "SPACE EXPLORATION TECHNOLOGIES CORP (SPCX)",
+   "revenue_is_floor": true,
+   "source_label": "TSLA DEF 14A 2026 \u00b6362"
+  },
+  {
+   "amount_usd": 11400000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$11,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1354150000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue. SPACE EXPLORATION TECHNOLOGIES CORP (SPCX) has no full fiscal year in SEC data yet, but its year-to-date revenue alone is $27,083,000,000, so the line is at least $1,354,150,000 and $11,400,000 is under it."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Commercial, licensing and support agreements with SpaceX (expenses)",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of SpaceX)",
+   "source": "S3",
+   "amount_note": "approximately $11.4 million in 2025 and $1.5 million through February 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=SpaceX%20is%20party%20to%20certain%20commercial%2C%20licensing",
+   "recipient_revenue_source": "SPACE EXPLORATION TECHNOLOGIES CORP (SPCX, 2026-01-01 to 2026-09-30)",
+   "recipient_revenue_usd": 27083000000.0,
+   "recipient_label": "SPACE EXPLORATION TECHNOLOGIES CORP (SPCX)",
+   "revenue_is_floor": true,
+   "source_label": "TSLA DEF 14A 2026 \u00b6363"
+  },
+  {
+   "amount_usd": 143300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$143,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4741350000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,741,350,000 (recipient: Tesla, Inc., revenue $94,827,000,000). $143,300,000 is 0.15% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Commercial, licensing and support agreements with SpaceX (revenue)",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of SpaceX)",
+   "source": "S3",
+   "amount_note": "approximately $143.3 million in 2025 and approximately $0.1 million through February 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=SpaceX%20is%20party%20to%20certain%20commercial%2C%20licensing",
+   "recipient_revenue_source": "Tesla, Inc. (TSLA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 94827000000.0,
+   "recipient_label": "Tesla, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6363"
+  },
+  {
+   "amount_usd": 430100000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$430,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4741350000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,741,350,000 (recipient: Tesla, Inc., revenue $94,827,000,000). $430,100,000 is 0.45% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Commercial, consulting and support agreements with xAI (revenue)",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of xAI)",
+   "source": "S5",
+   "amount_note": "approximately $430.1 million in 2025 and approximately $78.1 million through February 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=As%20part%20of%20a%20multi%2Dplatform%20advertising%20campaign%2C",
+   "recipient_revenue_source": "Tesla, Inc. (TSLA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 94827000000.0,
+   "recipient_label": "Tesla, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6365"
+  },
+  {
+   "amount_usd": 300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4741350000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,741,350,000 (recipient: Tesla, Inc., revenue $94,827,000,000). $300,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Consulting and support services provided to xAI (Other Income)",
+   "related_person": "Elon Musk (executive officer, director and/or significant shareholder of xAI)",
+   "source": "S5",
+   "amount_note": "approximately $0.3 million in 2025 and $0.03 million through February 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=As%20part%20of%20a%20multi%2Dplatform%20advertising%20campaign%2C",
+   "recipient_revenue_source": "Tesla, Inc. (TSLA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 94827000000.0,
+   "recipient_label": "Tesla, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6365"
+  },
+  {
+   "amount_usd": 430000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$430,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4741350000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,741,350,000 (recipient: Tesla, Inc., revenue $94,827,000,000). $430,000,000 is 0.45% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "xAI purchase of Megapack products",
+   "related_person": "Elon Musk (CEO and director) and directors affiliated with xAI",
+   "source": "S15",
+   "amount_note": "$430 million of revenues",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm#:~:text=Tesla%20periodically%20does%20business%20with%20certain%20entities",
+   "recipient_revenue_source": "Tesla, Inc. (TSLA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 94827000000.0,
+   "recipient_label": "Tesla, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TSLA 10-K 2026 \u00b6517"
+  },
+  {
+   "amount_usd": 285000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$285,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$285,000,000 is above the $200,000 floor, so the test turns on the annual revenue of xAI (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "xAI cost of revenues / purchases",
+   "related_person": "Elon Musk (CEO and director) and directors affiliated with xAI",
+   "source": "S15",
+   "amount_note": "$285 million of cost of revenues",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm#:~:text=Tesla%20periodically%20does%20business%20with%20certain%20entities",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "xAI",
+   "revenue_is_floor": false,
+   "source_label": "TSLA 10-K 2026 \u00b6517"
+  },
+  {
+   "amount_usd": 900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$900,000 is above the $200,000 floor, so the test turns on the annual revenue of The Boring Company (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Commercial agreements with The Boring Company",
+   "related_person": "CEO Elon Musk",
+   "source": "S6",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=TBC%20is%20party%20to%20certain%20commercial%20agreements",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Boring Company",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6366"
+  },
+  {
+   "amount_usd": 4800000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$4,800,000 is above the $200,000 floor, so the test turns on the annual revenue of an unnamed security company owned by Elon Musk (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Security services provided by a security company owned by Elon Musk",
+   "related_person": "CEO Elon Musk",
+   "source": "S6",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=TBC%20is%20party%20to%20certain%20commercial%20agreements",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "an unnamed security company owned by Elon Musk",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6366"
+  },
+  {
+   "amount_usd": 3300000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$3,300,000 is above the $200,000 floor, so the test turns on the annual revenue of Redwood Materials, Inc. (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Expenses incurred under commercial agreements with Redwood Materials",
+   "related_person": "JB Straubel, director and CEO of Redwood Materials",
+   "source": "S7",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=JB%20Straubel%20is%20the%20Chief%20Executive%20Officer",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Redwood Materials, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6367"
+  },
+  {
+   "amount_usd": 12900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$12,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 4741350000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $4,741,350,000 (recipient: Tesla, Inc., revenue $94,827,000,000). $12,900,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Scrap materials sold to Redwood Materials",
+   "related_person": "JB Straubel, director and CEO of Redwood Materials",
+   "source": "S7",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=JB%20Straubel%20is%20the%20Chief%20Executive%20Officer",
+   "recipient_revenue_source": "Tesla, Inc. (TSLA, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 94827000000.0,
+   "recipient_label": "Tesla, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6367"
+  },
+  {
+   "amount_usd": 150000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$150,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "TSLA",
+   "transaction": "Employment of Jack Hartung's son-in-law",
+   "related_person": "son-in-law of director Jack Hartung",
+   "source": "S8",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm#:~:text=A%20son%2Din%2Dlaw%20of%20Jack%20Hartung%20has%20been",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "son-in-law of director Jack Hartung",
+   "revenue_is_floor": false,
+   "source_label": "TSLA DEF 14A 2026 \u00b6368"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- **Elon Musk / SpaceX**: Tesla invested approximately $2.00 billion to acquire shares of SpaceX Class A common stock (following a conversion from xAI Holdings Series E Preferred Stock), completed on March 12, 2026 [S2].\n- **Elon Musk / SpaceX**: Under commercial, licensing, and support agreements, Tesla incurred expenses of approximately $11.4 million in 2025 and $1.5 million through February 2026, and recognized revenue of approximately $143.3 million in 2025 and approximately $0.1 million through February 2026 [S3].\n- **Elon Musk / SpaceX**: Tesla incurred expenses of approximately $0.4 million in 2025 and approximately $0.02 million through February 2026 for the use of an aircraft owned and operated by SpaceX [S4].\n- **Elon Musk / X**: Tesla incurred approximately $3.3 million in 2025 for advertising purchased on X as part of a multi-platform advertising campaign [S5].\n- **Elon Musk / xAI**: Under commercial, consulting, and support agreements, Tesla incurred expenses of approximately $4.0 million in 2025 and $0.2 million through February 2026, and recognized revenue of approximately $430.1 million in 2025 and approximately $78.1 million through February 2026 (primarily for Megapack sales) [S5].\n- **Elon Musk / xAI**: Tesla recognized approximately $0.3 million in 2025 and $0.03 million through February 2026 in Other Income (expense) for consulting and support services provided to xAI [S5].\n- **Elon Musk / TBC**: Tesla incurred expenses of approximately $0.9 million in 2025 under commercial agreements with The Boring Company (TBC) [S6].\n- **Elon Musk / Security Company**: Tesla incurred approximately $4.8 million in 2025 and approximately $1.3 million through February 2026 for security services concerning Elon Musk provided by a security company owned by him [S6].\n- **JB Straubel / Redwood**: Under commercial agreements, Tesla incurred expenses of approximately $3.3 million in 2025 and $0.7 million through February 2026, and recognized approximately $12.9 million in 2025 and approximately $1.1 million through February 2026 as a reduction of cost of revenues for scrap materials sold to Redwood [S7].\n- **Jack Hartung (Director) / Family member**: A son-in-law of Jack Hartung has been employed by Tesla since December 2016 as a non-executive, salaried Senior Program Manager and earned total compensation for fiscal year 2025 of approximately $150,000 [S8]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board reviewed the independence of its members based on Nasdaq listing standards and applicable law, considering commercial, accounting, legal, banking, consulting, charitable, and familial relationships [S9].\n- The Board determined that all current directors and nominees are independent, except for Chief Executive Officer Elon Musk and his brother Kimbal Musk [S9].\n- The Board specifically reviewed minority investments and/or independent directorships held by Ira Ehrenpreis, Joe Gebbia, Jack Hartung, James Murdoch, Elon Musk, Kimbal Musk, and/or JB Straubel in companies or investment funds where other Tesla directors are founders, significant shareholders, directors, officers, managers, or affiliates, or with which Tesla has commercial relationships [S10].\n- The Board concluded that none of these relationships were material so as to impede the independent judgment of Messrs. Ehrenpreis, Gebbia, Hartung, Murdoch, or Straubel [S10].\n- Regarding payments to or from directors' other companies, JB Straubel is the CEO of Redwood, which is party to commercial agreements with Tesla under which Tesla incurred expenses of approximately $3.3 million in 2025 and $0.7 million through February 2026, and recognized approximately $12.9 million in 2025 and $1.1 million through February 2026 as a reduction of cost of revenues for scrap sales [S7].\n- Not found: Specific discussions of charitable contributions, law firm payments, or banking/consulting fees paid to entities associated with directors outside of the commercial, investment, and familial relationships noted by the Board."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- During the fiscal year ended December 31, 2025, Tesla recognized $430 million of revenues from xAI (an entity affiliated with CEO and director Elon Musk and certain directors) for the purchase of Megapack products in the ordinary course of business [S15].\n- During the fiscal year ended December 31, 2025, Tesla recognized $285 million of cost of revenues from xAI [S15].\n- Other transactions with xAI and other related parties (such as SpaceX, The Boring Company, and Redwood Materials) during the year ended December 31, 2025 were immaterial [S15].\n- Transactions with related parties during the years ended December 31, 2024 and 2023 were immaterial [S15].\n- In January 2026, Tesla entered into an agreement to invest approximately $2 billion to acquire shares of Series E Preferred Stock of xAI as part of xAI's financing round on market terms [S16, S17].\n- Item 13 of the 10-K incorporates the information required by Item 13 by reference to the proxy statement [S14]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 29,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 44139,
+   "output_tokens": 5116
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 18,
+   "input_tokens": 85549,
+   "output_tokens": 3347
+  }
+ },
+ "seconds": 54.2,
+ "error": null,
+ "swept_at": "2026-12-08T22:01:26Z"
+}

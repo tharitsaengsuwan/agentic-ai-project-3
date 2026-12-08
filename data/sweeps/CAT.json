@@ -1,0 +1,125 @@
+{
+ "ticker": "CAT",
+ "company": {
+  "ticker": "CAT",
+  "cik": "18230",
+  "name": "CATERPILLAR INC",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm",
+   "filed": "2026-04-30",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 183089.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$183,089 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CAT",
+   "transaction": "brother-in-law separation payment",
+   "related_person": "brother-in-law of Mr. Creed",
+   "source": "S4",
+   "amount_note": "$183,089",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm#:~:text=In%20February%202025%2C%20Mr.%20Creed%E2%80%99s%20brother%2Din%2Dlaw%E2%80%99s%20employment",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "None",
+   "revenue_is_floor": false,
+   "source_label": "CAT DEF 14A 2026 \u00b6210"
+  },
+  {
+   "amount_usd": 210000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$210,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CAT",
+   "transaction": "brother-in-law employment compensation",
+   "related_person": "brother-in-law of Mr. Jason Kaiser",
+   "source": "S4",
+   "amount_note": "approximately $210,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm#:~:text=In%20February%202025%2C%20Mr.%20Creed%E2%80%99s%20brother%2Din%2Dlaw%E2%80%99s%20employment",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "None",
+   "revenue_is_floor": false,
+   "source_label": "CAT DEF 14A 2026 \u00b6210"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names of the related persons, their relationship to the company, the transaction details, the amount, and the year. Read the entire related person transactions section.",
+   "text": "- In February 2025, the employment of the brother-in-law of Mr. Creed (executive) ceased, and he received $183,089 pursuant to a separation agreement [S4].\n- Mr. Jason Kaiser's brother-in-law is employed by the company as a manager product support and earned aggregate annual compensation of approximately $210,000 for fiscal year 2025, consistent with compensation policies applicable to other employees of similar title and responsibility [S4]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships considered by the board in its director independence discussion in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, or law firms, and the specific amounts or percentages mentioned.",
+   "text": "- In its director independence determinations in the latest proxy statement, the board determined that each director who served on the board in 2025 and each of the director nominees met the independence standards, except Mr. Umpleby and Mr. Creed. [S6]\n- The proxy statement's director independence discussion and section do not list or discuss any specific commercial relationships, payments to or from directors' other companies, law firms, or specific charities considered by the board under its independence standards. [S6]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions disclosed in the latest 10-K, including the related party note in the financial statements and Item 13, including the types of transactions, parties, relationships, and amounts.",
+   "text": "- In February 2025, the employment of Mr. Creed\u2019s brother-in-law with Caterpillar ceased, and he received $183,089 pursuant to a separation agreement [S4].\n- Mr. Jason Kaiser\u2019s brother-in-law is employed by Caterpillar as a manager product support and earned aggregate annual compensation of approximately $210,000 for fiscal year 2025 [S4]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 28,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5012,
+   "output_tokens": 1988
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 27,
+   "input_tokens": 145392,
+   "output_tokens": 2459
+  }
+ },
+ "seconds": 20.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:38:37Z"
+}

@@ -1,0 +1,63 @@
+{
+ "ticker": "PH",
+ "company": {
+  "ticker": "PH",
+  "cik": "76334",
+  "name": "Parker-Hannifin Corp",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000130817926000394/ph-20260915.htm",
+   "filed": "2026-09-18",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633426000105/ph-20260630.htm",
+   "filed": "2026-08-21",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and describe all related party transactions disclosed in the latest annual report (Form 10-K), specifically in the notes to the financial statements and Item 13.",
+   "text": "- In its Form 10-K for the fiscal year ended June 30, 2026, Parker-Hannifin Corp. states under Item 13 (Certain Relationships and Related Transactions, and Director Independence) that the information required by Item 13 is incorporated by reference from the company's Proxy Statement [S12]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the relationships or transactions considered by the Board in determining director independence, as disclosed in the latest proxy statement (DEF 14A), including any payments or percentages mentioned.",
+   "text": "- The Board of Directors determined that Mses. Fleming, Savage, and Wozniak and Mr. Lobo served as executives of companies that have existing customer and/or supplier relationships with Parker-Hannifin Corp [S11].\n- The Board analyzed these relationships and concluded that none of these directors receive any direct or indirect personal benefits as a result of the relationships [S11].\n- The Board determined that the customer and/or supplier relationships were on ordinary course, competitive terms, and that the amounts paid to or by Parker-Hannifin Corp under such relationships fell significantly below the threshold for independence provided in the applicable NYSE independence standards and the company's Independence Standards for Directors [S11].\n- The Board determined that no material related-party transactions existed during fiscal year 2026 that would require disclosure under SEC rules [S5]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the related person, relationship, transaction description, amount, and fiscal year.",
+   "text": "- Parker-Hannifin Corp. disclosed that during fiscal year 2026, no material related-party transactions existed that required disclosure under SEC rules or approval, ratification, or rejection by the Corporate Governance and Nominating Committee [S5]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Look up the 'Director Independence' and 'Related Person Transactions' sections in the latest proxy statement. Do they mention the names of the companies where Mses. Fleming, Savage, and Wozniak and Mr. Lobo serve as executives? Do they state any specific transaction amounts or percentages? Please extract the text of these sections.",
+   "text": "- The \"Director Independence\" section states that the Board of Directors determined that Mses. Fleming, Savage, and Wozniak and Mr. Lobo served as executives of companies that have existing customer and/or supplier relationships with Parker-Hannifin, but **does not mention the specific names** of those companies [S11].\n- The \"Director Independence\" section states that the amounts paid to or by Parker-Hannifin under these relationships fell significantly below the threshold for independence under NYSE and company standards, but **does not state any specific transaction amounts or exact percentages** [S11].\n- The \"Review and Approval of Transactions with Related Persons\" section states that during fiscal year 2026, the company determined that no material related-party transactions existed that would require disclosure under SEC rules, and it explicitly references the evaluation of transactions reviewed during the director independence assessment [S5].\n- Not found: The proxy statement does not name the companies where Mses. Fleming, Savage, and Wozniak and Mr. Lobo serve as executives, nor does it disclose specific dollar amounts or percentages for their companies' customer and/or supplier relationships."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 15,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 7330,
+   "output_tokens": 1012
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 14,
+   "input_tokens": 46944,
+   "output_tokens": 1328
+  }
+ },
+ "seconds": 14.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:18:20Z"
+}

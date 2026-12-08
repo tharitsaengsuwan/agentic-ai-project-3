@@ -1,0 +1,168 @@
+{
+ "ticker": "GEV",
+ "company": {
+  "ticker": "GEV",
+  "cik": "1996810",
+  "name": "GE Vernova Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000049/gev-20260402.htm",
+   "filed": "2026-04-03",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+   "filed": "2026-01-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "GEV",
+   "transaction": "Employment of Pablo Koziner's spouse",
+   "related_person": "spouse of Mr. Koziner (Pablo Koziner, Chief Commercial and Operations Officer)",
+   "source": "S5",
+   "amount_note": "annual compensation between $120,000 and $400,000, plus customary benefits",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000049/gev-20260402.htm#:~:text=Related%20person%20transaction%20policy%20How%20we%20review",
+   "recipient_revenue_source": "GE Vernova Inc. (GEV, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 38068000000.0,
+   "recipient_label": "GE Vernova Inc. (GEV)",
+   "revenue_is_floor": false,
+   "source_label": "GEV DEF 14A 2026 \u00b6180"
+  },
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "GEV",
+   "transaction": "Vic Abate son employment",
+   "related_person": "son of Vic Abate (CEO, Wind)",
+   "source": "S5",
+   "amount_note": "annual compensation between $120,000 and $400,000, plus customary benefits",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000049/gev-20260402.htm#:~:text=Related%20person%20transaction%20policy%20How%20we%20review",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mr. Abate's son",
+   "revenue_is_floor": false,
+   "source_label": "GEV DEF 14A 2026 \u00b6180"
+  },
+  {
+   "amount_usd": 398000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$398,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 917100000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $917,100,000 (recipient: GENERAL ELECTRIC CO (GE), revenue $45,855,000,000). $398,000,000 is 0.87% of the recipient's revenue."
+    }
+   ],
+   "ticker": "GEV",
+   "transaction": "GE financing transactions",
+   "related_person": "General Electric Company (former parent company)",
+   "source": "S14",
+   "amount_note": "decrease in amounts due to related parties (primarily GE) of $(398) million for the year ended December 31, 2024",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm#:~:text=Certain%20financing%20transactions%20with%20GE%20are%20deemed",
+   "recipient_revenue_source": "GENERAL ELECTRIC CO (GE, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 45855000000.0,
+   "recipient_label": "GENERAL ELECTRIC CO (GE)",
+   "revenue_is_floor": false,
+   "source_label": "GEV 10-K 2026 \u00b6398"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what they did, amount, and fiscal year. Read the entire related person transactions section.",
+   "text": "* The Audit Committee approved the non-executive employment of Mr. Abate\u2019s (Chief Executive Officer, Wind) son by the Company, with annual compensation between $120,000 and $400,000, plus customary benefits [S5].\n* The Audit Committee approved the non-executive employment of Mr. Koziner\u2019s (Chief Commercial and Operations Officer) spouse by the Company, with annual compensation between $120,000 and $400,000, plus customary benefits [S5]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe the relationships considered in the director independence discussion in the latest proxy statement (DEF 14A). Include any transactions, relationships, or arrangements (such as payments to/from directors' companies, charities, or law firms) and any amounts or percentages mentioned.",
+   "text": "- The Governance Principles specify that the Company will maintain a majority of independent directors at all times, with a goal that at least two-thirds of directors will be independent [S18]. [S18]\n- To be considered independent, the Board must determine that a director does not have any material relationship with GE Vernova, considering all relevant facts and circumstances in accordance with NYSE listing standards [S17], [S18]. [S17]\n- In assessing director independence, the Board considered relevant transactions, relationships, and arrangements as described in the independence assessment [S16]. [S16]\n- The Board determined that the following non-employee directors are independent: Nicholas K. Akins, Steve Angel, Arnold W. Donald, Matthew Harris, Martina Hund-Mejean, Jesus Malave, Paula Rosput Reynolds, and Kim K.W. Rucker [S17]. [S17]\n- The Board determined that Scott Strazik (CEO) is not independent [S17]. [S17]\n- The Board determined that all members of the Audit Committee, the Compensation and Human Capital Committee, and the Nominating and Governance Committee are independent and satisfy applicable committee-specific requirements [S17]. [S17]\n- Under SEC independence requirements for Audit Committee members, members may not accept any consulting, advisory, or other fees from GE Vernova or any subsidiary (except board service compensation) and may not be an affiliated person [S40]. [S40]\n- Independent directors may participate in the GE Vernova Foundation\u2019s Matching Gifts Program on the same terms as employees, matching up to $5,000 annually for approved charitable organizations [S48]. [S48]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K and find the related party transactions note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). List every transaction mentioned with amounts, dates, and names.",
+   "text": "- The Audit Committee approved the non-executive employment of Mr. Abate\u2019s son (Vic Abate, Chief Executive Officer, Wind) by the Company, with annual compensation \"between $120,000 and $400,000, plus customary benefits\" [S5].\n- The Audit Committee approved the non-executive employment of Mr. Koziner\u2019s spouse (Pablo Koziner, Chief Commercial and Operations Officer) by the Company, with annual compensation \"between $120,000 and $400,000, plus customary benefits\" [S5].\n- Note 1 of the financial statements in the latest 10-K notes financing transactions with GE (General Electric Company), reflecting an increase (decrease) in amounts due to related parties (primarily GE) of $(398) million and $(53) million for the years ended December 31, 2024 and 2023, respectively [S14]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search for any disclosures about transactions with GE (General Electric Company), General Electric, or other related parties in the latest 10-K or proxy statement, and list them with details and amounts.",
+   "text": "* GE Vernova Inc.'s Audit Committee approved the non-executive employment of Mr. Abate\u2019s son by the Company, with annual compensation between $120,000 and $400,000, plus customary benefits [S5].\n* GE Vernova Inc.'s Audit Committee approved the non-executive employment of Mr. Koziner\u2019s spouse by the Company, with annual compensation between $120,000 and $400,000, plus customary benefits [S5].\n* GE Vernova Inc. has agreements governing intellectual property and a trademark license agreement with General Electric Company (GE), under which GE Vernova uses certain IP from GE including the GE name and GE Monogram [S10, S70]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Retrieve details of all agreements and transactions with GE (General Electric Company) related to the separation, including Separation Agreement, Transition Services Agreement, Tax Matters Agreement, Employee Matters Agreement, Intellectual Property License Agreement, and Trademark License Agreement. Look for any transaction amounts, fees paid, or outstanding balances between GE and GE Vernova during the last fiscal year.",
+   "text": "- GE Vernova and General Electric Company (GE, operating as GE Aerospace) completed the spin-off on April 2, 2024, pursuant to a Separation and Distribution Agreement dated April 1, 2024 [S53, S55, S83].\n- A Transition Services Agreement dated April 1, 2024, governs all matters relating to the provision of transitional services between GE Vernova and GE (including digital technology, HR, supply chain, finance, and real estate services), generally intended to last no longer than two years post-spin-off [S51, S80].\n- A Tax Matters Agreement dated April 1, 2024, governs respective rights, responsibilities, and obligations regarding tax matters (excluding employee taxes) and imposes restrictions for two years following the distribution to preserve tax-free status [S28, S51].\n- An Employee Matters Agreement dated April 1, 2024, governs employee-related matters and benefit allocations between GE Vernova and GE in connection with the spin-off [S51].\n- A Trademark License Agreement dated March 31, 2024, between GE and GE Infrastructure Technology LLC licenses the use of GE trademarks and the GE Monogram to GE Vernova in combination with the Vernova trademark [S10, S51, S70].\n- In connection with the spin-off, GE Vernova recognized separation costs (benefits) of $180 million and $(9) million for the years ended December 31, 2025, and December 31, 2024, respectively, which included system implementations, advisory fees, one-time stock option grants, and other one-time costs recorded primarily in selling, general, and administrative expenses [S81].\n- Not found: Specific transaction fees paid or outstanding balances between GE and GE Vernova under the Transition Services Agreement or other separation agreements during the last fiscal year were not separately itemized as specific outstanding balances or fees in the financial statement notes or proxy statement."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 47,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 26949,
+   "output_tokens": 4159
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 44,
+   "input_tokens": 269974,
+   "output_tokens": 4889
+  }
+ },
+ "seconds": 60.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:10:32Z"
+}

@@ -1,0 +1,58 @@
+{
+ "ticker": "AMAT",
+ "company": {
+  "ticker": "AMAT",
+  "cik": "6951",
+  "name": "APPLIED MATERIALS INC /DE",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312526027307/d71992ddef14a.htm",
+   "filed": "2026-01-28",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+   "filed": "2025-12-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years. Please provide citations for each transaction.",
+   "text": "- The latest proxy statement (DEF 14A) does not disclose any specific related person transactions under its \"Certain Relationships and Related Transactions\" section, other than describing the Audit Committee's policies, procedures, and pre-approval standards for potential related person transactions. [S1]"
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest annual report (10-K). Identify the related party note in the financial statements and Item 13, and list any related party transactions, agreements, or balances disclosed, including amounts and citations.",
+   "text": "- In the Annual Report (Form 10-K) for the fiscal year ended October 26, 2025, Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\") states that the required information will be provided no later than February 23, 2026 (via a proxy statement update or amendment). [S9]\n- The proxy statement (DEF 14A) filed on January 28, 2026, discloses Applied Materials' written policies and procedures for the review, approval, or ratification of \"related person transactions\" involving transactions exceeding $120,000 in which a related person has a direct or indirect material interest, but does not list any specific individual related-party transactions or balances. [S1]\n- Not found: The 10-K financial statements do not contain a specific \"Related Party\" note detailing individual transactions, agreements, or balances with related parties. [S32]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy statement (DEF 14A). List all relationships, transactions, or payments considered by the board (such as payments to or from directors' other companies, charities, or law firms), including any amounts or percentages mentioned, with citations.",
+   "text": "* The Board affirmatively determined that, other than Mr. Dickerson (Chief Executive Officer), all members of the Board who served during fiscal 2025 and all director nominees are independent under applicable Nasdaq listing standards and SEC rules [S20].\n* The Board's Audit Committee is responsible for reviewing, approving, or ratifying related person transactions involving Applied or its subsidiaries and related persons under written policies and procedures for transactions exceeding $120,000 where a related person has a direct or indirect material interest [S1].\n* Standing pre-approvals were adopted by the Audit Committee for limited transactions with related persons, including transactions with another company where a related person's only relationship is as an employee, director, or beneficial owner of less than 10% of its shares, if the aggregate amount involved does not exceed the greater of $1 million or 2% of that company's total annual revenues [S2].\n* Standing pre-approvals also cover charitable contributions, grants, or endowments by Applied or The Applied Foundation to a charitable organization, foundation, or university with which a related person's only relationship is as an employee (other than an executive officer) or a director, if the amount involved does not exceed the lesser of $1 million or 2% of the charitable organization's total annual receipts [S4].\n* Not found: The proxy statement's director independence and related person transactions discussions do not list any specific individual related-party transactions, business relationships, payments, or charitable contributions considered by the board for directors or nominees."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 26,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5175,
+   "output_tokens": 632
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 25,
+   "input_tokens": 131619,
+   "output_tokens": 2189
+  }
+ },
+ "seconds": 15.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:01Z"
+}

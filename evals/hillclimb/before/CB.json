@@ -1,0 +1,366 @@
+{
+ "ticker": "CB",
+ "company": {
+  "ticker": "CB",
+  "cik": "896159",
+  "name": "Chubb Ltd",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm",
+   "filed": "2026-04-03",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm",
+   "filed": "2026-02-27",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 258000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$258,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Employment of John Lupica's daughter-in-law",
+   "related_person": "Daughter-in-law of John Lupica (named executive officer)",
+   "source": "S24",
+   "amount_note": "approximately $258,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Other%20transactions.%20A%20Company%20subsidiary%20employs%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Daughter-in-law of John Lupica",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 158000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$158,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Employment of John Keogh's daughter",
+   "related_person": "Daughter of John Keogh (named executive officer)",
+   "source": "S24",
+   "amount_note": "approximately $158,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Other%20transactions.%20A%20Company%20subsidiary%20employs%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Daughter of John Keogh",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $3,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "ABR Re fee-sharing arrangement with BlackRock",
+   "related_person": "BlackRock, Inc. (investment management service provider and fee-sharing partner)",
+   "source": "S41",
+   "amount_note": "$3 million in 2025, $12 million in 2024, and $8 million in 2023",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=At%20December%2031%2C%202025%20%2C%20we%20owned",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61119"
+  },
+  {
+   "amount_usd": 520000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$520,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $520,000,000 is 0.88% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "ABR Re reinsurance cessions and commissions",
+   "related_person": "ABR Reinsurance Capital Holdings Ltd. (19.1% owned equity method investee)",
+   "source": "S41",
+   "amount_note": "ceded premiums written $520 million in 2025, $476 million in 2024, and $441 million in 2023; commissions received $151 million in 2025, $117 million in 2024, and $119 million in 2023",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=At%20December%2031%2C%202025%20%2C%20we%20owned",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61119"
+  },
+  {
+   "amount_usd": 21000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$21,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $21,000,000 is 0.09% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "BlackRock investment management services",
+   "related_person": "BlackRock, Inc. (5% beneficial owner)",
+   "source": "S22",
+   "amount_note": "approximately $21 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=BlackRock%2C%20Inc%20.%20entities%20provide%20investment%20management",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6493"
+  },
+  {
+   "amount_usd": 10900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $10,900,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "ABR Re fee-sharing arrangement payment",
+   "related_person": "BlackRock, Inc. (5% beneficial owner)",
+   "source": "S9",
+   "amount_note": "approximately $10.9 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=In%202015%2C%20our%20subsidiary%20Chubb%20Tempest%20Reinsurance",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6495"
+  },
+  {
+   "amount_usd": 29700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$29,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$29,700,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Aquiline Funds (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Funds investments and distributions",
+   "related_person": "Brother of Chairman and CEO (chairman of Aquiline Capital Partners LLC)",
+   "source": "S23",
+   "amount_note": "invested approximately $29.7 million and received approximately $31.4 million in distributions",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Aquiline%20Capital%20Partners%20LLC%20manages%20private%20investment",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Aquiline Funds",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6496"
+  },
+  {
+   "amount_usd": 2400000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Employment of John Lupica's brother as President of wholesale and specialty division in North America",
+   "related_person": "Brother of John Lupica (Named Executive Officer)",
+   "source": "S24",
+   "amount_note": "approximately $2,400,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Other%20transactions.%20A%20Company%20subsidiary%20employs%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Brother of John Lupica",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 31400000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$31,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $31,400,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Funds distributions",
+   "related_person": "Jeffrey Greenberg, brother of Chairman and CEO Evan Greenberg",
+   "source": "S23",
+   "amount_note": "approximately $31.4 million in distributions",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Aquiline%20Capital%20Partners%20LLC%20manages%20private%20investment",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6496"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy statement (DEF 14A). Identify all relationships the board considered (such as payments to or from directors' other companies, charities, law firms) and any amounts or percentages mentioned.",
+   "text": "- The Board applied its Categorical Standards for Director Independence and determined that no other material relationships existed between the Company and its directors and nominees. [S7]\n- The proxy lists the independent directors and nominees under the NYSE listing standards: Michael G. Atieh, Nancy K. Buese, Sheila P. Burke, Nelson J. Chai, Michael P. Connors, Michael L. Corbat, Fred Hu, Robert J. Hugin, Robert W. Scully, Theodore E. Shasta, David H. Sidwell, Olivier Steimer, and Frances F. Townsend. [S13], [S7]\n- Regarding 5% institutional shareholders, BlackRock, Inc. entities provide investment management services to Chubb subsidiaries and benefit plans, for which Chubb paid BlackRock approximately $21 million in 2025. [S22]\n- BlackRock managed approximately 18% of Chubb's investment assets at the end of 2025, and approximately $777 million for legacy UK defined benefit and defined contribution programs. [S22]\n- Under a 2015 co-funding and fee-sharing arrangement involving ABR Reinsurance Capital Holdings, Inc. and BlackRock, Chubb received a payment from BlackRock of approximately $10.9 million in 2025. [S9]\n- Aquiline Capital Partners LLC manages private investment funds in which Chubb affiliates invest, and its chairman is the brother of Chubb's Chairman and CEO; in 2025, Chubb invested approximately $29.7 million and received approximately $31.4 million in distributions, with total aggregate commitments since inception of approximately $540 million. [S23]\n- The Board's Related Party Transactions Guidelines require the Nominating & Governance Committee to review and approve/ratify financial contributions greater than $50,000 per fiscal year to not-for-profit organizations where a director, nominee, executive officer, or immediate family member serves as a director, trustee, or senior officer. [S8]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Find every related person transaction disclosed in the latest proxy statement (DEF 14A). Include the related person, relationship, transaction details, amount, and year. Read the entire related person transaction section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K. Identify all related party transactions, including people, relationships, amounts, and descriptions.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List every related person transaction from the latest proxy (DEF 14A) and 10-K (Item 13) with the people, relationship, direction, amount, and year. Ensure we have the full details for Aquiline, BlackRock, ABR Re, and employee relationships.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify all 5% beneficial owners of Chubb Ltd from the latest proxy statement and check if there are any transactions disclosed with them (other than BlackRock which is already covered).",
+   "text": "- The 5% beneficial owners of Chubb Ltd disclosed in the proxy statement as of March 27, 2026, are BlackRock, Inc. (beneficially owning 31,332,895 shares, or 8.07%) and Berkshire Hathaway Inc., Warren E. Buffett, and National Indemnity Company (beneficially owning 29,507,346 shares, or 7.60%). [S56], [S70]\n- The proxy statement notes that Berkshire Hathaway Inc., Warren E. Buffett, and National Indemnity Company had shared voting and dispositive power over all 29,507,346 shares beneficially owned, based on a Schedule 13G/A filed on November 14, 2025. [S70]\n- No specific transactions or business relationships with Berkshire Hathaway Inc., Warren E. Buffett, or National Indemnity Company (other than ordinary course insurance/reinsurance or investment activities as noted generally for institutional investors) are disclosed in the Related Party Transactions section. [S21], [S22], [S9], [S23], [S24]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 51,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 27178,
+   "output_tokens": 6728
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 46,
+   "input_tokens": 236124,
+   "output_tokens": 4138
+  }
+ },
+ "seconds": 71.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:14:30Z"
+}

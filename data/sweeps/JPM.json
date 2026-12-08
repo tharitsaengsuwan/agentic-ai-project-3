@@ -1,0 +1,196 @@
+{
+ "ticker": "JPM",
+ "company": {
+  "ticker": "JPM",
+  "cik": "19617",
+  "name": "JPMORGAN CHASE & CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm",
+   "filed": "2026-04-06",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
+   "filed": "2026-02-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 5700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $5,700,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "JPM",
+   "transaction": "Retirement and 401(k) Plan asset management fees paid to BlackRock",
+   "related_person": "BlackRock, Inc. and affiliated entities (5% shareholder)",
+   "source": "S49",
+   "amount_note": "fees of approximately $5.7 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm#:~:text=The%20fiduciary%20committees%20for%20the%20JPMorgan%20Chase",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "JPM DEF 14A 2026 \u00b6208"
+  },
+  {
+   "amount_usd": 25600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$25,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $25,600,000 is 0.11% of the recipient's revenue."
+    }
+   ],
+   "ticker": "JPM",
+   "transaction": "Aladdin platform access and utilization fees paid to BlackRock",
+   "related_person": "BlackRock, Inc. and affiliated entities (5% shareholder)",
+   "source": "S49",
+   "amount_note": "approximately $25.6 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm#:~:text=The%20fiduciary%20committees%20for%20the%20JPMorgan%20Chase",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "JPM DEF 14A 2026 \u00b6208"
+  },
+  {
+   "amount_usd": 20000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$20,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$20,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Project Black Fund / Ariel Investments, LLC affiliate (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "JPM",
+   "transaction": "Co-investment alongside the Project Black Fund (Ariel Investments affiliate)",
+   "related_person": "Mellody Hobson (director, Co-CEO and President of Ariel Investments, LLC)",
+   "source": "S53",
+   "amount_note": "$20 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm#:~:text=The%20Firm%20agreed%20to%20co%2Dinvest%20up%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Project Black Fund / Ariel Investments, LLC affiliate",
+   "revenue_is_floor": false,
+   "source_label": "JPM DEF 14A 2026 \u00b6210"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "JPM",
+   "transaction": "General Dynamics aircraft and maintenance purchases",
+   "related_person": "Phebe N. Novakovic (Chairman and CEO of General Dynamics Corporation)",
+   "source": "S26",
+   "amount_note": "no specific dollar amounts or percentages are disclosed",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm#:~:text=Goods%2C%20services%3A%20purchases%20of%20corporate%20aircraft%20and",
+   "recipient_revenue_source": "GENERAL DYNAMICS CORP (GD, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 52550000000.0,
+   "recipient_label": "GENERAL DYNAMICS CORP (GD)",
+   "revenue_is_floor": false,
+   "source_label": "JPM DEF 14A 2026 \u00b6112"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and describe all relationships considered by the board for director independence in the latest proxy statement (DEF 14A), including transactions or contributions with companies, law firms, or charities where directors are affiliated, and any disclosed amounts or percentages.",
+   "text": "- In assessing director independence and the materiality of relationships, the Board considered ordinary course of business transactions including extensions of credit, financial and advisory products/services, business transactions for property or services, and charitable contributions by the JPMorgan Chase Foundation or the Firm to nonprofit organizations where a director is an officer [S1].\n- Consumer credit (credit cards, other lines of credit, and loans) was provided to directors Linda B. Bammann, Michele G. Buck, Stephen B. Burke, Alex Gorsky, Mellody Hobson, Phebe N. Novakovic, Mark A. Weinberger, and/or their immediate family members [S20].\n- Wholesale/commercial credit and other financial/advisory products and services were provided to Ford Motor Company (where director Alicia Boler Davis is CEO of the Ford Pro segment) and its subsidiaries [S20].\n- Wholesale/commercial credit and other financial/advisory products and services were provided to ICONIQ Capital, LLC (where director Alex Gorsky serves as Managing Director) and its subsidiaries, affiliates, and funds [S20].\n- Wholesale/commercial credit and other financial/advisory products and services were provided to Ariel Investments, LLC (where director Mellody Hobson is Co-CEO and President), its subsidiaries, affiliates, and funds, as well as certain entities wholly-owned by Ms. Hobson's spouse [S20].\n- Wholesale/commercial credit and other financial/advisory products and services were provided to General Dynamics Corporation (where director Phebe N. Novakovic is Chairman and CEO) and its subsidiaries, alongside purchases of corporate aircraft and associated maintenance services/parts from General Dynamics subsidiaries [S20, S26].\n- Wholesale/commercial credit and other financial/advisory products and services were provided to Louis Dreyfus Company B.V. and Hearthside Food Solutions, LLC d/b/a Maker's Pride (where a sibling of director Virginia M. Rometty serves as Trading Operations Officer/Cotton Platform Head and CEO, respectively) and their affiliates [S20].\n- Wholesale/commercial credit and other financial/advisory products and services were provided to Marshall University (where director Brad D. Smith is President) [S20].\n- A son-in-law of director Stephen B. Burke is employed by the Firm as a non-executive Business Relationship Manager in Consumer & Community Banking; in 2025 he was provided compensation of less than $120,000 [S26].\n- A son of director Alicia Boler Davis participated in a Summer Fellowship program in Consumer & Community Banking in 2025 and was provided compensation of less than $120,000 [S26]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and describe all related party transactions disclosed in the latest Form 10-K (under the related party note in financial statements and Item 13).",
+   "text": "- JPMorgan Chase & Co.\u2019s Form 10-K for the fiscal year ended December 31, 2025, references Item 13 (Certain Relationships and Related Transactions, and Director Independence) to Item 10 [S35], and discloses no specific individual related party transactions under a related party financial statement note or Item 13 beyond general descriptions of ordinary course financial products and services.\n- The company's proxy statement discloses that directors, executive officers, their immediate family members and affiliated entities, as well as 5% beneficial owners BlackRock, Inc. and The Vanguard Group, were customers of or had transactions with JPMorgan Chase or its subsidiaries in the ordinary course of business during 2025 [S18].\n- Ordinary course transactions involving financial products and services (such as banking, brokerage, investment, investment banking, financial advisory, and loans) provided to directors, executive officers, immediate family members, affiliated entities, and 5% shareholders were made in the ordinary course of business, on substantially the same terms as those prevailing at the time for comparable transactions with non-related persons, and did not involve more than normal collectibility risk [S16].\n- Not found: Specific individual related party transactions, specific counterparties, or specific dollar amounts for related party transactions in the Form 10-K."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years.",
+   "text": "* The fiduciary committees for the JPMorgan Chase Retirement Plan and the JPMorgan Chase 401(k) Savings Plan paid fees of approximately $5.7 million in fiscal year 2025 to 5% shareholder BlackRock, Inc. and affiliated entities for discretionary asset management services [S49].\n* JPMorganChase paid BlackRock, Inc. and affiliated entities approximately $25.6 million in fiscal year 2025 to access and utilize its Aladdin platform [S49].\n* JPMorganChase made a co-investment of $20 million in fiscal year 2025 (under a program agreeing to co-invest up to $200 million) alongside the Project Black Fund, a private equity initiative of an affiliate of Ariel Investments, LLC, of which director Mellody Hobson serves as Co-CEO and President [S53]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "In the latest proxy, under director independence or related person transactions, are there any specific dollar amounts or percentages disclosed for transactions with General Dynamics, Ford, ICONIQ, Ariel Investments, Louis Dreyfus, Hearthside Food Solutions, or Marshall University? If so, list them with citations.",
+   "text": "- In the latest proxy statement (DEF 14A), under director independence / related person transactions, JPMorgan Chase discloses that it provides wholesale/commercial credit, extensions of credit, and other financial and financial advisory products and services in the ordinary course of business to Ford Motor Company, ICONIQ Capital, LLC, Ariel Investments, LLC, General Dynamics Corporation, Louis Dreyfus Company B.V., Hearthside Food Solutions, LLC, and Marshall University, but **no specific dollar amounts or percentages** are disclosed for these transactions. [S20]\n- Purchases of corporate aircraft and associated maintenance services and parts are noted as provided by General Dynamics subsidiaries, but **no specific dollar amounts or percentages** are disclosed for these transactions. [S26]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 40,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 33594,
+   "output_tokens": 5588
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 36,
+   "input_tokens": 216295,
+   "output_tokens": 3638
+  }
+ },
+ "seconds": 72.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:04:29Z"
+}

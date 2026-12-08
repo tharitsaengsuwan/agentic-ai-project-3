@@ -1,0 +1,333 @@
+{
+ "ticker": "RTX",
+ "company": {
+  "ticker": "RTX",
+  "cik": "101829",
+  "name": "RTX Corp",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm",
+   "filed": "2026-03-09",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 152936.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$152,936 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "Zachary Hayes employment compensation",
+   "related_person": "Zachary Hayes, son of former Executive Chairman Gregory Hayes",
+   "source": "S31",
+   "amount_note": "approximately $152,936",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=Zachary%20Hayes%2C%20an%20employee%20of%20Collins%20Aerospace%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Collins Aerospace",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6664"
+  },
+  {
+   "amount_usd": 362513.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$362,513 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "Uri Shafir employment compensation",
+   "related_person": "Uri Shafir, brother-in-law of former Executive Chairman Gregory Hayes",
+   "source": "S32",
+   "amount_note": "approximately $362,513",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=Uri%20Shafir%2C%20an%20employee%20of%20RTX%E2%80%99s%20Corporate",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "RTX's Corporate Office",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6665"
+  },
+  {
+   "amount_usd": 253177.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$253,177 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "Emiliya S. West employment compensation",
+   "related_person": "Emiliya S. West, sister-in-law of former Executive Chairman Gregory Hayes",
+   "source": "S33",
+   "amount_note": "approximately $253,177",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=Emiliya%20S.%20West%2C%20an%20employee%20of%20RTX%E2%80%99s",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "RTX's Corporate Office",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6666"
+  },
+  {
+   "amount_usd": 301993.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$301,993 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "Roderick Williams employment compensation",
+   "related_person": "Roderick Williams, spouse of EVP & Chief Human Resources Officer Dantaya Williams",
+   "source": "S34",
+   "amount_note": "approximately $301,993",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=Whitney%2C%20is%20the%20spouse%20of%20Dantaya%20Williams%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Pratt & Whitney",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6667"
+  },
+  {
+   "amount_usd": 161260.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$161,260 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "Hunter Brunk employment compensation",
+   "related_person": "Hunter Brunk, son of Collins Aerospace President Troy Brunk",
+   "source": "S35",
+   "amount_note": "approximately $161,260",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=Hunter%20Brunk%2C%20an%20employee%20of%20Collins%20Aerospace%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Collins Aerospace",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6668"
+  },
+  {
+   "amount_usd": 148032.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$148,032 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "Trevor Brunk employment compensation",
+   "related_person": "Hunter Brunk, son of Collins Aerospace President Troy Brunk [Trevor Brunk]",
+   "source": "S36",
+   "amount_note": "approximately $148,032",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=Trevor%20Brunk%2C%20an%20employee%20of%20Collins%20Aerospace%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Collins Aerospace",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6669"
+  },
+  {
+   "amount_usd": 7400000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$7,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 278880000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $278,880,000 (recipient: STATE STREET CORP (STT), revenue $13,944,000,000). $7,400,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "State Street trustee and investment management services",
+   "related_person": "State Street Corporation (5% beneficial owner)",
+   "source": "S29",
+   "amount_note": "approximately $7.4 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=acting%20in%20various%20fiduciary%20capacities%2C%20filed%20a",
+   "recipient_revenue_source": "STATE STREET CORP (STT, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13944000000.0,
+   "recipient_label": "STATE STREET CORP (STT)",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6662"
+  },
+  {
+   "amount_usd": 1800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $1,800,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "RTX",
+   "transaction": "BlackRock investment management services",
+   "related_person": "BlackRock, Inc. (5% beneficial owner)",
+   "source": "S30",
+   "amount_note": "approximately $1.8 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/101829/000130817926000036/rtx014050-def14a.htm#:~:text=filed%20a%20Schedule%2013F%20with%20the%20SEC",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "RTX DEF 14A 2026 \u00b6663"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 in the latest 10-K. Describe all disclosed transactions, balances, and relationships with amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A). List all relationships the board considered, including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages given.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including who, relationship, what, amount, and year. Read the entire related person transactions section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search for 'Transactions with Related Persons' or 'Related Person Transactions' in the latest DEF 14A. Extract the text of all transactions, including BlackRock, State Street, and family employment of Hayes, Shafir, West, Williams, and Brunk. Include citation ids.",
+   "text": "* State Street Corporation, acting in various fiduciary capacities, beneficially owned more than 5% of RTX's outstanding shares of Common Stock as of December 31, 2025; during 2025, RTX paid State Street and its subsidiaries approximately $7.4 million for services as trustee of the RTX Savings Plan Master Trust, as investment managers, and for administrative and other services [S29].\n* BlackRock, Inc. beneficially owned more than 5% of RTX's outstanding shares of Common Stock as of December 31, 2025; during 2025, BlackRock acted as an investment manager for certain assets within RTX's global pension plans and employee savings plans, receiving approximately $1.8 million for such services [S30].\n* Zachary Hayes, an employee of Collins Aerospace and son of RTX's former Executive Chairman Gregory Hayes, received approximately $152,936 in total compensation in 2025, consisting of salary and participation in employee benefit plans and programs generally made available to employees of similar responsibility levels [S31].\n* Uri Shafir, an employee of RTX's Corporate Office and brother-in-law of former Executive Chairman Gregory Hayes, received approximately $362,513 in total compensation in 2025, consisting of salary and participation in employee benefit plans and programs generally made available to employees of similar responsibility levels [S32].\n* Emiliya S. West, an employee of RTX's Corporate Office and sister-in-law of former Executive Chairman Gregory Hayes, received approximately $253,177 in total compensation in 2025, consisting of salary and participation in employee benefit plans and programs generally made available to employees of similar responsibility levels [S33].\n* Roderick Williams, an employee of Pratt & Whitney and spouse of RTX's Executive Vice President & Chief Human Resources Officer Dantaya Williams, received approximately $301,993 in total compensation in 2025, consisting of salary and participation in employee benefit plans and programs generally made available to employees of similar responsibility levels [S34].\n* Hunter Brunk, an employee of Collins Aerospace and son of Collins Aerospace President Troy Brunk, received approximately $161,260 in total compensation in 2025, consisting of salary and participation in employee benefit plans and programs generally made available to employees of similar responsibility levels [S35].\n* Trevor Brunk, an employee of Collins Aerospace and son of Collins Aerospace President Troy Brunk, received approximately $148,032 in total compensation in 2025, consisting of salary and participation in employee benefit plans and programs generally made available to employees of similar responsibility levels [S36]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search for 'Director Independence' or 'Independence' in the latest DEF 14A. Retrieve the details of any transactions, payments, or commercial relationships considered by the Board of Directors for director independence (including names, counterparties, and amounts or percentages).",
+   "text": "- For 2025, RTX paid State Street Corporation and its subsidiaries approximately $7.4 million for services as trustee for the RTX Savings Plan Master Trust, investment managers, and for administrative and other services, where State Street was a beneficial owner of more than 5% of RTX\u2019s outstanding Common Stock [S29].\n- For 2025, BlackRock, Inc. acted as an investment manager for certain assets within RTX\u2019s global pension plans and employee savings plans and received approximately $1.8 million for such services, while BlackRock was a beneficial owner of more than 5% of RTX\u2019s outstanding Common Stock [S30].\n- Zachary Hayes, an employee of Collins Aerospace and son of RTX\u2019s former Executive Chairman Gregory Hayes, received approximately $152,936 in total compensation for 2025 [S31].\n- Uri Shafir, an employee of RTX\u2019s Corporate Office and brother-in-law of RTX\u2019s former Executive Chairman Gregory Hayes, received approximately $362,513 in total compensation for 2025 [S32].\n- Emiliya S. West, an employee of RTX\u2019s Corporate Office and sister-in-law of RTX\u2019s former Executive Chairman Gregory Hayes, received approximately $253,177 in total compensation for 2025 [S33].\n- Roderick Williams, an employee of Pratt & Whitney and spouse of RTX Executive Vice President & Chief Human Resources Officer Dantaya Williams, received approximately $301,993 in total compensation for 2025 [S34].\n- Hunter Brunk, an employee of Collins Aerospace and son of Collins Aerospace President Troy Brunk, received approximately $161,260 in total compensation for 2025 [S35].\n- The Board's independence assessment and Director Independence Policy consider sales and purchases of products and services between RTX and other companies or charitable organizations where a director, nominee, or immediate family member may have relationships pertinent to the independence determination [S8].\n- Under the Company\u2019s matching charitable gift program for non-employee directors and employees, matching gifts paid in fiscal year 2025 included: Ms. Atkinson ($25,000), Ms. Caret ($25,000), Mr. Harris, Jr. ($25,000), Mr. Oliver ($25,000), Ms. Pawlikowski ($4,500), Mr. Reynolds ($25,000), Mr. Rogers ($25,000), and Mr. Winnefeld, Jr. ($24,700) [S28]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 68,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 16555,
+   "output_tokens": 3608
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 56,
+   "input_tokens": 333307,
+   "output_tokens": 6317
+  }
+ },
+ "seconds": 64.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:08:10Z"
+}

@@ -1,0 +1,58 @@
+{
+ "ticker": "LLY",
+ "company": {
+  "ticker": "LLY",
+  "cik": "59478",
+  "name": "ELI LILLY & Co",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000029/lly-20260317.htm",
+   "filed": "2026-03-20",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
+   "filed": "2026-02-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), with the people, relationship, transaction details, amount, and year. Do not miss any.",
+   "text": "* In 2025, there were no related person transactions required to be reported pursuant to relevant SEC rules in the proxy statement [S24]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K (financial statement footnotes on related parties and Item 13). List any related party transactions disclosed, with details and amounts.",
+   "text": "* The company's proxy statement (DEF 14A filed March 20, 2026) explicitly discloses that in fiscal year 2025, there were no related party transactions required to be reported pursuant to relevant SEC rules [S24].\n* The company's 10-K (filed February 12, 2026) does not contain a separate note dedicated to related party transactions, nor does Item 13 disclose any reportable related party transactions [S13, S33]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy statement (DEF 14A). List all relationships the board considered (payments to/from directors' other companies, charities, law firms, etc.) and any amounts or percentages given.",
+   "text": "* The board considered that non-employee directors Drs. Katherine Baicker, Carolyn Bertozzi, William Kaelin, and Mary Lynne Hedley are employed at medical or academic institutions with which the company engages in clinical research, provides grants, or conducts commercial transactions [S7].\n* The board considered that non-employee director Mr. Marcelo Luciano is employed by Archer-Daniels-Midland Company, with which the company engaged in routine business transactions [S7].\n* The board determined that these transactions did not impair the independence of any directors, as they fell below the applicable thresholds for independence impairment under the NYSE Listed Company Manual and the company's Standards for Director Independence [S8].\n* The proxy statement does not disclose any specific dollar amounts, percentages, or individual transaction values for these medical/academic institutions or Archer-Daniels-Midland Company [S7]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 16,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4530,
+   "output_tokens": 816
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 15,
+   "input_tokens": 59889,
+   "output_tokens": 1289
+  }
+ },
+ "seconds": 17.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:03:16Z"
+}

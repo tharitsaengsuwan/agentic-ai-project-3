@@ -1,0 +1,191 @@
+{
+ "ticker": "BMY",
+ "company": {
+  "ticker": "BMY",
+  "cik": "14272",
+  "name": "BRISTOL MYERS SQUIBB CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000006/bmy-20260325.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1100000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 3648940000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $3,648,940,000 (recipient: JPMORGAN CHASE & CO (JPM), revenue $182,447,000,000). $1,100,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BMY",
+   "transaction": "Banking and investment management services",
+   "related_person": "J.P. Morgan Chase & Co. (greater than 5% shareholder between March 31, 2025 and September 30, 2025)",
+   "source": "S34",
+   "amount_note": "approximately $1.1 million",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000006/bmy-20260325.htm#:~:text=During%20the%20second%20and%20third%20quarters%20of",
+   "recipient_revenue_source": "JPMORGAN CHASE & CO (JPM, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 182447000000.0,
+   "recipient_label": "JPMORGAN CHASE & CO (JPM)",
+   "revenue_is_floor": false,
+   "source_label": "BMY DEF 14A 2026 \u00b6143"
+  },
+  {
+   "amount_usd": 1900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $1,900,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "BMY",
+   "transaction": "BlackRock investment management services and fund investments",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S9",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000006/bmy-20260325.htm#:~:text=Certain%20of%20our%20retirement%20plans%20use%20BlackRock",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "BMY DEF 14A 2026 \u00b6141"
+  },
+  {
+   "amount_usd": 733000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$733,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$733,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "BMY",
+   "transaction": "Vanguard investment management services for savings and thrift plans",
+   "related_person": "The Vanguard Group (5% holder)",
+   "source": "S10",
+   "amount_note": null,
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000006/bmy-20260325.htm#:~:text=Vanguard%20acts%20as%20an%20investment%20manager%20with",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "The Vanguard Group",
+   "revenue_is_floor": false,
+   "source_label": "BMY DEF 14A 2026 \u00b6142"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "BMY",
+   "transaction": "GE Healthcare commercial and license payments",
+   "related_person": "Mr. Arduini (director, President and CEO of GE Healthcare)",
+   "source": "S33",
+   "amount_note": "did not exceed the greater of $1 million or 2% of GE Healthcare's consolidated gross revenues in any single fiscal year within the preceding three years",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000006/bmy-20260325.htm#:~:text=Mr.%20Arduini%20was%20appointed%20President%20and%20Chief",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "GE Healthcare",
+   "revenue_is_floor": false,
+   "source_label": "BMY DEF 14A 2026 \u00b678"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "List every relationship or transaction discussed in the director independence section of the latest proxy (DEF 14A), including payments to/from directors' other companies, charities, law firms, etc., and any amounts or percentages mentioned. Please provide citations.",
+   "text": "- Mr. Arduini was appointed President and Chief Executive Officer of GE Healthcare in January 2022, and the company made routine ordinary course of business payments to GE Healthcare in 2025, including related to early development and license agreements, which did not exceed the greater of $1 million or 2% of GE Healthcare\u2019s consolidated gross revenues in any single fiscal year within the preceding three years [S33].\n- BlackRock, Inc., a greater than 5% shareholder, provided investment management services for certain retirement plans and held certain investments in BlackRock-managed investment funds, for which Bristol Myers Squibb paid BlackRock approximately $1.9 million in fees during fiscal year 2025 [S9, S12].\n- The Vanguard Group, a greater than 5% shareholder, acted as an investment manager for certain savings and thrift plan investment options, where participants directly pay investment management fees (and neither the plans nor the company pay fees directly), with Vanguard receiving approximately $733,000 in fees during fiscal year 2025 [S10, S12].\n- J.P. Morgan Chase & Co. (JPM), a greater than 5% shareholder between March 31, 2025 and September 30, 2025, provided banking and investment management services during the second and third quarters of 2025, receiving approximately $1.1 million in fees during that applicable period [S12, S34]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related party transaction disclosed in the latest 10-K, including the financial statement note and Item 13. Provide the parties, descriptions, amounts, and citations.",
+   "text": "- **BlackRock, Inc.**: BMS's retirement plans used BlackRock and its affiliates for investment management services, and BMS held investments in BlackRock-managed investment funds, resulting in approximately $1.9 million in fees paid during fiscal year 2025 [S9].\n- **The Vanguard Group**: Vanguard acted as an investment manager for certain investment options under BMS's savings and thrift plans, receiving approximately $733,000 in fees during fiscal year 2025 (paid directly by plan participants rather than the company or plans) [S10].\n- **J.P. Morgan Chase & Co.**: BMS engaged JPM and its affiliates to provide banking and investment management services during the second and third quarters of 2025, during which JPM received approximately $1.1 million in fees [S34]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the parties, relationships, descriptions, amounts, and years. Please provide citations.",
+   "text": "* **BlackRock, Inc.**: Greater than 5% beneficial owner. Bristol Myers Squibb paid BlackRock approximately $1.9 million in fees during fiscal year 2025 for investment management services provided to certain retirement plans and for investments in BlackRock-managed investment funds [S9], [S12].\n* **The Vanguard Group**: Greater than 5% beneficial owner. Vanguard acted as an investment manager for certain investment options under savings and thrift plans during fiscal year 2025; while participants paid investment management fees directly if they invested in Vanguard-managed options, Vanguard received approximately $733,000 in fees in connection with these services [S10], [S12].\n* **J.P. Morgan Chase & Co.**: Beneficially owned more than 5% of Bristol Myers Squibb common stock between March 31, 2025, and September 30, 2025. Bristol Myers Squibb engaged JPM and its affiliates during the second and third quarters of fiscal year 2025 to provide various banking and investment management services, for which JPM received approximately $1.1 million in fees [S34], [S12]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 40,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 24743,
+   "output_tokens": 2517
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 35,
+   "input_tokens": 198926,
+   "output_tokens": 2985
+  }
+ },
+ "seconds": 54.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:16:53Z"
+}

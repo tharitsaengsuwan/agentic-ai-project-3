@@ -1,0 +1,58 @@
+{
+ "ticker": "AVGO",
+ "company": {
+  "ticker": "AVGO",
+  "cik": "1730168",
+  "name": "Broadcom Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm",
+   "filed": "2026-03-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+   "filed": "2025-12-18",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party transactions footnote in the financial statements and Item 13.",
+   "text": "- Broadcom discloses that Item 13 information is incorporated by reference from the sections entitled \"Board of Directors\" and \"Certain Relationships and Related Party Transactions\" in its definitive Proxy Statement for its 2026 Annual Meeting of Stockholders. [S3]\n- Broadcom states that from time to time in the ordinary course of business, on an arm's length basis, it purchases from and/or sells to certain entities where one of its directors or management may have relationships as directors, executive officers, or beneficial owners. [S14]\n- The proxy states that the Audit Committee must review all related party transactions on an ongoing basis and all such transactions must be approved by the Audit Committee, with authority for the Board to approve such transactions in lieu of the Audit Committee. [S10]\n- Not found: The 10-K and proxy disclosures do not identify any specific individual related-party transactions, specific dollar amounts, or named counterparty entities under the related party transactions footnote or Item 13. [S3]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A), including people, relationship, what, amount, and year. Read the entire related person transactions section.",
+   "text": "- Not found: Broadcom Inc.\u2019s latest proxy statement (DEF 14A) does not disclose any specific related person transactions under Item 404, other than describing the Audit Committee\u2019s procedures for reviewing and approving related party transactions and noting that from time to time in the ordinary course of business, on an arms\u2019 length basis, Broadcom purchases from and/or sells to certain entities where directors or management may have relationships as directors, executive officers, or beneficial owners [S14]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's (DEF 14A) director independence discussion: relationships the board considered (such as payments to or from directors' other companies, charities, law firms) and any amounts or percentages given.",
+   "text": "- The Board annually reviews director and nominee independence by considering whether an individual has a material relationship with Broadcom, other board members, or executive officers, including transactions and relationships between Broadcom and entities where a director or nominee serves as a director, executive officer, beneficial owner, or advisory board member [S1].\n- The Board determined that Dr. Samueli, Mses. Bryant, Delly, and Page, and Messrs. Hao, Low, and You (representing seven of the eight director nominees), as well as outgoing director Mr. Hartenstein, are \"independent\" directors under Nasdaq listing standards, while CEO Mr. Tan is not independent [S2].\n- The proxy states that from time to time in the ordinary course of business, on an arm\u2019s length basis, Broadcom purchases from and/or sells to certain entities where one of Broadcom's directors or management may have relationships as directors, executive officers, or beneficial owners, without disclosing specific individual transaction amounts or percentages [S14]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 30,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4716,
+   "output_tokens": 544
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 29,
+   "input_tokens": 154941,
+   "output_tokens": 2656
+  }
+ },
+ "seconds": 19.0,
+ "error": null,
+ "swept_at": "2026-12-08T22:02:59Z"
+}

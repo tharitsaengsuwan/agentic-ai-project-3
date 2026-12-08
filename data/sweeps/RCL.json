@@ -1,0 +1,92 @@
+{
+ "ticker": "RCL",
+ "company": {
+  "ticker": "RCL",
+  "cik": "884887",
+  "name": "ROYAL CARIBBEAN CRUISES LTD",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm",
+   "filed": "2026-04-17",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 4200000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 358700000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $358,700,000 (recipient: ROYAL CARIBBEAN CRUISES LTD, revenue $17,935,000,000). $4,200,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "RCL",
+   "transaction": "Ship charter agreement with Eyal Ofer affiliate",
+   "related_person": "Eyal Ofer, director",
+   "source": "S43",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm#:~:text=The%20Audit%20Committee%20reviewed%20and%20approved%20the",
+   "recipient_revenue_source": "ROYAL CARIBBEAN CRUISES LTD (RCL, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 17935000000.0,
+   "recipient_label": "ROYAL CARIBBEAN CRUISES LTD",
+   "revenue_is_floor": false,
+   "source_label": "RCL DEF 14A 2026 \u00b6187"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including who, relationship, what, amount, and year. Read the entire related person transactions section.",
+   "text": "* In June 2025, a company affiliated with Mr. Eyal Ofer, one of the company's directors, entered into the company's standard ship charter agreement to charter one of the company's vessels for a charter fee of $4,200,000, which was determined on an arm's length basis. [S43]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy (DEF 14A) and list any relationships the board considered, such as payments to or from directors' other companies, charities, law firms, etc., along with the amounts or percentages given.",
+   "text": "- The Board determined that all directors are independent under NYSE standards, with the exception of Mr. Liberty due to his current service as Chief Executive Officer [S16].\n- In determining director independence, the Board considered transactions that occur in the ordinary course of business between the company and entities with which some directors are or have been affiliated [S16].\n- Not found: Specific amounts, percentages, or named commercial counterparties, charities, or law firms considered under the director independence discussion or related person transactions review in the proxy statement [S16]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 of the latest 10-K. Describe any transactions mentioned, including parties, relationship, description, and amounts.",
+   "text": "- The 10-K incorporates the information required by Item 13 (Certain Relationships and Related Transactions, and Director Independence) by reference to the Definitive Proxy Statement. [S39]\n- The proxy statement discloses the company's Related Person Transaction Policy, which requires Audit Committee review and approval or ratification of transactions in which a related person has a direct or indirect material interest [S18].\n- The proxy statement and 10-K do not report any specific related party transactions under Item 13 or Item 404 of Regulation S-K during the covered fiscal year. [S42]"
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 31,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8383,
+   "output_tokens": 1997
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 29,
+   "input_tokens": 178418,
+   "output_tokens": 2456
+  }
+ },
+ "seconds": 52.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:33:10Z"
+}

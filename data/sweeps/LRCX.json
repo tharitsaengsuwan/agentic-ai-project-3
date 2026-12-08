@@ -1,0 +1,102 @@
+{
+ "ticker": "LRCX",
+ "company": {
+  "ticker": "LRCX",
+  "cik": "707549",
+  "name": "LAM RESEARCH CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000047/lrcx-20260924.htm",
+   "filed": "2026-09-24",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm",
+   "filed": "2026-08-07",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 24200000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$24,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1161634500.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $1,161,634,500 (recipient: LAM RESEARCH CORP, revenue $23,232,690,000). $24,200,000 is 0.10% of the recipient's revenue."
+    }
+   ],
+   "ticker": "LRCX",
+   "transaction": "Investment in BlackRock money market funds",
+   "related_person": "BlackRock, Inc. (beneficial owner of more than 5% of common stock)",
+   "source": "S23",
+   "amount_note": "approximately $24.2 million in interest and/or dividends",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000047/lrcx-20260924.htm#:~:text=On%20January%2025%2C%202024%2C%20BlackRock%20filed%20an",
+   "recipient_revenue_source": "LAM RESEARCH CORP (LRCX, FY ending 2026-06-28)",
+   "recipient_revenue_usd": 23232690000.0,
+   "recipient_label": "LAM RESEARCH CORP",
+   "revenue_is_floor": false,
+   "source_label": "LRCX DEF 14A 2026 \u00b6482"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), including the people involved, their relationship to the company, the nature of the transaction, the amount, and the year or period. Please read the entire related person transaction section.",
+   "text": "- BlackRock, Inc., a beneficial owner of more than 5% of Lam Research\u2019s common stock, may be deemed a related person during fiscal year 2026. The Company invests in certain BlackRock money market funds and received approximately $24.2 million in interest and/or dividends from these funds during fiscal year 2026 [S23]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the latest proxy (DEF 14A) director independence discussion. List all relationships the board considered (such as payments to or from directors' other employers, companies, charities, law firms, etc.) and provide any amounts, percentages, or details given.",
+   "text": "* In determining director independence under Nasdaq criteria, the Board considered prior employment with the Company, disclosed related party transactions, known familial relationships of directors with employees, and certain commercial transactions involving other parties [S7].\n* The Board concluded that none of these considered items interfered with the exercise of independent judgment as a director or impaired their independence [S7].\n* The Board determined that all current directors are independent, with the exception of Mr. Archer [S7]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Analyze the latest annual report (10-K) and list all related party transactions disclosed in the related party note in the financial statements and under Item 13. Provide the people, relationships, amounts, and descriptions.",
+   "text": "- The 2026 annual report (10-K) for Lam Research Corp., including Item 13 and the Notes to the Consolidated Financial Statements, incorporates information regarding related party transactions by reference to the proxy statement and discloses no separate related party transactions note or disclosable related-party transactions in the financial statements [S1].\n- In Item 13 (\"Certain Relationships and Related Transactions, and Director Independence\"), the company states that the required information is incorporated by reference to the Proxy Statement under the headings \"Audit Matters \u2014 Certain Relationships and Related Party Transactions\" and \"Governance Matters \u2014 Corporate Governance \u2014 Director Independence Policies\" [S1].\n- Not found: Any related party transactions disclosed directly within the financial statement notes or Part III Item 13 of the 2026 Form 10-K beyond the incorporation by reference to the proxy statement [S1]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List all familial relationships of directors with employees, prior employment of directors, or commercial transactions considered by the Board for director independence in the latest proxy, detailing the names, roles, relationships, and any amounts or transactions involved.",
+   "text": "- The Board determined that all current directors are independent in accordance with Nasdaq criteria, with the exception of Mr. Archer (President and CEO), and in doing so considered prior employment with the Company, disclosed related party transactions, known familial relationships of directors with employees, and certain commercial transactions involving other parties, none of which were considered to interfere with independent judgment or impair independence [S7].\n- No specific individual familial relationships between directors and employees, prior employment of directors with the Company, or specific commercial transactions involving directors or their related parties were individually identified or detailed in the independence evaluation or proxy disclosures as requiring disclosure or impairment of independence [S7].\n- Regarding 5% stockholders as related persons, BlackRock, Inc. beneficially owned approximately 9.41% of the Company's common stock as of September 4, 2026, and the Company invested in certain BlackRock money market funds, from which the Company received approximately $24.2 million in interest and/or dividends during fiscal year 2026 [S23]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Look closely at the entire 'Certain Relationships and Related Party Transactions' or 'Related Person Transactions' section of the latest proxy. Does it mention any other 5% holders, such as Vanguard or State Street, or any other transactions at all?",
+   "text": "- The \"Certain Relationships and Related Party Transactions\" section of the proxy states that the audit committee is responsible for reviewing and overseeing all related party transactions required to be disclosed under SEC rules, and that the Company maintains a written code of ethics requiring employees, officers, and directors to handle conflicts of interest and report them to the legal department [S8].\n- The \"Certain Relationships and Related Party Transactions\" section does not mention any specific related party transactions or any 5% holders [S8].\n- Vanguard Capital Management is mentioned elsewhere in the proxy (in the security ownership table and footnotes) as a 5% beneficial owner holding 93,575,293 shares (7.48%), based on a Schedule 13G filed on April 30, 2026 [S66, S67].\n- State Street is not mentioned anywhere in the proxy statement [S68].\n- Not found: The \"Certain Relationships and Related Party Transactions\" section mentions no other 5% holders or transactions [S8]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 39,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 12327,
+   "output_tokens": 2270
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 38,
+   "input_tokens": 183681,
+   "output_tokens": 3366
+  }
+ },
+ "seconds": 54.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:08:41Z"
+}

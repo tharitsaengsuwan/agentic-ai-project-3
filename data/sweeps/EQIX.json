@@ -1,0 +1,196 @@
+{
+ "ticker": "EQIX",
+ "company": {
+  "ticker": "EQIX",
+  "cik": "1101239",
+  "name": "EQUINIX INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000073/eqix-20260401.htm",
+   "filed": "2026-04-02",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 8000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$8,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 460850000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $460,850,000 (recipient: EQUINIX INC, revenue $9,217,000,000). $8,000,000 is 0.09% of the recipient's revenue."
+    }
+   ],
+   "ticker": "EQIX",
+   "transaction": "Vanguard commercial relationship (revenues)",
+   "related_person": "The Vanguard Group, Inc. (5% holder)",
+   "source": "S10",
+   "amount_note": "approximately $8 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000073/eqix-20260401.htm#:~:text=The%20Vanguard%20Group%2C%20Inc.%20was%20a%20holder",
+   "recipient_revenue_source": "EQUINIX INC (EQIX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 9217000000.0,
+   "recipient_label": "EQUINIX INC",
+   "revenue_is_floor": false,
+   "source_label": "EQIX DEF 14A 2026 \u00b6178"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 460850000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $460,850,000 (recipient: EQUINIX INC, revenue $9,217,000,000). $3,000,000 is 0.03% of the recipient's revenue."
+    }
+   ],
+   "ticker": "EQIX",
+   "transaction": "BlackRock commercial relationship (revenues)",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S8",
+   "amount_note": "approximately $3 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000073/eqix-20260401.htm#:~:text=BlackRock%2C%20Inc.%20was%20a%20holder%20of%20greater",
+   "recipient_revenue_source": "EQUINIX INC (EQIX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 9217000000.0,
+   "recipient_label": "EQUINIX INC",
+   "revenue_is_floor": false,
+   "source_label": "EQIX DEF 14A 2026 \u00b6179"
+  },
+  {
+   "amount_usd": 6000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 460850000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $460,850,000 (recipient: EQUINIX INC, revenue $9,217,000,000). $6,000,000 is 0.07% of the recipient's revenue."
+    }
+   ],
+   "ticker": "EQIX",
+   "transaction": "State Street commercial relationship (revenues)",
+   "related_person": "State Street Corporation (5% holder)",
+   "source": "S9",
+   "amount_note": "approximately $6 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000073/eqix-20260401.htm#:~:text=State%20Street%20Corporation%20was%20a%20holder%20of",
+   "recipient_revenue_source": "EQUINIX INC (EQIX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 9217000000.0,
+   "recipient_label": "EQUINIX INC",
+   "revenue_is_floor": false,
+   "source_label": "EQIX DEF 14A 2026 \u00b6180"
+  },
+  {
+   "amount_usd": 319606.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$319,606 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "EQIX",
+   "transaction": "Employment of director Mr. Paisley's son",
+   "related_person": "son of independent director Mr. Paisley",
+   "source": "S3",
+   "amount_note": "approximately $319,606",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000073/eqix-20260401.htm#:~:text=A%20son%20of%20our%20independent%20director%2C%20Mr.",
+   "recipient_revenue_source": "EQUINIX INC (EQIX, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 9217000000.0,
+   "recipient_label": "EQUINIX INC (EQIX)",
+   "revenue_is_floor": false,
+   "source_label": "EQIX DEF 14A 2026 \u00b6181"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A). Identify the related person, relationship, transaction details, amount, and year.",
+   "text": "* **The Vanguard Group, Inc.** (5% stockholder): In fiscal year 2025, Equinix received revenues of approximately $8 million from entities affiliated with The Vanguard Group, Inc. [S10]\n* **State Street Corporation** (5% stockholder): In fiscal year 2025, Equinix received revenues of approximately $6 million from entities affiliated with State Street Corporation [S9].\n* **BlackRock, Inc.** (5% stockholder): In fiscal year 2025, Equinix received revenues of approximately $3 million from entities affiliated with BlackRock, Inc. [S8]\n* **Son of Mr. Paisley** (independent director Christopher Paisley): In fiscal year 2025, a son of independent director Mr. Paisley was employed by Equinix and received total compensation of approximately $319,606 (including salary, incentive plan compensation, and RSU vesting income) [S3]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify related-party transactions in the latest 10-K, including the related party note in the financial statements and Item 13. Detail the related person, relationship, transaction details, and amounts.",
+   "text": "- Note 15 (Related Party Transactions) discloses joint venture arrangements with the EMEA 1 Joint Venture and the VIE Joint Ventures (including Asia-Pacific 1, 2, 3, EMEA 2, AMER 1, and AMER 2 Joint Ventures), involving lease arrangements and various services (sales and marketing, development management, facilities management, asset management, and procurement) [S13, S27].\n- For the AMER 2 Joint Venture, Equinix entered into a loan agreement (AMER 2 Loan) as a lender with a maximum commitment of $392 million, an origination upfront fee of $4 million, and a 10% per annum contractual interest rate on the drawn portion; interest income earned was $32 million in 2025 and $17 million in 2024, with a net outstanding balance of $328 million as of December 31, 2025 [S21, S49].\n- Income from the EMEA 1 Joint Venture and VIE Joint Ventures (primarily service arrangements and interest income) totaled $151 million in 2025, $257 million in 2024, and $107 million in 2023 [S48, S49].\n- Expenses with the EMEA 1 Joint Venture (primarily rent/sub-lease expenses for a London data center with an approximately 14-year remaining lease term) were $17 million in 2025, $16 million in 2024, and $18 million in 2023 [S48].\n- Expenses with the VIE Joint Ventures (primarily rent expenses for lease arrangements) were $13 million in 2025, $4 million in 2024, and $0 in 2023 [S31, S44].\n- Under Other Related Party Transactions, transactions with significant stockholders and other related parties who are customers and/index vendors generated revenues of $116 million in 2025, $218 million in 2024, and $310 million in 2023, and costs and services of $9 million in 2025, $18 million in 2024, and $38 million in 2023 [S14].\n- Accounts receivable (net) from other related parties were $12 million as of December 31, 2025 and $15 million as of December 31, 2024, while accounts payable were $0 as of December 31, 2025 and $4 million as of December 31, 2024 [S14].\n- Item 13 (Certain Relationships and Related Transactions, and Director Independence) in the 10-K incorporates the information by reference to the definitive Proxy Statement for the 2026 Annual Meeting of Stockholders [S11]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify any relationships the board considered for director independence in the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages disclosed.",
+   "text": "- The Board determined that eight of its ten director nominees are independent under SEC and Nasdaq rules, with the non-independent nominees being Mr. Meyers (Executive Chairman) and Ms. Fox-Martin (Chief Executive Officer and President) [S2].\n- The Board considered transactions with 5% stockholder The Vanguard Group, Inc., whose affiliated entities generated approximately $8 million in revenues for Equinix in fiscal year 2025 [S10].\n- The Board considered transactions with 5% stockholder BlackRock, Inc., whose affiliated entities generated approximately $3 million in revenues for Equinix in fiscal year 2025 [S8].\n- The Board considered transactions with 5% stockholder State Street Corporation, whose affiliated entities generated approximately $6 million in revenues for Equinix in fiscal year 2025 [S9].\n- The Board considered the employment of a son of independent director Mr. Paisley by Equinix, who received total compensation of approximately $319,606 in fiscal year 2025 including salary, incentive plan compensation, and RSU vesting income [S3]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Explain who the 'other related parties' and significant stockholders are in Note 15 of the 10-K. Do any directors, executive officers, or other 5% holders have a direct or indirect material interest in the EMEA 1 Joint Venture, the VIE Joint Ventures, or the other related party transactions?",
+   "text": "- Note 15 of the 10-K describes \"other related parties\" and significant stockholders as entities that are also customers and/or vendors of Equinix, with transaction activity that generated revenues of $310 million, $218 million, and $116 million for the years ended December 31, 2025, 2024, and 2023, respectively, and costs and services of $38 million, $18 million, and $9 million, respectively [S14].\n- Significant stockholders holding greater than 5% of common stock identified in connection with related-party transactions include The Vanguard Group, Inc., BlackRock, Inc., and State Street Corporation [S10, S8, S9].\n- The 10-K and proxy statement do not disclose any direct or indirect material interest of any directors, executive officers, or other 5% holders in the EMEA 1 Joint Venture, the VIE Joint Ventures, or the other related party transactions, noting instead that the joint venture transactions and agreements were generally negotiated at arm's length [S13]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 4,
+ "tool_calls": 42,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 10023,
+   "output_tokens": 3419
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 41,
+   "input_tokens": 227606,
+   "output_tokens": 4544
+  }
+ },
+ "seconds": 37.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:52Z"
+}

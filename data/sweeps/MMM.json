@@ -1,0 +1,58 @@
+{
+ "ticker": "MMM",
+ "company": {
+  "ticker": "MMM",
+  "cik": "66740",
+  "name": "3M CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000151/mmm-20260324.htm",
+   "filed": "2026-03-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000014/mmm-20251231.htm",
+   "filed": "2026-02-03",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions and relationships disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Provide details of transaction, related party, amounts, and direction.",
+   "text": "- 3M Co. disclosed in Item 13 of its latest 10-K that, with respect to certain relationships and related transactions set forth in Item 404 of Regulation S-K, no matters required disclosure with respect to transactions with related persons, and incorporated further information by reference to its proxy statement [S1].\n- 3M Co. stated in Note 1 (Significant Accounting Policies) of its latest 10-K financial statements that 3M does not have any material related party activity [S6].\n- Not found: Specific related party transactions, related party amounts, or specific transaction directions beyond the company's statements that no material related party activity or reportable related person transactions exist [S1, S6]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A). For each, identify the related person, relationship, transaction details, amount, direction, and year.",
+   "text": "- The 3M Co. proxy statement (DEF 14A) states that there were no related person transactions referred to the Nominating and Governance Committee in 2025 [S14].\n- 3M Co.'s Annual Report on Form 10-K (Item 13) states that no matters require disclosure with respect to transactions with related persons under Item 404 of Regulation S-K [S1]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "List all transactions and relationships discussed in the director independence section of the latest proxy statement (DEF 14A), including payments to or from directors' other companies, charities, or law firms, with amounts or percentages of revenue mentioned.",
+   "text": "- In the director independence section of the latest proxy statement (DEF 14A), the Board considered ordinary-course transactions (sales and purchases) between 3M and companies where 3M directors serve or have served as executive officers in each of the most recent three completed fiscal years, determining that the amounts were below one percent of the annual revenues of each of those companies and below the threshold set in the Director Independence Guidelines [S9].\n- The Board also considered charitable contributions to not-for-profit organizations affiliated with directors or immediate family members, determining that none exceeded the threshold set forth in the Director Independence Guidelines [S9].\n- William M. Brown was determined not to be independent because of his employment by the Company [S26].\n- All other director nominees (David P. Bozeman, Thomas \u201cTony\u201d K. Brown, Audrey Choi, Anne H. Chow, David B. Dillon, James R. Fitterling, Suzan Kereere, Neil G. Mitchill, Jr., Pedro J. Pizarro, and Thomas W. Sweet) were determined to be independent [S25, S26]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 14,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4811,
+   "output_tokens": 684
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 13,
+   "input_tokens": 48461,
+   "output_tokens": 1275
+  }
+ },
+ "seconds": 11.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:03Z"
+}

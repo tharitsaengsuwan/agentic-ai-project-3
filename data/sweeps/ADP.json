@@ -1,0 +1,102 @@
+{
+ "ticker": "ADP",
+ "company": {
+  "ticker": "ADP",
+  "cik": "8670",
+  "name": "AUTOMATIC DATA PROCESSING INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/8670/000130817926000409/adp015474-def14a.htm",
+   "filed": "2026-09-24",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm",
+   "filed": "2026-08-05",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "ADP",
+   "transaction": "employment of EVP Brian Michaud's sibling",
+   "related_person": "sibling of Brian Michaud, Executive Vice President, Smart Compliance Solutions & Human Resources Outsourcing",
+   "source": "S3",
+   "amount_note": "in excess of $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/8670/000130817926000409/adp015474-def14a.htm#:~:text=Specific%20types%20of%20transactions%20are%20excluded%20from",
+   "recipient_revenue_source": "AUTOMATIC DATA PROCESSING INC (ADP, FY ending 2026-06-30)",
+   "recipient_revenue_usd": 21947400000.0,
+   "recipient_label": "AUTOMATIC DATA PROCESSING INC (ADP)",
+   "revenue_is_floor": false,
+   "source_label": "ADP DEF 14A 2026 \u00b6292"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list all relationships and transactions considered by the Board in its director independence discussion in the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, law firms, etc., with the amounts or percentages mentioned.",
+   "text": "- In the ordinary course of business, the company has business relationships with certain companies in which ADP directors also serve as executive officers or on the board of directors (including hardware, software, HCM, and other technology services); the board of directors determined that none of these transactions or relationships, nor the associated amounts paid to the parties, was material or would impede the exercise of independent judgment [S13].\n- Mses. Haynesworth, Katsoudas, Keene, Lynch, McKinstry, and Wijnberg and Messrs. Bisson, Kenny, Lynch, Powers, and Swan were determined by the board to meet the categorical standards of director independence consistent with Nasdaq listing standards [S20]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and relationships disclosed in the latest 10-K, including those in the related party note to the financial statements and under Item 13 'Certain Relationships and Related Transactions, and Director Independence'.",
+   "text": "- The sibling of Brian Michaud, Executive Vice President, Smart Compliance Solutions & Human Resources Outsourcing, is employed as an associate at the company and received total cash compensation for fiscal year 2026 in excess of $120,000 [S3]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A) under 'Related Person Transactions' or 'Certain Relationships and Related Transactions'. Include the names of the related persons, their relationship to the company, the nature of the transaction, the amount involved, and the year.",
+   "text": "- The sibling of Brian Michaud, Executive Vice President, Smart Compliance Solutions & Human Resources Outsourcing, is employed as an associate at the company and received total cash compensation for fiscal year 2026 in excess of $120,000 [S3]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Provide the exact text or details regarding Brian Michaud's sibling's employment and compensation in the latest proxy statement, including the exact amount if stated.",
+   "text": "- The sibling of Brian Michaud, Executive Vice President, Smart Compliance Solutions & Human Resources Outsourcing, is employed as an associate at the company. [S3]\n- The sibling received total cash compensation for fiscal year 2026 in excess of $120,000. [S3]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest DEF 14A for \"Related Person Transactions\" and list any other related party transactions, transactions with 5% holders, or transactions with directors.",
+   "text": "- The sibling of Brian Michaud, Executive Vice President, Smart Compliance Solutions & Human Resources Outsourcing, is employed as an associate at the company and received total cash compensation for fiscal year 2026 in excess of $120,000 [S3]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 26,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 13975,
+   "output_tokens": 1524
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 24,
+   "input_tokens": 92233,
+   "output_tokens": 2010
+  }
+ },
+ "seconds": 25.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:17:53Z"
+}

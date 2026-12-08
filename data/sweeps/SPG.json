@@ -1,0 +1,267 @@
+{
+ "ticker": "SPG",
+ "company": {
+  "ticker": "SPG",
+  "cik": "1063761",
+  "name": "SIMON PROPERTY GROUP INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm",
+   "filed": "2026-04-01",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926019419/spg-20251231x10k.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 332500.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$332,500 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "SPG",
+   "transaction": "Sam Simon employment compensation",
+   "related_person": "Sam Simon (son of David Simon and brother of Eli Simon)",
+   "source": "S24",
+   "amount_note": "$257,500 base salary and $75,000 bonus",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm#:~:text=Mr.%20Sam%20Simon%20is%20a%20Senior%20Vice",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Sam Simon",
+   "revenue_is_floor": false,
+   "source_label": "SPG DEF 14A 2026 \u00b6133"
+  },
+  {
+   "amount_usd": 4695147.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,695,147 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 127290100.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $127,290,100 (recipient: SIMON PROPERTY GROUP INC., revenue $6,364,505,000). $4,695,147 is 0.07% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SPG",
+   "transaction": "Shopping center management fees",
+   "related_person": "members of the Simon family including the late David Simon",
+   "source": "S18",
+   "amount_note": "$4,695,147 in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm#:~:text=Since%201993%20we%20have%20managed%20two%20shopping",
+   "recipient_revenue_source": "SIMON PROPERTY GROUP INC. (SPG, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 6364505000.0,
+   "recipient_label": "SIMON PROPERTY GROUP INC.",
+   "revenue_is_floor": false,
+   "source_label": "SPG DEF 14A 2026 \u00b6125"
+  },
+  {
+   "amount_usd": 850000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$850,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 127290100.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $127,290,100 (recipient: SIMON PROPERTY GROUP INC., revenue $6,364,505,000). $850,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "SPG",
+   "transaction": "Office space and support services fee to MSA",
+   "related_person": "Herbert Simon and the late David Simon",
+   "source": "S19",
+   "amount_note": "$850,000 in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm#:~:text=We%20provide%20office%20space%20and%20support%20services",
+   "recipient_revenue_source": "SIMON PROPERTY GROUP INC. (SPG, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 6364505000.0,
+   "recipient_label": "SIMON PROPERTY GROUP INC.",
+   "revenue_is_floor": false,
+   "source_label": "SPG DEF 14A 2026 \u00b6126"
+  },
+  {
+   "amount_usd": 3464710.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,464,710 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$3,464,710 is above the $1,000,000 floor, so the test turns on the annual revenue of DS Aviation, LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SPG",
+   "transaction": "DS Aviation aircraft lease payments",
+   "related_person": "the late David Simon",
+   "source": "S20",
+   "amount_note": "$3,464,710 in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm#:~:text=an%20entity%20which%20was%20beneficially%20owned%20by",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "DS Aviation, LLC",
+   "revenue_is_floor": false,
+   "source_label": "SPG DEF 14A 2026 \u00b6128"
+  },
+  {
+   "amount_usd": 56000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$56,000 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$56,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SPG",
+   "transaction": "Simon Hangar management services fee",
+   "related_person": "Herbert Simon",
+   "source": "S21",
+   "amount_note": "$56,000 in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm#:~:text=an%20entity%20which%20is%20beneficially%20owned%20by",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Simon Hangar, LLC",
+   "revenue_is_floor": false,
+   "source_label": "SPG DEF 14A 2026 \u00b6129"
+  },
+  {
+   "amount_usd": 23973.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "not_crossed",
+     "why": "$23,973 <= $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$23,973 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "SPG",
+   "transaction": "HS Arrow aircraft reimbursement payments",
+   "related_person": "Herbert Simon",
+   "source": "S22",
+   "amount_note": "$23,973 in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1063761/000110465926038320/spg-20260513xdef14a.htm#:~:text=an%20entity%20beneficially%20owned%20by%20Mr.%20Herbert",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "HS Arrow, LLC",
+   "revenue_is_floor": false,
+   "source_label": "SPG DEF 14A 2026 \u00b6130"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A). List all relationships and transactions the board considered when determining director independence, including any payments to or from directors' other employers, companies, charities, or law firms, with the amounts or percentages disclosed.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 in the latest 10-K. List all transactions, balances, or relationships disclosed, with amounts and details.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, transaction details, amount, and year. Read the entire related person transactions section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "List the full details of all related person transactions disclosed in the latest proxy (DEF 14A), including citations (source ids), amounts, direction of payment, insider role, relationship type, and recipient name.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Retrieve the related party note in the financial statements of the latest 10-K, and Item 13. List the transactions and amounts.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 45,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 11872,
+   "output_tokens": 1265
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 38,
+   "input_tokens": 222360,
+   "output_tokens": 3663
+  }
+ },
+ "seconds": 48.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:24:16Z"
+}

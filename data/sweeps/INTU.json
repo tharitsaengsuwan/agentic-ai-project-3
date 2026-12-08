@@ -1,0 +1,63 @@
+{
+ "ticker": "INTU",
+ "company": {
+  "ticker": "INTU",
+  "cik": "896878",
+  "name": "INTUIT INC.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm",
+   "filed": "2026-11-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+   "filed": "2026-09-09",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the person, relationship, transaction details, amount, and year. Read the entire related person transactions section.",
+   "text": "* The proxy statement discloses that since the beginning of fiscal 2026, there have been no transactions, and there currently are no proposed transactions, in excess of $120,000 between Intuit (or one of its subsidiaries) and any related person in which the related person had or will have a direct or indirect material interest [S13]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy statement (DEF 14A). List all relationships and transactions the board considered when determining independence, including payments to or from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned.",
+   "text": "- To determine director independence under Nasdaq rules, the Nominating and Governance Committee and Board annually review relevant transactions, relationships, and arrangements, including whether directors, executive officers, or their family members have engaged in business dealings with Intuit or hold positions with affiliated entities or charitable organizations [S1], [S2].\n- The Board determined upon review that no relationships exist that would interfere with the exercise of independent judgment by any of Intuit's independent directors (Ms. Burton, Mr. Dalzell, Ms. Friedman, Ms. Liu, Ms. Mawakana, Mr. McDermott, Mr. Norrod, Mr. Prabhu, Mr. Szkutak, Mr. Vazquez, and Mr. Yuan) or former directors serving in fiscal 2026 (Suzanne Nora Johnson and Ryan Roslansky) [S18].\n- Intuit discloses that since the beginning of fiscal 2026, there have been no transactions, nor are there any proposed transactions, in excess of $120,000 between Intuit and any related person in which a related person had or will have a direct or indirect material interest [S13].\n- Under the Donation Matching Program for Non-Employee Board Members, non-employee directors may participate in matching donations made to qualified charitable organizations up to a maximum of $15,000 per director per fiscal year [S3]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and the Item 13 disclosure in the latest Form 10-K. Describe any related party transactions, agreements, or balances mentioned, along with their amounts.",
+   "text": "- In Item 13 of Form 10-K, Intuit incorporates by reference the information required by Item 13 from its Proxy Statement under the sections entitled \"Director Independence\" and \"Transactions with Related Persons\" [S8].\n- In the \"Transactions with Related Persons\" section of the Proxy Statement, Intuit discloses that since the beginning of fiscal 2026, there have been no transactions, and there currently are no proposed transactions, in excess of $120,000 between Intuit (or one of its subsidiaries) and a related person in which the related person had or will have a direct or indirect material interest [S13].\n- Intuit\u2019s Audit and Risk Committee is responsible for reviewing, and approving or ratifying, transactions between Intuit or its subsidiaries and any \"related person\" (including directors, executive officers, nominees for director, greater-than-5% stockholders, and respective immediate family members) pursuant to a written policy [S5]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Confirm if there were any related person transactions disclosed for fiscal year 2025 or fiscal year 2024 in the latest proxy statement or 10-K. If none, confirm that.",
+   "text": "- The latest proxy statement (DEF 14A filed November 25, 2026) discloses that since the beginning of fiscal 2026, there have been no transactions, and there currently are no proposed transactions, in excess of $120,000 between Intuit and a related person in which the related person had or will have a direct or indirect material interest [S13]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 25,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8076,
+   "output_tokens": 1907
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 24,
+   "input_tokens": 109929,
+   "output_tokens": 2193
+  }
+ },
+ "seconds": 22.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:22:32Z"
+}

@@ -1,0 +1,135 @@
+{
+ "ticker": "CTAS",
+ "company": {
+  "ticker": "CTAS",
+  "cik": "723254",
+  "name": "CINTAS CORP",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000040/ctas-20260915.htm",
+   "filed": "2026-09-15",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm",
+   "filed": "2026-07-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 4592003.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,592,003 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 563238050.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $563,238,050 (recipient: CINTAS CORP, revenue $11,264,761,000). $4,592,003 is 0.04% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CTAS",
+   "transaction": "corporate airplane operating agreement reimbursement",
+   "related_person": "family of Scott D. Farmer (Executive Chairman)",
+   "source": "S15",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000040/ctas-20260915.htm#:~:text=Cintas%20Corporation%20has%20a%2025%25%20interest%20in",
+   "recipient_revenue_source": "CINTAS CORP (CTAS, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 11264761000.0,
+   "recipient_label": "CINTAS CORP",
+   "revenue_is_floor": false,
+   "source_label": "CTAS DEF 14A 2026 \u00b6403"
+  },
+  {
+   "amount_usd": 592965.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$592,965 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 563238050.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $563,238,050 (recipient: CINTAS CORP, revenue $11,264,761,000). $592,965 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CTAS",
+   "transaction": "Services provided to Joseph Automotive Group",
+   "related_person": "George R. Joseph, brother-in-law of Mr. Farmer and Robert E. Coletti",
+   "source": "S17",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000040/ctas-20260915.htm#:~:text=Joseph%20Automotive%20Group%20engages%20Cintas%20for%20a",
+   "recipient_revenue_source": "CINTAS CORP (CTAS, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 11264761000.0,
+   "recipient_label": "CINTAS CORP",
+   "revenue_is_floor": false,
+   "source_label": "CTAS DEF 14A 2026 \u00b6404"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationship, the nature of the transaction, the amount, and the year or period. Please read the entire related person transactions section.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify any relationships or transactions considered by the board in making director independence determinations in the latest proxy statement (DEF 14A), such as payments to or from directors' other employers, companies where they serve as directors, charities, law firms, etc., and any associated amounts or percentages.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify every related party transaction or relationship disclosed in the latest 10-K, including the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "* Cintas owns a 25% interest in a corporate airplane with an entity owned by the family of Executive Chairman Scott D. Farmer (an arrangement that began February 23, 2006), under which Cintas manages the airplane and common costs are shared based on ownership percentages; for fiscal 2026, Cintas was reimbursed $4,592,003 under this arrangement [S15].\n* Joseph Automotive Group engaged Cintas for various services during fiscal 2026, paying fees of $592,965; a principal and part owner of Joseph Automotive Group is George R. Joseph, who is the brother-in-law of Executive Chairman Scott D. Farmer and Robert E. Coletti [S17]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationship, the nature of the transaction, the amount, and the year or period. Please read the entire related person transactions section.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest DEF 14A proxy for 'Certain Relationships and Related Transactions' or 'Related Person Transactions' and list the transactions.",
+   "text": "- Cintas Corporation has a 25% interest in a corporate airplane with an entity owned by the family of its Executive Chairman of the Board, Scott D. Farmer, under an operating agreement where each party pays their own operating expenses and common costs are shared based on ownership percentages; for fiscal 2026, Cintas was reimbursed $4,592,003 under this arrangement. [S15]\n- Joseph Automotive Group engages Cintas for a variety of services; George R. Joseph, a principal and part owner, is a brother-in-law of Mr. Farmer and Robert E. Coletti, and Joseph Automotive Group paid Cintas fees of $592,965 for services provided during the fiscal year ended May 31, 2026. [S17]"
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 23,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 21972,
+   "output_tokens": 3557
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 15,
+   "input_tokens": 69140,
+   "output_tokens": 1535
+  }
+ },
+ "seconds": 40.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:23:24Z"
+}

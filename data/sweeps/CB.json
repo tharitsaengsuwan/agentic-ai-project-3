@@ -1,0 +1,686 @@
+{
+ "ticker": "CB",
+ "company": {
+  "ticker": "CB",
+  "cik": "896159",
+  "name": "Chubb Ltd",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm",
+   "filed": "2026-04-03",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm",
+   "filed": "2026-02-27",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 21000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$21,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 484320000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $484,320,000 (recipient: BlackRock, Inc. (BLK), revenue $24,216,000,000). $21,000,000 is 0.09% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Investment management services fee",
+   "related_person": "BlackRock, Inc. (beneficial owner of more than 5% of Common Shares)",
+   "source": "S21",
+   "amount_note": "approximately $21 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=BlackRock%2C%20Inc%20.%20entities%20provide%20investment%20management",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6493"
+  },
+  {
+   "amount_usd": 10900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $10,900,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "ABR Reinsurance fee-sharing arrangement payment",
+   "related_person": "BlackRock, Inc. (beneficial owner of more than 5% of Common Shares)",
+   "source": "S2<span>",
+   "amount_note": "approximately $10.9 million",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": null
+  },
+  {
+   "amount_usd": 29700000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$29,700,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$29,700,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Aquiline Capital Partners LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Funds investment and distributions",
+   "related_person": "Chairman of Aquiline Capital Partners LLC is the brother of Chubb's Chairman and CEO",
+   "source": "S22",
+   "amount_note": "approximately $29.7 million invested and approximately $31.4 million in distributions",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Aquiline%20Capital%20Partners%20LLC%20manages%20private%20investment",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Aquiline Capital Partners LLC",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6496"
+  },
+  {
+   "amount_usd": 2400000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Brother of John Lupica employment compensation",
+   "related_person": "Brother of John Lupica (named executive officer)",
+   "source": "S23",
+   "amount_note": "approximately $2,400,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Other%20transactions.%20A%20Company%20subsidiary%20employs%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Brother of John Lupica",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 258000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$258,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Daughter-in-law of John Lupica employment compensation",
+   "related_person": "Daughter-in-law of John Lupica (named executive officer)",
+   "source": "S23",
+   "amount_note": "approximately $258,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Other%20transactions.%20A%20Company%20subsidiary%20employs%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Daughter-in-law of John Lupica",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 158000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$158,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Daughter of John Keogh employment compensation",
+   "related_person": "Daughter of John Keogh (named executive officer)",
+   "source": "S23",
+   "amount_note": "approximately $158,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Other%20transactions.%20A%20Company%20subsidiary%20employs%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Daughter of John Keogh",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 31400000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$31,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $31,400,000 is 0.05% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Funds distributions",
+   "related_person": "brother of Chairman and CEO Evan Greenberg",
+   "source": "S22",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000110465926039513/tm2527783-7_def14a.htm#:~:text=Aquiline%20Capital%20Partners%20LLC%20manages%20private%20investment",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB DEF 14A 2026 \u00b6496"
+  },
+  {
+   "amount_usd": 121000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$121,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$121,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Aquiline Capital Partners LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Capital Partners future contribution commitments",
+   "related_person": "brother of Chairman and CEO Evan Greenberg",
+   "source": "S28",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=Chubb%20invests%20in%20private%20investment%20funds%20managed",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Aquiline Capital Partners LLC",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61122"
+  },
+  {
+   "amount_usd": 90000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$90,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $90,000,000 is 0.15% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Capital Partners other income 2025",
+   "related_person": "brother of Chairman and CEO Evan Greenberg",
+   "source": "S39",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=%24%2090%20%24%2060%20%24%2036%20Consolidated",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61123"
+  },
+  {
+   "amount_usd": 60000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$60,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $60,000,000 is 0.10% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Capital Partners other income 2024",
+   "related_person": "brother of Chairman and CEO Evan Greenberg",
+   "source": "S39",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=%24%2090%20%24%2060%20%24%2036%20Consolidated",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61123"
+  },
+  {
+   "amount_usd": 36000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$36,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $36,000,000 is 0.06% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Aquiline Capital Partners other income 2023",
+   "related_person": "brother of Chairman and CEO Evan Greenberg",
+   "source": "S39",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=%24%2090%20%24%2060%20%24%2036%20Consolidated",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61123"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr agreements transactions 2025",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S39",
+   "amount_note": "immaterial",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=%24%2090%20%24%2060%20%24%2036%20Consolidated",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Starr Indemnity & Liability Company",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61123"
+  },
+  {
+   "amount_usd": 235000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$235,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $235,000,000 is 0.40% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr reinsurance recoverable 2025",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S39",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=%24%2090%20%24%2060%20%24%2036%20Consolidated",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61123"
+  },
+  {
+   "amount_usd": 10000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$10,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $10,000,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr gross premiums written 2024",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=2024%202023%20Consolidated%20statement%20of%20operations%20Gross",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61124"
+  },
+  {
+   "amount_usd": 216000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$216,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $216,000,000 is 0.36% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr gross premiums written 2023",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=2024%202023%20Consolidated%20statement%20of%20operations%20Gross",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61124"
+  },
+  {
+   "amount_usd": 24000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$24,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$24,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Starr Indemnity & Liability Company (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr ceded premiums written 2024",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=2024%202023%20Consolidated%20statement%20of%20operations%20Gross",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Starr Indemnity & Liability Company",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61124"
+  },
+  {
+   "amount_usd": 115000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$115,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$115,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Starr Indemnity & Liability Company (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr ceded premiums written 2023",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=2024%202023%20Consolidated%20statement%20of%20operations%20Gross",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Starr Indemnity & Liability Company",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61124"
+  },
+  {
+   "amount_usd": 38000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$38,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$38,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Starr Indemnity & Liability Company (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr commissions paid 2023",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=2024%202023%20Consolidated%20statement%20of%20operations%20Gross",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Starr Indemnity & Liability Company",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61124"
+  },
+  {
+   "amount_usd": 3000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$3,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1188040000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,188,040,000 (recipient: Chubb Ltd, revenue $59,402,000,000). $3,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CB",
+   "transaction": "Starr commissions received 2024",
+   "related_person": "father of Chairman and CEO Evan Greenberg",
+   "source": "S40",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm#:~:text=2024%202023%20Consolidated%20statement%20of%20operations%20Gross",
+   "recipient_revenue_source": "Chubb Ltd (CB, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 59402000000.0,
+   "recipient_label": "Chubb Ltd",
+   "revenue_is_floor": false,
+   "source_label": "CB 10-K 2026 \u00b61124"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Examine the latest 10-K: list any transactions or balances disclosed in the Related Party Transactions footnote or under Item 13, and provide the amounts and relationships. Please provide citations.",
+   "text": "- Note 21 (Related party transactions) of Chubb Ltd.'s latest 10-K discloses transactions and balances with ABR Reinsurance Capital Holdings Ltd. (ABR Re), in which Chubb owned 19.1% of common equity at December 31, 2025: ceded premiums written were $520 million, $476 million, and $441 million in 2025, 2024, and 2023, respectively; commissions received were $151 million, $117 million, and $119 million; reinsurance recoverable on losses and loss expenses was $1,393 million at December 31, 2025 (and $1,372 million at December 31, 2024); and ceded reinsurance premium payable was $110 million at December 31, 2025 (and $112 million at December 31, 2024) [S21, S25, S27].\n- Note 21 discloses that in connection with the ABR Re arrangement with BlackRock, Inc. (under which Chubb and BlackRock are entitled to an equal share of certain fees), Chubb recorded income of $3 million, $12 million, and $8 million in 2025, 2024, and 2023, respectively [S25].\n- Note 21 discloses investments in private investment funds managed by Aquiline Capital Partners LLC (whose chairman is related to a member of senior management), with Chubb holding over a 3% interest accounted for under the equity method: future contribution commitments were approximately $121 million at December 31, 2025; other income (expense) from the funds was $90 million, $60 million, and $36 million in 2025, 2024, and 2023, respectively; and private equities balance was $489 million at December 31, 2025 (and $400 million at December 31, 2024) [S28, S39].\n- Note 21 discloses transactions and balances with Starr Indemnity & Liability Company and its affiliates (whose chairman is related to a member of senior management): agency, claims services, and underwriting agreements were mostly terminated effective April 2023, but Starr continues to provide certain services (such as claims administration for pre-termination policies); transactions generated under Starr agreements were immaterial in 2025, with reinsurance recoverable on losses and loss expenses of $235 million at December 31, 2025 [S39].\n- Note 21 discloses transactions with Starr in 2024 and 2023: gross premiums written of $10 million (2024) and $216 million (2023); ceded premiums written of $24 million (2024) and $115 million (2023); commissions paid of $3 million (2024) and $38 million (2023); commissions received of $3 million (2024) and $26 million (2023); losses and loss expenses of $24 million (2024) and $180 million (2023); and balances at December 31, 2024 of $328 million for reinsurance recoverable on losses and loss expenses and $19 million for ceded reinsurance premium payable [S40].\n- Item 13 of the 10-K incorporates by reference the Related Party Transactions and Director Independence sections from the definitive proxy statement for the 2026 Annual General Meeting [S13]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence section in the latest proxy statement (DEF 14A) and describe any transactions or relationships considered by the Board (e.g., payments to or from companies, law firms, charities associated with directors) along with any disclosed amounts or percentages. Please provide citations.",
+   "text": "- The proxy statement's Director Independence section states that the Board determined the following directors and nominees are independent under NYSE listing standards: Michael G. Atieh, Nancy K. Buese, Sheila P. Burke, Nelson J. Chai, Michael P. Connors, Michael L. Corbat, Fred Hu, Robert J. Hugin [S7].\n- The Board applied its Categorical Standards for Director Independence and determined that no other material relationships existed between the Company and its directors and nominees [S10].\n- The Related Party Transactions Guidelines establish pre-approval thresholds and standards, including that transactions involving sales or purchases of insurance/reinsurance or claims settlements in the ordinary course of business on terms generally available to similarly situated non-related parties are deemed pre-approved [S29], provided that payments to an entity where a director is an employee or general partner (or immediate family member is an executive officer or general partner) do not total the greater of $1 million or 2% of that entity's annual consolidated gross revenue [S53].\n- For not-for-profit organizations, the guidelines require review, approval, or ratification by the Nominating & Governance Committee for charitable contributions greater than $50,000 in the aggregate per fiscal year by the Company or its charitable foundations to organizations where a director, nominee, executive officer, or immediate family member serves as a director, trustee, or senior officer [S54].\n- Not found: Specific individual relationships or transactions between individual independent directors and the Company or its associated firms, law firms, or charities beyond the categorical standards and general monitoring policies described in the proxy statement."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A) under the related transactions section (or similar), detailing the parties, relationships, transactions, amounts, and years. Please provide citations.",
+   "text": "* BlackRock, Inc., a beneficial owner of more than 5% of Chubb's Common Shares, provided investment management services to Chubb subsidiaries and benefit plans, for which Chubb paid BlackRock approximately $21 million in fiscal year 2025. [S21]\n* BlackRock, Inc., a 5% beneficial owner, and Chubb engaged in a fee-sharing arrangement pursuant to contractual relationships with ABR Reinsurance Capital Holdings, Inc., under which Chubb received a payment of approximately $10.9 million from BlackRock in fiscal year 2025. [S2]\n* Aquiline Capital Partners LLC, whose chairman is the brother of Chubb\u2019s Chairman and CEO, managed private investment funds in which Chubb affiliates invested; in fiscal year 2025, Chubb invested approximately $29.7 million and received approximately $31.4 million in distributions from the Aquiline Funds. [S22]\n* A Chubb subsidiary employed the brother of John Lupica (a named executive officer) as President of its wholesale and specialty division in North America, paying him salary and variable compensation valued in the aggregate at approximately $2,400,000 for fiscal year 2025. [S23]\n* A Chubb subsidiary employed the daughter-in-law of John Lupica (a named executive officer) as an assistant vice president and underwriter in North America, paying her salary and variable compensation of approximately $258,000 for fiscal year 2025. [S23]\n* A Chubb subsidiary employed the daughter of John Keogh (a named executive officer) as an underwriter in North America, paying her salary and variable compensation of approximately $158,000 for fiscal year 2025. [S23]"
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 38,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 16,
+   "input_tokens": 172854,
+   "output_tokens": 8482
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 113690,
+   "output_tokens": 3309
+  }
+ },
+ "seconds": 116.7,
+ "error": "MaxTurnsExceeded: Max turns (16) exceeded",
+ "swept_at": "2026-12-08T22:40:34Z"
+}

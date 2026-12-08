@@ -1,0 +1,135 @@
+{
+ "ticker": "PM",
+ "company": {
+  "ticker": "PM",
+  "cik": "1413329",
+  "name": "Philip Morris International Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026021169/pmi-20260325.htm",
+   "filed": "2026-03-26",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005939/pm-20251231.htm",
+   "filed": "2026-02-06",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 750000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$750,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PM",
+   "transaction": "Dobrowolski employment compensation",
+   "related_person": "Cristina Oka Dobrowolski, wife of PMI's Group Controller Reginaldo Dobrowolski",
+   "source": "S2",
+   "amount_note": "approximately $750,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026021169/pmi-20260325.htm#:~:text=Cristina%20Oka%20Dobrowolski%2C%20the%20wife%20of%20PMI%E2%80%99s",
+   "recipient_revenue_source": "Philip Morris International Inc. (PM, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 40648000000.0,
+   "recipient_label": "Philip Morris International Inc. (PM)",
+   "revenue_is_floor": false,
+   "source_label": "PM DEF 14A 2026 \u00b6583"
+  },
+  {
+   "amount_usd": 300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "PM",
+   "transaction": "ARCIS, LLC consulting and advocacy agreement",
+   "related_person": "Dr. Juan Jos\u00e9 Daboub, former director (General Manager of ARCIS, LLC)",
+   "source": "S5",
+   "amount_note": "$300,000 per year",
+   "relationship_note": "ISS's $10,000 professional-services line protects outside directors' independence; this insider is a major holder, so the deal is judged on its size as a transactional relationship.",
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026021169/pmi-20260325.htm#:~:text=Daboub%20did%20not%20stand%20for%20re%2Delection%20to",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "ARCIS, LLC",
+   "revenue_is_floor": false,
+   "source_label": "PM DEF 14A 2026 \u00b6584"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the related person, relationship, transaction details, amount, and year. Please read the entire Related Person Transactions section.",
+   "text": "* Cristina Oka Dobrowolski, the wife of PMI's Group Controller Reginaldo Dobrowolski, is a longstanding employee of PMI, and her total compensation for the fiscal year ended December 31, 2025, was approximately $750,000 [S2].\n* Dr. Juan Jos\u00e9 Daboub, who did not stand for re-election to the Board at the May 7, 2025 annual meeting, is the General Manager of ARCIS, LLC; on January 1, 2026, PMI entered into a two-year Consulting Agreement with ARCIS, LLC, providing consulting and advocacy services for a fee of $300,000 per year [S5]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Read the director independence discussion in the latest proxy statement (DEF 14A) and list all relationships considered by the board (such as payments to or from directors' other companies, charities, or law firms), including any amounts or percentages mentioned.",
+   "text": "- The Board determined that each of the director nominees (Bonin Bough, Michel Combes, Werner Geissler, Victoria Harker, Lisa A. Hook, Kalpana Morparia, Robert B. Polet, and Shlomo Yanai) and Ms. Temperley (who served during fiscal 2025) is independent of, and has no material relationship with, the Company under NYSE listing standards and the categorical standards adopted in the Corporate Governance Guidelines [S24].\n- Cristina Oka Dobrowolski, the wife of PMI's Group Controller Reginaldo Dobrowolski, is a longstanding employee of PMI, and her total compensation for the fiscal year ended December 31, 2025 was approximately $750,000 [S2].\n- Dr. Juan Jos\u00e9 Daboub did not stand for re-election to the Board at the 2025 annual meeting; subsequently, on January 1, 2026, the Company entered into a two-year consulting agreement with ARCIS, LLC, of which Mr. Daboub is the General Manager, providing consulting and advocacy services for a fee of $300,000 per year [S5]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Read the latest 10-K (Item 13 and the related party note in the financial statements) and list all related party transactions and disclosures, including parties, relationship, amounts, and years.",
+   "text": "- Philip Morris International Inc. (PMI) discloses related-party transactions and equity investments in Note 5 (Related Parties - Equity Investments and Other) of the 2025 Form 10-K [S37].\n- **Equity Method Investees and Related Parties**: PMI has related-party transactions with equity method investees and other related parties, including Megapolis Distribution B.V. / JSC TK Megapolis (distributor in Russia), Emirati Investors-TA (FZC) (\"EITA\"), Soci\u00e9t\u00e9 des Tabacs Alg\u00e9ro-Emiratie (\"STAEM\"), United Tobacco Company (\"UTC\"), Eastern Company (\"Eastern\"), Wellness-related non-controlling investments, Rothmans, Benson & Hedges Inc. (\"RBH\"), Trans-Emirates Trading and Investments (FZC) (\"TTI\"), and Godfrey Phillips India Ltd (\"GPI\") [S12, S36, S37, S38, S39, S40, S41, S42, S50, S51].\n- **Net Revenues from Related Parties**: Net revenues (excluding excise taxes and VAT) with related parties were $4,582 million in 2025, $3,876 million in 2024, and $3,553 million in 2023, consisting of Megapolis Group ($2,805 million in 2025, $2,393 million in 2024, and $2,267 million in 2023) and Other ($1,777 million in 2025, $1,483 million in 2024, and $1,286 million in 2023) [S52].\n- **Expenses with Related Parties**: Expenses with related parties (categorized as \"Other\") were $210 million in 2025, $101 million in 2024, and $186 million in 2023 [S53].\n- **Balance Sheet Receivables and Payables**: Trade receivables from related parties totaled $839 million as of December 31, 2025 ($568 million from Megapolis Group and $271 million from Other) and $691 million as of December 31, 2024 ($405 million from Megapolis Group and $286 million from Other) [S17, S54]. Payables to related parties (categorized as \"Other\") totaled $37 million as of December 31, 2025, and $60 million as of December 31, 2024 [S54].\n- **RBH Dividend and Plan Implementation**: Following the effective date of the CCAA Plan on August 29, 2025, RBH paid a dividend of CAD $750 million (approx. $536 million) to PMI on September 24, 2025, resulting in pre-tax income of $303 million recorded in 2025 representing dividend income net of the decrease in carrying value [S32, S47].\n- **RBH Impairment (2024)**: PMI recorded a non-cash impairment charge of $2,316 million related to its RBH equity investment for the year ended December 31, 2024 [S29, S45].\n- **Guarantees for Eastern Company**: In August 2024, PMI entered into an agreement to guarantee certain credit facilities and bank loan liabilities of Eastern Company up to a maximum amount of $385 million in effect until 2034 [S41].\n- **Wellness Business Impairment (2025)**: During the third quarter of 2025, PMI recorded a non-cash other-than-temporary impairment charge of $146 million on one wellness-related equity method investment [S42].\n- **Ordinary Course of Business**: Activities with related parties are in the ordinary course of business, primarily for distribution, service fees, contract manufacturing, and license agreements [S54]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "For Megapolis Distribution, Eastern Company, and RBH, check if there are any directors, executive officers, or 5% holders of PMI who have a direct or indirect material interest in these companies, or if they are simply equity method investees of PMI.",
+   "text": "- Megapolis Distribution B.V. is an equity method investee of PMI, and transactions between Megapolis and PMI subsidiaries are considered related-party transactions [S12].\n- Eastern Company (Eastern) is an indirect equity method investee in which PMI acquired a 14.7% economic interest in May 2024, and transactions between Eastern and PMI subsidiaries are considered related-party transactions [S41, S12].\n- Rothmans, Benson & Hedges Inc. (RBH) is an equity security/investee of PMI (deconsolidated following CCAA proceedings in March 2019), and transactions between PMI and RBH are considered related-party transactions [S43, S15].\n- The company's filings do not disclose any directors, executive officers, or 5% holders of PMI having a direct or indirect material interest in Megapolis Distribution, Eastern Company, or RBH."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Read the entire Related Person Transactions section in the latest proxy statement and list any other transactions, relationships, or agreements, even if they are under $120,000 or have no specified amount.",
+   "text": "- Cristina Oka Dobrowolski, wife of PMI's Group Controller Reginaldo Dobrowolski, is a longstanding employee of PMI and received total compensation of approximately $750,000 for the fiscal year ended December 31, 2025; this transaction was ratified by the Group CEO PMI and the Governance Committee [S2].\n- Dr. Juan Jos\u00e9 Daboub, who did not stand for re-election to the Board at the 2025 annual meeting on May 7, 2025, entered into a two-year Consulting Agreement with PMI on January 1, 2026 through ARCIS, LLC (where Dr. Daboub serves as General Manager), providing consulting and advocacy services in return for a fee of $300,000 per year, which was approved by the Governance Committee [S5]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 38,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 28623,
+   "output_tokens": 5510
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 35,
+   "input_tokens": 203129,
+   "output_tokens": 4468
+  }
+ },
+ "seconds": 56.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:07:09Z"
+}

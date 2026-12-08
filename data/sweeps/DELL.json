@@ -1,0 +1,356 @@
+{
+ "ticker": "DELL",
+ "company": {
+  "ticker": "DELL",
+  "cik": "1571996",
+  "name": "Dell Technologies Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm",
+   "filed": "2026-05-15",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+   "filed": "2026-03-16",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 400000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$400,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Lease of private aircraft owned by Mr. Dell and his wife",
+   "related_person": "Michael S. Dell, Chairman and Chief Executive Officer (and 5% holder)",
+   "source": "S10",
+   "amount_note": "approximately $0.4 million was attributable to payments to the foregoing limited liability companies through which Mr. Dell has an ownership interest in the aircraft",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm#:~:text=Under%20long%2Dstanding%20Dell%20Technologies%20policy%2C%20Mr.%20Dell",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "limited liability companies owned by Mr. Dell and his wife / spouse",
+   "revenue_is_floor": false,
+   "source_label": "DELL DEF 14A 2026 \u00b6807"
+  },
+  {
+   "amount_usd": 5300000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,300,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 2270760000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $2,270,760,000 (recipient: Dell Technologies Inc., revenue $113,538,000,000). $5,300,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Purchase of products and services by entities affiliated with DFO Management LLC / Mr. Dell",
+   "related_person": "Michael S. Dell, Chairman and Chief Executive Officer (and 5% holder)",
+   "source": "S12",
+   "amount_note": "approximately $5.3 million for products and services in Fiscal 2026",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm#:~:text=Entities%20affiliated%20with%20DFO%20Management%20LLC%2C%20the",
+   "recipient_revenue_source": "Dell Technologies Inc. (DELL, FY ending 2026-01-30)",
+   "recipient_revenue_usd": 113538000000.0,
+   "recipient_label": "Dell Technologies Inc.",
+   "revenue_is_floor": false,
+   "source_label": "DELL DEF 14A 2026 \u00b6809"
+  },
+  {
+   "amount_usd": 612700.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$612,700 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Employment of Bryan McGill (Senior Director, Business Development \u2013 Sales)",
+   "related_person": "Bryan McGill (immediate family member of an executive officer)",
+   "source": "S13",
+   "amount_note": "approximately $612,700 total compensation for Fiscal 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm#:~:text=Immediate%20family%20members%20of%20three%20of%20our",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Bryan McGill",
+   "revenue_is_floor": false,
+   "source_label": "DELL DEF 14A 2026 \u00b6810"
+  },
+  {
+   "amount_usd": 272000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$272,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Employment of Loretta Ortman (Consultant, Legal Counsel)",
+   "related_person": "Loretta Ortman (immediate family member of an executive officer)",
+   "source": "S13",
+   "amount_note": "approximately $272,000 total compensation for Fiscal 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm#:~:text=Immediate%20family%20members%20of%20three%20of%20our",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Loretta Ortman",
+   "revenue_is_floor": false,
+   "source_label": "DELL DEF 14A 2026 \u00b6810"
+  },
+  {
+   "amount_usd": 571000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$571,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Employment of Kevin Aufiero (Product and Solutions Sales Specialist)",
+   "related_person": "Kevin Aufiero (immediate family member of an executive officer)",
+   "source": "S13",
+   "amount_note": "approximately $571,000 total compensation for Fiscal 2026",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm#:~:text=Immediate%20family%20members%20of%20three%20of%20our",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Kevin Aufiero",
+   "revenue_is_floor": false,
+   "source_label": "DELL DEF 14A 2026 \u00b6810"
+  },
+  {
+   "amount_usd": 2400001.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,400,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 2270760000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $2,270,760,000 (recipient: Dell Technologies Inc., revenue $113,538,000,000). $2,400,001 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Michael S Dell security reimbursement",
+   "related_person": "Chairman and CEO Michael S. Dell",
+   "source": "S11",
+   "amount_note": "approximately $2.4 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm#:~:text=Mr.%20Dell%20reimburses%20Dell%20Technologies%20for%20costs",
+   "recipient_revenue_source": "Dell Technologies Inc. (DELL, FY ending 2026-01-30)",
+   "recipient_revenue_usd": 113538000000.0,
+   "recipient_label": "Dell Technologies Inc.",
+   "revenue_is_floor": false,
+   "source_label": "DELL DEF 14A 2026 \u00b6808"
+  },
+  {
+   "amount_usd": 103000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$103,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 2270760000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $2,270,760,000 (recipient: Dell Technologies Inc., revenue $113,538,000,000). $103,000,000 is 0.09% of the recipient's revenue."
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Sales and leases of products to VMware",
+   "related_person": "VMware (affiliate of Michael Dell)",
+   "source": "S7",
+   "amount_note": "approximately $103 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#:~:text=The%20information%20provided%20below%20includes%20a%20summary",
+   "recipient_revenue_source": "Dell Technologies Inc. (DELL, FY ending 2026-01-30)",
+   "recipient_revenue_usd": 113538000000.0,
+   "recipient_label": "Dell Technologies Inc.",
+   "revenue_is_floor": false,
+   "source_label": "DELL 10-K 2026 \u00b6698"
+  },
+  {
+   "amount_usd": 1010000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,010,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,010,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of VMware (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Purchases of VMware products for resale",
+   "related_person": "VMware (affiliate of Michael Dell)",
+   "source": "S7",
+   "amount_note": "approximately $1,010 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#:~:text=The%20information%20provided%20below%20includes%20a%20summary",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "VMware",
+   "revenue_is_floor": false,
+   "source_label": "DELL 10-K 2026 \u00b6698"
+  },
+  {
+   "amount_usd": 2810000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,810,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$2,810,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of VMware (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "DELL",
+   "transaction": "Purchases of VMware services for resale",
+   "related_person": "VMware (affiliate of Michael Dell)",
+   "source": "S7",
+   "amount_note": "approximately $2,810 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm#:~:text=The%20information%20provided%20below%20includes%20a%20summary",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "VMware",
+   "revenue_is_floor": false,
+   "source_label": "DELL 10-K 2026 \u00b6698"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the latest 10-K related party note in the financial statements and Item 13. List the transactions and amounts.",
+   "text": "- Michael S. Dell reimburses Dell Technologies for personal and family security protection and security services provided to the Michael & Susan Dell Foundation, totaling approximately $2.4 million in Fiscal 2026. [S11]\n- Entities affiliated with DFO Management LLC (including MSD Capital, L.P. affiliates, DFO Management, LLC affiliates, and the Michael & Susan Dell Foundation) purchased products or services from Dell Technologies totaling approximately $5.3 million in Fiscal 2026 on standard commercial terms. [S12]\n- Dell Technologies leases a private aircraft from a limited liability company owned by Chairman and CEO Michael S. Dell and his wife, and incurred approximately $2.4 million in payment obligations for Mr. Dell's company-related business travel during Fiscal 2026. [S10]\n- Bryan McGill, a Senior Director, Business Development \u2013 Sales and an immediate family member of an executive officer, received total compensation of approximately $612,700 for Fiscal 2026. [S13]\n- Loretta Ortman, a Consultant, Legal Counsel and an immediate family member of an executive officer, received total compensation of approximately $272,000 for Fiscal 2026. [S13]\n- Kevin Aufiero, a Product and Solutions Sales Specialist and an immediate family member of an executive officer, received total compensation of approximately $571,000 for Fiscal 2026. [S13]\n- In the 10-K financial statement notes (Note 19), VMware was a related party until its acquisition by Broadcom Inc. on November 22, 2023. For the fiscal year ended February 2, 2024 (through November 21, 2023), Dell Technologies had related party transactions with VMware comprising: sales and leases of products of $103 million, purchases of VMware products for resale of $1,010 million, and purchases of VMware services for resale of $2,810 million, while procurement of products/services for internal use, revenue from sales of services, and consideration from joint marketing/sales/branding arrangements were stated as immaterial. [S4, S7, S9, S25, S26]"
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board affirmatively determined that Messrs. Dorman, Grain, Green, and Mollenkopf, Mrs. Kullman, and Ms. Vojvodich Radakovich (six of the eight directors) are independent under NYSE rules and the standards in Dell Technologies' Corporate Governance Principles [S33].\n- In determining Mr. Grain's independence, the Board considered transactions where investment funds affiliated with Mr. Grain obtained a loan commitment for approximately $700 million in principal amount, plus fees and expenses, from multiple sources including entities in which Mr. Dell holds non-controlling interests (which will fund no more than approximately 61% of the total amount), noting that neither the company nor its subsidiaries are participants and that the transactions were on standard commercial terms [S22]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "* Dell Technologies leased a private aircraft from a limited liability company owned by Chairman and CEO Michael S. Dell and his wife, and paid lease payments on a per hour flight basis totaling approximately $0.4 million (out of $2.4 million total aircraft travel payment obligations, which also included approximately $2.0 million paid to an unaffiliated third-party flight services company) in Fiscal 2026 [S10].\n* Entities affiliated with DFO Management LLC (the investment firm exclusively managing the capital of Mr. Dell and his family, including MSD Capital, L.P. affiliates, DFO Management, LLC affiliates, the Michael & Susan Dell Foundation, and other entities affiliated with Mr. Dell) purchased products or services from Dell Technologies on standard commercial terms, totaling approximately $5.3 million in Fiscal 2026 [S12].\n* Bryan McGill, an immediate family member of one of Dell Technologies' executive officers employed by the company as a Senior Director, Business Development \u2013 Sales, received total compensation of approximately $612,700 in Fiscal 2026 [S13].\n* Loretta Ortman, an immediate family member of one of Dell Technologies' executive officers employed by the company as a Consultant, Legal Counsel, received total compensation of approximately $272,000 in Fiscal 2026 [S13].\n* Kevin Aufiero, an immediate family member of one of Dell Technologies' executive officers employed by the company as a Product and Solutions Sales Specialist, received total compensation of approximately $571,000 in Fiscal 2026 [S13].\n* Michael S. Dell reimbursed Dell Technologies approximately $2.4 million in Fiscal 2026 for costs related to personal security protection and security services provided to the Michael & Susan Dell Foundation [S11]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 25,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 38553,
+   "output_tokens": 6025
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 20,
+   "input_tokens": 88357,
+   "output_tokens": 2803
+  }
+ },
+ "seconds": 41.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:09:44Z"
+}

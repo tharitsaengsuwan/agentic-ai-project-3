@@ -1,0 +1,163 @@
+{
+ "ticker": "SO",
+ "company": {
+  "ticker": "SO",
+  "cik": "92122",
+  "name": "SOUTHERN CO",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000028/so-20260402.htm",
+   "filed": "2026-04-03",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm",
+   "filed": "2026-02-19",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 135000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$135,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "SO",
+   "transaction": "Cassady G. Eekhof employment",
+   "related_person": "Cassady G. Eekhof, daughter of executive officer Kimberly S. Greene",
+   "source": "S7",
+   "amount_note": "approximately $135,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000028/so-20260402.htm#:~:text=In%202025%2C%20Ms.%20Cassady%20G.%20Eekhof%2C%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Cassady G. Eekhof",
+   "revenue_is_floor": false,
+   "source_label": "SO DEF 14A 2026 \u00b6274"
+  },
+  {
+   "amount_usd": 220000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$220,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "SO",
+   "transaction": "Terrell D. Maske employment",
+   "related_person": "Terrell D. Maske, brother-in-law of executive officer J. Jeffrey Peoples",
+   "source": "S7",
+   "amount_note": "approximately $220,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000028/so-20260402.htm#:~:text=In%202025%2C%20Ms.%20Cassady%20G.%20Eekhof%2C%20the",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Terrell D. Maske",
+   "revenue_is_floor": false,
+   "source_label": "SO DEF 14A 2026 \u00b6274"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "cannot_determine",
+     "why": "ISS's line for professional services is only $10,000 a year, but the filing does not say how much was paid, so the test needs the actual fees, which only the company and the firm know."
+    }
+   ],
+   "ticker": "SO",
+   "transaction": "Banking services with Regions Bank",
+   "related_person": "John M. Turner Jr., Director of Southern Company and Chairman, President and CEO of Regions Bank",
+   "source": "S31",
+   "amount_note": "significantly less than 1% of the Company\u2019s and Regions\u2019 revenues in 2025",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000028/so-20260402.htm#:~:text=4%20In%20making%20its%20determination%2C%20the%20Board",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Regions Bank",
+   "revenue_is_floor": false,
+   "source_label": "SO DEF 14A 2026 \u00b6228"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, transaction details, and year. Read the entire related person transaction section.",
+   "text": "- In 2025, Ms. Cassady G. Eekhof, daughter of executive officer Kimberly S. Greene, was employed by Georgia Power as an engineer and received total compensation of approximately $135,000 [S7].\n- In 2025, Mr. Terrell D. Maske, brother-in-law of executive officer J. Jeffrey Peoples, was employed by Alabama Power as an environmental affairs supervisor and received total compensation of approximately $220,000 [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Review the director independence discussion in the latest proxy (DEF 14A). List all relationships considered by the board (such as payments to/from directors' other companies, charities, law firms, etc.) and any amounts or percentages mentioned.",
+   "text": "- The Board receives an annual report on all commercial, consulting, legal, accounting, charitable, or other business relationships and ordinary course transactions that Directors or their immediate family members have with the Company and its subsidiaries [S9].\n- The Board reviewed charitable contributions made by the Company and its subsidiaries to charitable organizations associated with Directors, determining they were consistent with other contributions and followed normal procedures [S11].\n- No transactions were identified in the annual report that exceeded the thresholds contained in the Director independence requirements or in which a Director had a direct or indirect material interest, and no such transactions were considered by the Board [S10].\n- The Board considered the banking relationship between the Southern Company system and Regions Bank, where Director Mr. Turner serves as Chairman, President and CEO; the relationships and banking services have existed for over 20 years and were conducted in the ordinary course of business during 2025 [S31].\n- Payments made and received between the Southern Company system and Regions Bank represented \"significantly less than 1% of the Company\u2019s and Regions\u2019 revenues in 2025\" [S31].\n- The Board considered that electricity and natural gas are provided in the ordinary course of business to some Directors and associated entities on the same terms and conditions as provided to other customers of the Southern Company system [S32].\n- The categorical independence standards specify that a Director is not independent if they or their spouse are an executive officer of a charitable organization receiving discretionary contributions from the Company exceeding the greater of $1,000,000 or 2% of the organization\u2019s consolidated gross revenues in any year [S13].\n- The categorical standards specify that a Director is not independent if they or an immediate family member are a current employee/executive officer of a company that made or received payments for property or services exceeding the greater of $1,000,000 or 2% of that company\u2019s consolidated gross revenues in any year [S23]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Review the latest 10-K for the related party note in the financial statements and Item 13 (Related Transactions). List all transactions, balances, and relationships described.",
+   "text": "- Not found: this researcher stopped early (ModelBehaviorError)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest 10-K for 'related party' transactions, balances, or agreements in the notes to the financial statements and in Item 13, and list them with details and amounts.",
+   "text": "- The independent auditor's report on Southern Company Gas' equity method investment in Southern Natural Gas Company, L.L.C. (SNG) notes that SNG entered into significant transactions with related parties [S71].\n- No material related party transactions or balances requiring separate disclosure under U.S. GAAP or Item 13 were identified in the Notes to the Consolidated Financial Statements or Item 13 of Southern Company's 2025 Form 10-K, other than standard commercial electricity and natural gas services provided to directors and affiliated entities in the ordinary course of business on the same terms as other customers as disclosed in the proxy statement incorporated by reference [S8], [S16]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 36,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 8,
+   "input_tokens": 26148,
+   "output_tokens": 2822
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 174921,
+   "output_tokens": 3062
+  }
+ },
+ "seconds": 57.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:48Z"
+}

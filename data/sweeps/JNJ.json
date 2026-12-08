@@ -1,0 +1,267 @@
+{
+ "ticker": "JNJ",
+ "company": {
+  "ticker": "JNJ",
+  "cik": "200406",
+  "name": "JOHNSON & JOHNSON",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm",
+   "filed": "2026-03-11",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm",
+   "filed": "2026-02-11",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 245969.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$245,969 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "JNJ",
+   "transaction": "Employment of CFO Joseph Wolk's sister",
+   "related_person": "Sister of Joseph Wolk (Executive Vice President, Chief Financial Officer)",
+   "source": "S77",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm#:~:text=Transactions%20with%20related%20persons%20in%202025%20A",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Johnson & Johnson Services, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "JNJ DEF 14A 2026 \u00b6245"
+  },
+  {
+   "amount_usd": 13930000.0,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$13,930,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "crossed",
+     "why": "$13,930,000 > $10,000 per year."
+    }
+   ],
+   "ticker": "JNJ",
+   "transaction": "Legal services provided by Nelson Mullins Riley & Scarborough LLP",
+   "related_person": "Brother-in-law of Kathryn Wengel (Executive Vice President, Chief Technical Operations & Risk Officer)",
+   "source": "S78",
+   "amount_note": "approximately $13.93 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm#:~:text=Ms.%20Kathryn%20Wengel%20is%20Executive%20Vice%20President%2C",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Nelson Mullins Riley & Scarborough LLP",
+   "revenue_is_floor": false,
+   "source_label": "JNJ DEF 14A 2026 \u00b6246"
+  },
+  {
+   "amount_usd": 1920000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,920,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,920,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Huntsman Cancer Institute (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "JNJ",
+   "transaction": "Payments to Huntsman Cancer Institute for clinical investigator payments",
+   "related_person": "M. C. Beckerle (Executive Officer / Director)",
+   "source": "S37",
+   "amount_note": "approximately $1.92 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm#:~:text=Note%3A%20Any%20transaction%20or%20relationship%20under%20%24120%2C000",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Huntsman Cancer Institute",
+   "revenue_is_floor": false,
+   "source_label": "JNJ DEF 14A 2026 \u00b6262"
+  },
+  {
+   "amount_usd": 8200000.0,
+   "relationship": "professional_services",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$8,200,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_professional_services",
+     "threshold_usd": 10000.0,
+     "status": "crossed",
+     "why": "$8,200,000 > $10,000 per year."
+    }
+   ],
+   "ticker": "JNJ",
+   "transaction": "Payments to JPMorganChase for financial services",
+   "related_person": "Daniel E. Pinto (Independent Director)",
+   "source": "S38",
+   "amount_note": "approximately $8.2 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm#:~:text=The%20Company%20made%20payments%20to%20JPMorganChase%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "JPMorganChase",
+   "revenue_is_floor": false,
+   "source_label": "JNJ DEF 14A 2026 \u00b6263"
+  },
+  {
+   "amount_usd": 696279.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$696,279 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$696,279 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "JNJ",
+   "transaction": "Payments to Advocate Health in connection with clinical trials",
+   "related_person": "E. A. Woods (Executive Officer / Director)",
+   "source": "S39",
+   "amount_note": "approximately $696,279",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm#:~:text=The%20Company%20made%20payments%20to%20Advocate%20Health",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Advocate Health",
+   "revenue_is_floor": false,
+   "source_label": "JNJ DEF 14A 2026 \u00b6264"
+  },
+  {
+   "amount_usd": 171400000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$171,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1883860000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,883,860,000 (recipient: JOHNSON & JOHNSON, revenue $94,193,000,000). $171,400,000 is 0.18% of the recipient's revenue."
+    }
+   ],
+   "ticker": "JNJ",
+   "transaction": "Payments from Advocate Health relating to product sales",
+   "related_person": "E. A. Woods (Executive Officer / Director)",
+   "source": "S39",
+   "amount_note": "approximately $171.4 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm#:~:text=The%20Company%20made%20payments%20to%20Advocate%20Health",
+   "recipient_revenue_source": "JOHNSON & JOHNSON (JNJ, FY ending 2025-12-28)",
+   "recipient_revenue_usd": 94193000000.0,
+   "recipient_label": "JOHNSON & JOHNSON",
+   "revenue_is_floor": false,
+   "source_label": "JNJ DEF 14A 2026 \u00b6264"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "List all related party transactions and related party discussion disclosed in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Item 13 of the latest 10-K incorporates information regarding certain relationships, related transactions, and director independence by reference to the material under the captions \"Item 1. Election of Directors - Related person transactions & Director independence\" in the definitive Proxy Statement [S7].\n- The 10-K reports that there are no family relationships between any of the executive officers, and no arrangement or understanding between any executive officer and any other person pursuant to which they were selected [S50].\n- No other related party transactions or related party note disclosures are contained within the financial statements or other sections of the 10-K, as Item 13 explicitly incorporates all required information from the Proxy Statement [S7]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence discussion in the latest proxy (DEF 14A): list all relationships the board considered, such as payments to or from directors' other companies, charities, law firms, and the amounts or percentages given.",
+   "text": "- The Board considered relationships between the Company and organizations where non-employee Directors are affiliated, noting that all transactions and relationships were entered into in the ordinary course of business and on competitive terms [S1, S2, S4].\n- For fiscal years 2023, 2024, and 2025, transactions with or discretionary charitable contributions to each relevant organization (excluding matching gifts) did not exceed the greater of $1 million or 1% of that organization's consolidated gross revenues, remaining within the Standards of Independence thresholds [S1].\n- For Huntsman Cancer Institute (affiliated with Director M. C. Beckerle as an Executive Officer), the Company made clinical investigator payments of approximately $1.92 million [S30, S37].\n- For JPMorganChase (affiliated with Director D. E. Pinto as an employee), the Company made payments of approximately $8.2 million for financial services, including routine banking services, supplier financing, short-term instruments, and M&A advisory services [S36, S38].\n- For Advocate Health (affiliated with Director E. A. Woods as an Executive Officer), the Company made payments of approximately $696,279 for clinical trials, and Advocate Health made payments of approximately $171.4 million to the Company for ordinary-course product sales [S37, S39].\n- Other considered institutions with aggregate magnitudes under $1 million and under 1% of consolidated gross revenues include the University of Utah, University of California - Berkeley, Harvard Business School, and Duke University [S31, S5, S32].\n- Any transaction or relationship under $120,000 was not included in the disclosure table [S37]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search for \"Related person transactions\" in the latest JNJ proxy and list any transactions disclosed under that heading, including family employment, transactions with 5% holders, or any other items. If there are none, state that explicitly.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find the exact text and citations for: 1) Sister of CFO Joseph Wolk employment, 2) Nelson Mullins Riley & Scarborough LLP legal services, 3) Huntsman Cancer Institute payments, 4) JPMorganChase fees, 5) Advocate Health payments (both ways).",
+   "text": "- A sister of Joseph Wolk (Executive Vice President, Chief Financial Officer) is a Talent Mobilization Leader at Johnson & Johnson Services, Inc. and earned $245,969 in total compensation in 2025, plus general welfare and benefit plan participation; Mr. Wolk does not have a material interest in her employment nor share a household with her [S77].\n- The Company engaged the law firm Nelson Mullins Riley & Scarborough LLP (where a brother-in-law of Executive Vice President, Chief Technical Operations & Risk Officer Kathryn Wengel is a partner who did not bill any services to Johnson & Johnson) and paid approximately $13.93 million for legal services in 2025 [S78].\n- The Company made payments to Huntsman Cancer Institute of approximately $1.92 million related to clinical investigator payments in fiscal year 2025, associated with executive officer M. C. Beckerle [S37].\n- The Company made payments to JPMorganChase of approximately $8.2 million for financial services in fiscal year 2025 (including fees for routine banking, supplier financing, short-term instruments, and M&A advisory services), associated with independent director Daniel E. Pinto [S38].\n- The Company made payments to Advocate Health of approximately $696,279 in connection with clinical trials, and Advocate Health made payments to the Company of approximately $171.4 million relating to ordinary course product sales in fiscal year 2025, associated with executive officer/director E. A. Woods [S39]."
+  }
+ ],
+ "verdict": "material",
+ "researchers": 5,
+ "tool_calls": 57,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 17736,
+   "output_tokens": 3929
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 48,
+   "input_tokens": 250592,
+   "output_tokens": 5438
+  }
+ },
+ "seconds": 68.4,
+ "error": null,
+ "swept_at": "2026-12-08T22:04:49Z"
+}

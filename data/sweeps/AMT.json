@@ -1,0 +1,102 @@
+{
+ "ticker": "AMT",
+ "company": {
+  "ticker": "AMT",
+  "cik": "1053507",
+  "name": "AMERICAN TOWER CORP /MA/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000088/amt-20260406.htm",
+   "filed": "2026-04-08",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000035/amt-20251231.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 212892000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $212,892,000 (recipient: AMERICAN TOWER CORP /MA/, revenue $10,644,600,000). $1,500,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "AMT",
+   "transaction": "Ligado Networks tower space lease payments",
+   "related_person": "Doug Smith, brother of Rodney M. Smith (Executive Vice President, Chief Financial Officer and Treasurer)",
+   "source": "S12",
+   "amount_note": "approximately $ 1.5 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000088/amt-20260406.htm#:~:text=In%202025%2C%20the%20Company%20received%20approximately%20%24",
+   "recipient_revenue_source": "AMERICAN TOWER CORP /MA/ (AMT, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 10644600000.0,
+   "recipient_label": "AMERICAN TOWER CORP /MA/",
+   "revenue_is_floor": false,
+   "source_label": "AMT DEF 14A 2026 \u00b6277"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the names, relationships, transaction details, amounts, and years. Please provide citations for each transaction.",
+   "text": "- In fiscal year 2025, American Tower Corporation received approximately $1.5 million from Ligado Networks, LLC for customary recurring lease payments for tower space leased on multiple communications sites [S12].\n- Doug Smith, the President and Chief Executive Officer of Ligado Networks, LLC, is the brother of Rodney M. Smith, American Tower Corporation's Executive Vice President, Chief Financial Officer and Treasurer [S12]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify all related party transactions and disclosures in the latest 10-K, specifically in the related party note in the financial statements and Item 13 (Certain Relationships and Related Transactions, and Director Independence). Provide citations.",
+   "text": "- In Note 20 (Related Party Transactions) of the latest 10-K for the years ended December 31, 2025, 2024, and 2023, the Company reported that it had no significant related party transactions [S15].\n- In Item 13 of the 10-K, the Company incorporated by reference the information required by Item 404 of Regulation S-K from its Definitive Proxy Statement [S16].\n- In 2025, the Company received approximately $1.5 million from Ligado Networks, LLC (Ligado) in customary recurring lease payments for tower space leased on multiple communications sites [S12].\n- Doug Smith, President and CEO of Ligado, is the brother of Rodney M. Smith, the Company's Executive Vice President, Chief Financial Officer, and Treasurer [S12].\n- The Ligado transaction was reviewed and ratified by the Nominating Committee pursuant to the Company's Corporate Governance Guidelines [S12].\n- Under the Company's Corporate Governance Guidelines, the Nominating Committee reviews and approves or ratifies all related party transactions involving in excess of $120,000 between the Company and any related party (executive officers, Directors, 5% stockholders, and immediate family members) [S9]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify all transactions, relationships, or payments considered by the Board of Directors in determining director independence, as discussed in the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, law firms, and the specific amounts or percentages mentioned. Provide citations.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Review the director independence section of the latest proxy statement (DEF 14A) and list all relationships considered by the board, including any payments to companies where directors serve as executives or directors, charities, or other entities, along with any amounts or percentages given.",
+   "text": "- The Board established guidelines stating a Director has no material relationship solely from being an executive officer or employee of a company making/receiving payments for property/services, unless payments in any of the preceding three fiscal years exceeded the greater of $1 million or 2% of the other company's consolidated gross revenues. [S3]\n- The Board established guidelines stating a Director is not considered to have a material relationship solely from being an executive officer of a company indebted to/from the Company, unless indebtedness exceeds 5% of either company's total consolidated assets. [S4]\n- The Board established guidelines regarding directors of companies that do business with the Company, provided the director owns less than 5% of the other company's stock and recuses themselves from Board deliberations. [S5]\n- The Board established guidelines regarding executive officers of charitable organizations, unless charitable contributions in any of the preceding three fiscal years exceeded the greater of $1 million or 2% of the organization's consolidated gross revenues. [S5]\n- The Board considered Neville R. Ray's former service as an executive officer and employee of T-Mobile US, Inc. (until April and October 2023, respectively), noting T-Mobile was a top customer by total revenue in 2025, but Mr. Ray is no longer an employee as of his March 2024 election, owns less than 5% of its stock, and recuses himself from deliberations. [S24]\n- The Board considered Thomas E. Reilly, Jr.'s former service as Vice Chairman of Prologis, Inc. (until December 2023), noting he owns less than 5% of its stock, recuses himself, and payments with Prologis were less than the greater of $1 million or 2% of total revenue in 2025. [S24]\n- The Board considered Kelly C. Chambliss's former service as Senior Vice President of IBM Consulting in the Americas (until October 2025), noting she owns less than 5% of its stock, recuses herself, and payments with IBM were less than the greater of $1 million or 2% of total revenue in 2025. [S24]\n- The Board considered Grace D. Lieblein's current service as a director of Honeywell International Inc. and Cox Enterprises, Inc., noting she owns less than 5% of their stock, recuses herself, and payments were less than the greater of $1 million or 2% of total revenue in 2025. [S24]\n- The Board determined Messrs. Frank, Kalathur, Macnab, Tanner, Hormats, and Mses. Clarke and Reeve had no relationship with the Company other than being a Director and/or stockholder. [S21]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find the amount of revenue or payments from T-Mobile US, Inc. in 2025, and determine if there are any other specific transactions or amounts disclosed for Neville R. Ray, Kelly C. Chambliss, Grace D. Lieblein, or Thomas E. Reilly, Jr. in the latest proxy statement.",
+   "text": "- T-Mobile was one of American Tower's top customers by total revenue in 2025, accounting for 18% of total revenue [S24, S75].\n- Neville R. Ray served as an executive officer and employee of T-Mobile US, Inc. until April 2023 and October 2023, respectively, and is currently a Director of American Tower [S24, S64].\n- The Board determined that payments made to or received from T-Mobile (where Mr. Ray was formerly an executive) were less than the greater of $1 million or 2% of both companies' estimated total revenue in the 2025 fiscal year [S24].\n- Kelly C. Chambliss served as Senior Vice President of IBM Consulting in the Americas until October 2025, and payments made to or received from IBM were less than the greater of $1 million or 2% of both companies' estimated total revenue in the 2025 fiscal year [S24].\n- Grace D. Lieblein is currently a director of Honeywell International Inc. and Cox Enterprises, Inc., and payments made to or received from each were less than the greater of $1 million or 2% of both companies' estimated total revenue in the 2025 fiscal year [S24].\n- Thomas E. Reilly, Jr. served as the Vice Chairman of Prologis, Inc. until his retirement in December 2023, and payments made to or received from Prologis were less than the greater of $1 million or 2% of both companies' estimated total revenue in the 2025 fiscal year [S24].\n- Not found: The proxy statement does not disclose a specific dollar amount of revenue or payments received specifically from T-Mobile US, Inc. in 2025, other than stating that T-Mobile accounted for 18% of total revenue [S24, S75]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 38,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 12294,
+   "output_tokens": 3504
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 35,
+   "input_tokens": 159039,
+   "output_tokens": 3449
+  }
+ },
+ "seconds": 42.6,
+ "error": "1 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:25:43Z"
+}

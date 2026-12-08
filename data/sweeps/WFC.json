@@ -1,0 +1,162 @@
+{
+ "ticker": "WFC",
+ "company": {
+  "ticker": "WFC",
+  "cik": "72971",
+  "name": "WELLS FARGO & COMPANY/MN",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm",
+   "filed": "2026-03-18",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/wfc-20251231_d2.htm",
+   "filed": "2026-02-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 450000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$450,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WFC",
+   "transaction": "Angela Marie Johnson employment",
+   "related_person": "daughter-in-law of director Wayne M. Hewett",
+   "source": "S39",
+   "amount_note": "approximately $450,000, including a salary of approximately $240,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm#:~:text=In%20December%202025%2C%20a%20Company%20employee%2C%20Angela",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Angela Marie Johnson",
+   "revenue_is_floor": false,
+   "source_label": "WFC DEF 14A 2026 \u00b6280"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "WFC",
+   "transaction": "Steven D. Black relative employment",
+   "related_person": "a relative of director Steven D. Black",
+   "source": "S26",
+   "amount_note": "not specified",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm#:~:text=Since%202015%2C%20the%20Company%20has%20employed%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "a relative of Steven D. Black",
+   "revenue_is_floor": false,
+   "source_label": "WFC DEF 14A 2026 \u00b6131"
+  },
+  {
+   "amount_usd": 368000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$368,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "WFC",
+   "transaction": "Theodore F. Craver pension balance",
+   "related_person": "Theodore F. Craver, Jr., director",
+   "source": "S25",
+   "amount_note": "approximately $368,000 as of February 1, 2026",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm#:~:text=Theodore%20F.%20Craver%2C%20Jr.%20has%20an%20outstanding",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Theodore F. Craver, Jr.",
+   "revenue_is_floor": false,
+   "source_label": "WFC DEF 14A 2026 \u00b6130"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Analyze the latest proxy (DEF 14A) director independence discussion: list the relationships the board considered (payments to or from directors' other companies, charities, law firms, etc.) and any amounts or percentages given.",
+   "text": "* The Board considered banking and financial services, commercial, charitable, familial, and other relationships between each director/nominee (or their immediate family members/affiliated entities) and Wells Fargo to determine independence under the Director Independence Standards [S11].\n* The Board determined that all current directors and director nominees except Charles W. Scharf (a Wells Fargo employee) are independent: Steven D. Black, Mark A. Chancy, Celeste A. Clark, Theodore F. Craver, Jr., Richard K. Davis, Fabian T. Garcia, Wayne M. Hewett, CeCelia G. Morken, Maria R. Morris, Felicia F. Norwood, Ronald L. Sargent, and Suzanne M. Vautrinot [S11].\n* Wells Fargo's banking and other subsidiaries had ordinary course banking and financial services relationships in 2025 with certain directors, immediate family members, and/or affiliated entities, on substantially the same terms as comparable transactions with non-affiliated persons and complying with banking laws [S7].\n* Theodore F. Craver, Jr. has an outstanding pension balance with an aggregate actuarial present value of approximately $368,000 as of February 1, 2026, earned from prior employment with First Interstate Bancorp before its acquisition by a legacy predecessor to Wells Fargo in April 1996 [S25].\n* Since 2015, Wells Fargo has employed a relative of Steven D. Black who is not an immediate family member under SEC rules in a non-strategic, non-executive role that pre-dates Mr. Black's tenure, and Mr. Black has no oversight over the relative's performance or compensation [S26]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "- Angela Marie Johnson, daughter-in-law of director Wayne M. Hewett, was employed by NVP Associates, LLC (the employing entity of Norwest Venture Partners, a venture capital firm in which the company is the primary fund investor and sole institutional limited partner) and received compensation in 2025 of approximately $450,000, including a salary of approximately $240,000, plus standard employee benefits [S39].\n- Certain executive officers, directors (including members of the Human Resources Committee), 5% beneficial owners (BlackRock, Inc., FMR LLC, and The Vanguard Group, Inc.), and their immediate family members and/or affiliated entities had ordinary-course loans, extensions of credit, and banking/financial services transactions (including deposit, treasury management, brokerage, investment advisory, capital markets, sales and trading, and investment banking) with banking and other subsidiaries in 2025 on substantially the same terms as comparable transactions with non-related persons [S8].\n- The company purchased investment management technology products and advisory services from BlackRock and its affiliates, and the company and its customers invested in mutual funds, exchange-traded funds, and other products affiliated with BlackRock, FMR, and Vanguard in the ordinary course of business on arm\u2019s-length, customary terms [S8].\n- A relative of Steven D. Black (not an immediate family member under SEC rules) has been employed by the company in a non-strategic role since 2015, pre-dating Mr. Black's tenure, with no oversight or reporting relationship to Mr. Black [S26]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Analyze the latest 10-K: find the related party transactions note in the financial statements and Item 13. List all transactions, amounts, and relationships disclosed.",
+   "text": "- The latest Form 10-K states in Item 13 that information regarding certain relationships and related transactions is incorporated by reference from the 2026 Proxy Statement [S13].\n- Ordinary course banking, financial services transactions, loans, and other extensions of credit were entered into during fiscal year 2025 between Wells Fargo\u2019s banking and other subsidiaries and certain executive officers, directors (including HRC members), 5% shareholders (BlackRock, Inc., FMR LLC, and The Vanguard Group, Inc.), and their respective immediate family members and/or affiliated entities, on substantially normal terms [S8].\n- Theodore F. Craver, Jr. has an outstanding pension balance with an aggregate actuarial present value of approximately $368,000 as of February 1, 2026, earned from his prior employment with First Interstate Bancorp prior to its 1996 acquisition by a Wells Fargo predecessor [S25].\n- Since 2015, the Company has employed a relative of Steven D. Black in a non-strategic role; the employment predates Mr. Black's tenure, and Mr. Black has no role in overseeing the relative's performance or compensation [S26]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find any dollar amounts disclosed in the latest proxy for transactions with BlackRock, FMR (Fidelity), or Vanguard.",
+   "text": "- Not found: No specific dollar amounts or transaction values are disclosed in the latest proxy for transactions with BlackRock, Inc., FMR LLC, or The Vanguard Group, Inc.; the proxy only notes generally that they and/or their affiliated entities had loans, extensions of credit, and/or other banking or financial services transactions with Wells Fargo subsidiaries in the ordinary course of business on substantially the same terms as those available to unrelated persons [S8]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy for any other employments of relatives of directors or executive officers, or any other related person transactions with details.",
+   "text": "- In December 2025, Angela Marie Johnson (daughter-in-law of director Wayne M. Hewett) became a Company employee; in 2025 she received compensation of approximately $450,000 (including a salary of approximately $240,000) plus employee benefits generally available to all employees, in a non-strategic role not directly reporting to an executive officer [S39].\n- Since 2015, the Company has employed a relative of Steven D. Black (Lead Independent Director) in a non-strategic role in a position that pre-dates Mr. Black's tenure; the employee is not an immediate family member for SEC purposes, is not an executive officer, does not directly report to an executive officer, and Mr. Black has no role in overseeing their performance or compensation [S26].\n- During 2025, certain executive officers, directors (including HRC members), 5% beneficial owners (BlackRock, Inc., FMR LLC, and The Vanguard Group, Inc.), and their immediate family members and/or affiliated entities engaged in ordinary course lending, banking, and financial services transactions (including loans, deposits, brokerage, investment advisory, capital markets, and investment banking) with Company subsidiaries on substantially the same terms as comparable transactions with non-related persons [S8]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 5,
+ "tool_calls": 42,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 25460,
+   "output_tokens": 3977
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 39,
+   "input_tokens": 217084,
+   "output_tokens": 4278
+  }
+ },
+ "seconds": 53.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:08:09Z"
+}

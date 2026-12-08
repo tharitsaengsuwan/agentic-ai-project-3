@@ -1,0 +1,58 @@
+{
+ "ticker": "ADBE",
+ "company": {
+  "ticker": "ADBE",
+  "cik": "796343",
+  "name": "ADOBE INC.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm",
+   "filed": "2026-02-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm",
+   "filed": "2026-01-15",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "List all relationships and transactions considered by the board in determining director independence in the latest proxy (DEF 14A), including payments to or from directors' other companies, charities, or law firms, and the amounts or percentages given.",
+   "text": "* The Board considers arms-length transactions made in the ordinary course between Adobe and certain related entities (such as the purchase of software products and services by companies where a director serves as an executive officer) when determining director independence [S8].\n* The proxy states that since the beginning of fiscal year 2025, there have not been any transactions, nor are there any currently proposed transactions, involving Adobe where the amount exceeded $120,000 and in which any related person had a direct or indirect material interest [S7].\n* The filing does not disclose any specific individual amounts, percentages, or named counterparties for relationships considered by the board in determining director independence [S8, S9]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Adobe Inc.'s latest proxy statement (DEF 14A) filed on February 27, 2026, discloses that since the beginning of fiscal year 2025, there have not been any transactions, nor are there any currently proposed transactions, in which Adobe was or is to be a participant, where the amount involved exceeded $120,000 and in which any related person had or will have a direct or indirect material interest [S7].\n- The filing notes that in the ordinary course of business, Adobe engages in arms-length transactions from time to time with entities with which members of the Board or executive officers (or members of their immediate family) have professional relationships and with entities that are greater than 5% beneficial owners of Adobe's common stock [S7]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related party transaction disclosed in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Adobe Inc.\u2019s Form 10-K for the fiscal year ended November 28, 2025, states in Item 13 (Certain Relationships and Related Transactions, and Director Independence) that the required information is incorporated by reference from its forthcoming Proxy Statement [S1].\n- Adobe Inc.\u2019s 2026 Proxy Statement (incorporating Item 13 by reference) states under \"Transactions with Related Persons\" that since the beginning of fiscal year 2025, there have not been any transactions, nor are there any currently proposed transactions, in which Adobe was or is to be a participant, where the amount involved exceeded $120,000 and in which any related person had or will have a direct or indirect material interest [S7].\n- The filing notes that in the ordinary course of business, Adobe engages in arms-length transactions with entities where members of the Board or executive officers (or their immediate family members) have professional relationships or that are greater than 5% beneficial owners [S7]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 24,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 5031,
+   "output_tokens": 681
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 105484,
+   "output_tokens": 1941
+  }
+ },
+ "seconds": 11.5,
+ "error": null,
+ "swept_at": "2026-12-08T22:21:42Z"
+}

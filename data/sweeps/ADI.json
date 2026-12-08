@@ -1,0 +1,58 @@
+{
+ "ticker": "ADI",
+ "company": {
+  "ticker": "ADI",
+  "cik": "6281",
+  "name": "ANALOG DEVICES INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000010/adi-20260122.htm",
+   "filed": "2026-01-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm",
+   "filed": "2026-11-24",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationship, transaction details, amount, and year.",
+   "text": "- The latest proxy statement (DEF 14A) filed on January 23, 2026, discloses that there were no related person transactions requiring disclosure under Item 404 of Regulation S-K since the beginning of fiscal year 2025 through the date of the proxy statement [S44]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Extract the director independence discussion from the latest proxy statement (DEF 14A), including any relationships considered by the board (such as payments to or from directors' other companies, charities, law firms) and the amounts or percentages mentioned.",
+   "text": "- Under Nasdaq Rules, a majority of ADI's Board of Directors must be independent, and 8 of 10 director nominees (80%) are independent [S2].\n- The Board determined that all directors who served during fiscal year 2025, other than Messrs. Roche (CEO and Chair) and Stata (co-founder and former Chair), were independent under Rule 5605(a)(2) of the Nasdaq Rules [S16].\n- In making independence determinations, the Board considered Ms. Golz's former affiliation with Ernst & Young LLP, noting Ernst & Young is a service provider but there is no ongoing involvement between Ms. Golz and the firm [S16].\n- The Board considered Mr. Andonian's former and current affiliation with McKinsey & Company, noting it is a service provider to ADI but there is no ongoing involvement with ADI, other than Mr. Andonian's ongoing advisory role with McKinsey which is unrelated to ADI [S16].\n- The Board considered Mr. Jennings' former affiliation with Deloitte, noting it is a service provider to ADI but there is no ongoing involvement between Mr. Jennings and the firm [S16].\n- In connection with the appointment of Dr. Matsuoka, the Board determined that Panasonic Holdings and ADI have certain commercial dealings in the ordinary course of business, but those relationships would not interfere with Dr. Matsuoka's independence [S16].\n- The proxy statement reports that there were no related person transactions requiring disclosure under Item 404 of Regulation S-K since the beginning of fiscal year 2025 through the date of the proxy statement [S44]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Extract the related party transactions note from the financial statements and Item 13 of the latest 10-K, including details of transactions, parties, and amounts.",
+   "text": "- Analog Devices, Inc. stated in its definitive proxy statement (incorporated by reference in Item 13 of the 10-K) that there were no related person transactions requiring disclosure under Item 404 of Regulation S-K since the beginning of fiscal year 2025 through the date of the proxy statement. [S44]\n- Not found: No specific related party transactions or related party notes were reported in the financial statements of the latest 10-K or Item 13, as the 10-K incorporated Item 13 information by reference to the upcoming proxy statement. [S4]"
+  }
+ ],
+ "verdict": "none",
+ "researchers": 3,
+ "tool_calls": 24,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4776,
+   "output_tokens": 666
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 23,
+   "input_tokens": 119401,
+   "output_tokens": 2142
+  }
+ },
+ "seconds": 14.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:31Z"
+}

@@ -1,0 +1,300 @@
+{
+ "ticker": "CRM",
+ "company": {
+  "ticker": "CRM",
+  "cik": "1108524",
+  "name": "Salesforce, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm",
+   "filed": "2026-04-16",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm",
+   "filed": "2026-03-02",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 5000000.0,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$5,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$5,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Salesforce Foundation (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "Charitable cash contributions to Salesforce Foundation",
+   "related_person": "Marc Benioff (Chair of Salesforce and chair of the Foundation)",
+   "source": "S12",
+   "amount_note": "up to $5 million in each fiscal quarter",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=In%20January%201999%2C%20the%20Salesforce%20Foundation%2C%20also",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Salesforce Foundation",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6515"
+  },
+  {
+   "amount_usd": 450000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$450,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 830500000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $830,500,000 (recipient: Salesforce, Inc., revenue $41,525,000,000). $450,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "TIME Magazine cloud service purchases",
+   "related_person": "Marc Benioff, Chair and CEO",
+   "source": "S8",
+   "amount_note": "approximately $450,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=Marc%20Benioff%2C%20our%20Chair%20and%20CEO%2C%20owns",
+   "recipient_revenue_source": "Salesforce, Inc. (CRM, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 41525000000.0,
+   "recipient_label": "Salesforce, Inc.",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6511"
+  },
+  {
+   "amount_usd": 1112096.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,112,096 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,112,096 is above the $1,000,000 floor, so the test turns on the annual revenue of Marc Benioff (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "Aircraft time sharing agreements reimbursement",
+   "related_person": "Marc Benioff, Chair and CEO",
+   "source": "S9",
+   "amount_note": "approximately $1,112,096",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=Mr.%20Benioff%20entered%20into%20Time%20Sharing%20Agreements",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Marc Benioff",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6512"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter; no dollar test applies."
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "Jackson Klingelhofer employment compensation",
+   "related_person": "Jackson Klingelhofer, son of director Laura Alber",
+   "source": "S10",
+   "amount_note": "less than $150,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=Craig%20Conway%E2%80%99s%20son%2C%20Scott%20Conway%2C%20was%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jackson Klingelhofer",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6513"
+  },
+  {
+   "amount_usd": 517000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$517,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "Employment compensation of Kellie Munoz",
+   "related_person": "Kellie Munoz, daughter of director Oscar Munoz",
+   "source": "S10",
+   "amount_note": "approximately $387,000 base salary and cash incentive compensation, plus an equity award of restricted stock units with an intended target value of $130,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=Craig%20Conway%E2%80%99s%20son%2C%20Scott%20Conway%2C%20was%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Kellie Munoz",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6513"
+  },
+  {
+   "amount_usd": 150000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$150,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "Employment compensation of Jackson Klingelhofer",
+   "related_person": "Jackson Klingelhofer, son of director Laura Alber",
+   "source": "S10",
+   "amount_note": "less than $150,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=Craig%20Conway%E2%80%99s%20son%2C%20Scott%20Conway%2C%20was%20a",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jackson Klingelhofer",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6513"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "charitable_grant",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "CRM",
+   "transaction": "Charitable cash contributions and resource provisions to the Salesforce Foundation",
+   "related_person": "Marc Benioff, Chair and CEO (also chair of the Foundation)",
+   "source": "S12",
+   "amount_note": "has not been and is not expected to be material",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm#:~:text=In%20January%201999%2C%20the%20Salesforce%20Foundation%2C%20also",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Salesforce Foundation",
+   "revenue_is_floor": false,
+   "source_label": "CRM DEF 14A 2026 \u00b6515"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve the director independence discussion from the latest proxy (DEF 14A): relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board considered director independence under NYSE standards and determined that all nominees are independent except Marc Benioff, Parker Harris, and Robin Washington, and noted that Maynard Webb (not standing for reelection) is also independent [S13].\n- In determining independence, the Board considered transactions and relationships between Salesforce and its directors, family members, or their other companies, including ordinary course business payments and commercial, investment, banking, consulting, advisory, legal, accounting, charitable, and familial relationships [S13].\n- Entities affiliated with TIME Magazine (owned by Chair and CEO Marc Benioff) paid approximately $450,000 to Salesforce for cloud service offerings in fiscal 2026 on terms consistent with those for unaffiliated third parties [S8].\n- Under Time Sharing Agreements for the business use of his personal aircraft, Salesforce reimbursed Chair and CEO Marc Benioff approximately $1,112,096 in fiscal 2026 [S9].\n- Scott Conway, son of director Craig Conway, was a non-executive employee of Salesforce in fiscal 2026, receiving total compensation of less than $150,000 plus standard employee benefits [S10].\n- Kellie Munoz, daughter of director Oscar Munoz, is a non-executive Senior Director at Salesforce who received base salary and cash incentive compensation of approximately $387,000, an equity award of restricted stock units with an intended target value of $130,000, and standard employee benefits in fiscal 2026 [S10].\n- Jackson Klingelhofer, son of director Laura Alber, is a non-executive Senior Analyst at Salesforce who received total compensation of less than $150,000 plus standard employee benefits in fiscal 2026 [S10].\n- Salesforce agreed to use best efforts to make charitable cash contributions of up to $5 million per fiscal quarter to the Salesforce Foundation (whose chair is also Salesforce Chair Marc Benioff), alongside providing certain employee services and resources at no charge [S12]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transactions note from the financial statements and Item 13 of the latest 10-K.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Marc Benioff (Chair and CEO) owns entities publishing TIME Magazine; entities affiliated with TIME Magazine paid approximately $450,000 for cloud service offerings from Salesforce in fiscal 2026 [S8].\n- Marc Benioff (Chair and CEO) entered into Time Sharing Agreements with Salesforce; the total value of reimbursements by the Company to Mr. Benioff for business use of his personal aircraft was approximately $1,112,096 in fiscal 2026 [S9].\n- Scott Conway (son of director Craig Conway) was employed by Salesforce as a non-executive employee and received total compensation of less than $150,000 plus standard employee benefits in fiscal 2026 [S10].\n- Kellie Munoz (daughter of director Oscar Munoz) is a non-executive Senior Director at Salesforce; she received base salary and cash incentive compensation of approximately $387,000, an equity award of restricted stock units with an intended target value of $130,000, and standard employee benefits in fiscal 2026 [S10].\n- Jackson Klingelhofer (son of director Laura Alber) is a non-executive Senior Analyst at Salesforce; he received total compensation of less than $150,000 plus standard employee benefits in fiscal 2026 [S10].\n- Salesforce maintains ongoing philanthropic arrangements including charitable cash contributions and resource provisions to the Salesforce Foundation, where Marc Benioff serves as chair, though the Company states these have not been and are not expected to be material [S12]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the related party transactions note in the financial statements of the latest 10-K or confirm if there is none, and check Item 13.",
+   "text": "- Salesforce, Inc.'s latest 10-K (for the fiscal year ended January 31, 2026) incorporates the information required by Item 13 (\"Certain Relationships and Related Transactions and Director Independence\") by reference to its upcoming Proxy Statement [S1].\n- In Item 13 of the Form 10-K, there are no specific related-party transactions reported directly within the financial statements or notes; instead, Item 13 directs readers to information contained in the Proxy Statement under \"Directors and Corporate Governance\" and \"Employment Contracts and Certain Transactions\" [S1]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Provide the exact text from the latest proxy statement regarding the Salesforce Foundation and any transactions or contributions to it.",
+   "text": "* In January 1999, the Salesforce Foundation (the Foundation) was chartered to leverage the Company's people, technology, and resources to help improve communities around the world, using an integrated philanthropic approach known as the 1-1-1 model [S12].\n* In connection with its 2019 business combination with Salesforce.org, the Company agreed to use its best efforts to make charitable cash contributions of up to $5 million to the Foundation in each fiscal quarter beginning in the third quarter of fiscal 2020 for ten years [S12].\n* The Company's Chair is also the chair of the Foundation [S12].\n* Since the Foundation's inception, the Company has provided certain resources to the Foundation at no charge, including services provided by Company employees and other resources [S12].\n* The value of these resources and charitable cash contributions to the Foundation has not been and is not expected to be material [S12].\n* Although Salesforce does not consider this to be a related party transaction within the meaning of applicable SEC rules, the information is provided in the interest of transparency [S12]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 39,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 22798,
+   "output_tokens": 5010
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 36,
+   "input_tokens": 183994,
+   "output_tokens": 4125
+  }
+ },
+ "seconds": 59.7,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:29Z"
+}

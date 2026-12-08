@@ -1,0 +1,68 @@
+{
+ "ticker": "BNY",
+ "company": {
+  "ticker": "BNY",
+  "cik": "1390777",
+  "name": "Bank of New York Mellon Corp",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312526092500/d52987ddef14a.htm",
+   "filed": "2026-03-05",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/bk-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify and list all related person transactions disclosed in the latest proxy statement (DEF 14A), including the name of the related person, relationship, transaction details, amount, and year. Please read the entire related party transactions section.",
+   "text": "* Not found: The proxy statement states that in fiscal year 2025, there were no related party transactions that required CGNSR Committee approval or disclosure in the proxy statement [S11]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify and list the board's director independence discussion in the latest proxy statement (DEF 14A), including any relationships considered (payments to/from directors' companies, charities, law firms) and any amounts or percentages mentioned.",
+   "text": "- The Board established independence standards outlined in its Corporate Governance Guidelines, requiring that a director has no direct or indirect material relationship with BNY, conforming to or exceeding NYSE and SEC requirements [S10].\n- The Board considers whether transactions or arrangements exceed the greater of $1 million or 2% of such other entity\u2019s consolidated gross revenues for its last reported fiscal year [S7].\n- Purchases of goods or services: BNY and its subsidiaries did not purchase any goods or services during the last three years from an entity for which a director served as an executive or was otherwise employed in 2025 [S22].\n- Sales of goods or services: BNY provided financial services (including asset servicing, corporate trust, depositary receipts, payments and trade, or credit services) in the ordinary course and at prevailing rates to entities where Ms. Cook, Mr. Echevarria, Ms. Gilliland, Mr. Goldstein, or Mr. Gowrappan served as an executive or was employed in 2025; fees paid to BNY fell substantially below the 2% threshold of the purchaser's annual revenue and BNY's annual revenue for each of the last three years [S25].\n- Customer relationships: Neither BNY nor its subsidiaries provided ordinary course services, such as asset management or banking services, to any independent director in 2025 [S26].\n- Charitable contributions: BNY, its subsidiaries, or sponsored foundations made charitable contributions in 2025 to organizations where Ms. Gilliland, Mr. Izzo, or Mr. Lowrey served as a director, executive officer, or trustee (or where a family member served as an executive officer), which contributions did not exceed NYSE, SEC, or Corporate Governance Guideline thresholds [S26].\n- Beneficial ownership or voting power: In the ordinary course of its investment management business, BNY beneficially owned or had power to vote less than 1% of the outstanding shares of entities where Ms. Gilliland and Mr. Gowrappan served as an executive or were employed in 2025 [S27].\n- The Board determined that none of these relationships, transactions, or arrangements constituted a material relationship or affected the independence of the directors [S9]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify and list all related party transactions and disclosures in the latest 10-K, including the related party note in the financial statements and Item 13.",
+   "text": "- Item 13 of the 10-K incorporates by reference the information required by Item 13 from the Proxy Statement's sections on the Business Relationships and Related Party Transactions Policy, Director Independence, and Board Committees [S1].\n- The company discloses that in 2025, there were no related party transactions that required specific CGNSR Committee approval or proxy statement disclosure [S11].\n- The company's related party transactions policy applies to transactions where the amount involved exceeds $120,000 and a related person (directors, nominees, executive officers, immediate family members, and greater than 5% beneficial owners) has a direct or indirect material interest [S11].\n- Greater than 5% beneficial owners include The Vanguard Group and BlackRock, Inc., with whom BNY and its affiliates engage in ordinary course brokerage, asset management, and other financial services transactions or arrangements on an arm\u2019s-length basis and under substantially similar terms offered to other customers [S11, S38].\n- The Board adopted a resolution pre-approving certain categories of transactions for 2025 and 2026, including the ordinary course provision of products and services to directors, immediate family members, director-related companies, executive officers, and 5% beneficial owners on terms generally offered to non-related persons [S12].\n- Ordinary course banking and other transactions (including asset management, banking, broker, and credit services) and loans to related persons are conducted on substantially the same terms (including interest rates and collateral) as those prevailing at the time for comparable transactions with non-related persons, with no more than normal risk of collectability [S15]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Are there any transactions with 5% beneficial owners (such as BlackRock, Vanguard, or others) disclosed in the latest proxy statement or 10-K with specific dollar amounts? Or are there any other related party transactions disclosed with dollar amounts?",
+   "text": "- In 2025, there were no related party transactions that required CGNSR Committee approval or disclosure in the proxy statement [S11].\n- The filing states that while no related party transactions in 2025 required specific CGNSR Committee approval or proxy statement disclosure, the Board adopted resolutions pre-approving certain categories of ordinary course transactions (such as the provision of banking, asset management, broker, and credit services) with related persons, including greater than 5% beneficial owners such as BlackRock, Inc. and The Vanguard Group [S12], [S15].\n- Not found: No specific dollar amounts for individual transactions with 5% beneficial owners or other related parties were disclosed in the latest proxy statement or 10-K because no such transactions required disclosure."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement and 10-K for any loans or extensions of credit to related parties (including directors, executive officers, or 5% owners) and check if any specific dollar amounts are disclosed.",
+   "text": "- The proxy statement notes that the company periodically has banking and other transactions, including credit services and loans to related persons, in the ordinary course of business [S15].\n- Any loans or personal loans to related persons are made in the ordinary course of business on substantially the same terms (including interest rates and collateral) as those prevailing at the time for comparable transactions with unrelated entities, and do not involve more than the normal risk of collectability [S15], or are subject to and in compliance with Regulation O of the Board of Governors of the Federal Reserve System [S19].\n- The filing states that no related party transactions in 2025 required specific CGNSR Committee approval or proxy statement disclosure, though the Board pre-approved certain categories of transactions for 2025 and 2026 [S12].\n- Not found: Specific individual dollar amounts or outstanding loan balances for specific related parties (directors, executive officers, or 5% owners) were not disclosed in the proxy statement or 10-K."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 31,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 12923,
+   "output_tokens": 1658
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 155658,
+   "output_tokens": 3543
+  }
+ },
+ "seconds": 32.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:20:32Z"
+}

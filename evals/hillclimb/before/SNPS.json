@@ -1,0 +1,113 @@
+{
+ "ticker": "SNPS",
+ "company": {
+  "ticker": "SNPS",
+  "cik": "883241",
+  "name": "SYNOPSYS INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm",
+   "filed": "2026-02-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+   "filed": "2025-12-22",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 4981793.0,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$4,981,793 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "SNPS",
+   "transaction": "Gopal separation cash severance",
+   "related_person": "Dr. Ajei Gopal, director and former CEO of Ansys",
+   "source": "S25",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Ajei Gopal",
+   "revenue_is_floor": false,
+   "source_label": "SNPS DEF 14A 2026 \u00b6211"
+  },
+  {
+   "amount_usd": 74280000.0,
+   "relationship": "other",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$74,280,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    }
+   ],
+   "ticker": "SNPS",
+   "transaction": "Gopal separation RSU vesting",
+   "related_person": "Dr. Ajei Gopal, director and former CEO of Ansys",
+   "source": "S46",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm#:~:text=Represents%20cash%20severance%20payments%20made%20to%20Dr.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Ajei Gopal",
+   "revenue_is_floor": false,
+   "source_label": "SNPS DEF 14A 2026 \u00b6219"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify the director independence discussion in the latest proxy (DEF 14A), including any relationships considered by the board (such as payments to/from companies where directors serve as executives or board members, charities, law firms, etc.) and any specific amounts or percentages mentioned.",
+   "text": "- The Board determined that, other than Dr. Gopal (and Dr. de Geus and Mr. Ghazi among directors standing for election), all current non-employee directors and non-employee directors serving during fiscal 2025 (Luis Borgen, Marc N. Casper, Janice D. Chaffin, Bruce R. Chizen, Mercedes Johnson, Robert G. Painter, Jeannine P. Sargent, John G. Schwarz, Peter A. Shimer, Roy Vallee, and Ravi Vijayaraghavan) are \"independent\" under applicable rules. [S16]\n- The disinterested members of the Board determined that arm's-length commercial transactions entered into with companies employing certain board members (or their family members) do not interfere with director independence. [S16]\n- The Board reviewed commercial transactions and relationships with Amazon.com, Inc.; Analog Devices, Inc.; ChargePoint Holdings, Inc.; Color Health, Inc.; Deloitte; Eurofins USA; Fortive Corporation; Harvard Business School; Informatica Corporation; Lucille Packard Children's Hospital at Stanford; Malta Inc.; Mass General Brigham; McAfee Corp.; Northeastern University; Oracle Corporation; PTC Inc.; SRI International; Teradyne, Inc.; Thermo Fisher Scientific Inc.; Trimble, Inc.; UC Berkeley School of Law; UCLA School of Management; University of Washington, Foster School of Business; U.S. China Business Council; Visier, Inc.; and Wesleyan University. [S16]\n- The proxy states that certain non-employee directors or their immediate family members have relationships with these companies, that the transactions are considered at arm's-length and in the ordinary course of business, and that the directors or immediate family members had no direct involvement in these transactions. [S16]\n- No specific dollar amounts or percentages for these commercial transactions or relationships are disclosed in the director independence discussion. [S16]\n- The Board also confirmed that directors serving on the Audit Committee, Governance Committee, and Compensation Committee satisfy all applicable SEC and Nasdaq independence requirements for committee membership. [S17]"
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, amount, year, and transaction details. Read the entire related person transactions section.",
+   "text": "- In connection with the closing of Synopsys' acquisition of Ansys, Synopsys entered into a Termination Notice and Separation Agreement and General Release dated July 17, 2025 with Dr. Ajei Gopal, a current director of Synopsys and former President and CEO of Ansys [S11], [S29]. Under the agreement, Dr. Gopal received cash severance payments of $4,981,793 in fiscal 2025 [S25], [S46]. Additionally, all restricted stock unit awards granted by Ansys to Dr. Gopal and assumed by Synopsys became fully vested upon his termination in July 2025, with an approximate valuation of $74.28 million on the date of vesting [S46]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and Item 13 from the latest 10-K. Describe any transactions, including partners, relationships, amounts, and years.",
+   "text": "- In the latest 10-K (Item 13), Synopsys incorporates by reference the information required regarding related-person transactions from its proxy statement [S1].\n- The latest 10-K financial statements do not contain a separate related party transactions note because there were no reportable related party transactions outside of ordinary course arrangements and standard executive compensation.\n- In the latest DEF 14A proxy statement under \"Transactions with Related Persons,\" Synopsys discloses that from the beginning of fiscal 2025 to the present, there have been no transactions involving an amount in excess of $120,000 in which Synopsys was a participant and any executive officer, director, 5% beneficial owner, or immediate family member had a direct or indirect material interest, except for compensation arrangements for named executive officers (NEOs) and directors and a separation agreement [S10].\n- In connection with the closing of Synopsys' acquisition of Ansys, Synopsys entered into a Termination Notice and Separation Agreement and General Release dated July 17, 2025 (the Separation Agreement) with Dr. Ajei Gopal, a current director of Synopsys and former executive of Ansys, pursuant to which Dr. Gopal received certain compensation and benefits in accordance with his severance entitlements under his employment agreement with Ansys [S11]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 24,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 5,
+   "input_tokens": 14290,
+   "output_tokens": 2625
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 21,
+   "input_tokens": 105258,
+   "output_tokens": 2259
+  }
+ },
+ "seconds": 21.6,
+ "error": null,
+ "swept_at": "2026-12-08T22:35:45Z"
+}

@@ -1,0 +1,399 @@
+{
+ "ticker": "WMT",
+ "company": {
+  "ticker": "WMT",
+  "cik": "104169",
+  "name": "Walmart Inc.",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm",
+   "filed": "2026-04-23",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+   "filed": "2026-03-13",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1171000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,171,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Employment of brother-in-law of Doug McMillon as a vice president",
+   "related_person": "Brother-in-law of Doug McMillon, a director of Walmart",
+   "source": "S13",
+   "amount_note": "approximately $1,171,000",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20brother%2Din%2Dlaw%20of%20Doug%20McMillon%2C%20a%20director",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc. (WMT)",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6242"
+  },
+  {
+   "amount_usd": 564700.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$564,700 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Employment of sister-in-law of Doug McMillon as a management Associate",
+   "related_person": "Sister-in-law of Doug McMillon, a director of Walmart",
+   "source": "S14",
+   "amount_note": "approximately $564,700",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20sister%2Din%2Dlaw%20of%20Doug%20McMillon%2C%20a%20director",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc. (WMT)",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6243"
+  },
+  {
+   "amount_usd": 123800.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$123,800 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Employment of brother-in-law of John Furner as a management Associate",
+   "related_person": "Brother-in-law of John Furner, an Executive Officer and director of Walmart",
+   "source": "S16",
+   "amount_note": "approximately $123,800",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20brother%2Din%2Dlaw%20of%20John%20Furner%2C%20an%20Executive",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc. (WMT)",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6245"
+  },
+  {
+   "amount_usd": 213800.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$213,800 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Employment of son of Greg Penner as a management Associate",
+   "related_person": "Son of Greg Penner, a director of Walmart",
+   "source": "S11",
+   "amount_note": "approximately $213,800",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20son%20of%20Greg%20Penner%2C%20a%20director",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc. (WMT)",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6246"
+  },
+  {
+   "amount_usd": 1400000.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,400,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Expected employment compensation of brother of David Guggina as a vice president",
+   "related_person": "Brother of David Guggina, an Executive Officer of Walmart",
+   "source": "S17",
+   "amount_note": "approximately $1,400,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20brother%20of%20David%20Guggina%2C%20an%20Executive",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc. (WMT)",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6247"
+  },
+  {
+   "amount_usd": 48100000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$48,100,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 200000.0,
+     "status": "cannot_determine",
+     "why": "$48,100,000 is above the $200,000 floor, so the test turns on the annual revenue of Mahco, Incorporated (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (Nasdaq test: greater of $200,000 or 5% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Purchases of sporting goods and related products from Mahco, Incorporated",
+   "related_person": "Sister of Doug McMillon, director and former CEO of Walmart",
+   "source": "S10",
+   "amount_note": "approximately $48.1 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20sister%20of%20Doug%20McMillon%2C%20a%20director",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Mahco, Incorporated",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6241"
+  },
+  {
+   "amount_usd": 191600.0,
+   "relationship": "family_employment",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$191,600 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Employment compensation for brother-in-law of John Furner",
+   "related_person": "Brother-in-law of John Furner, Executive Officer and director of Walmart",
+   "source": "S15",
+   "amount_note": "approximately $191,600",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=A%20brother%2Din%2Dlaw%20of%20John%20Furner%2C%20an%20Executive",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": null,
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6244"
+  },
+  {
+   "amount_usd": 60000000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$60,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 35658150000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $35,658,150,000 (recipient: Walmart Inc., revenue $713,163,000,000). $60,000,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Sale of Home Office properties and nearby parcels of land to ABN Holdings, LLC",
+   "related_person": "Steuart Walton, director of Walmart, and his brother",
+   "source": "S18",
+   "amount_note": "total of approximately $60 million (Initial Properties appraised at approximately $9 million; Remainder Properties appraised at approximately $51 million; escrow deposit of approximately $2.5 million; Fiscal 2026 Closing sale price of $19.9 million)",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=As%20previously%20disclosed%2C%20on%20April%205%2C%202022%2C",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc.",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6248"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "Walmart purchases of products from PepsiCo in the ordinary course of business",
+   "related_person": "Cesar Conde (director of Walmart and PepsiCo)",
+   "source": "S70",
+   "amount_note": "received payments from Walmart during the entity's last fiscal year that accounted for more than 5% of the entity's consolidated gross revenues for its last fiscal year",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=Mr.%20Conde%20serves%20as%20a%20member%20of",
+   "recipient_revenue_source": "PEPSICO INC (PEP, FY ending 2025-12-27)",
+   "recipient_revenue_usd": 93925000000.0,
+   "recipient_label": "PEPSICO INC (PEP)",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6231"
+  },
+  {
+   "amount_usd": 19900000.0,
+   "relationship": "transactional",
+   "exchange": "Nasdaq",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$19,900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 35658150000.0,
+     "status": "not_crossed",
+     "why": "Nasdaq test: greater of $200,000 or 5% of the recipient's revenue = $35,658,150,000 (recipient: Walmart Inc., revenue $713,163,000,000). $19,900,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "WMT",
+   "transaction": "ABN Holdings partial close of Remainder Properties",
+   "related_person": "Steuart Walton (director of Walmart) and his brother, indirect 100% owners of ABN Holdings, LLC",
+   "source": "S18",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm#:~:text=As%20previously%20disclosed%2C%20on%20April%205%2C%202022%2C",
+   "recipient_revenue_source": "Walmart Inc. (WMT, FY ending 2026-01-31)",
+   "recipient_revenue_usd": 713163000000.0,
+   "recipient_label": "Walmart Inc.",
+   "revenue_is_floor": false,
+   "source_label": "WMT DEF 14A 2026 \u00b6248"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify any related party transactions or notes in the financial statements or Item 13 of the latest 10-K.",
+   "text": "* During fiscal 2026, Walmart paid Mahco, Incorporated approximately $48.1 million in connection with Walmart\u2019s purchases of sporting goods and related products, an entity where an executive officer is the sister of Walmart director and executive officer Doug McMillon [S10].\n* During a portion of fiscal 2026, a son of Walmart director Greg Penner was employed as a management Associate at Walmart and received total compensation of approximately $213,800, including base salary, annual incentive bonus, equity awards, 401(k) matching contributions, health insurance premiums, and other compensation and benefits [S11].\n* Walmart notes that in any given year it may engage in certain immaterial, ordinary-course transactions with entities in which members of the Walton family have ownership interests that management believes do not constitute related person transactions [S19].\n* Item 13 of the latest 10-K incorporates information regarding certain relationships and related transactions by reference to the proxy statement [S22]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms, etc.) and the amounts or percentages given.",
+   "text": "- The Board determined that all relationships between Walmart and each of its Independent Directors were immaterial to the directors' independence based on materiality guidelines, facts and circumstances, amounts involved, and directors' interests. [S28]\n- Under the Board's materiality guidelines, retail purchases by a director, an affiliated entity, or an immediate family member from Walmart on terms generally available to associates do not affect independence. [S37]\n- The guidelines cover entities where a director or immediate family member owns 10% or less, or owns more than 10% where the amounts paid to/received from Walmart are less than $1 million or 5% of consolidated gross revenues. [S38], [S39]\n- The guidelines cover employee relationships with entities making or receiving payments under $1 million or 5% of consolidated gross revenues, and director/trustee positions with entities having business or charitable relationships with Walmart involving less than $5 million or 5% of consolidated gross revenues. [S40], [S41]\n- The guidelines cover immediate family member compensation from Walmart not exceeding $120,000, and personal benefits from Walmart under $5,000. [S42]\n- The Board reviewed relationships for independent directors Cesar Conde, Tim Flynn, Sarah Friar, Carla Harris, Tom Horton, Marissa Mayer, Shishir Mehrotra, Bob Moritz, Brian Niccol, and Randall Stephenson. [S44]\n- For immaterial transactions and positions, aggregate amounts involved were under $1 million (or 5% of gross revenues) for transactions and under $5 million (or 5% of gross revenues) for positions, except for certain relationships involving Mr. Conde. [S66]\n- Mr. Conde serves on the board of a Walmart supplier that received payments from Walmart exceeding 5% of the entity's consolidated gross revenues; the Board determined this relationship was immaterial because Mr. Conde was not involved in sales/marketing to Walmart, received no material direct/indirect economic benefit, purchases were ordinary course products, and Walmart's relationship predated his board membership. [S70]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Provide the full text and details of each related person transaction from the 'Related Person Transactions' section of the latest proxy (DEF 14A). Do not summarize, list every person, amount, relationship, and transaction details.",
+   "text": "- Walmart disclosed that the Audit Committee approved each of the covered related person transactions. [S8]\n- A sister of Doug McMillon (director of Walmart) is an executive officer of Mahco, Incorporated (\"Mahco\"). During fiscal 2026, Walmart paid Mahco and its subsidiaries approximately $48.1 million for purchases of sporting goods and related products, and similar purchases are expected in fiscal 2027. [S10]\n- A brother-in-law of Doug McMillon (director of Walmart) is a vice president at Walmart and received total compensation of approximately $1,171,000 in fiscal 2026 (including base salary, annual incentive bonus, equity awards, 401(k) matching, deferred compensation matching, health insurance premiums, and other benefits), with similar or greater compensation possible in fiscal 2027. [S13]\n- A sister-in-law of Doug McMillon (director of Walmart) is a management Associate at Walmart and received total compensation of approximately $564,700 in fiscal 2026 (including base salary, annual incentive bonus, equity awards, 401(k) matching, health insurance premiums, and other benefits), with similar or greater compensation possible in fiscal 2027. [S14]\n- A brother-in-law of John Furner (Executive Officer and director of Walmart) is a management Associate at Walmart and received total compensation of approximately $191,600 in fiscal 2026 (including base salary, annual incentive bonus, equity awards, 401(k) matching, health insurance premiums, and other benefits), with similar or greater compensation possible in fiscal 2027. [S15]\n- A brother-in-law of John Furner (Executive Officer and director of Walmart) is a management Associate at Walmart and received total compensation of approximately $123,800 in fiscal 2026 (including base salary, annual incentive bonus, equity awards, 401(k) matching, health insurance premiums, and other benefits), with similar or greater compensation possible in fiscal 2027. [S16]\n- A son of Greg Penner (director of Walmart) was a management Associate at Walmart for a portion of fiscal 2026 and received total compensation of approximately $213,800 (including base salary, annual incentive bonus, equity awards, 401(k) matching, health insurance premiums, and other benefits). [S11]\n- A brother of David Guggina (Executive Officer of Walmart) became a vice president at Walmart in March 2026, and in fiscal 2027 is expected to receive total compensation of approximately $1,400,000 (including base salary, target annual incentive bonus, equity awards, a signing bonus, relocation benefits, and health insurance premiums). [S17]\n- On April 5, 2022, Walmart entered into an agreement with ABN Holdings, LLC (\"ABN Holdings\")\u2014indirectly 100% owned by Steuart Walton (director of Walmart) and his brother\u2014to sell existing Home Office properties and nearby parcels for a total of approximately $60 million. The Initial Properties closed in fiscal 2023 for approximately $9 million based on third-party appraisals; certain parcels of the Remainder Properties closed in fiscal 2026 for $19.9 million based on third-party appraisals; an escrow deposit of approximately $2.5 million was made in fiscal 2023 regarding the Remainder Properties; and the remaining Remainder Properties closing is expected in fiscal 2027. [S18]"
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Identify the name of the Walmart supplier on whose board Cesar Conde serves, and find any details or amounts of Walmart's payments to this supplier.",
+   "text": "- Walmart director Cesar Conde serves as a member of the board of directors of PepsiCo, Inc. [S70, S71]\n- PepsiCo received payments from Walmart during its last fiscal year that accounted for more than 5% of PepsiCo's consolidated gross revenues for its last fiscal year [S70].\n- The payments by Walmart to PepsiCo were for the purchase of products in the ordinary course of business, and Walmart has had a relationship with PepsiCo since a time prior to Mr. Conde's board membership [S70].\n- The proxy filing does not disclose a specific dollar amount for Walmart's payments to PepsiCo [S70]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 50,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 23261,
+   "output_tokens": 3968
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 47,
+   "input_tokens": 248167,
+   "output_tokens": 5859
+  }
+ },
+ "seconds": 93.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:04:33Z"
+}

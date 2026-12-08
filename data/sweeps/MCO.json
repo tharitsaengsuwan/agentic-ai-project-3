@@ -1,0 +1,63 @@
+{
+ "ticker": "MCO",
+ "company": {
+  "ticker": "MCO",
+  "cik": "1059556",
+  "name": "MOODYS CORP /DE/",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1059556/000105955626000019/mco-20260304.htm",
+   "filed": "2026-03-04",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026009136/mco-20251231.htm",
+   "filed": "2026-02-18",
+   "form": "10-K"
+  }
+ },
+ "assessments": [],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A). For each, specify the related person, relationship, transaction details, amount, direction of payment, and year. Please read the entire related person transactions section.",
+   "text": "- The latest proxy statement (DEF 14A) filed on March 4, 2026, discloses no related person transactions requiring disclosure under Item 404(a) of Regulation S-K [S17]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "List all relationships and transactions considered by the Board in its director independence discussion in the latest proxy statement (DEF 14A), including payments to/from directors' employers, other companies, charities, law firms, etc., along with amounts or percentages.",
+   "text": "- In its director independence review, the Board took into account that each of Mr. Bermudez, Mr. Dhawan, Ms Esperdy, Mr. Forlenza, Mr. Minaya, Ms Seidman, Mr. Serafin, and Mr. Van Saun (along with former directors Kathryn M. Hill and Lloyd W. Howell, Jr.) served during 2025 as a director, employee, or trustee of entities that are rated or have issued securities rated by Moody\u2019s Ratings, and that in 2025 the associated fees from each such entity accounted for less than 1% of the annual revenues of Moody's and each of the other entities [S16].\n- The Board also took into account that Moody's from time to time engages in business with entities where directors, director candidates, or their immediate family members are employed or have other relationships, and found nothing in those relationships to be contrary to the NYSE requirements and the Company's Corporate Governance Principles [S16].\n- Not found: The proxy statement does not disclose any specific individual related-party transactions, payments, or commercial relationships involving directors, their employers, or related entities considered during the director independence review, other than the general category of entities rated by Moody\u2019s Ratings representing less than 1% of annual revenues [S16]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Search the latest 10-K for the related party transactions note in the financial statements and Item 13. List all transactions, relationships, amounts, and direction of payment.",
+   "text": "- The latest 10-K (Item 13) incorporates by reference the information required by Item 13 from the proxy statement under the headings \u201cCorporate Governance\u2013Director Independence\u201d and \u201cCertain Relationships and Related Transactions\u201d [S1].\n- In the DEF 14A proxy statement, the section titled \"CERTAIN RELATIONSHIPS AND RELATED PERSON TRANSACTIONS\" outlines the policies and procedures adopted by the Audit Committee for reviewing and approving related person transactions exceeding $120,000, but discloses no specific related person transactions or relationships involving the company during the fiscal year [S17].\n- No related party transactions or specific related-party note disclosures of material transactions were reported in the financial statements of the latest 10-K."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Search the latest proxy statement and the latest 10-K for any transactions, fees, or relationships with 5% holders or their affiliates, such as BlackRock, Vanguard, or Berkshire Hathaway.",
+   "text": "- Moody\u2019s Corp.\u2019s latest proxy statement (DEF 14A) filed on March 4, 2026, discloses that Berkshire Hathaway, Inc., The Vanguard Group, and BlackRock, Inc. are beneficial owners of 5% or more of the company's Common Stock [S55, S56].\n- The company's written Related Person Transaction Policies and Procedures define related persons to include any person owning 5% or more of Moody\u2019s Common Stock [S17].\n- The proxy statement's section \"Certain Relationships and Related Person Transactions\" reports no specific transactions, fees, or relationships with Berkshire Hathaway, Inc., The Vanguard Group, BlackRock, Inc., or any other 5% holder or their affiliates [S17, S18].\n- Item 13 of Moody\u2019s latest 10-K (filed February 18, 2026) incorporates information regarding certain relationships and related transactions by reference to the 2026 Proxy Statement [S1].\n- Not found: No specific transactions, fees, or business relationships between Moody\u2019s Corporation and 5% holders (or their affiliates) such as BlackRock, Vanguard, or Berkshire Hathaway are disclosed in the proxy statement or the 10-K [S17, S1]."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 4,
+ "tool_calls": 31,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 8262,
+   "output_tokens": 1288
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 158757,
+   "output_tokens": 2684
+  }
+ },
+ "seconds": 24.8,
+ "error": null,
+ "swept_at": "2026-12-08T22:32:18Z"
+}

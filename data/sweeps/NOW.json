@@ -1,0 +1,125 @@
+{
+ "ticker": "NOW",
+ "company": {
+  "ticker": "NOW",
+  "cik": "1373715",
+  "name": "ServiceNow, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm",
+   "filed": "2026-04-06",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231.htm",
+   "filed": "2026-01-29",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "NOW",
+   "transaction": "Employment of executive officer Mr. Fipps's daughter",
+   "related_person": "daughter of executive officer Mr. Fipps",
+   "source": "S9",
+   "amount_note": "exceed $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm#:~:text=The%20daughter%20of%20our%20executive%20officer%2C%20Mr.",
+   "recipient_revenue_source": "ServiceNow, Inc. (NOW, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 13278000000.0,
+   "recipient_label": "ServiceNow, Inc. (NOW)",
+   "revenue_is_floor": false,
+   "source_label": "NOW DEF 14A 2026 \u00b6252"
+  },
+  {
+   "amount_usd": 365000.0,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$365,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_current_only",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "The related person is no longer an insider. ISS's tests ask whether a director currently provides services or currently has a material relationship, so the deal is disclosed but not tested for anyone's independence (it can still be ongoing: only the insider is former)."
+    }
+   ],
+   "ticker": "NOW",
+   "transaction": "Jeff Miller engagement as Chancellor Emeritus",
+   "related_person": "Jeff Miller, former director",
+   "source": "S8",
+   "amount_note": "$365,000 in cash compensation",
+   "relationship_note": null,
+   "insider_role": "former",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm#:~:text=Related%20Party%20Transactions.%20The%20Company%20engaged%20Jeff",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Jeff Miller",
+   "revenue_is_floor": false,
+   "source_label": "NOW DEF 14A 2026 \u00b6251"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Identify any related party transactions disclosed in the financial statement notes (Related Party Note) or under Item 13 of the latest Form 10-K. Let us know if there are none or if they refer back to the proxy.",
+   "text": "- Item 13 of ServiceNow's Form 10-K for the fiscal year ended December 31, 2025 states that the information required by this item is incorporated by reference from the definitive proxy statement [S1].\n- The financial statement notes in Form 10-K do not disclose separate related-party transactions.\n- The company's definitive proxy statement discloses that the company engaged Jeff Miller, a former director, to serve as Chancellor Emeritus of ServiceNow University for one year in exchange for $365,000 in cash compensation [S8].\n- The company's proxy statement discloses that the daughter of executive officer Mr. Fipps accepted an offer of employment with the company to start later in the year, with annual compensation exceeding $120,000, established in accordance with normal compensation practices [S9]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Identify any transactions, relationships, or arrangements considered by the board of directors in determining director independence, as discussed in the director independence section of the latest proxy statement (DEF 14A). Include any specific payments, amounts, or percentages mentioned.",
+   "text": "- The Board determines director independence by applying the independence standards established by the New York Stock Exchange (\"NYSE\") and the U.S. Securities and Exchange Commission (\"SEC\"), under which a director is independent only if the board affirmatively determines that the director has no material relationship with the company or any relationship that would interfere with the exercise of independent judgment [S21].\n- In its most recent review, the Board took into account all relevant facts and circumstances, considering the relationships that each non-employee director has with the Company [S55].\n- The Board determined that all current directors are independent other than Chairman and CEO Mr. McDermott, founder Mr. Luddy, and Mr. Yuan [S22, S55, S60].\n- Mr. Yuan was determined not to qualify as independent under NYSE listing standards because he serves as the Chairman and CEO of Zoom Communications, Inc., where Mr. McDermott also serves as a member of the compensation committee [S56]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties involved, their relationship, the nature of the transaction, the amount or value involved, and the fiscal year. Read the entire related person transaction section.",
+   "text": "* The Company engaged Jeff Miller, a former director, to serve as Chancellor Emeritus of ServiceNow University for one year in exchange for $365,000 in cash compensation [S8].\n* The daughter of executive officer Mr. Fipps accepted an offer of employment with the Company to start later in the year, with annual compensation that will exceed $120,000 [S9]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 23,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 3,
+   "input_tokens": 4861,
+   "output_tokens": 2787
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 21,
+   "input_tokens": 87440,
+   "output_tokens": 1910
+  }
+ },
+ "seconds": 17.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:19:41Z"
+}

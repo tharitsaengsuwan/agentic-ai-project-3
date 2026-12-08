@@ -1,0 +1,130 @@
+{
+ "ticker": "BLK",
+ "company": {
+  "ticker": "BLK",
+  "cik": "2012383",
+  "name": "BlackRock, Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm",
+   "filed": "2026-04-10",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm",
+   "filed": "2026-02-25",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 6000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$6,000,000 is above the $1,000,000 floor, so the test turns on the annual revenue of Aircraft LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "BLK",
+   "transaction": "GIP Aircraft Lease business travel payments",
+   "related_person": "Adebayo Ogunlesi (director) indirectly through a limited liability company",
+   "source": "S29",
+   "amount_note": "$6.0 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm#:~:text=One%20of%20our%20directors%2C%20Adebayo%20Ogunlesi%2C%20indirectly",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Aircraft LLC",
+   "revenue_is_floor": false,
+   "source_label": "BLK DEF 14A 2026 \u00b6386"
+  },
+  {
+   "amount_usd": 140000.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$140,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "BLK",
+   "transaction": "Employment of director Mark Wilson's daughter as an Associate",
+   "related_person": "Daughter of Mark Wilson (director)",
+   "source": "S30",
+   "amount_note": "approximately \u00a3112,500",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm#:~:text=The%20daughter%20of%20Mark%20Wilson%2C%20one%20of",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "BLK DEF 14A 2026 \u00b6387"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, transaction details, amount, and year. Read the whole section.",
+   "text": "- Director Adebayo Ogunlesi is a party, indirectly through a controlled limited liability company (the \"Aircraft LLC\"), to an aircraft lease agreement with GIP (assumed by BlackRock following the GIP acquisition) under which BlackRock pays lease and trip-specific costs for business travel by Mr. Ogunlesi; BlackRock's cost for this business travel in 2025 was $6.0 million [S29].\n- The daughter of director Mark Wilson is employed by BlackRock as an Associate in the Private Financing Solutions Environmental, Social and Governance group, earning cash compensation of approximately \u00a3112,500 in fiscal year 2025 [S30].\n- The proxy also notes in the ordinary course of business that certain directors, their family members, and related charitable foundations may have investments in BlackRock investment vehicles, receive standard employee discounts on certain products and services, and that companies employing independent directors may have investments or receive advisory, technology, and risk management services on substantially the same terms as prevailing for comparable transactions with similarly situated customers [S6]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the director independence discussion in the latest proxy (DEF 14A), including relationships the board considered (payments to or from directors' other companies, charities, law firms) and any amounts or percentages mentioned.",
+   "text": "- Each year, the Board determines director independence in accordance with NYSE listing standards, requiring that no director has a material relationship with BlackRock, and 16 out of 19 director nominees (approximately 84%) are determined to be independent [S8, S9].\n- The Board has adopted Categorical Standards of Director Independence to determine whether certain relationships between directors or their affiliated organizations and BlackRock are material [S11].\n- Ordinary-course business relationships (such as asset management, banking, lending, and provision of products/services) are deemed not material if they are on substantially the same terms and conditions as those available to similarly situated customers [S26].\n- Shareholdings or partnerships involving a director are not material provided the director is not a principal shareholder of the company or a principal partner of the partnership [S27].\n- Charitable contributions to organizations where a director or immediate family member is an executive officer, director, or trustee are not material if, within the preceding three years, the aggregate contributions during any single fiscal year did not exceed the greater of $1 million or 2% of the charity's consolidated gross revenues, and the charity is not a family foundation created by the director or family member [S28].\n- In March 2026, the Nominating and Corporate Governance (NGC) Committee and the Board considered various transactions and relationships between BlackRock, director nominees, and affiliated entities, including related person transactions [S7].\n- The Board considered that Mr. Fleming and Mr. Vestberg were employed by organizations that do business with BlackRock in the ordinary course of business, where the amounts received did not exceed the greater of $1 million or 2% of either BlackRock's or the organization's consolidated gross revenues in each of the previous three years [S7].\n- The Board determined that Mses. Daley, Johnson, Mills, Murphy, Peck, and Wagner, and Messrs. Fleming, Ford, Freda, Gerber, Lemkau, Nasser, Nixon, Robbins, Vestberg, and Wilson are independent, and that none of their relationships with BlackRock are material under NYSE standards [S7].\n- Certain directors, their family members, and related charitable foundations may invest in BlackRock investment vehicles, receive general employee discounts on certain products and services, or have companies/affiliates that employ independent directors invest in BlackRock vehicles or receive advisory, technology, and risk management services in the ordinary course of business on substantially the same terms as for similarly situated customers [S6]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List every related person transaction or relationship disclosed in the latest 10-K, specifically the related party note in the financial statements and Item 13.",
+   "text": "- Director Adebayo Ogunlesi is a party indirectly through a limited liability company (Aircraft LLC) to an aircraft lease agreement assumed by BlackRock from GIP; BlackRock paid $6.0 million for business travel use of the aircraft by Mr. Ogunlesi in fiscal year 2025. [S29]\n- The daughter of director Mark Wilson is employed by BlackRock as an Associate in the Private Financing Solutions Environmental, Social and Governance group, earning cash compensation of approximately \u00a3112,500 in fiscal year 2025 plus standard employee benefits. [S30]\n- BlackRock derives a significant portion of its investment advisory, administration fees, and investment advisory performance fees from managed investment funds, and equity method investments are considered related parties due to BlackRock's influence over their operating and financial policies. [S16]\n- Due from related parties (representing receivables from certain investment products managed by BlackRock) was $377 million and $245 million at December 31, 2025 and 2024, respectively. [S43]\n- Due to related parties (representing payables to certain investment products managed by BlackRock) was $9 million and $11 million at December 31, 2025 and 2024, respectively. [S44]\n- Directors, their family members, and related charitable foundations may have investments in various BlackRock investment vehicles or accounts, and certain directors receive employee-general discounts for certain products and services. [S6]\n- Affiliated companies of certain independent directors employ companies or affiliates that may have investments in BlackRock investment vehicles or receive advisory, technology, and risk management services in the ordinary course of business. [S6]"
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Are there any other related person transactions in the proxy, such as transactions with 5% holders (e.g. Vanguard, BlackRock, State Street) or other directors/executive officers? List them with details.",
+   "text": "- Director Adebayo Ogunlesi, indirectly through a limited liability company he controls (the \"Aircraft LLC\"), is a party to an aircraft lease agreement assumed by BlackRock following the GIP acquisition; in 2025, BlackRock's cost under the lease for Mr. Ogunlesi's business travel was $6.0 million [S29].\n- The daughter of director Mark Wilson is employed by BlackRock as an Associate in the Private Financing Solutions Environmental, Social and Governance group, and in 2025 earned cash compensation of approximately \u00a3112,500 [S30].\n- Directors, their family members, and related charitable foundations may have investments in BlackRock investment vehicles/accounts, receive general employee discounts for certain subsidiary products/services, and companies employing independent directors may receive advisory, technology, and risk management services or have investments in BlackRock vehicles in the ordinary course of business on substantially the same terms as similarly situated customers and eligible employees [S6].\n- Not found: The proxy and 10-K filings disclose no other specific related person transactions with 5% holders (such as Vanguard, BlackRock, or State Street) or other directors/executive officers exceeding the $120,000 threshold."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 4,
+ "tool_calls": 35,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 11390,
+   "output_tokens": 3639
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 34,
+   "input_tokens": 182078,
+   "output_tokens": 4021
+  }
+ },
+ "seconds": 59.9,
+ "error": null,
+ "swept_at": "2026-12-08T22:11:32Z"
+}

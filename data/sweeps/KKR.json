@@ -1,0 +1,135 @@
+{
+ "ticker": "KKR",
+ "company": {
+  "ticker": "KKR",
+  "cik": "1404912",
+  "name": "KKR & Co. Inc.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036126007164/ny20061501x2_def14a.htm",
+   "filed": "2026-02-27",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
+   "filed": "2026-02-27",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 2600000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,600,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$2,600,000 is above the $1,000,000 floor, so the test turns on the annual revenue of entity controlled by Mr. Kravis (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "KKR",
+   "transaction": "Firm Use of Private Aircraft - Kravis",
+   "related_person": "Henry R. Kravis (Co-Executive Chairman)",
+   "source": "S60",
+   "amount_note": "$2.6 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm#:~:text=Kravis%2C%20%240.9%20million%20relates%20to%20use%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "entity controlled by Mr. Kravis",
+   "revenue_is_floor": false,
+   "source_label": "KKR 10-K 2026 \u00b62401"
+  },
+  {
+   "amount_usd": 900000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$900,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$900,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "KKR",
+   "transaction": "Firm Use of Private Aircraft - Roberts",
+   "related_person": "George R. Roberts (Co-Executive Chairman)",
+   "source": "S60",
+   "amount_note": "$0.9 million",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm#:~:text=Kravis%2C%20%240.9%20million%20relates%20to%20use%20of",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "entity controlled by Mr. Roberts",
+   "revenue_is_floor": false,
+   "source_label": "KKR 10-K 2026 \u00b62401"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Find the related party transactions note in the financial statements and the Item 13 disclosure of the latest 10-K. Identify any transactions involving related persons (directors, officers, 5% holders, or their families), including the parties, relationships, amounts, and years.",
+   "text": "- Note 20 (\"Related Party Transactions\") of KKR's 10-K discusses transactions with related parties in the ordinary course of business, including investment management services, monitoring, consulting, capital markets services, and transaction fees provided to investment funds, CLOs, and portfolio companies, but does not disclose specific individual related-party transactions or dollar thresholds for individual insiders [S34].\n- Item 13 of KKR's latest 10-K incorporates by reference certain information regarding related transactions and director independence [S15].\n- Not found: The 10-K financial statements and Item 13 disclosures do not report specific individual transactions involving related persons (directors, executive officers, 5% holders, or their families) meeting the disclosure threshold, other than standard executive compensation, carried interest, and perquisites disclosed in the proxy statement and executive compensation tables [S15]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find the director independence discussion in the latest proxy (DEF 14A), including any relationships the board considered (such as payments to or from directors' other companies, charities, law firms, etc.) and the amounts or percentages given.",
+   "text": "- KKR stated that since 2010, its Board has had a majority of independent directors, although under the listing standards of the NYSE, it was not required to have a majority independent Board until the Sunset Date [S1].\n- Until the Sunset Date, KKR operates as a \"controlled company\" under NYSE listing standards because its Co-Founders, who serve as Co-Executive Chairmen, hold controlling voting power through non-economic Series I preferred stock [S13].\n- KKR maintains a 100% independent Audit Committee and a 100% independent Risk Committee, and holds regular executive sessions of independent directors at Board meetings [S2].\n- Following the Sunset Date, the company will cease to be a controlled company, the Series I preferred stock will be cancelled, and the Board will be required to have a Compensation Committee and a Nominating and Corporate Governance Committee comprised solely of independent directors [S5, S43].\n- Not found: The proxy statement does not include a traditional director independence discussion detailing specific individual relationships, charitable contributions, or commercial payments considered by the board under independence standards."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy (DEF 14A), with the people, relationship, what, amount, and year. Read the whole section.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find the 'Certain Relationships and Related Transactions' section of the latest proxy (DEF 14A) of KKR and list all disclosed related person transactions, including the person, relationship, amount, and description.",
+   "text": "- Not found: The latest proxy statement of KKR & Co. Inc. (DEF 14A filed on February 27, 2026) is a special meeting proxy statement focused on specific charter amendments (such as removing supermajority voting requirements and fixing the number of directors) and does not contain a \"Certain Relationships and Related Transactions\" section or disclose specific related person transactions."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Find the most recent annual meeting proxy statement (DEF 14A) or Part III of the 10-K (or 10-K/A) for KKR that contains the 'Certain Relationships and Related Transactions' section, and list all transactions disclosed, including the people, relationships, amounts, and years.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 50,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 13634,
+   "output_tokens": 2352
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 46,
+   "input_tokens": 273424,
+   "output_tokens": 4156
+  }
+ },
+ "seconds": 45.3,
+ "error": "2 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:31:53Z"
+}

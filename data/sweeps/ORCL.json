@@ -1,0 +1,542 @@
+{
+ "ticker": "ORCL",
+ "company": {
+  "ticker": "ORCL",
+  "cik": "1341439",
+  "name": "ORACLE CORP",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm",
+   "filed": "2026-09-25",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+   "filed": "2026-06-22",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "payments to Stanford University",
+   "related_person": "Dr. Boskin (employed by Stanford University)",
+   "source": "S26",
+   "amount_note": "approximately 0.00002% of Oracle\u2019s total revenues and approximately 0.0001% of Stanford University\u2019s total revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=In%20fiscal%202026%2C%20Oracle%20paid%20a%20de",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Stanford University",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6242"
+  },
+  {
+   "amount_usd": 196967.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$196,967 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $196,967 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Eau Palm Beach Resort & Spa cloud services, hardware, support and consulting purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S20",
+   "amount_note": "approximately $196,967",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Spa%20purchased%20approximately%20%24196%2C967%20in%20Oracle%20Cloud",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6496"
+  },
+  {
+   "amount_usd": 21973148.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$21,973,148 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $21,973,148 is 0.03% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Ellison Institute cloud services, hardware, licenses, support and consulting purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S20",
+   "amount_note": "approximately $21,973,148",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Spa%20purchased%20approximately%20%24196%2C967%20in%20Oracle%20Cloud",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6496"
+  },
+  {
+   "amount_usd": 484558.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$484,558 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $484,558 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Autonomous Medical Devices, Inc. cloud services purchase",
+   "related_person": "Entities in which Lawrence Ellison has a direct or indirect material interest",
+   "source": "S21",
+   "amount_note": "approximately $484,558",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Autonomous%20Medical%20Devices%2C%20Inc.%20purchased%20approximately%20%24484%2C558",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6495"
+  },
+  {
+   "amount_usd": 208362.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$208,362 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $208,362 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Desert Champions LLC cloud and support services purchase",
+   "related_person": "Lawrence Ellison",
+   "source": "S21",
+   "amount_note": "approximately $208,362",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Autonomous%20Medical%20Devices%2C%20Inc.%20purchased%20approximately%20%24484%2C558",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6495"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "other",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "payments to Cleveland Clinic",
+   "related_person": "Dr. Mihaljevic (employed by Cleveland Clinic)",
+   "source": "S36",
+   "amount_note": "approximately 0.0001% of Oracle\u2019s total revenues and approximately 0.0003% of Cleveland Clinic\u2019s total revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=In%20fiscal%202026%2C%20Oracle%20paid%20a%20de",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Cleveland Clinic",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6244"
+  },
+  {
+   "amount_usd": 9800000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$9,800,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $9,800,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "products and services purchased by Cleveland Clinic",
+   "related_person": "Dr. Mihaljevic (employed by Cleveland Clinic)",
+   "source": "S46",
+   "amount_note": "approximately $9.8 million",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=In%20fiscal%202026%2C%20Cleveland%20Clinic%20paid%20Oracle",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6245"
+  },
+  {
+   "amount_usd": 173269.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$173,269 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $173,269 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Incline Hotel cloud services, hardware and support purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S29",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Incline%20Hotel%20purchased%20approximately%20%24173%2C269%20in%20Oracle",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 699215.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$699,215 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $699,215 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Lanai Resorts cloud services, hardware, licenses, support and consulting purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S29",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Incline%20Hotel%20purchased%20approximately%20%24173%2C269%20in%20Oracle",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6497"
+  },
+  {
+   "amount_usd": 166780.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$166,780 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $166,780 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Lawrence Investments cloud services purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S22",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Lawrence%20Investments%2C%20LLC%20purchased%20approximately%20%24166%2C780%20in",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6498"
+  },
+  {
+   "amount_usd": 1787738.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,787,738 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $1,787,738 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Sensei AG Holdings cloud services, support and consulting purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S22",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Lawrence%20Investments%2C%20LLC%20purchased%20approximately%20%24166%2C780%20in",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6498"
+  },
+  {
+   "amount_usd": 6511902.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$6,511,902 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1347140000.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $1,347,140,000 (recipient: ORACLE CORP, revenue $67,357,000,000). $6,511,902 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Skydance Animation cloud services purchase",
+   "related_person": "Larry Ellison (Chair/Executive Officer) and his son David Ellison",
+   "source": "S19",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=Skydance%20Animation%2C%20a%20subsidiary%20of%20Paramount%2C%20a",
+   "recipient_revenue_source": "ORACLE CORP (ORCL, FY ending 2026-05-31)",
+   "recipient_revenue_usd": 67357000000.0,
+   "recipient_label": "ORACLE CORP",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6499"
+  },
+  {
+   "amount_usd": 163000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$163,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "not_crossed",
+     "why": "$163,000 <= the $1,000,000 floor, so it is under the line whatever the recipient's revenue. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "Eau Palm Beach Resort & Spa hotel rooms, taxes and meeting charges",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S30",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=From%20time%20to%20time%2C%20we%20purchase%20products",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Eau Palm Beach Resort & Spa",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6500"
+  },
+  {
+   "amount_usd": 7500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$7,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$7,500,000 is above the $1,000,000 floor, so the test turns on the annual revenue of F50 League LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "F50 League LLC SailGP sponsorship cash payment",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S32",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=In%20fiscal%202024%2C%20Oracle%20commenced%20a%20three%2Dyear",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "F50 League LLC",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6502"
+  },
+  {
+   "amount_usd": 1500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 1000000.0,
+     "status": "cannot_determine",
+     "why": "$1,500,000 is above the $1,000,000 floor, so the test turns on the annual revenue of F50 League LLC (the recipient). It is not a listed SEC filer and does not publish its revenue, so the test needs private information that the board has and outside investors don't. (NYSE test: greater of $1,000,000 or 2% of the recipient's revenue)"
+    }
+   ],
+   "ticker": "ORCL",
+   "transaction": "F50 League LLC SailGP sponsorship products and services value",
+   "related_person": "Larry Ellison (Chair/Executive Officer)",
+   "source": "S32",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm#:~:text=In%20fiscal%202024%2C%20Oracle%20commenced%20a%20three%2Dyear",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "F50 League LLC",
+   "revenue_is_floor": false,
+   "source_label": "ORCL DEF 14A 2026 \u00b6502"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "List every related person transaction disclosed in the latest proxy statement (DEF 14A) under 'Transactions with Related Persons' or similar sections, including the names of the people, their relationships, a description of the transactions, amounts, and years.",
+   "text": "- **Autonomous Medical Devices, Inc.** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $484,558 in Oracle Cloud services in fiscal 2026 [S21], [S28], assessed under Item 404(a).\n- **Desert Champions LLC** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $208,362 in Oracle Cloud services, support and consulting services in fiscal 2026 [S21], [S28], assessed under Item 404(a).\n- **Eau Palm Beach Resort & Spa** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $196,967 in Oracle Cloud services, hardware, support and consulting services in fiscal 2026 [S20], [S28], assessed under Item 404(a).\n- **Ellison Institute, LLC** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $21,973,148 in Oracle Cloud services, hardware, licenses, support and consulting services in fiscal 2026 [S20], [S28], assessed under Item 404(a).\n- **Incline Hotel** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $173,269 in Oracle Cloud services, hardware and support services in fiscal 2026 [S28], [S29], assessed under Item 404(a).\n- **Lanai Resorts, LLC** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $699,215 in Oracle Cloud services, hardware, licenses, support and consulting services in fiscal 2026 [S28], [S29], assessed under Item 404(a).\n- **Lawrence Investments, LLC** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $166,780 in Oracle Cloud services in fiscal 2026 [S22], [S28], assessed under Item 404(a).\n- **Sensei AG Holdings, Inc.** (entity with direct material interest by Chair/Executive Officer Larry Ellison) purchased approximately $1,787,738 in Oracle Cloud services, support and consulting services in fiscal 2026 [S22], [S28], assessed under Item 404(a).\n- **Skydance Animation** (subsidiary of Paramount, a Skydance Corporation, with direct material interest by Chair/Executive Officer Larry Ellison and his son David Ellison) purchased approximately $6,511,902 in Oracle Cloud services in fiscal 2026 [S19], assessed under Item 404(a).\n- **Eau Palm Beach Resort & Spa** (entity with direct material interest by Chair/Executive Officer Larry Ellison): Oracle paid approximately $163,000 in fiscal 2026 for hotel rooms, taxes, and meeting-related charges in connection with business meetings [S30], [S31], assessed under Item 404(a)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "List and describe all related party transactions disclosed in the latest Form 10-K, including those in the Related Party Transactions footnote in the consolidated financial statements and under Item 13.",
+   "text": "- In fiscal 2026, Autonomous Medical Devices, Inc., an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $484,558 in Oracle Cloud services [S21].\n- In fiscal 2026, Desert Champions LLC, an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $208,362 in Oracle Cloud services, support, and consulting services [S21].\n- In fiscal 2026, Eau Palm Beach Resort & Spa, an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $196,967 in Oracle Cloud services, hardware, support, and consulting services [S20], and Oracle paid approximately $163,000 to the resort for hotel rooms, taxes, and meeting-related charges for business meetings [S31, S30].\n- In fiscal 2026, Ellison Institute, LLC, an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $21,973,148 in Oracle Cloud services, hardware, licenses, support, and consulting services [S20].\n- In fiscal 2026, Incline Hotel, an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $173,269 in Oracle Cloud services, hardware, and support services [S29].\n- In fiscal 2026, Lanai Resorts, LLC, an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $699,215 in Oracle Cloud services, hardware, licenses, support, and consulting services [S29].\n- In fiscal 2026, Lawrence Investments, LLC, an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $166,780 in Oracle Cloud services [S22].\n- In fiscal 2026, Sensei AG Holdings, Inc., an entity in which Lawrence Ellison has a direct or indirect material interest, purchased approximately $1,787,738 in Oracle Cloud services, support, and consulting services [S22].\n- In fiscal 2026, Skydance Animation (a subsidiary of Paramount, a Skydance Corporation) purchased approximately $6,511,902 in Oracle Cloud services, where both Lawrence Ellison and his son, David Ellison, have a direct material interest [S19].\n- In fiscal 2026, under a multi-year sponsorship agreement with the SailGP sailing league operated by F50 League LLC (an entity associated with Lawrence Ellison), Oracle paid approximately $7.5 million and SailGP received Oracle products and services valued at approximately $1.5 million [S32, S30]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Describe the discussions and determinations of director independence in the latest proxy statement (DEF 14A), including any specific relationships, transactions, or payments (with amounts or percentages) considered by the Board when assessing independence.",
+   "text": "* The Board and the Independence Committee considered facts and circumstances relevant under NYSE listing standards and SEC rules, including relationships between Oracle and entities affiliated with the directors, when making annual independence determinations [S23].\n* Upon recommendation of the Independence Committee, the Board determined that directors Ms. Ablo, Mr. Berg, Dr. Boskin, Mr. Chizen, Mrs. Fairhead, Dr. Mihaljevic, Mr. Moorman, and Mr. Rusckowski (who served in fiscal 2026) as well as retired directors Mr. Conrades and Ms. Seligman were independent [S25].\n* Dr. Boskin is employed by Stanford University, which has historically received donations from Oracle and Board members, and certain Board members serve on advisory/oversight boards or are part-time employees at Stanford [S34].\n* In fiscal 2026, Oracle paid a de minimis amount to Stanford University constituting approximately 0.00002% of Oracle\u2019s total revenues and approximately 0.0001% of Stanford's total revenues, falling within NYSE prescribed limits [S26].\n* Dr. Mihaljevic is employed by the Cleveland Clinic, which historically purchased products and services from Oracle and engaged in Oracle Health research projects prior to his May 2026 election, without his negotiation or approval [S35].\n* In fiscal 2026, Oracle paid a de minimis amount to the Cleveland Clinic prior to Dr. Mihaljevic's election, constituting approximately 0.0001% of Oracle's total revenues and approximately 0.0003% of Cleveland Clinic's total revenues [S36].\n* In fiscal 2026, the Cleveland Clinic paid Oracle approximately $9.8 million for products and services (representing approximately 0.0145% of Oracle's total revenues and approximately 0.0536% of Cleveland Clinic's total revenues), which fell within NYSE prescribed limits and guidelines [S46]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 3,
+ "tool_calls": 40,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 4,
+   "input_tokens": 17675,
+   "output_tokens": 5912
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 31,
+   "input_tokens": 193550,
+   "output_tokens": 4436
+  }
+ },
+ "seconds": 37.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:05:59Z"
+}

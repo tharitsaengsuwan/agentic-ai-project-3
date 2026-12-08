@@ -1,0 +1,158 @@
+{
+ "ticker": "WELL",
+ "company": {
+  "ticker": "WELL",
+  "cik": "766704",
+  "name": "WELLTOWER INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000014/well-20260409.htm",
+   "filed": "2026-04-10",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000010/well-20251231.htm",
+   "filed": "2026-02-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 1350000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$1,350,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 216760680.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $216,760,680 (recipient: WELLTOWER INC., revenue $10,838,034,000). $1,350,000 is 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "WELL",
+   "transaction": "Matthew G. McQueen capital commitment",
+   "related_person": "Matthew G. McQueen, Chief Legal Officer and General Counsel",
+   "source": "S26",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000014/well-20260409.htm#:~:text=The%20Company%E2%80%99s%20participating%20executive%20officers%20and%20their",
+   "recipient_revenue_source": "WELLTOWER INC. (WELL, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 10838034000.0,
+   "recipient_label": "WELLTOWER INC.",
+   "revenue_is_floor": false,
+   "source_label": "WELL DEF 14A 2026 \u00b6465"
+  },
+  {
+   "amount_usd": 500000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$500,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 216760680.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $216,760,680 (recipient: WELLTOWER INC., revenue $10,838,034,000). $500,000 is less than 0.01% of the recipient's revenue."
+    }
+   ],
+   "ticker": "WELL",
+   "transaction": "Andrew Gundlach capital commitment",
+   "related_person": "Andrew Gundlach, Board member",
+   "source": "S26",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000014/well-20260409.htm#:~:text=The%20Company%E2%80%99s%20participating%20executive%20officers%20and%20their",
+   "recipient_revenue_source": "WELLTOWER INC. (WELL, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 10838034000.0,
+   "recipient_label": "WELLTOWER INC.",
+   "revenue_is_floor": false,
+   "source_label": "WELL DEF 14A 2026 \u00b6465"
+  },
+  {
+   "amount_usd": 2000000.0,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$2,000,000 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": 216760680.0,
+     "status": "not_crossed",
+     "why": "NYSE test: greater of $1,000,000 or 2% of the recipient's revenue = $216,760,680 (recipient: WELLTOWER INC., revenue $10,838,034,000). $2,000,000 is 0.02% of the recipient's revenue."
+    }
+   ],
+   "ticker": "WELL",
+   "transaction": "Nikhil Chaudhri capital commitment",
+   "related_person": "Nikhil Chaudhri, Co-President and Chief Investment Officer",
+   "source": "S26",
+   "amount_note": null,
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/766704/000076670426000014/well-20260409.htm#:~:text=The%20Company%E2%80%99s%20participating%20executive%20officers%20and%20their",
+   "recipient_revenue_source": "WELLTOWER INC. (WELL, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 10838034000.0,
+   "recipient_label": "WELLTOWER INC.",
+   "revenue_is_floor": false,
+   "source_label": "WELL DEF 14A 2026 \u00b6465"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list all disclosures in the latest Form 10-K under the Related Party Transactions footnote (or similar note in the financial statements) and under Item 13 (Certain Relationships and Related Transactions, and Director Independence).",
+   "text": "* Form 10-K Item 13 incorporates the information required under Item 13 by reference to the definitive proxy statement under the headings \u201cCorporate Governance \u2014 Independence and Meetings\u201d and \u201cSecurity Ownership of Directors and Management and Certain Beneficial Owners \u2014 Certain Relationships and Related Transactions\u201d [S18].\n* The Form 10-K financial statements do not contain a distinct \"Related Party Transactions\" footnote, and disclosures of related party matters are incorporated via proxy statement incorporation and general REIT RIDEA taxable subsidiary exceptions [S12, S18].\n* In 2025, Welltower OP established Seniors Housing Fund I LP (the \"SH Fund\") with total equity commitments of approximately $2.5 billion, and formed an employee investment vehicle (SHFIE Feeder A LLC) allowing certain qualified employees and members of the Board to participate indirectly in the fund [S27].\n* Participating executive officers and their respective equity commitments in SHFIE Feeder A LLC for fiscal year 2025 are: Shankh Mitra, Chief Executive Officer ($9,485,000); Timothy G. McHugh, Co-President and Chief Financial Officer ($2,000,000); Nikhil Chaudhri, Co-President and Chief Investment Officer ($2,000,000); John F. Burkart, Vice Chairman and Chief Operating Officer ($1,350,000); and Matthew G. McQueen, Chief Legal Officer and General Counsel ($1,350,000) [S26].\n* Participating Board members and their respective equity commitments in SHFIE Feeder A LLC for fiscal year 2025 are Ade J. Patton ($500,000) and Andrew Gundlach ($500,000) [S26]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "Find and list all director independence discussions in the latest proxy statement (DEF 14A), specifically looking at any relationships or transactions the board considered when determining director independence (such as payments to/from directors' other companies, charities, or law firms) and any amounts or percentages mentioned.",
+   "text": "- Pursuant to Welltower's Corporate Governance Guidelines, the Board undertook a review of director independence in February 2026, considering transactions and relationships between each director or immediate family member and Welltower, its subsidiaries, and affiliates [S8].\n- The Board determined that all directors except Mr. Mitra (CEO) have no material relationship with Welltower and are independent under SEC, NYSE, and Corporate Governance Guideline standards [S24].\n- Under the Board's written related person transaction policy, pre-approved transactions include any transaction with another company where a related person's only relationship is as a non-executive employee, provided the aggregate amount does not exceed the greater of $1 million or 2% of that company's total annual revenues [S6].\n- Pre-approved charitable contributions, grants, or endowments by Welltower or the Welltower Charitable Foundation to an organization where a related person's only relationship is as a director or non-executive employee do not exceed the lesser of $1 million or 2% of the organization's total annual receipts [S7].\n- Pre-approved transactions include any ordinary course transaction with a related person where aggregate amounts involved do not exceed $100,000 on comparable terms, or where the amount involved/interest does not exceed $50,000 [S4].\n- Pre-approved transactions also include transactions with a passive institutional shareholder or publicly traded company where the related person's interest arises solely from beneficial ownership of more than 5% of Welltower's common stock as a passive institutional shareholder [S5]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Find and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including who, their relationship, what the transaction is, the amount, and the year or period. Read the entire related person transaction section.",
+   "text": "- In fiscal year 2025, Welltower OP established Seniors Housing Fund I LP (the \"SH Fund\") and employee investment vehicles including SHFIE Feeder A LLC to allow certain qualified employees and board members to participate indirectly in the fund [S27].\n- Shankh Mitra, Chief Executive Officer, made a capital commitment of $9,485,000 to SHFIE Feeder A LLC [S26].\n- Timothy G. McHugh, Co-President and Chief Financial Officer, made a capital commitment of $2,000,000 to SHFIE Feeder A LLC [S26].\n- Nikhil Chaudhri, Co-President and Chief Investment Officer, made a capital commitment of $2,000,000 to SHFIE Feeder A LLC [S26].\n- John F. Burkart, Vice Chairman and Chief Operating Officer, made a capital commitment of $1,350,000 to SHFIE Feeder A LLC [S26].\n- Matthew G. McQueen, Chief Legal Officer and General Counsel, made a capital commitment of $1,350,000 to SHFIE Feeder A LLC [S26].\n- Ade J. Patton, Board member, made a capital commitment of $500,000 to SHFIE Feeder A LLC [S26].\n- Andrew Gundlach, Board member, made a capital commitment of $500,000 to SHFIE Feeder A LLC [S26].\n- Members of SHFIE Feeder A bear standard carried interest at the aggregator level and their pro rata share of organizational and administrative expenses, annual administrative fees, and certain expenses of the SH Fund [S26]."
+  }
+ ],
+ "verdict": "not_material",
+ "researchers": 3,
+ "tool_calls": 37,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 34786,
+   "output_tokens": 6562
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 28,
+   "input_tokens": 190398,
+   "output_tokens": 3505
+  }
+ },
+ "seconds": 86.3,
+ "error": null,
+ "swept_at": "2026-12-08T22:12:32Z"
+}

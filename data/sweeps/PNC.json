@@ -1,0 +1,135 @@
+{
+ "ticker": "PNC",
+ "company": {
+  "ticker": "PNC",
+  "cik": "713676",
+  "name": "PNC FINANCIAL SERVICES GROUP, INC.",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm",
+   "filed": "2026-03-11",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/pnc-20251231.htm",
+   "filed": "2026-02-20",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 120001.0,
+   "relationship": "family_employment",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "crossed",
+     "why": "$120,001 > $120,000 disclosure line (disclosure also requires the related person to have a material interest)."
+    },
+    {
+     "standard": "iss_family_of_officer",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Employing an insider's relative is a disclosure matter under Item 404. It affects a director's ISS classification only if that director is the relative of an officer (no dollar test)."
+    }
+   ],
+   "ticker": "PNC",
+   "transaction": "employment of Louis Cestello's brother-in-law",
+   "related_person": "brother-in-law of Louis Cestello (Head of Regional Presidents)",
+   "source": "S40",
+   "amount_note": "exceeded $120,000",
+   "relationship_note": null,
+   "insider_role": "executive",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm#:~:text=Family%20relationships%20PNC%20and%20its%20subsidiaries%20employ",
+   "recipient_revenue_source": "PNC FINANCIAL SERVICES GROUP, INC. (PNC, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 23099000000.0,
+   "recipient_label": "PNC FINANCIAL SERVICES GROUP, INC. (PNC)",
+   "revenue_is_floor": false,
+   "source_label": "PNC DEF 14A 2026 \u00b6308"
+  },
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "PNC",
+   "transaction": "Ordinary course transactions with BlackRock",
+   "related_person": "BlackRock, Inc. (5% holder)",
+   "source": "S39",
+   "amount_note": "ordinary course services, no specific dollar amounts disclosed",
+   "relationship_note": null,
+   "insider_role": "holder",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000119312526102189/d62941ddef14a.htm#:~:text=We%20provide%20routine%20lending%2C%20treasury%20management%2C%20capital",
+   "recipient_revenue_source": "BlackRock, Inc. (BLK, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 24216000000.0,
+   "recipient_label": "BlackRock, Inc. (BLK)",
+   "revenue_is_floor": false,
+   "source_label": "PNC DEF 14A 2026 \u00b6306"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 1",
+   "task": "Every related person transaction disclosed in the latest proxy (DEF 14A): who, relationship, what, amount, year. Read the whole section.",
+   "text": "- Louis Cestello (Head of Regional Presidents) has a brother-in-law employed by PNC or its subsidiaries in a non-executive officer capacity in the Corporate & Institutional Banking business segment, with 2025 compensation exceeding $120,000 [S40]."
+  },
+  {
+   "researcher": "Researcher 2",
+   "task": "The proxy's director independence discussion: relationships the board considered (payments to or from directors' other companies, charities, law firms) and the amounts or percentages given.",
+   "text": "- The Board determined that each non-employee director of PNC (namely, Joseph Alvarado, Debra A. Cafaro, Marjorie Rodgers Cheshire, Douglas A. Dachille, Andrew T. Feldstein, Richard J. Harshman, Daniel R. Hesse, Renu Khator, Linda R. Medler, Robert A. Niblock, Martin Pfinsgraff, and Bryan S. Salesky) is independent under NYSE rules [S50].\n- The Board determined that William S. Demchak is not independent because he serves as CEO of PNC [S35].\n- The Board considered ordinary course business relationships in 2025\u2014including lending, deposit, banking, or other financial service relationships and credit extensions involving directors, immediate family members, or affiliated entities\u2014and concluded they were conducted on nonpreferential terms and did not impair independence [S57, S58, S79].\n- The Board considered charitable contributions made during 2025 by PNC, its subsidiaries, or a PNC-sponsored foundation to charitable organizations where certain directors or immediate family members serve as directors, trustees, or executive officers, and determined they were nonmaterial [S59].\n- Under PNC's matching gift program for non-employee directors, charitable matching gifts are capped at $5,000 per year, and matching gifts are not treated as material relationships under the Board's independence guidelines [S6, S61, S68].\n- Not found: Specific dollar amounts or percentages for individual commercial payments to or from directors' other companies, charities, or law firms were not disclosed in the director independence discussion."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "The latest 10-K: the related party note in the financial statements and Item 13.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Find Item 13 of the latest 10-K and look up whether there are any related party transactions listed there, or in the Related Party Transactions note in the financial statements.",
+   "text": "- PNC's Item 13 in the 2025 Form 10-K incorporates information regarding certain relationships and related transactions by reference to its upcoming Proxy Statement [S13].\n- Louis Cestello, Head of Regional Presidents, has a brother-in-law employed by PNC's Corporate & Institutional Banking business segment in a non-executive officer capacity, whose 2025 compensation exceeded $120,000 [S40, S41].\n- The brother-in-law of Louis Cestello does not reside in the same household as Mr. Cestello and does not report directly to a PNC executive officer [S41]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy (DEF 14A) for transactions with 5% beneficial owners (such as BlackRock, Vanguard, State Street or others), including any fees paid or received, or any other related person transactions.",
+   "text": "- PNC and its subsidiaries engaged in ordinary course transactions in fiscal year 2025 with 5% beneficial owners BlackRock, Inc. and its affiliates, and The Vanguard Group, Inc. and its affiliates [S26].\n- PNC provides routine lending, treasury management, capital markets, and other financial services to BlackRock and Vanguard, and trades with, invests in, or offers their mutual funds and investment products to clients, without specific dollar amounts disclosed [S39].\n- BlackRock serves as an asset manager for PNC's pension plan, voluntary employees' beneficiary association (VEBA), and certain 401(k) plan investment options, and PNC engages in distribution, shareholder servicing, and marketing support activities relating to BlackRock funds [S39].\n- PNC engages in shareholder servicing activities relating to Vanguard funds and offers Vanguard funds as an investment option under its 401(k) plan [S39]."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 53,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 9,
+   "input_tokens": 30794,
+   "output_tokens": 3298
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 47,
+   "input_tokens": 287992,
+   "output_tokens": 4387
+  }
+ },
+ "seconds": 51.1,
+ "error": "1 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:37:12Z"
+}

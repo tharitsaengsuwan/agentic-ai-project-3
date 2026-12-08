@@ -1,0 +1,102 @@
+{
+ "ticker": "GLW",
+ "company": {
+  "ticker": "GLW",
+  "cik": "24741",
+  "name": "CORNING INC /NY",
+  "exchange": "NYSE",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000148/glw4500541-def14a.htm",
+   "filed": "2026-03-20",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
+   "filed": "2026-02-12",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": null,
+   "relationship": "transactional",
+   "exchange": "NYSE",
+   "direction": "company_receives",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": 120000.0,
+     "status": "cannot_determine",
+     "why": "The filing gives no dollar amount for this relationship."
+    },
+    {
+     "standard": "iss_transactional",
+     "threshold_usd": null,
+     "status": "cannot_determine",
+     "why": "The filing does not give the payments in dollars, so the test needs figures that are not public."
+    }
+   ],
+   "ticker": "GLW",
+   "transaction": "Ordinary course business relationships with directors' affiliated entities (receipts)",
+   "related_person": "Ms. Badani, Mr. Brun, Mr. Ferguson, Dr. Huttenlocher, and Mr. Martin (outside directors)",
+   "source": "S3",
+   "amount_note": "less than the greater of $1 million or 2% of such entity's consolidated gross revenues",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000148/glw4500541-def14a.htm#:~:text=Our%20Corporate%20Governance%20Guidelines%20require%20the%20Board",
+   "recipient_revenue_source": "CORNING INC /NY (GLW, FY ending 2025-12-31)",
+   "recipient_revenue_usd": 15629000000.0,
+   "recipient_label": "CORNING INC /NY",
+   "revenue_is_floor": false,
+   "source_label": "GLW DEF 14A 2026 \u00b6223"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Retrieve details of the director independence discussion in the latest proxy (DEF 14A) of Corning Incorporated (GLW). Specifically, identify any relationships the board considered when determining director independence, such as payments to or from directors' other companies, charities, or law firms, including any amounts or percentages mentioned.",
+   "text": "* The Board considered that each of Ms. Badani, Mr. Brun, Mr. Ferguson, Dr. Huttenlocher, and Mr. Martin are or were, during the previous three years, an employee, partner, or affiliate of a company or organization that had a business relationship with Corning at some time during those years [S3].\n* The Board determined that Corning's business relationships with each such company or organization were ordinary course and arm's length dealings, and no Corning director had a personal interest in, or received a personal benefit from, such relationships [S3].\n* Any payments or contributions to or from each of these entities constituted less than the greater of $1 million or 2% of such entity's consolidated gross revenues in each of those years [S3].\n* The Board considered that each such director has no input, direct or indirect material interest, role, or financial interest in any of the business relationships, transactions, or decisions about them [S3].\n* Based on all relevant facts and circumstances, the Board concluded that none of these relationships constituted a material relationship with Corning representing a potential conflict of interest or interfering with independent judgment [S4].\n* The filing notes that no related party transaction occurred in 2025 that required disclosure under Corning's policy on transactions with related persons or under relevant SEC rules [S12]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Identify every related person transaction disclosed in the latest proxy (DEF 14A) of Corning Incorporated (GLW), including details of who is involved, their relationship, the nature of the transaction, the amount, and the year. Please read the entire Related Person Transactions section.",
+   "text": "- Corning Incorporated's latest proxy statement (DEF 14A) states under the Policy on Transactions with Related Persons that no related party transaction occurred in fiscal year 2025 that required disclosure under the company's written policy or under relevant SEC rules [S12].\n- Under the company's written policy, the Board or a designated committee is required to pre-approve any transaction involving Corning in which any director, nominee, executive officer, greater than 5% shareholder, or their immediate family member has a direct or indirect material interest where the amount involved exceeds $120,000 in any fiscal year [S13].\n- In evaluating director independence, the Board considered ordinary course, arm's-length business relationships with companies or organizations where certain independent directors (Ms. Badani, Mr. Brun, Mr. Ferguson, Dr. Huttenlocher, and Mr. Martin) were or are employees, partners, or affiliates during the previous three years [S3].\n- The Board determined that any payments or contributions to or from each of these entities constituted less than the greater of $1 million or 2% of such entity's consolidated gross revenues in each of those years, and that none of the directors had a personal interest in or received a personal benefit from such relationships [S3]."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Retrieve the related party transaction note in the financial statements and the disclosures under Item 13 of the latest 10-K of Corning Incorporated (GLW). Include details of any transactions, amounts, and relationships described there.",
+   "text": "- Corning's Item 13 disclosures in its latest 10-K incorporate by reference the sections titled \"Policy on Transactions with Related Persons\", \"Director Independence\", and \"Corporate Governance and the Board of Directors-Committees\" from its Definitive Proxy Statement [S5].\n- The Definitive Proxy Statement discloses that no related party transactions occurred in fiscal year 2025 that required disclosure under Corning's policy or relevant SEC rules [S12].\n- Corning's written policy requires pre-approval by the full Board or the Nominating and Corporate Governance Committee for any transaction involving Corning in which a director, nominee, executive officer, 5% holder, or immediate family member has a direct or indirect material interest where the amount involved exceeds $120,000 [S13].\n- Corning's Consolidated Statements of Cash Flows in the latest 10-K report proceeds from the sale of equipment to a related party of $67 million for fiscal year 2025 [S10]."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Identify the details of the related party transaction involving the 'sale of equipment to a related party of $67 million for fiscal year 2025' mentioned in the statement of cash flows, and any other transactions disclosed in the Related Party note (or equity method investment notes) of the latest 10-K of Corning Incorporated (GLW), including the name of the related party, the nature of the relationship, and the amounts involved.",
+   "text": "- In the Consolidated Statements of Cash Flows for fiscal year 2025, Corning reported proceeds of $67 million from the \"sale of equipment to related party\" [S10].\n- The filing does not disclose a separate standalone \"Related Party\" footnote or identify specific individual related parties or individual counterparty names for the $67 million equipment sale in the notes to the consolidated financial statements.\n- In Note 4 (Equity Method Investments), Corning discloses that as of December 31, 2025 and 2024, it had investments in affiliated companies accounted for by the equity method totaling $302 million and $290 million, respectively [S43].\n- During the years ended December 31, 2025, 2024, and 2023, Corning had sales to affiliated companies of $239 million, $224 million, and $211 million, respectively [S43]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Search the latest proxy statement (DEF 14A) of Corning Incorporated (GLW) for any 5% holders (such as Vanguard, BlackRock, etc.) and check if there are any transactions or relationships disclosed involving them.",
+   "text": "- Not found: this researcher stopped early (RateLimitError)."
+  }
+ ],
+ "verdict": "public_not_material",
+ "researchers": 5,
+ "tool_calls": 34,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 7,
+   "input_tokens": 25736,
+   "output_tokens": 4548
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 30,
+   "input_tokens": 164161,
+   "output_tokens": 3037
+  }
+ },
+ "seconds": 45.1,
+ "error": null,
+ "swept_at": "2026-12-08T22:22:44Z"
+}

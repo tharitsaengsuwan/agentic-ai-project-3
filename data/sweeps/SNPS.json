@@ -1,0 +1,135 @@
+{
+ "ticker": "SNPS",
+ "company": {
+  "ticker": "SNPS",
+  "cik": "883241",
+  "name": "SYNOPSYS INC",
+  "exchange": "Nasdaq",
+  "russell1000": "unknown"
+ },
+ "filings": {
+  "DEF 14A": {
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm",
+   "filed": "2026-02-19",
+   "form": "DEF 14A"
+  },
+  "10-K": {
+   "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+   "filed": "2025-12-22",
+   "form": "10-K"
+  }
+ },
+ "assessments": [
+  {
+   "amount_usd": 74280000.0,
+   "relationship": "executive_compensation",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "SNPS",
+   "transaction": "Dr. Ajei Gopal separation agreement and accelerated RSUs",
+   "related_person": "Dr. Ajei Gopal, director and former CEO of Ansys",
+   "source": "S69",
+   "amount_note": "approximate valuation of $74.28 million on the date of vesting",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm#:~:text=Represents%20cash%20severance%20payments%20made%20to%20Dr.",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dr. Ajei Gopal",
+   "revenue_is_floor": false,
+   "source_label": "SNPS DEF 14A 2026 \u00b6219"
+  },
+  {
+   "amount_usd": 4981793.0,
+   "relationship": "executive_compensation",
+   "exchange": "Nasdaq",
+   "direction": "company_pays",
+   "results": [
+    {
+     "standard": "sec_item_404a",
+     "threshold_usd": null,
+     "status": "excluded",
+     "why": "This is the executive's own compensation, reported in the compensation tables under Item 402. Item 404 Instruction 5.a.i says such compensation need not be disclosed as a related person transaction."
+    },
+    {
+     "standard": "iss_executive",
+     "threshold_usd": null,
+     "status": "not_applicable_to_amount",
+     "why": "Independence tests don't apply: ISS already classifies a current officer as an Executive Director (category 1.1), and pay is judged under ISS's compensation policies, not its related-party tests."
+    }
+   ],
+   "ticker": "SNPS",
+   "transaction": "Dr. Ajei Gopal cash severance payments",
+   "related_person": "Dr. Ajei Gopal, director and former President and CEO of Ansys",
+   "source": "S17",
+   "amount_note": "cash severance payments of $4,981,793",
+   "relationship_note": null,
+   "insider_role": "outside_director",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000007/snps-20260219.htm#:~:text=In%20connection%20with%20the%20closing%20of%20Synopsys%27",
+   "recipient_revenue_source": null,
+   "recipient_revenue_usd": null,
+   "recipient_label": "Dr. Ajei Gopal",
+   "revenue_is_floor": false,
+   "source_label": "SNPS DEF 14A 2026 \u00b6192"
+  }
+ ],
+ "findings": [
+  {
+   "researcher": "Researcher 2",
+   "task": "Find and list all relationships considered by the board during the director independence discussion in the latest proxy statement (DEF 14A), including payments to/from directors' other companies, charities, law firms, etc., with amounts or percentages if provided. Please provide citations.",
+   "text": "- The board determined that all current non-employee directors, and non-employee directors who served during fiscal 2025 (Luis Borgen, Marc N. Casper, Janice D. Chaffin, Bruce R. Chizen, Mercedes Johnson, Robert G. Painter, Jeannine P. Sargent, John G. Schwarz, Peter A. Shimer, Roy Vallee, and Ravi Vijayaraghavan), are independent, except for Dr. Gopal and Dr. de Geus and Mr. Ghazi [S5, S2].\n- The board determined that arm's-length commercial transactions entered into with companies that employ certain members of the board (or their family members) do not interfere with director independence [S5].\n- In making independence determinations, the board reviewed commercial transactions entered into or proposed with Amazon.com, Inc.; Analog Devices, Inc.; ChargePoint Holdings, Inc.; Color Health, Inc.; Deloitte; Eurofins USA; Fortive Corporation; Harvard Business School; Informatica Corporation; Lucille Packard Children's Hospital at Stanford; Malta Inc.; Mass General Brigham; McAfee Corp.; Northeastern University; Oracle Corporation; PTC Inc.; SRI International; Teradyne, Inc.; Thermo Fisher Scientific Inc.; Trimble, Inc.; the UC Berkeley School of Law; the UCLA School of Management; University of Washington, Foster School of Business; U.S. China Business Council; Visier, Inc.; and Wesleyan University [S5].\n- The proxy states that certain non-employee directors or their immediate family members have relationships with these companies, that each transaction is considered to be at arm\u2019s-length and in the ordinary course of business, and that the directors or their immediate family members did not have any direct involvement in these transactions [S5].\n- No specific dollar amounts or individual percentages were provided for any of these commercial or institutional relationships in the director independence discussion [S5]."
+  },
+  {
+   "researcher": "Researcher 1",
+   "task": "Find and list every related person transaction disclosed in the latest proxy statement (DEF 14A), including the parties, relationships, transactions, amounts, and years. Please provide citations.",
+   "text": "- Not found: this researcher stopped early (ModelBehaviorError)."
+  },
+  {
+   "researcher": "Researcher 3",
+   "task": "Find and list all related party transactions disclosed in the latest 10-K, including the related party note in the financial statements and Item 13. Please provide citations.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  },
+  {
+   "researcher": "Researcher 4",
+   "task": "Retrieve the full text and details of the Related Person Transactions section of the latest proxy statement (DEF 14A), listing any transactions and amounts.",
+   "text": "- The Audit Committee reviews and approves or ratifies all related party transactions as required by Nasdaq Listing Standards, SEC periodic filings, and Synopsys\u2019 Related-Person Transactions Policy [S14].\n- Related-person transactions include transactions between Synopsys, its executive officers and directors, 5% or greater beneficial owners, and all other related persons under Item 404 of Regulation S-K [S14].\n- From the beginning of fiscal 2025 to the present, there have been no transactions involving an amount in excess of $120,000 in which Synopsys was a participant and any executive officer, director, 5% stockholder, or immediate family member had a direct or indirect material interest, except for NEO and director compensation arrangements and the Separation Agreement with Dr. Ajei Gopal [S16].\n- In connection with the closing of Synopsys' acquisition of Ansys, Synopsys entered into a Termination Notice and Separation Agreement and General Release dated July 17, 2025 with Dr. Ajei Gopal, a current director of Synopsys and former President and CEO of Ansys [S17, S29].\n- Pursuant to the Separation Agreement, Dr. Gopal received cash severance payments of $4,981,793 in fiscal 2025 in connection with the termination of his employment by Synopsys in July 2025, in accordance with his severance entitlements under his Ansys employment agreement [S17, S69].\n- In addition, pursuant to the Separation Agreement, all of the restricted stock unit awards granted by Ansys to Dr. Gopal, which were assumed by Synopsys in connection with the Ansys acquisition, became fully vested, with an approximate valuation of $74.28 million on the date of vesting [S69]."
+  },
+  {
+   "researcher": "Researcher 5",
+   "task": "Retrieve the details from Item 13 and the related party transactions note in the financial statements in the latest 10-K.",
+   "text": "- Not found: this researcher stopped early (MaxTurnsExceeded)."
+  }
+ ],
+ "verdict": "none",
+ "researchers": 5,
+ "tool_calls": 49,
+ "usage": {
+  "vertex_ai/gemini-3.5-flash": {
+   "requests": 6,
+   "input_tokens": 15254,
+   "output_tokens": 2417
+  },
+  "vertex_ai/gemini-3.5-flash-lite": {
+   "requests": 44,
+   "input_tokens": 248295,
+   "output_tokens": 4061
+  }
+ },
+ "seconds": 74.5,
+ "error": "3 of 5 researchers stopped early",
+ "swept_at": "2026-12-08T22:46:37Z"
+}
