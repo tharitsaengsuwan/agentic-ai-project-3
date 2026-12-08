@@ -13,6 +13,7 @@ companies swept so far and the background queue, so it knows what it can and can
 """
 
 import json
+import os
 import re
 import sqlite3
 from dataclasses import dataclass, field
@@ -25,7 +26,8 @@ from ledger import db
 from radar import edgar
 
 MODEL = LitellmModel(model="vertex_ai/gemini-3.5-flash", api_key="unused")
-SETTINGS = ModelSettings(extra_args={"vertex_location": "global", "timeout": 60, "num_retries": 2})
+# The GCP project Vertex bills to: VERTEXAI_PROJECT if set, else the credentials' default project.
+SETTINGS = ModelSettings(extra_args={"vertex_location": "global", **({"vertex_project": os.environ["VERTEXAI_PROJECT"]} if os.environ.get("VERTEXAI_PROJECT") else {}), "timeout": 60, "num_retries": 2})
 ROWS_TO_MODEL = 40  # the model sees this many rows; the page shows up to db.MAX_ROWS
 
 

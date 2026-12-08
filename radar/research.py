@@ -10,6 +10,7 @@ New: the sweep() entry point, per-run token accounting, and a Lead prompt for an
 """
 
 import json
+import os
 import re
 import time
 from dataclasses import dataclass, field
@@ -24,7 +25,8 @@ set_tracing_disabled(True)  # the Agents SDK's own traces upload to OpenAI; ours
 
 MODEL = LitellmModel(model="vertex_ai/gemini-3.5-flash", api_key="unused")
 RESEARCHER_MODEL = LitellmModel(model="vertex_ai/gemini-3.5-flash-lite", api_key="unused")
-SETTINGS = ModelSettings(extra_args={"vertex_location": "global", "timeout": 60, "num_retries": 2})
+# The GCP project Vertex bills to: VERTEXAI_PROJECT if set, else the credentials' default project.
+SETTINGS = ModelSettings(extra_args={"vertex_location": "global", **({"vertex_project": os.environ["VERTEXAI_PROJECT"]} if os.environ.get("VERTEXAI_PROJECT") else {}), "timeout": 60, "num_retries": 2})
 
 MAX_RESEARCHERS = 5  # per company, across every round. The census has no user waiting, but it has a budget.
 
