@@ -12,7 +12,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 import uvicorn
-from agents import RunHooks, Runner
+from agents import MaxTurnsExceeded, RunHooks, Runner
 from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
@@ -59,6 +59,26 @@ class Recorder(RunHooks):
 sessions: dict[str, list[dict]] = {}  # session_id -> [{role, content}], trimmed
 
 
+def partial_answer(turn: Turn, rows: int = 15) -> str:
+    """When the Analyst runs out of turns: the last query that worked, as a table, with a plain note."""
+    ok = [q for q in turn.queries if "error" not in q and q.get("rows")]
+    note = ("_The Analyst ran out of steps before writing an answer. These are the rows from the last query "
+            "that worked; **Show the work** has every query. Try asking a narrower question._")
+    if not ok:
+        return "The Analyst ran out of steps before finding an answer. Try asking a narrower question, e.g. about one company or one kind of deal."
+    q = ok[-1]
+
+    def cell(v):
+        if isinstance(v, float):
+            v = f"{v:,.0f}" if abs(v) >= 1000 else f"{v:.4g}"
+        return str(v if v is not None else "").replace("|", "/").replace("\n", " ")[:80]
+
+    lines = ["| " + " | ".join(q["columns"]) + " |", "|" + "---|" * len(q["columns"])]
+    lines += ["| " + " | ".join(cell(v) for v in r) + " |" for r in q["rows"][:rows]]
+    more = f"\n\n_…and {len(q['rows']) - rows} more rows._" if len(q["rows"]) > rows else ""
+    return f"{note}\n\n" + "\n".join(lines) + more
+
+
 class ChatRequest(BaseModel):
     message: str
     session_id: str | None = None
@@ -82,6 +102,9 @@ async def chat(request: ChatRequest):
         try:
             result = await Runner.run(analyst, messages, context=turn, hooks=hooks, max_turns=16)
             response = str(result.final_output)
+        except MaxTurnsExceeded:
+            # Out of turns: show what the queries found rather than an error
+            response = partial_answer(turn)
         except Exception as e:
             response = f"Sorry, the Analyst failed: {type(e).__name__}: {str(e)[:300]}"
     history += [{"role": "user", "content": request.message}, {"role": "assistant", "content": response}]
