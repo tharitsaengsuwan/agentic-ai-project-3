@@ -151,13 +151,65 @@ def run_sql(ctx: RunContextWrapper[Turn], sql: str) -> str:
                       default=str)
 
 
+_GENERIC = {"x", "y", "value", "label", "color", "category"}
+
+
+def _title(col: str, fallback: str) -> str:
+    """Axis title from a column name: 'amount_usd' -> 'Amount (USD)'. Generic aliases get the fallback."""
+    if col.lower() in _GENERIC:
+        return fallback
+    t = col.replace("_", " ").strip()
+    t = re.sub(r"\busd\b", "(USD)", t, flags=re.I)
+    return t[:1].upper() + t[1:]
+
+
+def _is_money(col: str, log_scale: bool) -> bool:
+    return log_scale or bool(re.search(r"amount|usd|revenue|paid|total|\$", col, re.I))
+
+
+def build_spec(values: list[dict], cols: list[str], mark: str, x: str, y: str, title: str,
+               color: str | None = None, log_scale: bool = False) -> dict:
+    """The Vega-Lite spec for a chart. Pure, so it can be tested without a model."""
+    numeric = lambda c: all(isinstance(v[c], (int, float)) or v[c] is None for v in values)
+    enc_type = lambda c: "quantitative" if numeric(c) else "nominal"
+    if log_scale:
+        # A log axis can't show zero or a missing value: one such row blanks the whole chart
+        values = [v for v in values if isinstance(v[y], (int, float)) and v[y] > 0]
+    spec = {"$schema": "https://vega.github.io/schema/vega-lite/v5.json", "title": title,
+            "data": {"values": values}, "width": "container", "height": 280}
+    money = _is_money(y, log_scale) and enc_type(y) == "quantitative"
+    tooltip = [{"field": c, "type": enc_type(c), **({"format": "$,.0f"} if c == y and money else {})} for c in cols[:6]]
+    if mark == "arc":
+        spec["mark"] = {"type": "arc", "tooltip": True}
+        spec["encoding"] = {"theta": {"field": y, "type": "quantitative"},
+                            "color": {"field": x, "type": "nominal", "title": _title(x, "")}, "tooltip": tooltip}
+        return spec
+    spec["mark"] = {"type": "bar" if mark == "bar" else "point", "tooltip": True, **({"filled": True, "size": 80} if mark != "bar" else {})}
+    y_enc = {"field": y, "type": enc_type(y), "title": _title(y, "Amount (USD)" if money else "Value")}
+    if money:
+        # Short labels a log axis can show: $2.3B, $500M (d3 writes billions as "G")
+        y_enc["axis"] = {"labelExpr": "replace(format(datum.value, '$~s'), 'G', 'B')"}
+    if log_scale:
+        y_enc["scale"] = {"type": "log"}
+    if color:
+        y_enc["stack"] = None  # colored bars stack by default, and a stack can't sit on a log scale
+    x_enc = {"field": x, "type": enc_type(x), "title": _title(x, "")}
+    if mark == "bar" and enc_type(x) == "nominal":
+        x_enc["sort"] = "-y"
+    spec["encoding"] = {"x": x_enc, "y": y_enc, "tooltip": tooltip}
+    if color:
+        spec["encoding"]["color"] = {"field": color, "type": enc_type(color), "title": _title(color, "")}
+    return spec
+
+
 @function_tool
 def draw_chart(ctx: RunContextWrapper[Turn], sql: str, mark: str, x: str, y: str, title: str,
                color: str | None = None, log_scale: bool = False) -> str:
     """Draw a chart from a SELECT's rows. The page shows it under the answer.
 
     Args:
-        sql: The SELECT that produces the chart's data. Name its columns as x, y and color refer to them.
+        sql: The SELECT that produces the chart's data. Give columns readable aliases: they become the
+            axis titles (AS company, AS amount_usd, AS result). Never alias them x or y.
         mark: 'bar' (counts or totals by category), 'point' (one dot per deal, e.g. amount against
             percent of revenue) or 'arc' (a pie: shares of a whole, at most 8 slices).
         x: The column for the x axis (the category for 'bar', the slice label for 'arc').
@@ -177,25 +229,7 @@ def draw_chart(ctx: RunContextWrapper[Turn], sql: str, mark: str, x: str, y: str
     values = [dict(zip(cols, r)) for r in result["rows"]]
     if not values:
         return json.dumps({"error": "The query returned no rows, so there is nothing to draw."})
-    numeric = lambda c: all(isinstance(v[c], (int, float)) or v[c] is None for v in values)
-    enc_type = lambda c: "quantitative" if numeric(c) else "nominal"
-    spec = {"$schema": "https://vega.github.io/schema/vega-lite/v5.json", "title": title,
-            "data": {"values": values}, "width": "container", "height": 280}
-    tooltip = [{"field": c, "type": enc_type(c)} for c in cols[:6]]
-    if mark == "arc":
-        spec["mark"] = {"type": "arc", "tooltip": True}
-        spec["encoding"] = {"theta": {"field": y, "type": "quantitative"}, "color": {"field": x, "type": "nominal"}, "tooltip": tooltip}
-    else:
-        spec["mark"] = {"type": "bar" if mark == "bar" else "point", "tooltip": True, **({"filled": True, "size": 80} if mark != "bar" else {})}
-        y_enc = {"field": y, "type": enc_type(y)}
-        if log_scale:
-            y_enc["scale"] = {"type": "log"}
-        x_enc = {"field": x, "type": enc_type(x)}
-        if mark == "bar" and enc_type(x) == "nominal":
-            x_enc["sort"] = "-y"
-        spec["encoding"] = {"x": x_enc, "y": y_enc, "tooltip": tooltip}
-        if color:
-            spec["encoding"]["color"] = {"field": color, "type": enc_type(color)}
+    spec = build_spec(values, cols, mark, x, y, title, color, log_scale)
     ctx.context.charts.append(spec)
     return json.dumps({"chart": len(ctx.context.charts), "points": len(values), "note": "The page shows the chart. Don't describe it pixel by pixel."})
 
