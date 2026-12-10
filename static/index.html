@@ -372,6 +372,7 @@ $("#clear").onclick = async () => {
   $("#clear").hidden = true; $("#msg").focus();
 };
 loadStats(); loadDemo(); pollJobs();
+$("#clear").hidden = !sessionId;  // the Analyst still remembers a saved conversation after a reload
 // Arriving from the network page with a question: ask it
 const preset = new URLSearchParams(location.search).get("q");
 if (preset) { history.replaceState(null, "", "/"); ask(preset); }
