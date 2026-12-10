@@ -312,3 +312,22 @@ analyst = Agent[Turn](
     model_settings=SETTINGS,
     tools=[find_entities, run_sql, draw_chart, propose_sweep],
 )
+
+
+def link_sources(text: str) -> str:
+    """Turn any source label the model left as plain text (e.g. 'TSLA 10-K 2026 ¶517') into a
+    link to its filing. Labels and URLs come from the ledger, never from the model."""
+    if "¶" not in text:
+        return text
+    con = db.read_only()
+    try:
+        rows = con.execute("SELECT source_label, MIN(source_url) FROM deals WHERE source_url <> '' GROUP BY source_label").fetchall()
+    finally:
+        con.close()
+    urls = {label: url for label, url in rows if label}
+    found = [l for l in urls if l in text]
+    if not found:
+        return text
+    found.sort(key=len, reverse=True)  # longer labels first, so '¶51' never eats part of '¶517'
+    pattern = re.compile(r"(?<!\[)(" + "|".join(map(re.escape, found)) + r")(?!\d)(?!\]\()")
+    return pattern.sub(lambda m: f"[{m.group(1)}]({urls[m.group(1)]})", text)

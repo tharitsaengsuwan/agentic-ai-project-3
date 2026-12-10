@@ -21,7 +21,7 @@ from pydantic import BaseModel
 load_dotenv(Path(__file__).parent / ".env")
 
 from ledger import db, tracing  # noqa: E402
-from ledger.analyst import Turn, analyst  # noqa: E402
+from ledger.analyst import Turn, analyst, link_sources  # noqa: E402
 from ledger.inbox import RUNTIME_DIR, Inbox, restore  # noqa: E402
 
 STATIC = Path(__file__).parent / "static"
@@ -107,6 +107,7 @@ async def chat(request: ChatRequest):
             response = partial_answer(turn)
         except Exception as e:
             response = f"Sorry, the Analyst failed: {type(e).__name__}: {str(e)[:300]}"
+    response = link_sources(response)
     history += [{"role": "user", "content": request.message}, {"role": "assistant", "content": response}]
     del history[:-2 * HISTORY_TURNS]
     return {
