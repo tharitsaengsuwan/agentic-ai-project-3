@@ -1,6 +1,6 @@
 # Insider Detective: who's on both sides of the deal?
 
-**Deployed agent:** DEPLOY_URL
+**Deployed agent:** https://agentic-ai-project-3-git-726125543122.us-east1.run.app/
 
 *Insider deals* here means related-party transactions (a company paying a director's firm, hiring an executive's
 relatives), not insider stock trading.
