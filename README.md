@@ -79,6 +79,12 @@ Typing `What insider deals does Chipotle have?` works the same way while Chipotl
 Any ticker of a US company that files a proxy works the same way, and the **Research** box in the panel
 takes a ticker directly. Foreign companies (20-F filers like ASML) file no proxy, and the inbox says so.
 
+### Also: a plain-language guide (`/guide`, or **How it works** in the header)
+
+For readers new to the topic: what a related-party deal is, a glossary (insider, material, independent director, proxy
+statement, Item 404, ISS…), the disclosure and independence lines, a calculator to test a deal against them (with Meta →
+Broadcom and Schwab → TD Bank preloaded), and what each label means, with live counts from the ledger.
+
 ### Also: the network (`/network`, or **Network** in the header)
 
 The same ledger drawn as a graph: companies, the insiders named in their deals, and the organizations on the

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Insider Detective · How it works</title>
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'><circle cx='13' cy='13' r='8.5' fill='%23fffdf7' stroke='%23a3271d' stroke-width='3.2'/><line x1='19.5' y1='19.5' x2='28' y2='28' stroke='%231d1b16' stroke-width='4.2' stroke-linecap='round'/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+  color-scheme: light only;
+  --desk: #e9e4d8; --paper: #f7f4ec; --card: #fffdf7;
+  --ink: #1d1b16; --ink-2: #4f4a40; --ink-3: #8a8374;
+  --rule: #ddd5c4; --accent: #a3271d; --accent-soft: #f6e3dc; --highlight: #f7e38a;
+  --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --shadow: 0 1px 0 rgba(60,45,20,.06), 0 10px 30px -18px rgba(60,45,20,.35);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--desk); background-image: radial-gradient(rgba(80,60,30,.05) 1px, transparent 1px); background-size: 22px 22px; color: var(--ink); font: 15px/1.55 var(--sans); }
+a { color: var(--accent); }
+button, input { font: inherit; }
+header.top { position: sticky; top: 0; z-index: 30; background: rgba(247,244,236,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.top-in { max-width: 1100px; margin: 0 auto; padding: .7rem 18px; display: flex; align-items: center; gap: .9rem; }
+.brand b { font: 700 1.15rem var(--serif); }
+.brand span { font: 500 .66rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-left: .5rem; }
+.tabs { margin-left: auto; display: flex; gap: .3rem; align-self: flex-end; margin-bottom: -.72rem; }
+.tab { font: 600 .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--ink-2);
+  background: #e6dcc3; border: 1px solid var(--rule); border-bottom: 0; border-radius: 8px 8px 0 0; padding: .45rem .95rem .5rem; position: relative; top: 1px; }
+.tab:hover { background: #efe6cf; color: var(--ink); }
+.tab.on { background: var(--paper); color: var(--accent); box-shadow: 0 -2px 0 var(--accent) inset; }
+@media (max-width: 640px) { .brand span { display: none; } .tab { padding: .4rem .55rem; font-size: .66rem; } }
+
+main { max-width: 1100px; margin: 0 auto; padding: 1.4rem 18px 4rem; display: grid; gap: 1.3rem; }
+.sheet { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; box-shadow: var(--shadow); padding: 1.7rem 2rem; position: relative; }
+@media (max-width: 640px) { .sheet { padding: 1.2rem 1.1rem; } }
+.cover::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: repeating-linear-gradient(var(--accent) 0 14px, transparent 14px 20px); opacity: .55; }
+.kicker { font: 500 .68rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); border-bottom: 1px solid var(--ink); padding-bottom: .5rem; margin-bottom: 1rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+h1 { font: 700 clamp(1.8rem, 4vw, 2.6rem)/1.08 var(--serif); }
+h1 em, h2 em { font-style: italic; font-weight: 400; color: var(--accent); }
+h2 { font: 700 1.55rem/1.2 var(--serif); margin-bottom: .3rem; }
+h3 { font: 700 1.08rem/1.3 var(--serif); margin-bottom: .25rem; }
+.lede { font: 400 1.12rem/1.55 var(--serif); color: var(--ink-2); max-width: 48rem; margin-top: .7rem; }
+.lede mark, p mark { background: linear-gradient(transparent 55%, var(--highlight) 55%); color: inherit; }
+.sub { font: 400 1rem/1.55 var(--serif); color: var(--ink-2); max-width: 46rem; margin-bottom: 1.1rem; }
+p.body { font: 400 1rem/1.6 var(--serif); max-width: 46rem; margin: .5rem 0; }
+.num { font: 600 .7rem var(--mono); color: var(--accent); letter-spacing: .12em; text-transform: uppercase; display: block; margin-bottom: .35rem; }
+
+/* three steps */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.4rem; counter-reset: step; }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
+.step { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.1rem; }
+.step p { font-size: .9rem; color: var(--ink-2); }
+.step svg { width: 34px; height: 34px; color: var(--accent); margin-bottom: .4rem; }
+
+/* example case file */
+.case { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+@media (max-width: 800px) { .case { grid-template-columns: 1fr; } }
+.who { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; font: 600 .95rem var(--serif); margin: .8rem 0; }
+.who .chip { background: var(--card); border: 1px solid var(--rule); border-radius: 5px; padding: .35rem .6rem; }
+.who .arrow { font: .8rem var(--mono); color: var(--ink-3); }
+.memo { background: var(--card); border: 1px solid var(--rule); border-left: 3px solid var(--accent); padding: .9rem 1.1rem; font-size: .92rem; }
+.memo ol { padding-left: 1.2rem; display: grid; gap: .45rem; }
+.memo b { font-weight: 600; }
+
+/* glossary */
+.terms { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: .9rem; }
+.term { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: .95rem 1.05rem; }
+.term dt { font: 700 1.02rem var(--serif); }
+.term dt small { font: 500 .66rem var(--mono); color: var(--ink-3); letter-spacing: .08em; text-transform: uppercase; margin-left: .35rem; }
+.term dd { font-size: .9rem; color: var(--ink-2); margin-top: .25rem; }
+.term dd i { color: var(--ink); }
+
+/* the lines table */
+table.lines { border-collapse: collapse; width: 100%; font-size: .9rem; margin-top: .4rem; }
+table.lines th, table.lines td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+table.lines th { font: 600 .66rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); background: var(--card); }
+table.lines td b { font: 600 1rem var(--serif); }
+.tablewrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
+
+/* calculator */
+.calc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem; margin-top: 1rem; }
+@media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
+.ctl { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.1rem; display: grid; gap: 1rem; }
+.ctl label { font: 600 .7rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+.ctl label output { font: 700 1.15rem var(--serif); letter-spacing: 0; text-transform: none; color: var(--ink); }
+.ctl input[type=range] { width: 100%; accent-color: var(--accent); }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: #fff; flex-wrap: wrap; }
+.seg button { border: 0; background: none; padding: .38rem .7rem; font-size: .82rem; color: var(--ink-2); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button.on { background: var(--ink); color: var(--paper); }
+.check { font-size: .85rem; color: var(--ink-2); display: inline-flex; gap: .4rem; align-items: center; cursor: pointer; }
+.verdicts { display: grid; gap: .6rem; }
+.v { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: .7rem .9rem; display: grid; grid-template-columns: 1fr auto; gap: .2rem .8rem; align-items: center; }
+.v .rule { font: 600 .92rem var(--serif); }
+.v .math { grid-column: 1 / -1; font: .78rem var(--mono); color: var(--ink-2); }
+.badge { font: 600 .66rem var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: .15rem .45rem; border-radius: 3px; white-space: nowrap; }
+.b-crosses { background: #fbe0de; color: #8f2620; }
+.b-under { background: #dcf3df; color: #19622a; }
+.b-private { background: #fff1c9; color: #7a5a00; }
+.b-none { background: #eee7d6; color: var(--ink-2); }
+.b-disclose { background: #e4ecfb; color: #1d4f9a; }
+.ruler { position: relative; height: 92px; margin: 1rem 1.4rem 0; }
+.ruler .track { position: absolute; left: 0; right: 0; top: 52px; height: 2px; background: var(--ink-3); opacity: .5; }
+.ruler .mark { position: absolute; width: 2px; background: var(--ink-2); transform: translateX(-1px); bottom: 32px; }
+.ruler .mark span { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); font: 600 .62rem var(--mono); white-space: nowrap; color: var(--ink-2); background: var(--paper); padding: 0 .2rem; }
+.ruler .mark.row0 { top: 14px; } .ruler .mark.row1 { top: 30px; }
+.ruler .deal { position: absolute; top: 42px; width: 22px; height: 22px; transform: translateX(-11px); border-radius: 50%; background: var(--accent); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--accent); transition: left .15s; }
+.ruler .ticks { position: absolute; top: 70px; left: 0; right: 0; font: .6rem var(--mono); color: var(--ink-3); }
+.ruler .ticks span { position: absolute; transform: translateX(-50%); }
+.preset { font-size: .82rem; color: var(--ink-2); }
+.preset button { background: none; border: 0; border-bottom: 1px dashed var(--accent); color: var(--accent); cursor: pointer; padding: 0; font-size: .82rem; }
+
+/* labels */
+.labels { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .8rem; }
+.lab { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: .9rem 1rem; }
+.lab .count { font: 700 1.7rem/1 var(--serif); margin: .5rem 0 .3rem; }
+.lab .count small { font: 400 .8rem var(--sans); color: var(--ink-3); margin-left: .3rem; }
+.lab p { font-size: .86rem; color: var(--ink-2); }
+
+/* agents */
+.flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; margin-top: 1rem; }
+@media (max-width: 860px) { .flow { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .flow { grid-template-columns: 1fr; } }
+.agent { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: .9rem 1rem; position: relative; }
+.agent .tag { font: 600 .64rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.agent p { font-size: .86rem; color: var(--ink-2); margin-top: .25rem; }
+.caveats { margin-top: 1.1rem; display: grid; gap: .45rem; font-size: .92rem; max-width: 52rem; }
+.caveats li { margin-left: 1.2rem; }
+.cta { display: flex; gap: .7rem; flex-wrap: wrap; margin-top: 1.1rem; }
+.cta a { text-decoration: none; font-weight: 600; border-radius: 6px; padding: .6rem 1rem; }
+.cta .primary { background: var(--accent); color: #fff; }
+.cta .ghost { border: 1px solid var(--ink-3); color: var(--ink); background: var(--card); }
+.toc { display: flex; gap: .4rem 1rem; flex-wrap: wrap; margin-top: 1.1rem; font: 500 .78rem var(--mono); }
+.toc a { text-decoration: none; color: var(--ink-2); border-bottom: 1px dotted var(--ink-3); }
+.toc a:hover { color: var(--accent); }
+section[id] { scroll-margin-top: 4.5rem; }
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand"><b>Insider Detective</b><span>who's on both sides of the deal?</span></div>
+  <nav class="tabs" aria-label="Views"><a class="tab on" href="/guide" aria-current="page">How it works</a><a class="tab" href="/">Ask the Analyst</a><a class="tab" href="/network">Network</a></nav>
+</div></header>
+
+<main>
+  <!-- 1. What is this -->
+  <section class="sheet cover">
+    <div class="kicker"><span>Case briefing · start here</span><span id="kick-count"></span></div>
+    <h1>When a company does business <em>with its own people.</em></h1>
+    <p class="lede">Big public companies sometimes buy from, sell to, or hire people who are close to them: a director's other
+      company, a CEO's son, a big shareholder. That is usually legal, but it has to be <mark>told to shareholders</mark>, and if
+      it's big enough, the director involved <mark>can no longer be called independent</mark>. Insider Detective read those
+      disclosures for the largest US companies, checked every deal against the official dollar lines, and lets you ask
+      questions across all of them.</p>
+    <div class="steps">
+      <div class="step">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h13l6 6v20H7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M20 3v6h6M11 15h11M11 19.5h11M11 24h7" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+        <span class="num">Step 1 · Read</span>
+        <h3>AI agents read the filings</h3>
+        <p>For each company, a team of AI agents reads the yearly reports the company files with the government and pulls out every deal with an insider.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4v24M6 28h20M5 10h22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M5 10l-3.5 8h7zM27 10l-3.5 8h7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span class="num">Step 2 · Weigh</span>
+        <h3>Code checks the dollar lines</h3>
+        <p>Plain arithmetic, not AI, compares each deal's dollars with the official limits and labels it: over the line, under it, or can't tell from public data.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="8.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M19.5 19.5 28 28" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+        <span class="num">Step 3 · Ask</span>
+        <h3>You ask in plain English</h3>
+        <p>"Which companies employ the most relatives?" The Analyst agent looks it up in the database and answers with a link to the exact sentence in each filing.</p>
+      </div>
+    </div>
+    <nav class="toc" aria-label="On this page">
+      <a href="#example">A real example</a><a href="#words">The words, explained</a><a href="#lines">Where the lines are</a>
+      <a href="#try">Try it yourself</a><a href="#labels">What the labels mean</a><a href="#how">How the agents work</a>
+    </nav>
+  </section>
+
+  <!-- 2. Example -->
+  <section class="sheet" id="example">
+    <span class="num">Case No. 001</span>
+    <h2>A real example: <em>Meta and Broadcom</em></h2>
+    <div class="case">
+      <div>
+        <p class="body">Meta (Facebook's parent company) buys computer chips and services from Broadcom. That alone is
+          ordinary business. But one of Meta's board members, <b>Hock Tan</b>, is also Broadcom's CEO. So a person who helps
+          oversee Meta also runs the company Meta is paying.</p>
+        <div class="who"><span class="chip">Meta</span><span class="arrow">pays $2.3 billion →</span><span class="chip">Broadcom</span><span class="arrow">run by</span><span class="chip">Hock Tan, Meta director</span></div>
+        <p class="body">Meta disclosed this in its proxy statement, as the rules require. The question a shareholder then asks is:
+          <i>is the deal big enough that Hock Tan should no longer count as an independent director?</i></p>
+      </div>
+      <div class="memo">
+        <ol>
+          <li><b>Must it be disclosed?</b> Yes. Any deal over <b>$120,000</b> with an insider involved must be reported. $2.3 billion is far over.</li>
+          <li><b>Which independence line applies?</b> Meta is listed on <b>Nasdaq</b>, whose line is the bigger of $200,000 or <b>5% of the receiving company's yearly revenue</b>.</li>
+          <li><b>Who receives the money?</b> Broadcom, with $63.9 billion revenue. 5% of that is <b>$3.19 billion</b>.</li>
+          <li><b>Result:</b> $2.3 billion is 3.6% of Broadcom's revenue: <span class="badge b-under">under the line</span></li>
+          <li><b>Twist:</b> the New York Stock Exchange's line is 2% ($1.28 billion). If Meta were listed there, the same deal would <span class="badge b-crosses">cross the line</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Glossary -->
+  <section class="sheet" id="words">
+    <span class="num">Glossary</span>
+    <h2>The words, <em>explained</em></h2>
+    <p class="sub">The filings are written by lawyers. Here's what the terms mean in everyday language.</p>
+    <dl class="terms">
+      <div class="term"><dt>Insider</dt><dd>Someone with power inside a company: its <i>directors</i> (board members), its <i>executive officers</i> (CEO, CFO and other top managers), anyone owning <i>more than 5%</i> of its shares, and the close family of all of these.</dd></div>
+      <div class="term"><dt>Related party<small>also "related person"</small></dt><dd>The legal name for an insider when they're on the other side of a deal with the company. The company paying a director's law firm is a deal with a related party.</dd></div>
+      <div class="term"><dt>Related-party transaction<small>the "insider deal"</small></dt><dd>Any business between the company and a related party: buying from them, selling to them, renting from them, hiring their relatives, donating to their charity. <i>Not</i> insider trading, which is insiders buying and selling stock.</dd></div>
+      <div class="term"><dt>Material</dt><dd>Big enough to matter. In this site, a deal is material when it crosses a line that costs a director their independence, not just the line that requires disclosure.</dd></div>
+      <div class="term"><dt>Independent director</dt><dd>A board member with no ties to management that could sway them. Independent directors are the ones meant to watch the CEO, check the accounts and set executive pay, so the stock exchanges require most of the board to be independent.</dd></div>
+      <div class="term"><dt>The board of directors</dt><dd>The group elected by shareholders to oversee a company's managers. Shareholders vote on directors every year, which is when these disclosures matter most.</dd></div>
+      <div class="term"><dt>SEC</dt><dd>The U.S. Securities and Exchange Commission, the government agency that makes public companies publish reports. All filings here come from its free public database, EDGAR.</dd></div>
+      <div class="term"><dt>Proxy statement<small>form DEF 14A</small></dt><dd>The document a company sends shareholders before its yearly meeting, explaining what they're voting on. It has a section called "Related Person Transactions" listing insider deals.</dd></div>
+      <div class="term"><dt>10-K</dt><dd>A company's annual report to the SEC: its business, finances and risks. Its notes sometimes list related-party deals too.</dd></div>
+      <div class="term"><dt>Item 404<small>the disclosure rule</small></dt><dd>The SEC rule saying which insider deals a company must report: any deal over <i>$120,000</i> in which an insider has a meaningful stake. Deals of $120,000 or less never have to be reported, so this site can't see them.</dd></div>
+      <div class="term"><dt>NYSE and Nasdaq</dt><dd>The two big U.S. stock exchanges. Each sets its own rules for when a director stops being independent, and the dollar lines differ, so the same deal can pass on one and fail on the other.</dd></div>
+      <div class="term"><dt>ISS</dt><dd>Institutional Shareholder Services, a firm that advises big investors how to vote. Its guidelines repeat the exchanges' lines and add a strict one for professional services (legal, consulting and the like): just <i>$10,000</i> a year.</dd></div>
+      <div class="term"><dt>Recipient's revenue</dt><dd>The yearly sales of whoever <i>receives</i> the money in a deal. The independence lines are a percentage of this, because $5 million matters more to a small firm than to a giant.</dd></div>
+      <div class="term"><dt>Crossing the line</dt><dd>When a deal's yearly dollars are above an independence limit. The director tied to it can then no longer be classed as independent under that test.</dd></div>
+      <div class="term"><dt>Ticker</dt><dd>The short code a company trades under: META for Meta, NKE for Nike. You can use names or tickers when you ask.</dd></div>
+    </dl>
+  </section>
+
+  <!-- 4. The lines -->
+  <section class="sheet" id="lines">
+    <span class="num">The rules</span>
+    <h2>Where <em>the lines</em> are</h2>
+    <p class="sub">There are two different questions. <b>Does it have to be disclosed?</b> is about telling shareholders.
+      <b>Does it cost a director their independence?</b> is about whether the board can still be trusted to watch management.
+      The second has a higher bar, and it depends on what kind of deal it is.</p>
+    <div class="tablewrap"><table class="lines">
+      <thead><tr><th>Question</th><th>Which deals</th><th>The line</th><th>Who sets it</th></tr></thead>
+      <tbody>
+        <tr><td><b>Must it be disclosed?</b></td><td>Every deal with an insider</td><td>More than <b>$120,000</b></td><td>SEC, Item 404</td></tr>
+        <tr><td><b>Independent? (NYSE company)</b></td><td>Buying, selling, donations</td><td>More than <b>$1 million</b> or <b>2%</b> of the recipient's yearly revenue, whichever is bigger</td><td>NYSE, repeated by ISS</td></tr>
+        <tr><td><b>Independent? (Nasdaq company)</b></td><td>Buying, selling, donations</td><td>More than <b>$200,000</b> or <b>5%</b> of the recipient's yearly revenue, whichever is bigger</td><td>Nasdaq, repeated by ISS</td></tr>
+        <tr><td><b>Independent? (any company)</b></td><td>Professional services: legal, consulting, advisory</td><td>More than <b>$10,000</b> a year</td><td>ISS</td></tr>
+        <tr><td><b>Independent? (any company)</b></td><td>Hiring an insider's relative</td><td>No dollar test. It must be disclosed if over $120,000, and a director who is family of an officer isn't independent at all</td><td>SEC, ISS</td></tr>
+      </tbody>
+    </table></div>
+    <p class="body" style="margin-top:.9rem">"Whichever is bigger" means small deals are judged by the flat dollar amount and big
+      ones by the percentage. A $3 million payment to a corner shop with $10 million in sales is 30% of its business, which
+      crosses. The same $3 million to a company with $100 billion in sales is 0.003%, which doesn't.</p>
+  </section>
+
+  <!-- 5. Calculator -->
+  <section class="sheet" id="try">
+    <span class="num">Try it yourself</span>
+    <h2>Does this deal <em>cross the line?</em></h2>
+    <p class="sub">Move the sliders. The site runs this same arithmetic on every deal it found.
+      <span class="preset">Load a real case: <button data-preset="meta">Meta → Broadcom</button> · <button data-preset="schw">Schwab → TD Bank</button> · <button data-preset="small">Small supplier</button></span></p>
+    <div class="calc">
+      <div class="ctl">
+        <div><label>Kind of deal</label>
+          <div class="seg" role="group" aria-label="Kind of deal" style="margin-top:.4rem">
+            <button data-kind="business" class="on">Buying / selling</button><button data-kind="services">Professional services</button><button data-kind="family">Relative hired</button>
+          </div></div>
+        <div><label>Company is listed on</label>
+          <div class="seg" role="group" aria-label="Exchange" style="margin-top:.4rem">
+            <button data-ex="NYSE" class="on">NYSE</button><button data-ex="Nasdaq">Nasdaq</button>
+          </div></div>
+        <div><label for="amt">Dollars a year in the deal <output id="amt-out"></output></label>
+          <input type="range" id="amt" min="4" max="10.3" step="0.01" value="6.5" /></div>
+        <div id="rev-box"><label for="rev">Recipient's yearly revenue <output id="rev-out"></output></label>
+          <input type="range" id="rev" min="6" max="11.7" step="0.01" value="9" />
+          <label class="check" style="margin-top:.5rem; text-transform:none; letter-spacing:0; font:400 .85rem var(--sans); color:var(--ink-2); justify-content:flex-start">
+            <input type="checkbox" id="private" /> The recipient is private, so its revenue isn't public</label></div>
+      </div>
+      <div>
+        <div class="verdicts" id="verdicts" aria-live="polite"></div>
+        <div class="ruler" id="ruler" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Labels -->
+  <section class="sheet" id="labels">
+    <span class="num">Reading the results</span>
+    <h2>What the labels <em>mean</em></h2>
+    <p class="sub">Every deal in the database gets one of four labels for the independence test that fits it. The counts are live from the database.</p>
+    <div class="labels">
+      <div class="lab"><span class="badge b-crosses">crosses a line</span><div class="count" data-deal="crosses">–<small>deals</small></div>
+        <p>Over an independence line. The director involved can't be classed as independent under that test.</p></div>
+      <div class="lab"><span class="badge b-under">under the line</span><div class="count" data-deal="under_line">–<small>deals</small></div>
+        <p>Disclosed, but below every independence line that applies. Not a problem for independence.</p></div>
+      <div class="lab"><span class="badge b-private">needs private data</span><div class="count" data-deal="needs_private_data">–<small>deals</small></div>
+        <p>Can't be decided from public information: usually the other side is a private firm whose revenue isn't published, or the filing gives no dollar amount.</p></div>
+      <div class="lab"><span class="badge b-none">no dollar test</span><div class="count" data-deal="no_dollar_test">–<small>deals</small></div>
+        <p>No dollar line applies, mostly relatives on the payroll. These are disclosure matters, judged by family ties rather than amounts.</p></div>
+    </div>
+    <h3 style="margin-top:1.4rem">And for each company</h3>
+    <p class="sub" style="margin-bottom:.7rem">Each company gets one overall verdict from its deals.</p>
+    <div class="labels">
+      <div class="lab"><b>Material</b><div class="count" data-verdict="material">–<small>companies</small></div><p>At least one deal crosses an independence line.</p></div>
+      <div class="lab"><b>Not material on public data</b><div class="count" data-verdict="public_not_material">–<small>companies</small></div><p>Nothing crosses, but at least one deal needs private data to be sure.</p></div>
+      <div class="lab"><b>Not material</b><div class="count" data-verdict="not_material">–<small>companies</small></div><p>Every deal was checked and all are under the lines.</p></div>
+      <div class="lab"><b>No deals</b><div class="count" data-verdict="none">–<small>companies</small></div><p>The company's filings disclose no insider deals with amounts.</p></div>
+    </div>
+    <p class="body" style="margin-top:1rem"><b>A related-party deal is not wrongdoing.</b> Most are ordinary and properly
+      disclosed. This site tells you where to look, not who did something wrong.</p>
+  </section>
+
+  <!-- 7. How it works -->
+  <section class="sheet" id="how">
+    <span class="num">Behind the scenes</span>
+    <h2>How the <em>agents</em> work</h2>
+    <p class="sub">An "agent" here is an AI model (Google's Gemini) that can use tools: search a filing, read a paragraph,
+      run a database query. Each one has a narrow job.</p>
+    <div class="flow">
+      <div class="agent"><span class="tag">The Sweeper</span><h3>Reads ahead of time</h3>
+        <p>A lead agent sends 3 to 5 reader agents through each company's proxy statement and 10-K at the same time, then sends every deal to the calculator. About a minute and 12 cents per company.</p></div>
+      <div class="agent"><span class="tag">The Ledger</span><h3>Stores every deal</h3>
+        <p>One row per deal: who, how much, which line, the result, and a link to the paragraph it came from. Code writes every row, so the AI never types a number into it.</p></div>
+      <div class="agent"><span class="tag">The Analyst</span><h3>Answers your questions</h3>
+        <p>Turns your question into a database query, reads the results, and answers with links to the filings. It can only read the database, never change it.</p></div>
+      <div class="agent"><span class="tag">The Inbox</span><h3>Adds missing companies</h3>
+        <p>Ask about a company that isn't in the database and the Analyst offers to research it. Nothing runs until you click Approve.</p></div>
+    </div>
+    <h3 style="margin-top:1.4rem">What it can't do</h3>
+    <ul class="caveats">
+      <li>It only sees what companies disclose. Deals of $120,000 or less never have to be reported.</li>
+      <li>AI reading can make mistakes, like mislabeling someone's role. Every answer links to the exact paragraph so you can check it.</li>
+      <li>Private companies don't publish revenue, so many deals can't be fully tested from public data.</li>
+      <li>Filings come out once a year, so the data is as fresh as each company's latest proxy statement.</li>
+    </ul>
+    <div class="cta"><a class="primary" href="/">Ask the Analyst</a><a class="ghost" href="/network">Explore the network</a></div>
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const usd = v => {
+  if (v >= 1e9) return "$" + (v / 1e9).toFixed(v >= 1e10 ? 1 : 2).replace(/\.0+$/, "").replace(/(\.\d)0$/, "$1") + " billion";
+  if (v >= 1e6) return "$" + (v / 1e6).toFixed(v >= 1e7 ? 0 : 1).replace(/\.0$/, "") + " million";
+  return "$" + Math.round(v).toLocaleString("en-US");
+};
+const pct = x => x >= .001 ? (x * 100).toFixed(1).replace(/\.0$/, "") + "%" : "less than 0.1%";
+// slider positions are log10(dollars), snapped to 2 significant figures for readable numbers
+const fromSlider = v => { const x = 10 ** +v, p = 10 ** (Math.floor(Math.log10(x)) - 1); return Math.round(x / p) * p; };
+
+let kind = "business", ex = "NYSE", exact = null;  // a preset's exact figures, until a slider moves
+const BADGE = {crosses: ["b-crosses", "crosses the line"], under: ["b-under", "under the line"], private: ["b-private", "needs private data"],
+               none: ["b-none", "no dollar test"], disclose: ["b-disclose", "must be disclosed"], nodisclose: ["b-none", "no disclosure needed"]};
+const row = (rule, status, math) => `<div class="v"><span class="rule">${rule}</span><span class="badge ${BADGE[status][0]}">${BADGE[status][1]}</span><span class="math">${math}</span></div>`;
+
+function render() {
+  const amt = exact?.amt ?? fromSlider($("#amt").value), rev = exact?.rev ?? fromSlider($("#rev").value), priv = $("#private").checked;
+  $("#amt-out").textContent = usd(amt); $("#rev-out").textContent = priv ? "not public" : usd(rev);
+  $("#rev-box").style.display = kind === "business" ? "" : "none";
+  const out = [];
+  out.push(row("Must it be disclosed?", amt > 120000 ? "disclose" : "nodisclose",
+    `${usd(amt)} ${amt > 120000 ? "is more than" : "is not more than"} the $120,000 SEC line.`));
+  const marks = [{v: 120000, t: "disclose $120K"}];
+  let line = null;
+  if (kind === "business") {
+    const [floor, p, name] = ex === "NYSE" ? [1e6, .02, "NYSE"] : [2e5, .05, "Nasdaq"];
+    const [oFloor, oP, oName] = ex === "NYSE" ? [2e5, .05, "Nasdaq"] : [1e6, .02, "NYSE"];
+    if (priv) {
+      const st = amt <= floor ? "under" : "private";
+      out.push(row(`Independent? (${name} test)`, st, st === "under"
+        ? `${usd(amt)} is under the ${usd(floor)} minimum, so it's under the line whatever the recipient earns.`
+        : `${usd(amt)} is over the ${usd(floor)} minimum, so the answer depends on the recipient's revenue, which isn't public.`));
+      line = floor;
+      marks.push({v: floor, t: `${name} min ${usd(floor).replace(" million", "M").replace(",000", "K")}`});
+    } else {
+      line = Math.max(floor, p * rev);
+      const st = amt > line ? "crosses" : "under";
+      out.push(row(`Independent? (${name} test)`, st,
+        `Line = bigger of ${usd(floor)} or ${p * 100}% of ${usd(rev)} = ${usd(line)}. The deal is ${pct(amt / rev)} of the recipient's revenue.`));
+      const oLine = Math.max(oFloor, oP * rev), oSt = amt > oLine ? "crosses" : "under";
+      out.push(row(`If it were on ${oName} instead`, oSt, `${oName} line = bigger of ${usd(oFloor)} or ${oP * 100}% = ${usd(oLine)}.`
+        + (oSt !== st ? " Same deal, different answer." : "")));
+      marks.push({v: line, t: `${name} line`}); marks.push({v: oLine, t: `${oName} line`, up: true});
+    }
+  } else if (kind === "services") {
+    line = 10000;
+    out.push(row("Independent? (ISS professional services)", amt > 10000 ? "crosses" : "under",
+      `${usd(amt)} ${amt > 10000 ? "is more than" : "is not more than"} ISS's $10,000-a-year line for legal, consulting or advisory work.`));
+    marks.push({v: 10000, t: "$10K ISS"});
+  } else {
+    out.push(row("Independent?", "none", "No dollar test. It is a disclosure matter; a director who is family of an officer isn't independent regardless of pay."));
+  }
+  $("#verdicts").innerHTML = out.join("");
+
+  // ruler on a log scale from $10K to $20B
+  const lo = 4, hi = 10.3, x = v => ((Math.log10(Math.max(v, 10 ** lo)) - lo) / (hi - lo) * 100).toFixed(2) + "%";
+  const ticks = [[1e4, "$10K"], [1e5, "$100K"], [1e6, "$1M"], [1e7, "$10M"], [1e8, "$100M"], [1e9, "$1B"], [1e10, "$10B"]];
+  $("#ruler").innerHTML = `<div class="ticks">${ticks.map(([v, t]) => `<span style="left:${x(v)}">${t}</span>`).join("")}</div><div class="track"></div>`
+    + marks.filter(m => m.v <= 10 ** hi).sort((a, b) => a.v - b.v).map((m, i) => `<div class="mark row${i % 2}" style="left:${x(m.v)}"><span>${m.t}</span></div>`).join("")
+    + `<div class="deal" style="left:${x(amt)}" title="The deal"></div>`;
+}
+
+document.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => {
+  kind = b.dataset.kind; document.querySelectorAll("[data-kind]").forEach(x => x.classList.toggle("on", x === b)); render(); });
+document.querySelectorAll("[data-ex]").forEach(b => b.onclick = () => {
+  ex = b.dataset.ex; document.querySelectorAll("[data-ex]").forEach(x => x.classList.toggle("on", x === b)); render(); });
+["#amt", "#rev"].forEach(s => $(s).addEventListener("input", () => { exact = null; render(); }));
+$("#private").addEventListener("input", render);
+const PRESETS = {
+  meta: {kind: "business", ex: "Nasdaq", amt: 2.3e9, rev: 63.887e9, priv: false},
+  schw: {kind: "business", ex: "NYSE", amt: 977e6, rev: 23.921e9, priv: false},
+  small: {kind: "business", ex: "NYSE", amt: 3e6, rev: 10e6, priv: false},
+};
+document.querySelectorAll("[data-preset]").forEach(b => b.onclick = () => {
+  const p = PRESETS[b.dataset.preset];
+  kind = p.kind; ex = p.ex;
+  document.querySelectorAll("[data-kind]").forEach(x => x.classList.toggle("on", x.dataset.kind === kind));
+  document.querySelectorAll("[data-ex]").forEach(x => x.classList.toggle("on", x.dataset.ex === ex));
+  $("#amt").value = Math.log10(p.amt); $("#rev").value = Math.log10(p.rev); $("#private").checked = p.priv;
+  exact = {amt: p.amt, rev: p.rev}; render();
+});
+render();
+
+fetch("/counts").then(r => r.json()).then(c => {
+  document.querySelectorAll("[data-deal]").forEach(el => el.firstChild.textContent = (c.deals[el.dataset.deal] || 0).toLocaleString());
+  document.querySelectorAll("[data-verdict]").forEach(el => el.firstChild.textContent = (c.verdicts[el.dataset.verdict] || 0).toLocaleString());
+  $("#kick-count").textContent = `${c.companies} companies · ${c.deals_total ?? Object.values(c.deals).reduce((a, b) => a + b, 0)} deals`;
+}).catch(() => {});
+</script>
+</body>
+</html>

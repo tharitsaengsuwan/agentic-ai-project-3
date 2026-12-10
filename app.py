@@ -89,6 +89,24 @@ def index():
     return FileResponse(STATIC / "index.html", headers={"Cache-Control": "no-cache"})
 
 
+@app.get("/guide")
+def guide_page():
+    return FileResponse(STATIC / "guide.html", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/counts")
+def counts():
+    """How many deals and companies carry each label, for the guide page."""
+    con = db.read_only()
+    try:
+        deals = dict(con.execute("SELECT independence_result, COUNT(*) FROM deals GROUP BY 1").fetchall())
+        verdicts = dict(con.execute("SELECT verdict, COUNT(*) FROM companies GROUP BY 1").fetchall())
+    finally:
+        con.close()
+    stats = db.stats()
+    return {**stats, "deals_total": stats["deals"], "deals": deals, "verdicts": verdicts}
+
+
 @app.get("/network")
 def network_page():
     return FileResponse(STATIC / "network.html", headers={"Cache-Control": "no-cache"})
