@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Paper Trail Ledger · Network</title>
+<link rel="icon" href="data:image/svg+xml,<svg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='4' width='22' height='25' rx='2' fill='%23fffdf7' stroke='%23a3271d' stroke-width='2.4'/><line x1='9' y1='11' x2='23' y2='11' stroke='%231d1b16' stroke-width='2'/><line x1='9' y1='16' x2='23' y2='16' stroke='%231d1b16' stroke-width='2'/><line x1='9' y1='21' x2='18' y2='21' stroke='%231d1b16' stroke-width='2'/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<style>
+:root {
+  color-scheme: light only;
+  --desk: #e9e4d8; --paper: #f7f4ec; --card: #fffdf7;
+  --ink: #1d1b16; --ink-2: #4f4a40; --ink-3: #8a8374;
+  --rule: #ddd5c4; --accent: #a3271d; --accent-soft: #f6e3dc;
+  --company: #257de0; --org: #f47230; --person: #00b894;
+  --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --shadow: 0 1px 0 rgba(60,45,20,.06), 0 10px 30px -18px rgba(60,45,20,.35);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--desk); background-image: radial-gradient(rgba(80,60,30,.05) 1px, transparent 1px); background-size: 22px 22px; color: var(--ink); font: 15px/1.55 var(--sans); }
+a { color: var(--accent); }
+button, input { font: inherit; }
+header.top { position: sticky; top: 0; z-index: 30; background: rgba(247,244,236,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.top-in { max-width: 1400px; margin: 0 auto; padding: .7rem 18px; display: flex; align-items: center; gap: .9rem; }
+.brand b { font: 700 1.15rem var(--serif); }
+.brand span { font: 500 .66rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-left: .5rem; }
+.tbtn { margin-left: auto; font: 500 .78rem var(--sans); background: none; border: 1px solid var(--rule); color: var(--ink-2); padding: .38rem .7rem; border-radius: 6px; cursor: pointer; text-decoration: none; }
+.tbtn:hover { border-color: var(--ink-3); background: var(--card); }
+.layout { max-width: 1400px; margin: 0 auto; padding: 1.2rem 18px 2rem; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1.2rem; align-items: start; }
+@media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
+.sheet { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; box-shadow: var(--shadow); padding: 1.2rem 1.4rem; min-width: 0; }
+.sheet h1 { font: 700 1.6rem/1.15 var(--serif); }
+.sheet h1 em { font-style: italic; font-weight: 400; color: var(--accent); }
+.dek { font: 400 .98rem/1.5 var(--serif); color: var(--ink-2); margin: .4rem 0 .9rem; max-width: 52rem; }
+.controls { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; margin-bottom: .7rem; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--card); }
+.seg button { border: 0; background: none; padding: .35rem .75rem; font-size: .82rem; color: var(--ink-2); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button.on { background: var(--ink); color: var(--paper); }
+.check { font-size: .82rem; color: var(--ink-2); display: inline-flex; gap: .35rem; align-items: center; cursor: pointer; }
+.search { flex: 1; min-width: 12rem; max-width: 22rem; border: 1px solid var(--rule); border-radius: 6px; padding: .35rem .6rem; background: var(--card); font-size: .85rem; }
+.legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .8rem; color: var(--ink-2); margin-left: auto; }
+.legend span { display: inline-flex; align-items: center; gap: .35rem; }
+.legend svg { overflow: visible; }
+#canvas { position: relative; height: min(72vh, 760px); border: 1px solid var(--rule); border-radius: 4px; background: #fff; overflow: hidden; }
+#canvas svg { width: 100%; height: 100%; display: block; cursor: grab; }
+#canvas svg:active { cursor: grabbing; }
+.node { cursor: pointer; }
+.node path { stroke: #fff; stroke-width: 2px; }
+.node text { font: 500 11px var(--sans); fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.node.company text { font-weight: 600; }
+.link { stroke: #c9c0ae; stroke-linecap: round; }
+.link.crosses { stroke: var(--critical); }
+.faded { opacity: .12; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--paper); font-size: .78rem; padding: .4rem .6rem; border-radius: 5px; max-width: 18rem; box-shadow: var(--shadow); display: none; z-index: 5; }
+.tip b { font-weight: 600; }
+.hint { font: .74rem var(--mono); color: var(--ink-3); margin-top: .5rem; }
+aside { position: sticky; top: 4.2rem; display: grid; gap: 1rem; }
+.panel { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; padding: 1rem 1.1rem; box-shadow: var(--shadow); max-height: calc(100vh - 6rem); overflow-y: auto; }
+.panel h2 { font: 600 .7rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin-bottom: .6rem; }
+.panel h3 { font: 700 1.25rem/1.2 var(--serif); margin-bottom: .2rem; }
+.kind { font: 600 .66rem var(--mono); letter-spacing: .1em; text-transform: uppercase; display: inline-flex; gap: .35rem; align-items: center; color: var(--ink-2); }
+.dot { width: .6rem; height: .6rem; display: inline-block; }
+.tickers { font: .8rem var(--mono); color: var(--ink-2); margin: .4rem 0 .7rem; }
+.deal { border-top: 1px solid var(--rule); padding: .6rem 0; font-size: .85rem; }
+.deal .amt { font: 600 .95rem var(--serif); }
+.deal .who { color: var(--ink-3); font-size: .78rem; }
+.badge { font: 600 .64rem var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: .05rem .35rem; border-radius: 3px; margin-left: .35rem; white-space: nowrap; }
+.badge.crosses { background: #fbe0de; color: #8f2620; }
+.badge.under_line { background: #dcf3df; color: #19622a; }
+.badge.needs_private_data { background: #fff1c9; color: #7a5a00; }
+.badge.no_dollar_test { background: #eee7d6; color: var(--ink-2); }
+.deal a { font: 500 .74rem var(--mono); text-decoration: none; background: var(--accent-soft); padding: 0 .3em; border-radius: 3px; }
+.askbtn { display: block; width: 100%; margin: .6rem 0 .3rem; background: var(--accent); color: #fff; border: 0; border-radius: 6px; padding: .5rem .8rem; font-weight: 600; cursor: pointer; text-align: center; text-decoration: none; }
+.bridge-list button { display: flex; width: 100%; justify-content: space-between; gap: .6rem; text-align: left; background: none; border: 0; border-top: 1px dotted var(--rule); padding: .35rem 0; cursor: pointer; font-size: .85rem; color: var(--ink); }
+.bridge-list button:hover { color: var(--accent); }
+.bridge-list small { font: .72rem var(--mono); color: var(--ink-3); white-space: nowrap; }
+.note { font-size: .76rem; color: var(--ink-3); margin-top: .6rem; line-height: 1.4; }
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand"><b>Paper Trail Ledger</b><span>follow the people</span></div>
+  <a class="tbtn" href="/">Ask the Analyst</a>
+</div></header>
+
+<div class="layout">
+  <main class="sheet">
+    <h1>Who sits on <em>both sides</em> of the deal?</h1>
+    <p class="dek">Every line is a related-party deal from a proxy statement or 10-K. Companies in the ledger, the insiders named
+      in their deals, and the organizations on the other side. <b>Bridges</b> are the people and organizations that turn up in
+      more than one company's filings. Red lines are deals that cross a director-independence line.</p>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="View">
+        <button id="v-bridges" class="on">Bridges</button><button id="v-all">Everything</button>
+      </div>
+      <label class="check"><input type="checkbox" id="crossing" /> Only deals that cross a line</label>
+      <input class="search" id="search" list="names" placeholder="Find a person or company…" />
+      <datalist id="names"></datalist>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div id="canvas"><div class="tip" id="tip"></div></div>
+    <p class="hint">Scroll to zoom · drag to pan or move a node · click a node for its deals · click empty space to reset</p>
+  </main>
+  <aside><div class="panel" id="panel"><h2>Loading the ledger…</h2></div></aside>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KINDS = {
+  company: {label: "Company in the ledger", color: "#257de0", symbol: d3.symbolSquare},
+  org: {label: "Outside organization", color: "#f47230", symbol: d3.symbolDiamond},
+  person: {label: "Person", color: "#00b894", symbol: d3.symbolCircle},
+};
+const RESULT = {crosses: "crosses a line", under_line: "under the line", needs_private_data: "needs private data", no_dollar_test: "no dollar test"};
+const money = v => v == null ? "amount not disclosed" : "$" + d3.format(v >= 1e6 ? ".3~s" : ",.0f")(v).replace("G", "B");
+
+let DATA, view = "bridges", crossingOnly = false, selected = null, sim, zoomLayer;
+
+$("#legend").innerHTML = Object.values(KINDS).map(k =>
+  `<span><svg width="12" height="12"><path transform="translate(6,6)" d="${d3.symbol(k.symbol, 90)()}" fill="${k.color}"/></svg>${k.label}</span>`).join("")
+  + `<span><svg width="18" height="4"><line x1="0" y1="2" x2="18" y2="2" stroke="#dc3c3d" stroke-width="2.5"/></svg>Crosses a line</span>`;
+
+function visible() {
+  const byId = new Map(DATA.nodes.map(n => [n.id, n]));
+  let edges = DATA.edges.filter(e => !crossingOnly || e.crosses);
+  let keep;
+  if (view === "bridges") {
+    const bridges = new Set(DATA.nodes.filter(n => n.bridge).map(n => n.id));
+    edges = edges.filter(e => bridges.has(e.source.id ?? e.source) || bridges.has(e.target.id ?? e.target));
+  }
+  keep = new Set(edges.flatMap(e => [e.source.id ?? e.source, e.target.id ?? e.target]));
+  const nodes = DATA.nodes.filter(n => keep.has(n.id));
+  return {nodes, edges: edges.map(e => ({...e, source: e.source.id ?? e.source, target: e.target.id ?? e.target})), byId};
+}
+
+function draw() {
+  const box = $("#canvas"), W = box.clientWidth, H = box.clientHeight;
+  d3.select(box).select("svg").remove();
+  if (sim) sim.stop();
+  const {nodes, edges} = visible();
+  const many = nodes.length > 220;
+  const svg = d3.select(box).insert("svg", ".tip").attr("viewBox", [0, 0, W, H])
+    .attr("role", "img").attr("aria-label", `Network of ${nodes.length} companies, people and organizations linked by ${edges.length} deal connections`);
+  zoomLayer = svg.append("g");
+  const zoom = d3.zoom().scaleExtent([.2, 6]).on("zoom", e => zoomLayer.attr("transform", e.transform));
+  svg.call(zoom);
+  draw.fit = (only) => {  // zoom so the whole network (or the given nodes) fits the frame
+    let b;
+    if (only && only.length) {
+      const xs = only.map(n => n.x), ys = only.map(n => n.y), pad = 70;
+      b = {x: Math.min(...xs) - pad, y: Math.min(...ys) - pad, width: Math.max(...xs) - Math.min(...xs) + 2 * pad, height: Math.max(...ys) - Math.min(...ys) + 2 * pad};
+    } else b = zoomLayer.node().getBBox();
+    if (!b.width) return;
+    const k = Math.min(1.6, .92 * Math.min(W / b.width, H / b.height));
+    svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - k * (b.x + b.width / 2), H / 2 - k * (b.y + b.height / 2)).scale(k));
+  };
+  svg.on("click", e => { if (e.target === svg.node()) select(null); });
+
+  const width = d3.scaleLog().domain([1e4, 1e10]).range([1.2, 5]).clamp(true);
+  const size = n => (n.kind === "company" ? 70 : 45) + Math.min(n.deals, 30) * (n.kind === "company" ? 12 : 9) + (n.bridge ? 60 : 0);
+
+  const link = zoomLayer.append("g").selectAll("line").data(edges).join("line")
+    .attr("class", e => "link" + (e.crosses ? " crosses" : ""))
+    .attr("stroke-width", e => e.amount > 0 ? width(e.amount) : 1);
+  const node = zoomLayer.append("g").selectAll("g").data(nodes, n => n.id).join("g")
+    .attr("class", n => "node " + n.kind)
+    .call(d3.drag()
+      .on("start", (e, n) => { if (!e.active) sim.alphaTarget(.2).restart(); n.fx = n.x; n.fy = n.y; })
+      .on("drag", (e, n) => { n.fx = e.x; n.fy = e.y; })
+      .on("end", (e, n) => { if (!e.active) sim.alphaTarget(0); n.fx = null; n.fy = null; }));
+  node.append("path").attr("d", n => d3.symbol(KINDS[n.kind].symbol, size(n))()).attr("fill", n => KINDS[n.kind].color);
+  node.append("text").attr("dy", n => Math.sqrt(size(n)) / 2 + 11).attr("text-anchor", "middle")
+    .text(n => n.label.length > 28 ? n.label.slice(0, 26) + "…" : n.label)
+    .attr("display", n => n.bridge || (n.kind === "company" && (!many || n.deals >= 8)) ? null : "none");
+
+  const tip = $("#tip");
+  node.on("mouseenter", (e, n) => {
+    tip.style.display = "block";
+    tip.innerHTML = `<b>${esc(n.label)}</b><br>${KINDS[n.kind].label} · ${n.deals} deal${n.deals === 1 ? "" : "s"}`
+      + (n.companies.length > 1 ? `<br>Connects ${n.companies.length} companies: ${esc(n.companies.slice(0, 8).join(", "))}${n.companies.length > 8 ? "…" : ""}` : "");
+  }).on("mousemove", e => {
+    const r = box.getBoundingClientRect();
+    tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 260) + "px"; tip.style.top = (e.clientY - r.top + 14) + "px";
+  }).on("mouseleave", () => tip.style.display = "none")
+    .on("click", (e, n) => { e.stopPropagation(); select(n.id); });
+
+  sim = d3.forceSimulation(nodes).alphaDecay(.04)
+    .force("link", d3.forceLink(edges).id(n => n.id).distance(e => 38 + (e.source.kind === "company" && e.target.kind === "company" ? 30 : 0)).strength(.7))
+    .force("charge", d3.forceManyBody().strength(many ? -45 : -130).distanceMax(420))
+    .force("collide", d3.forceCollide(n => Math.sqrt(size(n)) / 2 + 6))
+    .force("x", d3.forceX(W / 2).strength(.07 * W / Math.max(W, H)))
+    .force("y", d3.forceY(H / 2).strength(.07 * H / Math.max(W, H) + .03))
+    .on("end", () => { if (!selected) draw.fit(); })
+    .on("tick", () => {
+      link.attr("x1", e => e.source.x).attr("y1", e => e.source.y).attr("x2", e => e.target.x).attr("y2", e => e.target.y);
+      node.attr("transform", n => `translate(${n.x},${n.y})`);
+    });
+  draw.link = link; draw.node = node; draw.edges = edges;
+  if (selected && nodes.some(n => n.id === selected)) highlight(selected); else if (selected) select(null);
+}
+
+function highlight(id) {
+  const {link, node, edges} = draw;
+  node.select("text").attr("display", n => n.bridge || (n.kind === "company" && (draw.edges.length < 400 || n.deals >= 8)) ? null : "none");
+  if (!id) { link.classed("faded", false); node.classed("faded", false); draw.fit(); return; }
+  const near = new Set([id]);
+  edges.forEach(e => { if (e.source.id === id) near.add(e.target.id); if (e.target.id === id) near.add(e.source.id); });
+  link.classed("faded", e => e.source.id !== id && e.target.id !== id);
+  node.classed("faded", n => !near.has(n.id));
+  node.filter(n => near.has(n.id)).select("text").attr("display", null);
+  draw.fit(node.data().filter(n => near.has(n.id)));
+}
+
+function question(n) {
+  if (n.kind === "company" && n.ticker) return `What insider deals does ${n.label} have?`;
+  if (n.kind === "person") return `Which deals involve ${n.label}, and at which companies?`;
+  return `Which companies do business with ${n.label}, and how much?`;
+}
+
+function select(id) {
+  selected = id;
+  highlight(id);
+  if (!id) return intro();
+  const n = DATA.nodes.find(x => x.id === id);
+  const ids = new Set(DATA.edges.filter(e => (e.source.id ?? e.source) === id || (e.target.id ?? e.target) === id).flatMap(e => e.deals));
+  const deals = [...ids].map(i => DATA.deals[i]).filter(Boolean).sort((a, b) => (b.amount_usd || 0) - (a.amount_usd || 0));
+  const k = KINDS[n.kind];
+  $("#panel").innerHTML = `
+    <span class="kind"><svg width="10" height="10"><path transform="translate(5,5)" d="${d3.symbol(k.symbol, 60)()}" fill="${k.color}"/></svg>${k.label}</span>
+    <h3>${esc(n.label)}</h3>
+    <div class="tickers">${n.companies.length > 1 ? `Turns up in ${n.companies.length} companies' filings: ` : "In the filings of "}${esc(n.companies.join(", "))}</div>
+    <a class="askbtn" href="/?q=${encodeURIComponent(question(n))}">Ask the Analyst about this</a>
+    <h2 style="margin-top:.8rem">${deals.length} deal${deals.length === 1 ? "" : "s"}</h2>
+    ${deals.slice(0, 40).map(d => `<div class="deal">
+      <div><span class="amt">${d.amount_is_lower_bound ? "more than " : ""}${money(d.amount_usd)}</span>
+        <span class="badge ${esc(d.independence_result)}">${esc(RESULT[d.independence_result] || d.independence_result || "")}</span></div>
+      <div>${esc(d.description)}</div>
+      <div class="who">${esc(d.ticker)} · ${esc(d.related_person)}${d.counterparty ? " → " + esc(d.counterparty) : ""}</div>
+      ${d.source_url ? `<a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source_label)}</a>` : ""}
+    </div>`).join("")}
+    ${deals.length > 40 ? `<p class="note">Showing the 40 largest. Ask the Analyst for the rest.</p>` : ""}`;
+}
+
+function intro() {
+  const bridges = DATA.nodes.filter(n => n.bridge && n.kind !== "company")
+    .sort((a, b) => b.companies.length - a.companies.length || b.deals - a.deals);
+  const companies = DATA.nodes.filter(n => n.kind === "company").length;
+  $("#panel").innerHTML = `<h2>Bridges</h2>
+    <p class="note" style="margin:0 0 .6rem">${bridges.length} people and organizations appear in more than one company's filings, out of
+      ${DATA.nodes.length} names across ${companies} companies. Click one to follow it.</p>
+    <div class="bridge-list">${bridges.map(n => `<button data-id="${esc(n.id)}"><span>${esc(n.label)}</span><small>${n.companies.length} cos · ${n.deals} deals</small></button>`).join("")}</div>
+    <p class="note">Names are matched by code across filings, so the same person written two ways may still show twice,
+      and a person with only a surname ("Mr. Malave") is kept to one company's filing.</p>`;
+  $("#panel").querySelectorAll("button[data-id]").forEach(b => b.onclick = () => select(b.dataset.id));
+}
+
+function setView(v) {
+  view = v;
+  $("#v-bridges").classList.toggle("on", v === "bridges"); $("#v-all").classList.toggle("on", v === "all");
+  draw();
+}
+$("#v-bridges").onclick = () => setView("bridges");
+$("#v-all").onclick = () => setView("all");
+$("#crossing").onchange = e => { crossingOnly = e.target.checked; draw(); };
+$("#search").onchange = e => {
+  const n = DATA.nodes.find(x => x.label.toLowerCase() === e.target.value.trim().toLowerCase());
+  if (!n) return;
+  const inView = visible().nodes.some(x => x.id === n.id);
+  if (!inView) { view = "all"; crossingOnly = false; $("#crossing").checked = false; setView("all"); }
+  select(n.id);
+};
+window.addEventListener("resize", () => { clearTimeout(window._rs); window._rs = setTimeout(draw, 200); });
+
+(async () => {
+  DATA = await (await fetch("/graph")).json();
+  $("#names").innerHTML = DATA.nodes.map(n => `<option value="${esc(n.label)}">`).join("");
+  draw(); intro();
+})();
+</script>
+</body>
+</html>

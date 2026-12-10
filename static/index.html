@@ -124,7 +124,8 @@ form#composer { position: fixed; left: 0; right: 0; bottom: 0; background: linea
 <body>
 <header class="top"><div class="top-in">
   <div class="brand"><b>Paper Trail Ledger</b><span>insider deals across the market</span></div>
-  <button class="tbtn" id="clear">Start over</button>
+  <a class="tbtn" href="/network" style="text-decoration:none">Network</a>
+  <button class="tbtn" id="clear" style="margin-left:0">Start over</button>
 </div></header>
 
 <div class="layout">
@@ -314,6 +315,9 @@ $("#clear").onclick = async () => {
   log.querySelectorAll(".q, .a").forEach(n => n.remove());
 };
 loadStats(); loadDemo(); pollJobs();
+// Arriving from the network page with a question: ask it
+const preset = new URLSearchParams(location.search).get("q");
+if (preset) { history.replaceState(null, "", "/"); ask(preset); }
 </script>
 </body>
 </html>

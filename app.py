@@ -20,7 +20,7 @@ from pydantic import BaseModel
 
 load_dotenv(Path(__file__).parent / ".env")
 
-from ledger import db, tracing  # noqa: E402
+from ledger import db, graph, tracing  # noqa: E402
 from ledger.analyst import Turn, analyst, link_sources  # noqa: E402
 from ledger.inbox import RUNTIME_DIR, Inbox, restore  # noqa: E402
 
@@ -87,6 +87,17 @@ class ChatRequest(BaseModel):
 @app.get("/")
 def index():
     return FileResponse(STATIC / "index.html", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/network")
+def network_page():
+    return FileResponse(STATIC / "network.html", headers={"Cache-Control": "no-cache"})
+
+
+@app.get("/graph")
+def graph_data():
+    """Companies, insiders and outside organizations linked by their deals. Plain SQL, no model calls."""
+    return graph.build()
 
 
 @app.post("/chat")

@@ -76,12 +76,20 @@ Typing `What insider deals does Chipotle have?` works the same way while Chipotl
 Any ticker of a US company that files a proxy works the same way, and the **Research** box in the panel
 takes a ticker directly. Foreign companies (20-F filers like ASML) file no proxy, and the inbox says so.
 
+### Also: the network (`/network`, or **Network** in the header)
+
+The same ledger drawn as a graph: companies, the insiders named in their deals, and the organizations on the
+other side. It opens on the **bridges**, the people and organizations that turn up in more than one company's
+filings: Hock Tan links Meta and Broadcom, Tim Cook links Apple and Nike, BlackRock appears in 20+ filings.
+Click a name for its deals and filing links, or hand it to the Analyst. It's built from SQL in code, with no
+model calls, so it costs nothing to use.
+
 ## Concepts, and where they live
 
 | Group | Concept | Where |
 |---|---|---|
 | Text2SQL | **Text2SQL** over a schema the Analyst sees with comments on every value | [ledger/analyst.py](ledger/analyst.py) `run_sql`, schema in [ledger/db.py](ledger/db.py) `SCHEMA` |
-| Text2SQL | **Named entity matching**: brand aliases, ticker/name matching against SEC's list, fuzzy matching on people and counterparties as the filings write them | [ledger/analyst.py](ledger/analyst.py) `match_entities`, `find_entities` |
+| Text2SQL | **Named entity matching**: brand aliases, ticker/name matching against SEC's list, fuzzy matching on people and counterparties as the filings write them | [ledger/analyst.py](ledger/analyst.py) `match_entities`, `find_entities`; the same names resolved across filings for the network in [ledger/graph.py](ledger/graph.py) |
 | Text2SQL | **Permissions on data access**: the Analyst's connection is `mode=ro` plus an SQLite authorizer that allows SELECT on `companies` and `deals` only. No writes, PRAGMA, ATTACH or recursive CTEs, no internal `sweep_log` table, a 5 s query timeout | [ledger/db.py](ledger/db.py) `read_only`, `_authorizer`, `query` |
 | Text2SQL | **Generating charts**: the Analyst writes the SQL and picks the mark; code builds the Vega-Lite spec | [ledger/analyst.py](ledger/analyst.py) `draw_chart`, [static/index.html](static/index.html) `themeSpec` |
 | Multi-Agent | **Inbox + background agents**: a queue and a worker that run a multi-agent sweep after the response returns, with spend caps (5 queued, 40 a day) | [ledger/inbox.py](ledger/inbox.py), [radar/research.py](radar/research.py) `sweep`, [scripts/sweep.py](scripts/sweep.py) |
