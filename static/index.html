@@ -139,7 +139,7 @@ form#composer { position: fixed; left: 0; right: 0; bottom: 0; background: linea
       <div class="starters">
         <button data-q="Which deals would cross the director-independence line if the company were listed on the other exchange?"><i>CROSS-EXCHANGE</i>Which deals would cross the independence line if the company were listed on the other exchange?</button>
         <button data-q="Which companies employ the most relatives of their executives or directors, and how much are they paid? Chart it."><i>FAMILY PAYROLL</i>Which companies employ the most relatives of insiders, and how much are they paid? Chart it.</button>
-        <button data-q="What insider deals does Chipotle have?"><i>NOT YET SWEPT</i>What insider deals does Chipotle have?</button>
+        <button id="unswept" data-q="What insider deals does Chipotle have?"><i>NOT YET SWEPT</i><span>What insider deals does Chipotle have?</span></button>
       </div>
     </section>
   </main>
@@ -294,6 +294,16 @@ async function loadStats() {
   $("#cover-count").textContent = `${s.companies} companies · ${s.deals} deals`;
 }
 
+// Pick the "not yet swept" example once per page load, so the label is true when the page opens
+// (and doesn't switch companies under the user after they approve one).
+async function loadDemo() {
+  const d = await (await fetch("/demo")).json();
+  const b = $("#unswept");
+  if (!d.ticker) { b.remove(); return; }
+  const q = `What insider deals does ${d.name} have?`;
+  b.dataset.q = q; b.querySelector("span").textContent = q;
+}
+
 $("#composer").onsubmit = e => { e.preventDefault(); const t = $("#msg").value; $("#msg").value = ""; ask(t); };
 $("#msg").onkeydown = e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("#composer").requestSubmit(); } };
 document.querySelectorAll(".starters button").forEach(b => b.onclick = () => ask(b.dataset.q));
@@ -303,7 +313,7 @@ $("#clear").onclick = async () => {
   sessionId = null; localStorage.removeItem("ledger-session");
   log.querySelectorAll(".q, .a").forEach(n => n.remove());
 };
-loadStats(); pollJobs();
+loadStats(); loadDemo(); pollJobs();
 </script>
 </body>
 </html>

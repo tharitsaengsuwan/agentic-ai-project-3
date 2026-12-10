@@ -61,11 +61,15 @@ Takes about 30-60 s.
 You should see **RTX and Walmart** at the top (6 relatives each), then the companies after them,
 a bar chart under the answer, and example deals with filing links. Takes about 30-60 s.
 
-### 3. A company that isn't in the ledger: `What insider deals does Chipotle have?`
+### 3. A company that isn't in the ledger: click the third starter button, **NOT YET SWEPT**
 
-1. The Analyst says Chipotle (CMG) isn't in the ledger. It does **not** answer from memory, and it shows
+The button asks about the first company on a short list (Chipotle, Nike, Lululemon, Ulta Beauty,
+Darden, Ralph Lauren) that isn't in the ledger yet, so it stays true after earlier graders have added Chipotle.
+Typing `What insider deals does Chipotle have?` works the same way while Chipotle is still unswept.
+
+1. The Analyst says the company isn't in the ledger. It does **not** answer from memory, and it shows
    an **Approve research** button.
-2. Click it. In the **Background research** panel, CMG goes from *queued* to *running* to *done*
+2. Click it. In the **Background research** panel, the ticker goes from *queued* to *running* to *done*
    (about 1-2 minutes). When it finishes, a notice says it's in the ledger and the company count goes up by one.
 3. Ask the same question again. The answer now comes from the ledger, with filing links.
 

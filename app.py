@@ -141,6 +141,25 @@ def stats():
     return db.stats()
 
 
+# Well-known US proxy filers left out of the seed sweep, for the "not yet swept" starter button
+DEMO_UNSWEPT = [("CMG", "Chipotle"), ("NKE", "Nike"), ("LULU", "Lululemon"), ("ULTA", "Ulta Beauty"),
+("DRI", "Darden Restaurants"), ("RL", "Ralph Lauren")]
+
+
+@app.get("/demo")
+def demo():
+    """The first demo company that is neither in the ledger nor in the background queue."""
+    con = db.read_only()
+    try:
+        swept = {r[0] for r in con.execute("SELECT ticker FROM companies")}
+    finally:
+        con.close()
+    for ticker, name in DEMO_UNSWEPT:
+        if ticker not in swept and not inbox.status_of(ticker):
+            return {"ticker": ticker, "name": name}
+    return {}
+
+
 @app.post("/clear")
 def clear(session_id: str | None = None):
     sessions.pop(session_id, None)
