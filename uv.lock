@@ -1746,6 +1746,29 @@ wheels = [
 ]
 
 [[package]]
+name = "paper-trail-ledger"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "fastapi" },
+    { name = "google-cloud-aiplatform" },
+    { name = "httpx" },
+    { name = "openai-agents", extra = ["litellm"] },
+    { name = "python-dotenv" },
+    { name = "uvicorn" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastapi", specifier = ">=0.109" },
+    { name = "google-cloud-aiplatform", specifier = ">=1.40" },
+    { name = "httpx", specifier = ">=0.27" },
+    { name = "openai-agents", extras = ["litellm"], specifier = ">=0.22" },
+    { name = "python-dotenv", specifier = ">=1.0" },
+    { name = "uvicorn", specifier = ">=0.27" },
+]
+
+[[package]]
 name = "propcache"
 version = "0.5.4"
 source = { registry = "https://pypi.org/simple" }
@@ -2277,29 +2300,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/71/de/9f668597839d8abb969846be416ed6982a4ba10b83445f241f27752456cb/regex-2026.11.9-cp315-cp315t-win32.whl", hash = "sha256:c68ed3497146b830d27642193612bb6ac51cb70dd73b5f35f07b37cec915b795", size = 277479 },
     { url = "https://files.pythonhosted.org/packages/cd/af/af2858db09db8ff0b9f50e67610da2d71517defc62f6eada14a1405c8930/regex-2026.11.9-cp315-cp315t-win_amd64.whl", hash = "sha256:83ee345b9feb7973c408187778fdf2f2498b54a51bc0b92d08b9b7468ddfb5dd", size = 287021 },
     { url = "https://files.pythonhosted.org/packages/05/29/f38c146b8e4b9e9d844cd5387ff82b18a35efe34795366a2a98429695584/regex-2026.11.9-cp315-cp315t-win_arm64.whl", hash = "sha256:2fd69109525129c1823765f34d650247bcd20065eb842832b99d3e512dec0ed7", size = 286551 },
-]
-
-[[package]]
-name = "related-party-radar"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "fastapi" },
-    { name = "google-cloud-aiplatform" },
-    { name = "httpx" },
-    { name = "openai-agents", extra = ["litellm"] },
-    { name = "python-dotenv" },
-    { name = "uvicorn" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "fastapi", specifier = ">=0.109" },
-    { name = "google-cloud-aiplatform", specifier = ">=1.40" },
-    { name = "httpx", specifier = ">=0.27" },
-    { name = "openai-agents", extras = ["litellm"], specifier = ">=0.22" },
-    { name = "python-dotenv", specifier = ">=1.0" },
-    { name = "uvicorn", specifier = ">=0.27" },
 ]
 
 [[package]]

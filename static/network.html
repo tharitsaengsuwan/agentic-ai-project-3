@@ -263,13 +263,13 @@ function intro() {
 }
 
 function setView(v) {
-  view = v;
+  view = v; selected = null; intro();
   $("#v-bridges").classList.toggle("on", v === "bridges"); $("#v-all").classList.toggle("on", v === "all");
   draw();
 }
 $("#v-bridges").onclick = () => setView("bridges");
 $("#v-all").onclick = () => setView("all");
-$("#crossing").onchange = e => { crossingOnly = e.target.checked; draw(); };
+$("#crossing").onchange = e => { crossingOnly = e.target.checked; selected = null; intro(); draw(); };
 $("#search").onchange = e => {
   const n = DATA.nodes.find(x => x.label.toLowerCase() === e.target.value.trim().toLowerCase());
   if (!n) return;
