@@ -32,6 +32,11 @@ header.top { position: sticky; top: 0; z-index: 30; background: rgba(247,244,236
 .brand span { font: 500 .66rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-left: .5rem; }
 .tbtn { margin-left: auto; font: 500 .78rem var(--sans); background: none; border: 1px solid var(--rule); color: var(--ink-2); padding: .38rem .7rem; border-radius: 6px; cursor: pointer; text-decoration: none; }
 .tbtn:hover { border-color: var(--ink-3); background: var(--card); }
+.tabs { margin-left: auto; display: flex; gap: .3rem; align-self: flex-end; margin-bottom: -.72rem; }
+.tab { font: 600 .74rem var(--mono); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; color: var(--ink-2);
+  background: #e6dcc3; border: 1px solid var(--rule); border-bottom: 0; border-radius: 8px 8px 0 0; padding: .45rem .95rem .5rem; position: relative; top: 1px; }
+.tab:hover { background: #efe6cf; color: var(--ink); }
+.tab.on { background: var(--paper); color: var(--accent); box-shadow: 0 -2px 0 var(--accent) inset; }
 .layout { max-width: 1400px; margin: 0 auto; padding: 1.2rem 18px 2rem; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 1.2rem; align-items: start; }
 @media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
 .sheet { background: var(--paper); border: 1px solid var(--rule); border-radius: 4px; box-shadow: var(--shadow); padding: 1.2rem 1.4rem; min-width: 0; }
@@ -87,7 +92,7 @@ aside { position: sticky; top: 4.2rem; display: grid; gap: 1rem; }
 <body>
 <header class="top"><div class="top-in">
   <div class="brand"><b>Paper Trail Ledger</b><span>follow the people</span></div>
-  <a class="tbtn" href="/">Ask the Analyst</a>
+  <nav class="tabs" aria-label="Views"><a class="tab" href="/">Ask the Analyst</a><a class="tab on" href="/network" aria-current="page">Network</a></nav>
 </div></header>
 
 <div class="layout">
