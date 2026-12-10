@@ -131,12 +131,10 @@ const ICONS = {
   // an office building: the organization on the other side of the deal
   org: {shape: ["M3.5 21.5V4.2c0-.7.5-1.2 1.2-1.2h9.1c.7 0 1.2.5 1.2 1.2V9h4.3c.7 0 1.2.5 1.2 1.2v11.3z"],
         detail: ["M6.3 5.8h2.4v2.4H6.3zM10.3 5.8h2.4v2.4h-2.4zM6.3 10.3h2.4v2.4H6.3zM10.3 10.3h2.4v2.4h-2.4zM6.3 14.8h2.4v2.4H6.3zM10.3 14.8h2.4v2.4h-2.4zM16.6 12h2v2h-2zM16.6 15.8h2v2h-2zM8.6 18.6h2.4v2.9H8.6z"]},
-  // a suspect in a fedora: the insider named in the deal
-  person: {shape: ["M8.3 6.1 9.3 2.9c.2-.6.8-.9 1.4-.8l1.3.3 1.3-.3c.6-.1 1.2.2 1.4.8l1 3.2z",
-                   "M4.6 6.3h14.8c.6 0 1 .4 1 1s-.4 1-1 1H4.6c-.6 0-1-.4-1-1s.4-1 1-1z",
-                   "M12 8.6c2.2 0 3.7 1.7 3.7 3.7S14.2 16 12 16s-3.7-1.7-3.7-3.7S9.8 8.6 12 8.6z",
-                   "M3.4 22.4c.3-3.6 3.2-5.9 6.2-6.2L12 18.4l2.4-2.2c3 .3 5.9 2.6 6.2 6.2z"],
-           detail: ["M8.6 5h6.8v1H8.6z", "M11.2 18.9h1.6l.5 3.5h-2.6z"]},
+  // head and shoulders: the person named in the deal
+  person: {shape: ["M12 2.6c2.6 0 4.6 2 4.6 4.6s-2 4.7-4.6 4.7-4.6-2.1-4.6-4.7 2-4.6 4.6-4.6z",
+                   "M3 21.6c.4-4.6 4.2-7.6 9-7.6s8.6 3 9 7.6z"],
+           detail: []},
 };
 function icon(kind, px, outline = true) {
   const k = ICONS[kind], c = KINDS[kind].color, sw = outline ? 2.4 : 0;
