@@ -86,6 +86,11 @@ class Inbox:
             day, count = dt.date.today(), 0
         if count >= DAILY_LIMIT:
             return {"error": f"Today's limit of {DAILY_LIMIT} new companies is used up."}
+        try:  # same request latest_filings makes (cached), but here a failure is reported, not read as "no proxy"
+            await edgar.list_filings(int(company["cik"]), ["DEF 14A"], limit=1)
+        except Exception as e:
+            print(f"inbox: EDGAR lookup for {company['ticker']} failed: {e!r}", flush=True)
+            return {"error": f"Couldn't reach SEC EDGAR to check {company['name']}'s filings ({e}). Nothing was swept."}
         filings = await latest_filings(company["ticker"])
         if "DEF 14A" not in filings:
             return {"error": f"{company['name']} files no proxy statement (DEF 14A), so there is nothing to sweep. "
