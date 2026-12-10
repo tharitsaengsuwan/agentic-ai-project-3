@@ -267,7 +267,7 @@ def instructions(ctx: RunContextWrapper[Turn], agent: Agent) -> str:
         con.close()
     queue = ctx.context.inbox.summary()
     return f"""\
-You are the Analyst for Paper Trail Ledger, a database of insider deals (related-party transactions)
+You are the Analyst for Insider Detective, a database of insider deals (related-party transactions)
 disclosed by large US public companies, extracted from their latest proxy statements (DEF 14A) and
 10-Ks by a team of research agents, and tested by a calculator against SEC Item 404 and the ISS /
 NYSE / Nasdaq director-independence lines. Users are governance analysts, journalists and voters

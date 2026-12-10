@@ -1,6 +1,9 @@
-# Paper Trail Ledger: insider deals across the market
+# Insider Detective: who's on both sides of the deal?
 
 **Deployed agent:** DEPLOY_URL
+
+*Insider deals* here means related-party transactions (a company paying a director's firm, hiring an executive's
+relatives), not insider stock trading.
 
 Paper Trail (Project 2) could answer one question about one company: *does Tesla do business with
 its insiders, and does any of it cross a line?* It took a team of agents about a minute per company.
@@ -10,7 +13,7 @@ The questions governance analysts and journalists actually ask run **across** co
 - *Who employs the most relatives of executives, and what are they paid?*
 - *Which deal is the largest share of the recipient's revenue?*
 
-Answering any of these meant running Paper Trail 150 times and reading 150 reports. Paper Trail Ledger
+Answering any of these meant running Paper Trail 150 times and reading 150 reports. Insider Detective
 does that as a background census, stores every deal as a database row, and puts a Text2SQL agent in
 front of it:
 

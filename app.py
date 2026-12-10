@@ -1,4 +1,4 @@
-"""Paper Trail Ledger: insider deals across hundreds of companies, as a database you can ask questions of.
+"""Insider Detective: insider deals across hundreds of companies, as a database you can ask questions of.
 
   Sweeper  (radar/research.py)  Project 2's research team, run unattended over many companies.
   Ledger   (ledger/db.py)       its findings as SQL tables, read-only to the Analyst.
@@ -39,7 +39,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Paper Trail Ledger", lifespan=lifespan)
+app = FastAPI(title="Insider Detective", lifespan=lifespan)
 
 
 class Recorder(RunHooks):
