@@ -62,7 +62,7 @@ Takes about 30-60 s.
 ### 2. Family payroll, with a chart: `Which companies employ the most relatives of their executives or directors, and how much are they paid? Chart it.`
 
 You should see **RTX and Walmart** at the top (6 relatives each), then the companies after them,
-a bar chart under the answer, and example deals with filing links. Takes about 30-60 s.
+a bar chart under the answer, and example deals with filing links. Takes about 30-90 s.
 
 ### 3. A company that isn't in the ledger: click the third starter button, **NOT YET SWEPT**
 
@@ -89,7 +89,7 @@ Broadcom and Schwab → TD Bank preloaded), and what each label means, with live
 
 The same ledger drawn as a graph: companies, the insiders named in their deals, and the organizations on the
 other side. It opens on the **bridges**, the people and organizations that turn up in more than one company's
-filings: Hock Tan links Meta and Broadcom, Tim Cook links Apple and Nike, BlackRock appears in 20+ filings.
+filings: Hock Tan links Meta and Broadcom, Daniel Pinto links Johnson & Johnson and JPMorgan, BlackRock appears in 20+ filings.
 Click a name for its deals and filing links, or hand it to the Analyst. It's built from SQL in code, with no
 model calls, so it costs nothing to use.
 
