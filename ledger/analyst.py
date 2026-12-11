@@ -170,22 +170,33 @@ def _is_money(col: str, log_scale: bool) -> bool:
 def build_spec(values: list[dict], cols: list[str], mark: str, x: str, y: str, title: str,
                color: str | None = None, log_scale: bool = False) -> dict:
     """The Vega-Lite spec for a chart. Pure, so it can be tested without a model."""
-    numeric = lambda c: all(isinstance(v[c], (int, float)) or v[c] is None for v in values)
+    # Vega-Lite reads "." and "[]" in a field name as a path into nested data ("d.amount_usd" finds
+    # nothing and draws an empty chart), so give every column a plain field name; titles keep the original.
+    safe = {c: re.sub(r"[.\[\]\\'\"]", "_", c) for c in cols}
+    if len(set(safe.values())) == len(safe) and any(k != v for k, v in safe.items()):
+        values = [{safe[k]: v for k, v in row.items()} for row in values]
+        titles = {safe[c]: c for c in cols}
+        cols, x, y = [safe[c] for c in cols], safe[x], safe[y]
+        color = safe[color] if color else None
+    else:
+        titles = {c: c for c in cols}
+    title_of = lambda c, fallback: _title(titles.get(c, c), fallback)
+    numeric =lambda c: all(isinstance(v[c], (int, float)) or v[c] is None for v in values)
     enc_type = lambda c: "quantitative" if numeric(c) else "nominal"
     if log_scale:
         # A log axis can't show zero or a missing value: one such row blanks the whole chart
         values = [v for v in values if isinstance(v[y], (int, float)) and v[y] > 0]
     spec = {"$schema": "https://vega.github.io/schema/vega-lite/v5.json", "title": title,
             "data": {"values": values}, "width": "container", "height": 280}
-    money = _is_money(y, log_scale) and enc_type(y) == "quantitative"
+    money = _is_money(titles.get(y, y), log_scale) and enc_type(y) == "quantitative"
     tooltip = [{"field": c, "type": enc_type(c), **({"format": "$,.0f"} if c == y and money else {})} for c in cols[:6]]
     if mark == "arc":
         spec["mark"] = {"type": "arc", "tooltip": True}
         spec["encoding"] = {"theta": {"field": y, "type": "quantitative"},
-                            "color": {"field": x, "type": "nominal", "title": _title(x, "")}, "tooltip": tooltip}
+                            "color": {"field": x, "type": "nominal", "title": title_of(x, "")}, "tooltip": tooltip}
         return spec
     spec["mark"] = {"type": "bar" if mark == "bar" else "point", "tooltip": True, **({"filled": True, "size": 80} if mark != "bar" else {})}
-    y_enc = {"field": y, "type": enc_type(y), "title": _title(y, "Amount (USD)" if money else "Value")}
+    y_enc = {"field": y, "type": enc_type(y), "title": title_of(y, "Amount (USD)" if money else "Value")}
     if money:
         # Short labels a log axis can show: $2.3B, $500M (d3 writes billions as "G")
         y_enc["axis"] = {"labelExpr": "replace(format(datum.value, '$~s'), 'G', 'B')"}
@@ -193,12 +204,12 @@ def build_spec(values: list[dict], cols: list[str], mark: str, x: str, y: str, t
         y_enc["scale"] = {"type": "log"}
     if color:
         y_enc["stack"] = None  # colored bars stack by default, and a stack can't sit on a log scale
-    x_enc = {"field": x, "type": enc_type(x), "title": _title(x, "")}
+    x_enc = {"field": x, "type": enc_type(x), "title": title_of(x, "")}
     if mark == "bar" and enc_type(x) == "nominal":
         x_enc["sort"] = "-y"
     spec["encoding"] = {"x": x_enc, "y": y_enc, "tooltip": tooltip}
     if color:
-        spec["encoding"]["color"] = {"field": color, "type": enc_type(color), "title": _title(color, "")}
+        spec["encoding"]["color"] = {"field": color, "type": enc_type(color), "title": title_of(color, "")}
     return spec
 
 
@@ -229,6 +240,8 @@ def draw_chart(ctx: RunContextWrapper[Turn], sql: str, mark: str, x: str, y: str
     values = [dict(zip(cols, r)) for r in result["rows"]]
     if not values:
         return json.dumps({"error": "The query returned no rows, so there is nothing to draw."})
+    if mark != "arc" and not any(isinstance(v[y], (int, float)) for v in values) and all(v[y] is None for v in values):
+        return json.dumps({"error": f"Every value of {y} is empty, so the chart would be blank. Chart a column that has numbers, or skip the chart."})
     spec = build_spec(values, cols, mark, x, y, title, color, log_scale)
     ctx.context.charts.append(spec)
     return json.dumps({"chart": len(ctx.context.charts), "points": len(values), "note": "The page shows the chart. Don't describe it pixel by pixel."})
