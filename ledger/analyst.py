@@ -13,6 +13,7 @@ companies swept so far and the background queue, so it knows what it can and can
 """
 
 import json
+import math
 import os
 import re
 import sqlite3
@@ -200,14 +201,25 @@ def build_spec(values: list[dict], cols: list[str], mark: str, x: str, y: str, t
     if money:
         # Short labels a log axis can show: $2.3B, $500M (d3 writes billions as "G")
         y_enc["axis"] = {"labelExpr": "replace(format(datum.value, '$~s'), 'G', 'B')"}
+    floor = None
     if log_scale:
         y_enc["scale"] = {"type": "log"}
+        if money:  # label only the powers of ten ($100k, $1M, $1B), not every minor tick
+            y_enc["axis"] = {"labelExpr": "test(/^[$]10*[a-zA-Z]?$/, format(datum.value, '$~s')) ? "
+                                          "replace(format(datum.value, '$~s'), 'G', 'B') : ''"}
+        if mark == "bar" and values:
+            # A bar grows from 0, which a log scale can't place: every bar gets zero height and the chart
+            # is blank. Start the bars a full power of ten below the smallest value instead.
+            floor = 10 ** (math.floor(math.log10(min(v[y] for v in values))) - 1)
+            y_enc["scale"]["domainMin"] = floor
     if color:
         y_enc["stack"] = None  # colored bars stack by default, and a stack can't sit on a log scale
     x_enc = {"field": x, "type": enc_type(x), "title": title_of(x, "")}
     if mark == "bar" and enc_type(x) == "nominal":
         x_enc["sort"] = "-y"
     spec["encoding"] = {"x": x_enc, "y": y_enc, "tooltip": tooltip}
+    if floor:
+        spec["encoding"]["y2"] = {"datum": floor}
     if color:
         spec["encoding"]["color"] = {"field": color, "type": enc_type(color), "title": title_of(color, "")}
     return spec
