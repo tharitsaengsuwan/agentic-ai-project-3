@@ -12,10 +12,10 @@ Related party/person transactions information usually resides on public report s
 
 Agents work together to sweep information from these filings. There are three main parts to pull data from filing into our database
 
-1. Sweeper. This task is started in background, pre-sweeping all 150 companies, one at a time. It is consisted of
+1. Sweeper. This task is started and finished once in background, it pre swept all 150 companies, one by one. It is consisted of
 
 - A lead agent that splits the filings into multiple parts
-- Reseachers (3-5 agents) that read each part of the filing and pull out related party transaction, names of people, and dollar amount
+- Reseachers (3-5 agents) that read each part of the filing and pull out related party transaction, names of related people, and amount of the transaction
 - The lead agent will merges results from researchers in the end.
 
 2. Calculator
@@ -28,29 +28,13 @@ Agents work together to sweep information from these filings. There are three ma
 
 All agents communicate through data inside the database, once the data has been swept and store in the database, analyst agent only has READ access to the database.
 
-```mermaid
-flowchart LR
-    U[User] -->|question| A[Analyst<br/>Text2SQL]
-    A -->|SELECT only| DB[(SQLite ledger)]
-    A -->|answer + chart| U
-    A -->|propose_sweep| I[Inbox]
-    U -->|Approve| I
-    I -->|background worker| L[Lead agent]
-    L -->|filing sections| R[Researchers x3-5]
-    E[SEC EDGAR] -->|proxy filing| L
-    R -->|deals found| L
-    L --> C[Calculator<br/>code, no model]
-    C -->|write| DB
-    DB --> N[Network page]
-```
-
 ## 3. Evaluation
 
 From the user story, it is important for user to be able to ask questions across companies and trust the model's output. so there are two parts that need to be evaluated, extraction and analyzing part.
 
-- Extraction is checked against facts read by hand in the actual report. The agent perform 10/11 pass. The failed label was correct in the last run. This shows that the model can still be unreliable across runs.
+- Extraction is checked against facts read by hand in the actual report. The agent perform 10/11 pass. The failed label was correct in the previous run. This shows that the model can still be unreliable across runs.
 
-- Analyzing is evaluated with 15 questions, that gets run 3 times. The results were: pass@1 = 1, pass@2 = 1, pass@3 = 1 and pass^3 = 1
+- Analyzing is evaluated with 15 questions which get tested three times. The results were: pass@1 = 1, pass@2 = 1, pass@3 = 1 and pass^3 = 1
 
 ## 4. Token cost
 
@@ -61,7 +45,7 @@ The website uses two model
 
 For sweeping task, one company uses about $0.12, the full 150 companies use $18.61 in total
 
-For analyst question answering, the model uses about $0.21 to answer one questions, because one question need about 8-14 model calls, and about 100,000 input tokens.
+For analyst question answering, the model uses about $0.21 to answer one questions, because one question need about ten model calls, and about 100,000 input tokens.
 
 ## 5. Metrics
 
