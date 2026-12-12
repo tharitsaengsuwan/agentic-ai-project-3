@@ -32,20 +32,23 @@ All agents communicate through data inside the database, once the data has been 
 
 From the user story, it is important for user to be able to ask questions across companies and trust the model's output. so there are two parts that need to be evaluated, extraction and analyzing part.
 
-- Extraction is checked against facts read by hand in the actual report. The agent perform 10/11 pass. The failed label was correct in the previous run. This shows that the model can still be unreliable across runs.
+- Extraction is verified against ground truth that was read and prepare by hand from the actual report. The agent performance on the test set was 10/11 pass. The one failed label varied from run to run and was sometimes correct. This shows that the model can still vary across different runs.
 
-- Analyzing is evaluated with 15 questions which get tested three times. The results were: pass@1 = 1, pass@2 = 1, pass@3 = 1 and pass^3 = 1
+- Analyzing is evaluated with 15 prepared questions which get tested three times. The results were as follows:
+  - pass@1 = 1
+  - pass@2 = 1
+  - pass@3 = 1
+  - pass^3 = 1
 
 ## 4. Token cost
 
-The website uses two model
+The application uses two Gemini model: Gemini 3.5 Flash and Gemini 3.5 Flash-lite. The former one for Lead and Analyst agents, the latter for Reseachers agent
 
-- Gemini 3.5 Flash for Lead and Analyst
-- Gemini 3.5 Flash-lite for Reseachers
+There are two main token-consuming tasks in this application.
 
-For sweeping task, one company uses about $0.12, the full 150 companies use $18.61 in total
+The first one is sweeping task, one company uses about $0.12. Therefore, the full 150 companies sweep uses $18.61 in total
 
-For analyst question answering, the model uses about $0.21 to answer one questions, because one question need about ten model calls, and about 100,000 input tokens.
+The second task is question answering task, the Analyst agent uses about $0.21 to answer each questions. This is because one question requires about ten model calls, and about 100,000 input tokens.
 
 ## 5. Metrics
 
